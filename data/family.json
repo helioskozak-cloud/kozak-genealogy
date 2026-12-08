@@ -687,7 +687,8 @@
     "grant-4",
     "grant-5"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's uncle, Nancy's brother."
   },
   "grant-cg0-2": {
    "id": "grant-cg0-2",
@@ -724,7 +725,8 @@
     "grant-4",
     "grant-5"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's uncle, Nancy's brother."
   },
   "grant-cg0-3": {
    "id": "grant-cg0-3",
@@ -761,7 +763,8 @@
     "grant-4",
     "grant-5"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's aunt, Nancy's sister. She shared the family's old census images that helped this research."
   },
   "grant-cg1-1": {
    "id": "grant-cg1-1",
@@ -787,7 +790,8 @@
     "grant-6",
     "grant-7"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's aunt, Mark's sister."
   },
   "grant-cg1-2": {
    "id": "grant-cg1-2",
@@ -867,10 +871,23 @@
     59
    ],
    "parents": [
-    "grant-6",
-    "grant-7"
+    "grant-12",
+    "grant-13"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's great-aunt. Born at home at 103 Golden Street in Norwich on 8 May 1925, the daughter of Nicholas and Anna Kozak, she was an organist, never married, and died in the same house on 18 February 2009. Her obituary is what fixed 103 Golden Street as the Kozak family home.",
+   "linkNotes": [
+    {
+     "parent": "grant-12",
+     "rule": "M",
+     "replaced": [
+      "grant-6",
+      "grant-7"
+     ],
+     "added": "2026-12-08",
+     "from": "Corrected 2026-12-08: her own 2009 obituary says she 'was born at home on May 8, 1925, to Anna (Byczkowska) and Nicholas Kozak'; John J. Kozak (b.1924) is her brother, not her father (he married Helen in 1955)."
+    }
+   ]
   },
   "grant-cg1-4": {
    "id": "grant-cg1-4",
@@ -901,7 +918,8 @@
     "grant-6",
     "grant-7"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Mark's sister, who died in 1982. Her two children live in Massachusetts."
   },
   "mcgivney_family-1": {
    "id": "mcgivney_family-1",
@@ -2421,7 +2439,8 @@
      "from": "Maurice Relihan's Children (1910 Census Derby CT · S68) (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Maurice and Mary Relihan's eldest daughter, born about 1891 in Derby. She seems never to have married, and died in Derby on 23 August 1948."
   },
   "tpr-cg0-2": {
    "id": "tpr-cg0-2",
@@ -2505,7 +2524,8 @@
      "from": "Maurice Relihan's Children (1910 Census Derby CT · S68) (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Maurice and Mary Relihan's daughter, born in Derby on 12 January 1894. In 1921 she married Peter G. McGivney, a cousin of Blessed Michael McGivney, which is how the McGivney family connects to this tree. They had no children. She died in Shelton on 5 May 1955."
   },
   "tpr-cg0-3": {
    "id": "tpr-cg0-3",
@@ -2570,7 +2590,8 @@
      "from": "Maurice Relihan's Children (1910 Census Derby CT · S68) (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Maurice and Mary Relihan's youngest son, born about 1895 in Derby. He married Mary O'Connell in 1926, had two sons, and died in Derby on 10 September 1946."
   },
   "mcn-1": {
    "id": "mcn-1",
@@ -3760,7 +3781,8 @@
      "from": "Son of John Relihan Sr. (Dooley branch) + Ann Duley Relihan; oldest of the five confirmed Dooley-branch children (1940 census)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "The eldest of John and Ann Relihan's five children, and Thomas Relihan's older brother. He went to Fairfield Prep and Fairfield University and served in the Connecticut State Senate for Bridgeport from 1959 until he died in office on 15 December 1966, still in his late thirties. Whether he married is not known."
   },
   "edward-a-relihan": {
    "id": "edward-a-relihan",
@@ -3860,7 +3882,8 @@
      "from": "Son of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Thomas Relihan's brother, born 24 June 1929. He died in Waterbury on 21 May 1989, the city where his mother had died in 1970. His wife and children are not yet known."
   },
   "ann-relihan-lang": {
    "id": "ann-relihan-lang",
@@ -3966,7 +3989,8 @@
      "from": "Daughter of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Thomas Relihan's sister. She married Frank O. Lang, raised three children, and died on 22 December 2008, aged 76, in Texas; she is buried in Woodbridge. Her obituary, naming her as the daughter of 'John and Ann Duley Relihan', is the key record for her parents."
   },
   "margaret-relihan-mellott": {
    "id": "margaret-relihan-mellott",
@@ -4057,7 +4081,8 @@
      "from": "Daughter of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Thomas Relihan's sister. She went to Lauralton Hall and married Ken Mellott, with whom she spent 56 years in the Pittsburgh area. She died on 4 December 2022."
   },
   "sean-relihan": {
    "id": "sean-relihan",
@@ -4545,7 +4570,8 @@
      "from": "Son of Michael Shomsky + Mary Demchak Shomsky; brother of Dorothy Shomsky Relihan",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Dorothy's youngest brother, born in Bridgeport on 10 May 1939. He worked for Bridgeport Machines, was married to Kathleen Murphy for 48 years, and died on 29 May 2014."
   },
   "george-m-demchak-jr": {
    "id": "george-m-demchak-jr",
@@ -4973,7 +4999,8 @@
      "from": "Son of George M. Demchak Sr. + Helen Kosch Demchak",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Mary Demchak Shomsky's brother, born in Bridgeport on 12 October 1924. He served in the Army in the Pacific in the Second World War, married Mary Figula, and died on 4 February 2019, aged 94."
   },
   "mary-figula-demchak": {
    "id": "mary-figula-demchak",
@@ -5058,7 +5085,8 @@
      "from": "Daughter of George M. Demchak Sr. + Helen Kosch Demchak",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Mary Demchak Shomsky's sister, born in Bridgeport on 21 August 1921. She was a secretary at Bridgeport Brass, married Joseph Vayser, and died on 10 April 2012, aged 90."
   },
   "stephen-karaffa": {
    "id": "stephen-karaffa",
@@ -5135,7 +5163,8 @@
      "from": "Son of Michael Shomsky + Mary Demchak Shomsky; brother of Dorothy Shomsky Relihan",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Dorothy's brother, born in Bridgeport on 22 November 1935. He died there on 15 April 2011, aged 75, leaving two sons."
   },
   "william-h-willis-jr": {
    "id": "william-h-willis-jr",
@@ -8232,7 +8261,8 @@
     "george-demchak-sr",
     "helen-kosch-demchak"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Mary Demchak Shomsky's sister, born in 1918 and died in 1979, in Bridgeport. Her son became an archpriest, Father Stephen Karaffa."
   }
  },
  "sources": {
