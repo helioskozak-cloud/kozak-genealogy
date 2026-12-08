@@ -1064,10 +1064,21 @@
     }
    ],
    "parents": [
-    "mcgivney_family-4",
-    "mcgivney_family-5"
+    "bryan-mcgivney-creenow"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "bryan-mcgivney-creenow",
+     "rule": "M",
+     "from": "Corrected 2026-12-08: the record had Patrick McGivney Sr. + Mary Lynch (a positional leftover). Bryan McGivney (Creenow)'s own record: Peter McGivney Sr.'s father — CONFIRMED Jul 5 2026 (S120). Fr. McGivney's great-great-uncle if the Bryan/John brothers hypothesis holds.",
+     "replaced": [
+      "mcgivney_family-4",
+      "mcgivney_family-5"
+     ],
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcgivney_family-3": {
    "id": "mcgivney_family-3",
@@ -1249,8 +1260,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "john-mcgivney-derrylahan",
+    "bridget-gibney-mcgivney"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "john-mcgivney-derrylahan",
+     "rule": "M",
+     "from": "Patrick McGivney Sr.'s father — CONFIRMED Jul 5 2026 (S121). Bryan McGivney's probable brother.",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "bridget-gibney-mcgivney",
+     "rule": "M",
+     "from": "John McGivney's wife, Patrick McGivney Sr.'s mother — CONFIRMED S121",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcgivney_family-5": {
    "id": "mcgivney_family-5",
@@ -1407,8 +1435,25 @@
     25,
     41
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcgivney_family-4",
+    "mcgivney_family-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-4",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan?",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcgivney_family-5",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcgivney_family-cg0-1": {
    "id": "mcgivney_family-cg0-1",
@@ -1467,8 +1512,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcgivney_family-4",
+    "mcgivney_family-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-4",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan?",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcgivney_family-5",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcgivney_family-cg0-2": {
    "id": "mcgivney_family-cg0-2",
@@ -1562,8 +1624,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcgivney_family-4",
+    "mcgivney_family-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-4",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan?",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcgivney_family-5",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcgivney_family-cg0-3": {
    "id": "mcgivney_family-cg0-3",
@@ -1632,8 +1711,25 @@
      "sourceRefs": []
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcgivney_family-4",
+    "mcgivney_family-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-4",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan?",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcgivney_family-5",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcgivney_family-cg0-4": {
    "id": "mcgivney_family-cg0-4",
@@ -1670,8 +1766,25 @@
    "partRefs": [
     1
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcgivney_family-4",
+    "mcgivney_family-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-4",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan?",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcgivney_family-5",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcgivney_family-cg0-5": {
    "id": "mcgivney_family-cg0-5",
@@ -1708,8 +1821,25 @@
    "partRefs": [
     1
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcgivney_family-4",
+    "mcgivney_family-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-4",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan?",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcgivney_family-5",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcgivney_family-cg0-6": {
    "id": "mcgivney_family-cg0-6",
@@ -1754,8 +1884,25 @@
      "sourceRefs": []
     }
    ],
-   "parents": [],
-   "sameAs": "mcgivney_family-cg0-7"
+   "parents": [
+    "mcgivney_family-4",
+    "mcgivney_family-5"
+   ],
+   "sameAs": "mcgivney_family-cg0-7",
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-4",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan?",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcgivney_family-5",
+     "rule": "A",
+     "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "tpr-1": {
    "id": "tpr-1",
@@ -2241,8 +2388,25 @@
     "childIndex": 0
    },
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-4",
+    "tpr-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-4",
+     "rule": "A",
+     "from": "Maurice Relihan's Children (1910 Census Derby CT · S68)",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "tpr-5",
+     "rule": "A",
+     "from": "Maurice Relihan's Children (1910 Census Derby CT · S68) (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "tpr-cg0-2": {
    "id": "tpr-cg0-2",
@@ -2308,8 +2472,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-4",
+    "tpr-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-4",
+     "rule": "A",
+     "from": "Maurice Relihan's Children (1910 Census Derby CT · S68)",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "tpr-5",
+     "rule": "A",
+     "from": "Maurice Relihan's Children (1910 Census Derby CT · S68) (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "tpr-cg0-3": {
    "id": "tpr-cg0-3",
@@ -2356,8 +2537,25 @@
     37,
     43
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-4",
+    "tpr-5"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-4",
+     "rule": "A",
+     "from": "Maurice Relihan's Children (1910 Census Derby CT · S68)",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "tpr-5",
+     "rule": "A",
+     "from": "Maurice Relihan's Children (1910 Census Derby CT · S68) (and that parent's partner)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcn-1": {
    "id": "mcn-1",
@@ -2395,8 +2593,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcn-2",
+    "mcn-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcn-2",
+     "rule": "C",
+     "from": "Joan's father — McNamara branch; DIFFERENT from Dooley-branch patriarch",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcn-3",
+     "rule": "C",
+     "from": "Joan's mother — confirmed S01",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcn-2": {
    "id": "mcn-2",
@@ -2559,8 +2774,25 @@
      "sourceRefs": []
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcn-2",
+    "mcn-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcn-2",
+     "rule": "A",
+     "from": "John J. Relihan Sr. & Mabel McNamara — All Children (confirmed S01)",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcn-3",
+     "rule": "M",
+     "from": "John J. Relihan Sr. & Mabel McNamara: All Children (confirmed)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcn-cg0-2": {
    "id": "mcn-cg0-2",
@@ -2643,8 +2875,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcn-2",
+    "mcn-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcn-2",
+     "rule": "A",
+     "from": "John J. Relihan Sr. & Mabel McNamara — All Children (confirmed S01)",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcn-3",
+     "rule": "M",
+     "from": "John J. Relihan Sr. & Mabel McNamara: All Children (confirmed)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mcn-cg0-3": {
    "id": "mcn-cg0-3",
@@ -2701,8 +2950,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcn-2",
+    "mcn-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcn-2",
+     "rule": "A",
+     "from": "John J. Relihan Sr. & Mabel McNamara — All Children (confirmed S01)",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mcn-3",
+     "rule": "M",
+     "from": "John J. Relihan Sr. & Mabel McNamara: All Children (confirmed)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "bryan-mcgivney-creenow": {
    "id": "bryan-mcgivney-creenow",
@@ -2917,8 +3183,18 @@
     23,
     30
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "nicholas-mcgivney-b1760"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "nicholas-mcgivney-b1760",
+     "rule": "M",
+     "from": "Patrick McGivney (b.1782)'s father — earliest identified McGivney generation in this line",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "nicholas-mcgivney-b1760": {
    "id": "nicholas-mcgivney-b1760",
@@ -2999,8 +3275,18 @@
     30,
     31
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "patrick-mcgivney-b1782"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "patrick-mcgivney-b1782",
+     "rule": "M",
+     "from": "Patrick McGivney (b.1782)'s confirmed son; emigrated to Malone, Franklin Co. NY, Aug 1833",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "bernard-mcgivney-b1830-malone": {
    "id": "bernard-mcgivney-b1830-malone",
@@ -3040,8 +3326,18 @@
    "partRefs": [
     23
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "andrew-mcgivney-b1801-malone"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "andrew-mcgivney-b1801-malone",
+     "rule": "M",
+     "from": "Andrew McGivney (b.1801)'s son, born in Co. Cavan shortly before the family's 1833 emigration",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "ellen-mcgivney-drumbee": {
    "id": "ellen-mcgivney-drumbee",
@@ -3148,8 +3444,25 @@
    "partRefs": [
     21
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "bridget-lynch-malone",
+    "patrick-mcgivney-b1782"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "bridget-lynch-malone",
+     "rule": "B",
+     "from": "Son of Patrick McGivney (b.~1782) + Bridget Lynch; brother of Andrew McGivney (b.~1801, Malone NY)",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "patrick-mcgivney-b1782",
+     "rule": "M",
+     "from": "Son of Patrick McGivney (b.~1782) + Bridget Lynch; brother of Andrew McGivney (b.~1801, Malone NY)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "catherine-mccabe-mcgivney": {
    "id": "catherine-mccabe-mcgivney",
@@ -3414,8 +3727,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-2",
+    "tpr-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-2",
+     "rule": "M",
+     "from": "Son of John Relihan Sr. (Dooley branch) + Ann Duley Relihan; oldest of the five confirmed Dooley-branch children (1940 census)",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "tpr-3",
+     "rule": "M",
+     "from": "Son of John Relihan Sr. (Dooley branch) + Ann Duley Relihan; oldest of the five confirmed Dooley-branch children (1940 census)",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "edward-a-relihan": {
    "id": "edward-a-relihan",
@@ -3497,8 +3827,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-2",
+    "tpr-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-2",
+     "rule": "M",
+     "from": "Son of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "tpr-3",
+     "rule": "M",
+     "from": "Son of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "ann-relihan-lang": {
    "id": "ann-relihan-lang",
@@ -3586,8 +3933,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-2",
+    "tpr-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-2",
+     "rule": "M",
+     "from": "Daughter of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "tpr-3",
+     "rule": "M",
+     "from": "Daughter of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "margaret-relihan-mellott": {
    "id": "margaret-relihan-mellott",
@@ -3660,8 +4024,25 @@
      ]
     }
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-2",
+    "tpr-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-2",
+     "rule": "M",
+     "from": "Daughter of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "tpr-3",
+     "rule": "M",
+     "from": "Daughter of John Relihan Sr. (Dooley branch) + Ann Duley Relihan",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "sean-relihan": {
    "id": "sean-relihan",
@@ -3768,8 +4149,25 @@
     2,
     4
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-cg0-3",
+    "mary-oconnell-relihan"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-cg0-3",
+     "rule": "B",
+     "from": "Son of James T. Relihan + Mary O'Connell Relihan; brother of Joseph R. Relihan",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mary-oconnell-relihan",
+     "rule": "D",
+     "from": "Wife of James T. Relihan; mother of James M. Relihan + Joseph R. Relihan",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "joseph-r-relihan": {
    "id": "joseph-r-relihan",
@@ -3822,8 +4220,25 @@
     36,
     37
    ],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "tpr-cg0-3",
+    "mary-oconnell-relihan"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "tpr-cg0-3",
+     "rule": "B",
+     "from": "Son of James T. Relihan + Mary O'Connell Relihan; brother of James M. Relihan",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "mary-oconnell-relihan",
+     "rule": "D",
+     "from": "Wife of James T. Relihan; mother of James M. Relihan + Joseph R. Relihan",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mary-oconnell-relihan": {
    "id": "mary-oconnell-relihan",
@@ -4006,8 +4421,18 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "margaret-relihan-mellott"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "margaret-relihan-mellott",
+     "rule": "B",
+     "from": "Daughter of Margaret Relihan Mellott + James Mellott",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "john-william-kozak": {
    "id": "john-william-kozak",
@@ -4087,8 +4512,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "grant-10",
+    "grant-11"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "grant-10",
+     "rule": "B",
+     "from": "Son of Michael Shomsky + Mary Demchak Shomsky; brother of Dorothy Shomsky Relihan",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "grant-11",
+     "rule": "M",
+     "from": "Son of Michael Shomsky + Mary Demchak Shomsky; brother of Dorothy Shomsky Relihan",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "george-m-demchak-jr": {
    "id": "george-m-demchak-jr",
@@ -4271,8 +4713,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "gregory-t-willis",
+    "lois-cross-willis"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "gregory-t-willis",
+     "rule": "C",
+     "from": "Malcolm Willis's father",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "lois-cross-willis",
+     "rule": "C",
+     "from": "Malcolm Willis's mother",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "lee-kozak-courtemanche": {
    "id": "lee-kozak-courtemanche",
@@ -4293,8 +4752,18 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "grant-cg1-4"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "grant-cg1-4",
+     "rule": "B",
+     "from": "Daughter of Marion Kozak Little",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "michael-little": {
    "id": "michael-little",
@@ -4315,8 +4784,18 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "grant-cg1-4"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "grant-cg1-4",
+     "rule": "B",
+     "from": "Son of Marion Kozak Little",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mark-p-moriarty": {
    "id": "mark-p-moriarty",
@@ -4413,8 +4892,18 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "alfred-j-finn-md"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "alfred-j-finn-md",
+     "rule": "B",
+     "from": "Son of Alfred Joseph Finn MD; McGivney great-grandnephew",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "michael-g-demchak": {
    "id": "michael-g-demchak",
@@ -4451,8 +4940,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "george-demchak-sr",
+    "helen-kosch-demchak"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "george-demchak-sr",
+     "rule": "M",
+     "from": "Son of George M. Demchak Sr. + Helen Kosch Demchak",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "helen-kosch-demchak",
+     "rule": "M",
+     "from": "Son of George M. Demchak Sr. + Helen Kosch Demchak",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "mary-figula-demchak": {
    "id": "mary-figula-demchak",
@@ -4519,8 +5025,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "george-demchak-sr",
+    "helen-kosch-demchak"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "george-demchak-sr",
+     "rule": "M",
+     "from": "Daughter of George M. Demchak Sr. + Helen Kosch Demchak",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "helen-kosch-demchak",
+     "rule": "M",
+     "from": "Daughter of George M. Demchak Sr. + Helen Kosch Demchak",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "stephen-karaffa": {
    "id": "stephen-karaffa",
@@ -4579,8 +5102,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "grant-10",
+    "grant-11"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "grant-10",
+     "rule": "B",
+     "from": "Son of Michael Shomsky + Mary Demchak Shomsky; brother of Dorothy Shomsky Relihan",
+     "added": "2026-12-08"
+    },
+    {
+     "parent": "grant-11",
+     "rule": "M",
+     "from": "Son of Michael Shomsky + Mary Demchak Shomsky; brother of Dorothy Shomsky Relihan",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "william-h-willis-jr": {
    "id": "william-h-willis-jr",
@@ -4789,8 +5329,18 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcgivney_family-cg0-2"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-cg0-2",
+     "rule": "B",
+     "from": "Son of Rosanna Frances McGivney Finn; McGivney's grand-nephew",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "jean-p-schmidt-relihan": {
    "id": "jean-p-schmidt-relihan",

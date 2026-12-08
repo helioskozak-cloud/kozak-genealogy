@@ -60,6 +60,8 @@ svg{width:100%;height:100%;display:block}
 .src{padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
 .src .k{color:var(--muted);font-size:12px}
 .intro p{margin:0 0 10px}
+.find{padding:8px 10px;margin:0 0 8px;background:var(--paper);border-radius:8px;font-size:14px}
+.find a{color:var(--accent);text-decoration:none;cursor:pointer}
 .list{columns:2;column-gap:18px;font-size:14px}
 .list div{break-inside:avoid;padding:2px 0}
 .zoom{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;gap:6px}
@@ -343,7 +345,8 @@ function select(id, center) {
   let h = `<h2>${esc(p.name)}</h2>`;
   if (!living) {
     const parts = [];
-    if (L.bRaw) parts.push("Born " + esc(L.bRaw)); if (L.dRaw) parts.push("Died " + esc(L.dRaw));
+    if (L.bRaw) parts.push("Born " + esc(L.bRaw));
+    if (L.dRaw) parts.push(/unknown/i.test(L.dRaw) ? "Death date not yet found" + (L.dBefore ? ` (before ${L.dBefore})` : "") : "Died " + esc(L.dRaw));
     h += `<div class="life">${parts.join("<br>") || "Dates not yet found"}</div>`;
   } else h += `<div class="life">Living: dates kept private</div>`;
   h += `<span class="badge ${p.likely ? "likely" : "doc"}">${p.likely ? "Likely, not yet proven" : "Documented"}</span>`;
@@ -371,6 +374,11 @@ function intro() {
     <p>Grant Kozak's ancestors and relatives on both sides: the Kozaks of Norwich, the Relihans of Derby and Bridgeport, the Shomskys and Demchaks, and the families that married in, among them the Skerrys and Cooks.</p>
     <p>Each box is a person, with parents above their children. A solid box is backed by a record; a dashed one is likely but not yet proven.</p>
     <p>Click anyone to see what is known about them, where it comes from, and what is still missing. Use the coloured buttons to show one family line.</p>
+    <div class="sect"><h3>Best finds</h3>
+      <div class="find"><b>A Revolutionary War patriot.</b> ${link("william-spalding")}, a Massachusetts corporal in the Saratoga campaign, is the Appel cousins' 5th-great-grandfather, through the Cook and Spaulding families.</div>
+      <div class="find"><b>The Knights of Columbus founder.</b> ${link("mcgivney_family-cg0-0")} was a second cousin of Peter G. McGivney, who married Maurice Relihan's daughter Helen in 1921.</div>
+      <div class="find"><b>A line into Québec.</b> ${link("merrill-alonzo-cook")} was born in 1855 at Iron Hill, Québec; the Skerry family's Canadian story runs through him, not Nova Scotia.</div>
+    </div>
     <div class="sect"><h3>Start with</h3><div class="rel">${["grant-1"].map(link).join("")}</div></div></div>`;
   panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
 }
