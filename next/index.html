@@ -96,7 +96,7 @@ details.facts[open] summary::after{content:" hide"}
   <input id="search" type="search" placeholder="Find a person…" list="names" autocomplete="off">
   <datalist id="names"></datalist>
   <button class="plain" id="questionsBtn">Open questions</button>
-  <button class="plain" id="unplacedBtn">Not yet placed</button>
+  <button class="plain" id="unplacedBtn">Not yet joined</button>
 </header>
 <main>
   <div id="stage">
@@ -115,7 +115,7 @@ const LINES = {
   other: {label: "Skerry · Cook · Appel", color: "var(--other)"},
 };
 const NODE_W = 196, NODE_H = 58;
-let P = {}, SRC = {}, people = [], byId = {}, placed = new Set(), unplaced = [];
+let P = {}, SRC = {}, people = [], byId = {}, placed = new Set(), unplaced = [], islands = [];
 let sel = null, lineFilter = null, view = {x: 0, y: 0, k: 1}, layoutBox = null;
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -138,8 +138,9 @@ function parseLife(p) {
   const b = /\bb\.\s*([^·;|]+)/i.exec(txt), d = /\bd\.\s*([^·;|]+)/i.exec(txt);
   const year = s => (s && /(\d{4})/.exec(s) || [])[1];
   const place = s => s ? s.replace(/^[~c.\s]*/, "").replace(/(?:[A-Z][a-z]{2,8}\.?\s+)?(?:\d{1,2},?\s+)?~?\d{4}(?:\/\d{2,4})?/, "").replace(/^[\s,]+|[\s,]+$/g, "") : "";
-  const dUnk = d && /unknown|before|after|\?/i.test(d[1]);
-  return {by: year(b && b[1]), dy: dUnk ? null : year(d && d[1]), dBefore: dUnk ? year(d[1]) : null, bp: plain(place(b && b[1])), dp: plain(place(d && d[1])),
+  const dProb = d && /probabl|likely/i.test(d[1]);
+  const dUnk = d && !dProb && /unknown|before|after|\?/i.test(d[1]);
+  return {dProb, by: year(b && b[1]), dy: dUnk ? null : year(d && d[1]), dBefore: dUnk ? year(d[1]) : null, bp: plain(place(b && b[1])), dp: plain(place(d && d[1])),
           bRaw: b ? plain(b[1].trim()) : "", dRaw: d ? plain(d[1].trim()) : "", deadUnknown: d && /unknown/i.test(d[1])};
 }
 // Living people show by name only on this public site.
@@ -147,7 +148,7 @@ function isLiving(L) { return !L.dy && !L.deadUnknown && !L.dBefore && (!L.by ||
 
 function lifeLine(L, living) {
   if (living) return "";
-  if (L.by && L.dy) return `${L.by} – ${L.dy}`;
+  if (L.by && L.dy) return `${L.by} – ${L.dy}${L.dProb ? "?" : ""}`;
   if (L.by && L.dBefore) return `${L.by} – before ${L.dBefore}`;
   if (L.by) return `born ${L.by}`;
   if (L.dy) return `died ${L.dy}`;
@@ -174,15 +175,31 @@ async function load() {
     const L = parseLife(best);
     recs.forEach(r => { const l2 = parseLife(r); for (const k in l2) if (!L[k] && l2[k]) L[k] = l2[k]; });
     const living = isLiving(L);
-    const person = {id: cid, ids, recs, name: cleanName(best.name), branch: best.branch || recs.map(r => r.branch).find(Boolean) || "none",
+    const spouseIds = [...new Set(recs.flatMap(r => r.spouses || []))];
+    const person = {id: cid, ids, recs, spouseIds, name: cleanName(best.name), branch: best.branch || recs.map(r => r.branch).find(Boolean) || "none",
                     likely: recs.every(r => r.prob), parents, L, living, children: []};
     people.push(person); byId[cid] = person; ids.forEach(i => byId[i] = person);
   });
   people.forEach(p => p.parents.forEach(q => byId[q] && byId[q].children.push(p.id)));
-  people.forEach(p => { if (p.parents.length || p.children.length) placed.add(p.id); });
-  unplaced = people.filter(p => !placed.has(p.id)).sort((a, b) => a.name.localeCompare(b.name));
+  people.forEach(p => { p.spouseIds = p.spouseIds.map(q => byId[q]?.id).filter(Boolean); });
+  // The main chart holds everyone joined to Grant through parents, children or a
+  // marriage; other branches wait in a list until a link joins them (owner 12-08).
+  const seen = new Set(), queue = [byId["grant-1"]?.id].filter(Boolean);
+  while (queue.length) { const x = queue.pop(); if (seen.has(x)) continue; seen.add(x); const q = byId[x];
+    [...q.parents, ...q.children, ...q.spouseIds].forEach(y => { const id = byId[y]?.id; if (id && !seen.has(id)) queue.push(id); }); }
+  people.forEach(p => { if (seen.has(p.id)) placed.add(p.id); });
+  islands = [];
+  const seen2 = new Set(seen);
+  people.filter(p => !seen2.has(p.id) && (p.parents.length || p.children.length || p.spouseIds.length)).forEach(p => {
+    if (seen2.has(p.id)) return; const grp = [], qq = [p.id];
+    while (qq.length) { const x = qq.pop(); if (seen2.has(x)) continue; seen2.add(x); grp.push(byId[x]);
+      [...byId[x].parents, ...byId[x].children, ...byId[x].spouseIds].forEach(y => { const id = byId[y]?.id; if (id && !seen2.has(id)) qq.push(id); }); }
+    islands.push(grp.sort((a, b) => (a.L.by || 9999) - (b.L.by || 9999)));
+  });
+  const inIsland = new Set(islands.flat().map(p => p.id));
+  unplaced = people.filter(p => !placed.has(p.id) && !inIsland.has(p.id)).sort((a, b) => a.name.localeCompare(b.name));
   document.getElementById("count").textContent =
-    `${people.length} people · ${placed.size} connected in the tree · ${unplaced.length} not yet placed · ${Object.keys(SRC).length} sources`;
+    `${people.length} people · ${placed.size} in the family tree · ${islands.flat().length + unplaced.length} not yet joined`;
   document.getElementById("names").innerHTML = people.map(p => `<option value="${esc(p.name)}">`).join("");
   drawChips(); render(); intro();
 }
@@ -203,6 +220,7 @@ function layout() {
   // children by more than one partner keeps a slot of their own.
   const partners = {};
   live.forEach(p => { if (p.parents.length === 2) { const [a, b] = p.parents; (partners[a] ||= new Set()).add(b); (partners[b] ||= new Set()).add(a); } });
+  live.forEach(p => p.spouseIds.forEach(q => { if (placed.has(q)) { (partners[p.id] ||= new Set()).add(q); (partners[q] ||= new Set()).add(p.id); } }));
   const slotOf = {}, slots = {};
   live.forEach(p => {
     if (slotOf[p.id]) return;
@@ -352,7 +370,8 @@ function select(id, center) {
   if (!living) {
     const parts = [];
     if (L.bRaw) parts.push("Born " + esc(L.bRaw));
-    if (L.dRaw) parts.push(/unknown/i.test(L.dRaw) ? "Death date not yet found" + (L.dBefore ? ` (before ${L.dBefore})` : "") : "Died " + esc(L.dRaw));
+    if (L.dRaw && L.dProb) parts.push("Died " + esc(L.dRaw));
+    else if (L.dRaw) parts.push(/unknown/i.test(L.dRaw) ? "Death date not yet found" + (L.dBefore ? ` (before ${L.dBefore})` : "") : "Died " + esc(L.dRaw));
     h += `<div class="life">${parts.join("<br>") || "Dates not yet found"}</div>`;
   } else h += `<div class="life">Living: dates kept private</div>`;
   h += `<span class="badge ${p.likely ? "likely" : "doc"}">${p.likely ? "Likely, not yet proven" : "Documented"}</span>`;
@@ -361,7 +380,9 @@ function select(id, center) {
   else if (rel) h += `<div class="sect"><h3>Who they are</h3>${esc(rel)}</div>`;
   const rels = [];
   if (p.parents.length) rels.push(`<div>Parents: ${p.parents.map(link).join(" and ")}</div>`);
-  if (spouses.length) rels.push(`<div>Children with: ${spouses.map(s => link(s.id)).join(", ")}</div>`);
+  if (p.spouseIds.length) rels.push(`<div>Married to: ${p.spouseIds.map(link).join(", ")}</div>`);
+  const others = spouses.filter(x => !p.spouseIds.includes(x.id));
+  if (others.length) rels.push(`<div>Children with: ${others.map(x => link(x.id)).join(", ")}</div>`);
   if (p.children.length) rels.push(`<div>Children: ${p.children.map(link).join(", ")}</div>`);
   if (rels.length) h += `<div class="sect rel"><h3>Family</h3>${rels.join("")}</div>`;
   else h += `<div class="sect"><h3>Family</h3><span class="sub">Not yet connected to anyone in the tree. The notes below say how they fit.</span></div>`;
@@ -398,8 +419,8 @@ function intro() {
 
 
 const QUESTIONS = [
-  ["grant-7", "When did Grant's grandmother Helen Ustaseski Kozak die?",
-   "Only that it was before February 2009. Ask Mark, or photograph the Kozak headstone in Divine Providence Cemetery, Norwich."],
+  ["grant-7", "Did Grant's grandmother Helen Ustaseski Kozak die on 4 January 1999?",
+   "Probably: Grant remembers her dying when he was about eight, and the state death index has a Helen Kozak dying in New London that day. Mark, or a photo of the Kozak headstone in Divine Providence Cemetery, Norwich, would confirm it."],
   ["tpr-2", "Was John Relihan of Bridgeport, Grant's great-grandfather, the son of Maurice Relihan of Derby?",
    "A 'John', aged 18, was in Maurice's household in 1910, which fits. John's own 1930 census entry, or James T. Relihan's September 1946 obituary on microfilm at the Derby Public Library, would settle it."],
   ["frank-ustaseski", "Who were Helen Ustaseski's parents?",
@@ -424,8 +445,10 @@ function showQuestions() {
 function showUnplaced() {
   sel = null; paint();
   const panel = document.getElementById("panel");
-  panel.innerHTML = `<h2>Not yet in the tree</h2><p class="sub">${unplaced.length} people the research has found but not yet linked to their parents or children. Their notes say how they fit.</p>
-    <div class="list">${unplaced.map(p => `<div>${link(p.id)}</div>`).join("")}</div>`;
+  panel.innerHTML = `<h2>Not yet joined to the tree</h2>
+    <p class="sub">People the research has found who aren't yet linked to the main family. They're kept here until a record joins them.</p>
+    ${islands.length ? `<div class="sect"><h3>Branches waiting for a link</h3>${islands.map(g => `<div class="find">${g.map(p => link(p.id)).join(" · ")}</div>`).join("")}</div>` : ""}
+    <div class="sect"><h3>Single people</h3><div class="list">${unplaced.map(p => `<div>${link(p.id)}</div>`).join("")}</div></div>`;
   panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
 }
 

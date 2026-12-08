@@ -152,7 +152,10 @@
     "grant-2",
     "grant-3"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "jessica-horton-kozak"
+   ]
   },
   "grant-2": {
    "id": "grant-2",
@@ -277,7 +280,11 @@
     "grant-11"
    ],
    "sameAs": null,
-   "summary": "Born 26 November 1931 in Connecticut, the daughter of Michael and Mary Shomsky. She married Thomas Relihan in 1953 and died in Woodbridge on 16 June 1988, aged 56, fifteen years before her own mother. She is buried in Northwest Cemetery, Woodbridge, beside him."
+   "summary": "Born 26 November 1931 in Connecticut, the daughter of Michael and Mary Shomsky. She married Thomas Relihan in 1953 and died in Woodbridge on 16 June 1988, aged 56, fifteen years before her own mother. She is buried in Northwest Cemetery, Woodbridge, beside him.",
+   "spouses": [
+    "tpr-1",
+    "grant-4"
+   ]
   },
   "grant-6": {
    "id": "grant-6",
@@ -332,7 +339,10 @@
     "grant-13"
    ],
    "sameAs": null,
-   "summary": "Born 7 January 1924 in the Greeneville section of Norwich, the son of Polish immigrants. He served as a Navy signalman in the North Atlantic and Pacific in the Second World War, then earned a master's degree at Columbia and spent his career as a teacher and principal, leading the Greeneville School from 1969 to 1984. A lifelong member of Divine Providence church in Norwich, he died there on 6 September 2020, aged 96."
+   "summary": "Born 7 January 1924 in the Greeneville section of Norwich, the son of Polish immigrants. He served as a Navy signalman in the North Atlantic and Pacific in the Second World War, then earned a master's degree at Columbia and spent his career as a teacher and principal, leading the Greeneville School from 1969 to 1984. A lifelong member of Divine Providence church in Norwich, he died there on 6 September 2020, aged 96.",
+   "spouses": [
+    "grant-7"
+   ]
   },
   "grant-7": {
    "id": "grant-7",
@@ -342,12 +352,16 @@
    "name": "Helen Ustaseski Kozak",
    "branch": "kozak",
    "relation": "Mark's mother",
-   "note": "b.Sep 25 1924 · d. UNKNOWN — before Feb 2009 · 103 Golden St. neighbourhood, Norwich",
+   "note": "b.Sep 25 1924 · d. probably Jan 4 1999, New London CT (family memory + death index; not yet confirmed) · 103 Golden St., Norwich",
    "prob": true,
    "facts": [
     [
      "Born",
      "25 September 1924"
+    ],
+    [
+     "Family memory (Grant, Dec 8 2026)",
+     "Grant remembers his grandmother dying during his lifetime, when he was about eight: the late 1990s or early 2000s. That matches the one candidate in the Connecticut death index, Helen Kozak, New London, 4 January 1999, so that date is now the probable one. A headstone photograph or a word from Mark would confirm it."
     ],
     [
      "Married",
@@ -383,7 +397,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Born 25 September 1924. She married John Kozak in November 1955, the 'Golden Street neighbor' in Norwich, and they had five children. When she died is still not known: the records show only that it was before February 2009. A look at the family headstone in Divine Providence Cemetery, or a question to Mark, would settle it."
+   "summary": "Born 25 September 1924. She married John Kozak in November 1955, the 'Golden Street neighbor' in Norwich, and they raised their children there. Grant remembers her dying when he was about eight, and the state death index has a Helen Kozak dying in New London on 4 January 1999, which fits, so that is the likely date. A look at the family headstone in Divine Providence Cemetery, or a word from Mark, would confirm it.",
+   "spouses": [
+    "grant-6"
+   ]
   },
   "grant-10": {
    "id": "grant-10",
@@ -688,7 +705,10 @@
     "grant-5"
    ],
    "sameAs": null,
-   "summary": "Grant's uncle, Nancy's brother."
+   "summary": "Grant's uncle, Nancy's brother.",
+   "spouses": [
+    "carla-guarino-relihan"
+   ]
   },
   "grant-cg0-2": {
    "id": "grant-cg0-2",
@@ -837,7 +857,10 @@
     "grant-6",
     "grant-7"
    ],
-   "sameAs": "david-john-kozak"
+   "sameAs": "david-john-kozak",
+   "spouses": [
+    "elizabeth-anna-appel"
+   ]
   },
   "grant-cg1-3": {
    "id": "grant-cg1-3",
@@ -995,7 +1018,10 @@
     "mcgivney_family-2",
     "mcgivney_family-3"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "tpr-cg0-2"
+   ]
   },
   "mcgivney_family-2": {
    "id": "mcgivney_family-2",
@@ -1105,6 +1131,9 @@
      ],
      "added": "2026-12-08"
     }
+   ],
+   "spouses": [
+    "mcgivney_family-3"
    ]
   },
   "mcgivney_family-3": {
@@ -1158,7 +1187,10 @@
     "mcgivney_family-6",
     "mcgivney_family-7"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "mcgivney_family-2"
+   ]
   },
   "mcgivney_family-4": {
    "id": "mcgivney_family-4",
@@ -1987,7 +2019,10 @@
     "tpr-2",
     "tpr-3"
    ],
-   "sameAs": "grant-4"
+   "sameAs": "grant-4",
+   "spouses": [
+    "grant-5"
+   ]
   },
   "tpr-2": {
    "id": "tpr-2",
@@ -2276,7 +2311,10 @@
     "tpr-7"
    ],
    "sameAs": null,
-   "summary": "Born in 1856 in County Kerry, Ireland, the son of James Relihan and Mary O'Connor. He married Mary Dolan and raised four children in Derby, Connecticut, and died in Shelton on 2 August 1921."
+   "summary": "Born in 1856 in County Kerry, Ireland, the son of James Relihan and Mary O'Connor. He married Mary Dolan and raised four children in Derby, Connecticut, and died in Shelton on 2 August 1921.",
+   "spouses": [
+    "tpr-5"
+   ]
   },
   "tpr-5": {
    "id": "tpr-5",
@@ -2314,7 +2352,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Born 5 April 1866 in County Roscommon, Ireland, the daughter of Thomas Dolan and Mary Towie. She married Maurice Relihan and died in Derby, Connecticut, on 8 January 1911, aged 44."
+   "summary": "Born 5 April 1866 in County Roscommon, Ireland, the daughter of Thomas Dolan and Mary Towie. She married Maurice Relihan and died in Derby, Connecticut, on 8 January 1911, aged 44.",
+   "spouses": [
+    "tpr-4"
+   ]
   },
   "tpr-6": {
    "id": "tpr-6",
@@ -2350,7 +2391,10 @@
    "partRefs": [],
    "parents": [],
    "sameAs": null,
-   "summary": "Lived in County Kerry, Ireland. Husband of Mary O'Connor and father of Maurice Relihan, who emigrated to Connecticut."
+   "summary": "Lived in County Kerry, Ireland. Husband of Mary O'Connor and father of Maurice Relihan, who emigrated to Connecticut.",
+   "spouses": [
+    "tpr-7"
+   ]
   },
   "tpr-7": {
    "id": "tpr-7",
@@ -2386,7 +2430,10 @@
    "partRefs": [],
    "parents": [],
    "sameAs": null,
-   "summary": "Lived in County Kerry, Ireland. Wife of James Relihan and mother of Maurice Relihan."
+   "summary": "Lived in County Kerry, Ireland. Wife of James Relihan and mother of Maurice Relihan.",
+   "spouses": [
+    "tpr-6"
+   ]
   },
   "tpr-cg0-0": {
    "id": "tpr-cg0-0",
@@ -2525,7 +2572,10 @@
      "added": "2026-12-08"
     }
    ],
-   "summary": "Maurice and Mary Relihan's daughter, born in Derby on 12 January 1894. In 1921 she married Peter G. McGivney, a cousin of Blessed Michael McGivney, which is how the McGivney family connects to this tree. They had no children. She died in Shelton on 5 May 1955."
+   "summary": "Maurice and Mary Relihan's daughter, born in Derby on 12 January 1894. In 1921 she married Peter G. McGivney, a cousin of Blessed Michael McGivney, which is how the McGivney family connects to this tree. They had no children. She died in Shelton on 5 May 1955.",
+   "spouses": [
+    "mcgivney_family-1"
+   ]
   },
   "tpr-cg0-3": {
    "id": "tpr-cg0-3",
@@ -2591,7 +2641,10 @@
      "added": "2026-12-08"
     }
    ],
-   "summary": "Maurice and Mary Relihan's youngest son, born about 1895 in Derby. He married Mary O'Connell in 1926, had two sons, and died in Derby on 10 September 1946."
+   "summary": "Maurice and Mary Relihan's youngest son, born about 1895 in Derby. He married Mary O'Connell in 1926, had two sons, and died in Derby on 10 September 1946.",
+   "spouses": [
+    "mary-oconnell-relihan"
+   ]
   },
   "mcn-1": {
    "id": "mcn-1",
@@ -3125,7 +3178,10 @@
     41
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "bridget-gibney-mcgivney"
+   ]
   },
   "bridget-gibney-mcgivney": {
    "id": "bridget-gibney-mcgivney",
@@ -3168,7 +3224,10 @@
     41
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "john-mcgivney-derrylahan"
+   ]
   },
   "patrick-mcgivney-b1782": {
    "id": "patrick-mcgivney-b1782",
@@ -3230,6 +3289,9 @@
      "from": "Patrick McGivney (b.1782)'s father — earliest identified McGivney generation in this line",
      "added": "2026-12-08"
     }
+   ],
+   "spouses": [
+    "bridget-lynch-malone"
    ]
   },
   "nicholas-mcgivney-b1760": {
@@ -3322,6 +3384,9 @@
      "from": "Patrick McGivney (b.1782)'s confirmed son; emigrated to Malone, Franklin Co. NY, Aug 1833",
      "added": "2026-12-08"
     }
+   ],
+   "spouses": [
+    "catherine-mccabe-mcgivney"
    ]
   },
   "bernard-mcgivney-b1830-malone": {
@@ -3444,7 +3509,10 @@
     21
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "patrick-mcgivney-b1782"
+   ]
   },
   "nicholas-mcgivney-b1820-malone": {
    "id": "nicholas-mcgivney-b1820-malone",
@@ -3539,7 +3607,10 @@
     21
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "andrew-mcgivney-b1801-malone"
+   ]
   },
   "patrick-gibny-kilnaleck": {
    "id": "patrick-gibny-kilnaleck",
@@ -4308,7 +4379,10 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "tpr-cg0-3"
+   ]
   },
   "john-wl-walshe": {
    "id": "john-wl-walshe",
@@ -4699,7 +4773,11 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "grant-1"
+   ],
+   "summary": "Grant's wife; they married in May 2021."
   },
   "hilary-kozak-willis": {
    "id": "hilary-kozak-willis",
@@ -4707,7 +4785,7 @@
    "kind": "prose",
    "name": "Hilary Kozak Willis",
    "branch": null,
-   "relation": "Kozak family cousin",
+   "relation": "Grant's sister",
    "note": "COO LivSmooth, NYC area (S37)",
    "prob": false,
    "facts": [
@@ -4724,8 +4802,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "grant-3",
+    "grant-2"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "grant-3",
+     "rule": "M",
+     "from": "Owner 2026-12-08: 'Hilary Kozak Willis ... she is my sister' (daughter of Mark and Nancy Kozak).",
+     "added": "2026-12-08"
+    }
+   ],
+   "spouses": [
+    "malcolm-willis"
+   ],
+   "summary": "Grant's sister, the daughter of Mark and Nancy Kozak. She married Malcolm Willis on 8 January 2022."
   },
   "malcolm-willis": {
    "id": "malcolm-willis",
@@ -4772,7 +4865,11 @@
      "from": "Malcolm Willis's mother",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "spouses": [
+    "hilary-kozak-willis"
+   ],
+   "summary": "Hilary's husband; they married on 8 January 2022. He is the son of Gregory and Lois Willis of Darien, Connecticut."
   },
   "lee-kozak-courtemanche": {
    "id": "lee-kozak-courtemanche",
@@ -5000,7 +5097,10 @@
      "added": "2026-12-08"
     }
    ],
-   "summary": "Mary Demchak Shomsky's brother, born in Bridgeport on 12 October 1924. He served in the Army in the Pacific in the Second World War, married Mary Figula, and died on 4 February 2019, aged 94."
+   "summary": "Mary Demchak Shomsky's brother, born in Bridgeport on 12 October 1924. He served in the Army in the Pacific in the Second World War, married Mary Figula, and died on 4 February 2019, aged 94.",
+   "spouses": [
+    "mary-figula-demchak"
+   ]
   },
   "mary-figula-demchak": {
    "id": "mary-figula-demchak",
@@ -5034,7 +5134,10 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "michael-g-demchak"
+   ]
   },
   "ann-demchak-vayser": {
    "id": "ann-demchak-vayser",
@@ -5231,8 +5334,21 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "william-h-willis-jr"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "william-h-willis-jr",
+     "rule": "M",
+     "from": "William H. Willis Jr.'s record: Children: Wendell Willis Livingston; Christopher H. Willis; Gregory T. Willis (S47)",
+     "added": "2026-12-08"
+    }
+   ],
+   "spouses": [
+    "lois-cross-willis"
+   ]
   },
   "lois-cross-willis": {
    "id": "lois-cross-willis",
@@ -5258,7 +5374,10 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "gregory-t-willis"
+   ]
   },
   "taylor-willis-mclaughlin": {
    "id": "taylor-willis-mclaughlin",
@@ -5283,8 +5402,19 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "gregory-t-willis",
+    "lois-cross-willis"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "gregory-t-willis",
+     "rule": "M",
+     "from": "Malcolm Willis's sister",
+     "added": "2026-12-08"
+    }
+   ]
   },
   "thomas-francis-mcgivney": {
    "id": "thomas-francis-mcgivney",
@@ -5448,7 +5578,10 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "grant-cg0-1"
+   ]
   },
   "elizabeth-anna-appel": {
    "id": "elizabeth-anna-appel",
@@ -5489,7 +5622,11 @@
     "william-herr-appel",
     "susan-skerry-appel"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "grant-cg1-2",
+    "david-john-kozak"
+   ]
   },
   "david-john-kozak": {
    "id": "david-john-kozak",
@@ -5525,7 +5662,10 @@
     "grant-6",
     "grant-7"
    ],
-   "sameAs": "grant-cg1-2"
+   "sameAs": "grant-cg1-2",
+   "spouses": [
+    "elizabeth-anna-appel"
+   ]
   },
   "collin-appel-kozak": {
    "id": "collin-appel-kozak",
@@ -5713,7 +5853,10 @@
     "david-skerry",
     "pauline-skerry"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "marion-anna-cook-skerry"
+   ]
   },
   "marion-anna-cook-skerry": {
    "id": "marion-anna-cook-skerry",
@@ -5784,7 +5927,10 @@
     "merrill-alonzo-cook",
     "addie-spaulding-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "clarence-edmund-skerry"
+   ]
   },
   "jane-skerry-shumway": {
    "id": "jane-skerry-shumway",
@@ -5923,7 +6069,10 @@
     "william-herr-appel",
     "susan-skerry-appel"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "thomas-g-gardner"
+   ]
   },
   "thomas-g-gardner": {
    "id": "thomas-g-gardner",
@@ -5960,7 +6109,10 @@
     46
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "sarah-appel-gardner"
+   ]
   },
   "edmund-skerry-appel": {
    "id": "edmund-skerry-appel",
@@ -6095,7 +6247,10 @@
     "tpr-3"
    ],
    "sameAs": "tpr-1",
-   "summary": "Born 16 September 1930 in Bridgeport and died 16 December 1990 in Woodbridge, aged 60. He married Dorothy Shomsky in 1953, and they had four children, Nancy among them. He was one of five children of John and Ann Relihan of Bridgeport; his older brother John was a Connecticut state senator. His dates come from his gravestone, but the record keeps him at 'likely' until a birth or death certificate is seen."
+   "summary": "Born 16 September 1930 in Bridgeport and died 16 December 1990 in Woodbridge, aged 60. He married Dorothy Shomsky in 1953, and they had four children, Nancy among them. He was one of five children of John and Ann Relihan of Bridgeport; his older brother John was a Connecticut state senator. His dates come from his gravestone, but the record keeps him at 'likely' until a birth or death certificate is seen.",
+   "spouses": [
+    "grant-5"
+   ]
   },
   "grant-8": {
    "id": "grant-8",
@@ -6492,7 +6647,10 @@
    "parents": [
     "pemlia-shufelt-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "addie-spaulding-cook"
+   ]
   },
   "addie-spaulding-cook": {
    "id": "addie-spaulding-cook",
@@ -6549,7 +6707,10 @@
     "charles-elliot-spaulding",
     "amantha-putnam-spaulding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "merrill-alonzo-cook"
+   ]
   },
   "charles-elliot-spaulding": {
    "id": "charles-elliot-spaulding",
@@ -6599,7 +6760,10 @@
     "nathaniel-spaulding",
     "anna-swift-spaulding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "amantha-putnam-spaulding"
+   ]
   },
   "amantha-putnam-spaulding": {
    "id": "amantha-putnam-spaulding",
@@ -6650,7 +6814,10 @@
     58
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "charles-elliot-spaulding"
+   ]
   },
   "pemlia-shufelt-cook": {
    "id": "pemlia-shufelt-cook",
@@ -6789,7 +6956,10 @@
     56
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "esther-dutton-spalding"
+   ]
   },
   "esther-dutton-spalding": {
    "id": "esther-dutton-spalding",
@@ -6826,7 +6996,10 @@
     56
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "william-spalding"
+   ]
   },
   "john-spaulding": {
    "id": "john-spaulding",
@@ -6866,7 +7039,10 @@
     "william-spalding",
     "esther-dutton-spalding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "eunice-jones-spaulding"
+   ]
   },
   "eunice-jones-spaulding": {
    "id": "eunice-jones-spaulding",
@@ -6903,7 +7079,10 @@
     56
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "john-spaulding"
+   ]
   },
   "nathaniel-spaulding": {
    "id": "nathaniel-spaulding",
@@ -6943,7 +7122,10 @@
     "john-spaulding",
     "eunice-jones-spaulding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "anna-swift-spaulding"
+   ]
   },
   "anna-swift-spaulding": {
    "id": "anna-swift-spaulding",
@@ -6980,7 +7162,10 @@
     56
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-spaulding"
+   ]
   },
   "adelaide-cook-brittain": {
    "id": "adelaide-cook-brittain",
@@ -7025,7 +7210,10 @@
     "merrill-alonzo-cook",
     "addie-spaulding-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "clifford-brittain"
+   ]
   },
   "aubrey-eaton-skerry": {
    "id": "aubrey-eaton-skerry",
@@ -7149,7 +7337,10 @@
     "william-shufelt",
     "catherine-church"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "jane-salls-shufelt"
+   ]
   },
   "jane-salls-shufelt": {
    "id": "jane-salls-shufelt",
@@ -7186,7 +7377,10 @@
     58
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "john-shufelt"
+   ]
   },
   "william-shufelt": {
    "id": "william-shufelt",
@@ -7320,7 +7514,10 @@
     "john-shufelt",
     "jane-salls-shufelt"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "polly-cook-shufelt"
+   ]
   },
   "john-daniel-shufelt": {
    "id": "john-daniel-shufelt",
@@ -7843,7 +8040,10 @@
     58
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "adelaide-cook-brittain"
+   ]
   },
   "silas-cook": {
    "id": "silas-cook",
@@ -7880,7 +8080,10 @@
     58
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "polly-allen-cook"
+   ]
   },
   "polly-allen-cook": {
    "id": "polly-allen-cook",
@@ -7917,7 +8120,10 @@
     58
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "silas-cook"
+   ]
   },
   "polly-cook-shufelt": {
    "id": "polly-cook-shufelt",
@@ -7957,7 +8163,10 @@
     "silas-cook",
     "polly-allen-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "david-shufelt"
+   ]
   },
   "george-demchak-sr": {
    "id": "george-demchak-sr",
@@ -8007,7 +8216,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Born 20 September 1891 in the Kingdom of Hungary, in the Carpatho-Rusyn lands. He married Helen Kosch in 1914 and raised five children in Bridgeport, where the family's church for four generations was St. John the Baptist Carpatho-Russian Greek Catholic. He died in Bridgeport on 24 January 1977, aged 85."
+   "summary": "Born 20 September 1891 in the Kingdom of Hungary, in the Carpatho-Rusyn lands. He married Helen Kosch in 1914 and raised five children in Bridgeport, where the family's church for four generations was St. John the Baptist Carpatho-Russian Greek Catholic. He died in Bridgeport on 24 January 1977, aged 85.",
+   "spouses": [
+    "helen-kosch-demchak"
+   ]
   },
   "helen-kosch-demchak": {
    "id": "helen-kosch-demchak",
@@ -8049,7 +8261,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Born 12 May 1894 in the Carpatho-Rusyn region, recorded as Hungary on her grave and Czechoslovakia in her obituary (it was one before 1918 and the other after). She married George Demchak in 1914 and died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71."
+   "summary": "Born 12 May 1894 in the Carpatho-Rusyn region, recorded as Hungary on her grave and Czechoslovakia in her obituary (it was one before 1918 and the other after). She married George Demchak in 1914 and died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71.",
+   "spouses": [
+    "george-demchak-sr"
+   ]
   },
   "helen-semanchik-demchak": {
    "id": "helen-semanchik-demchak",
@@ -8126,7 +8341,10 @@
     "johannes-somszky",
     "susanna-petrik"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "catharina-mlynarczyk-shomsky"
+   ]
   },
   "catharina-mlynarczyk-shomsky": {
    "id": "catharina-mlynarczyk-shomsky",
@@ -8167,7 +8385,10 @@
     61
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "basilius-somszky"
+   ]
   },
   "johannes-somszky": {
    "id": "johannes-somszky",
