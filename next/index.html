@@ -15,11 +15,11 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
-header{display:flex;align-items:center;gap:18px;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--paper2);flex-wrap:wrap}
+header{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--paper2);flex-wrap:wrap}
 h1{font:650 24px/1.1 Fraunces,Georgia,serif;margin:0;letter-spacing:-.01em}
 .sub{color:var(--muted);font-size:13px}
 .grow{flex:1}
-#search{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);width:200px;max-width:100%}
+#search{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);width:170px;max-width:100%}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{font:500 12.5px Inter;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;display:flex;align-items:center;gap:6px}
 .chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
@@ -95,6 +95,7 @@ details.facts[open] summary::after{content:" hide"}
   <div class="chips" id="chips"></div>
   <input id="search" type="search" placeholder="Find a person…" list="names" autocomplete="off">
   <datalist id="names"></datalist>
+  <button class="plain" id="questionsBtn">Open questions</button>
   <button class="plain" id="unplacedBtn">Not yet placed</button>
 </header>
 <main>
@@ -111,7 +112,7 @@ const LINES = {
   rel:   {label: "Relihan", color: "var(--rel)"},
   shom:  {label: "Shomsky / Demchak", color: "var(--shom)"},
   mcg:   {label: "McGivney", color: "var(--mcg)"},
-  other: {label: "Skerry, Cook, Appel & in-laws", color: "var(--other)"},
+  other: {label: "Skerry · Cook · Appel", color: "var(--other)"},
 };
 const NODE_W = 196, NODE_H = 58;
 let P = {}, SRC = {}, people = [], byId = {}, placed = new Set(), unplaced = [];
@@ -395,6 +396,31 @@ function intro() {
   panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
 }
 
+
+const QUESTIONS = [
+  ["grant-7", "When did Grant's grandmother Helen Ustaseski Kozak die?",
+   "Only that it was before February 2009. Ask Mark, or photograph the Kozak headstone in Divine Providence Cemetery, Norwich."],
+  ["tpr-2", "Was John Relihan of Bridgeport, Grant's great-grandfather, the son of Maurice Relihan of Derby?",
+   "A 'John', aged 18, was in Maurice's household in 1910, which fits. John's own 1930 census entry, or James T. Relihan's September 1946 obituary on microfilm at the Derby Public Library, would settle it."],
+  ["frank-ustaseski", "Who were Helen Ustaseski's parents?",
+   "Frank Ustaseski is the likely father. His obituary from about February 1956, on microfilm at Otis Library in Norwich, should name a daughter 'Mrs. John Kozak'."],
+  ["grant-12", "Where did Nicholas Kozak come from, and when did he arrive?",
+   "His records say Wilno, but no matching ship arrival has been found, and every Kozak arrival checked came from Galicia. His naturalization papers or the family headstone would tell."],
+  ["grant-10", "Who were Michael Shomsky's parents?",
+   "A Basilius Somszky of Kyjov, Slovakia is a good fit but unproven. Michael's marriage record with Mary Demchak in Bridgeport, about 1930, would name his parents."],
+  ["clarence-edmund-skerry", "Was Clarence Skerry born in Nova Scotia in 1872, or in Chicago in 1877?",
+   "Nova Scotia's register has a Clarence with the same parents and the same birthday in 1872. The 1881 Canadian census for Lakeville, Nova Scotia would show whether he was there as a boy."],
+  ["merrill-alonzo-cook", "Who was Merrill Alonzo Cook's father?",
+   "Four memorials name only his mother. The parish registers of Brome County, Québec, where he was born in 1855, would name both parents."],
+];
+function showQuestions() {
+  sel = null; paint();
+  const panel = document.getElementById("panel");
+  panel.innerHTML = `<h2>Open questions</h2><p class="sub">What the family history still doesn't know, and the single record or visit that would answer each.</p>` +
+    QUESTIONS.map(([id, q, how]) => `<div class="find"><b>${esc(q)}</b><div style="margin-top:4px">${esc(how)}</div><div style="margin-top:4px">${link(id)}</div></div>`).join("");
+  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
+}
+
 function showUnplaced() {
   sel = null; paint();
   const panel = document.getElementById("panel");
@@ -428,6 +454,7 @@ document.getElementById("zin").onclick = () => { const r = stage.getBoundingClie
 document.getElementById("zout").onclick = () => { const r = stage.getBoundingClientRect(); zoomAt(0.8, r.width / 2, r.height / 2); };
 document.getElementById("zfit").onclick = fit;
 document.getElementById("unplacedBtn").onclick = showUnplaced;
+document.getElementById("questionsBtn").onclick = showQuestions;
 document.getElementById("search").addEventListener("change", e => {
   const q = e.target.value.trim().toLowerCase(); if (!q) return;
   const p = people.find(x => x.name.toLowerCase() === q) || people.find(x => x.name.toLowerCase().includes(q));
