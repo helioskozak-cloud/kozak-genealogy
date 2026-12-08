@@ -184,7 +184,8 @@
     "grant-4",
     "grant-5"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's mother, one of Thomas and Dorothy Relihan's four children. Her brothers are Tommy Jr. and Robert, and her sister is Betsy Gross in California."
   },
   "grant-3": {
    "id": "grant-3",
@@ -214,7 +215,8 @@
     "grant-6",
     "grant-7"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's father, one of John and Helen Kozak's five children, raised in Norwich. His brother David married Elizabeth Appel, which is how the Appel, Skerry and Spaulding families join the tree."
   },
   "grant-5": {
    "id": "grant-5",
@@ -274,7 +276,8 @@
     "grant-10",
     "grant-11"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born 26 November 1931 in Connecticut, the daughter of Michael and Mary Shomsky. She married Thomas Relihan in 1953 and died in Woodbridge on 16 June 1988, aged 56, fifteen years before her own mother. She is buried in Northwest Cemetery, Woodbridge, beside him."
   },
   "grant-6": {
    "id": "grant-6",
@@ -328,7 +331,8 @@
     "grant-12",
     "grant-13"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born 7 January 1924 in the Greeneville section of Norwich, the son of Polish immigrants. He served as a Navy signalman in the North Atlantic and Pacific in the Second World War, then earned a master's degree at Columbia and spent his career as a teacher and principal, leading the Greeneville School from 1969 to 1984. A lifelong member of Divine Providence church in Norwich, he died there on 6 September 2020, aged 96."
   },
   "grant-7": {
    "id": "grant-7",
@@ -378,7 +382,8 @@
     59
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born 25 September 1924. She married John Kozak in November 1955, the 'Golden Street neighbor' in Norwich, and they had five children. When she died is still not known: the records show only that it was before February 2009. A look at the family headstone in Divine Providence Cemetery, or a question to Mark, would settle it."
   },
   "grant-10": {
    "id": "grant-10",
@@ -424,7 +429,8 @@
     61
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born in 1909 or 1910 (his gravestone and his daughter's memorial disagree by a year). He lived in the Bridgeport and Shelton area, died in Shelton on 8 January 1989, and is buried in the Saint John the Baptist Orthodox Cemetery in Stratford. Who his own parents were is not yet established."
   },
   "grant-11": {
    "id": "grant-11",
@@ -511,7 +517,8 @@
     "george-demchak-sr",
     "helen-kosch-demchak"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born 11 July 1915 in Bridgeport, the eldest of George and Helen Demchak's five children, whose parents came from the Carpatho-Rusyn lands of Austria-Hungary. She worked more than 35 years as an inspector at Remington Arms. She died at Bridgeport Hospital on 1 July 2003, aged 87; her obituary names Grant and Hilary among her great-grandchildren."
   },
   "grant-12": {
    "id": "grant-12",
@@ -578,7 +585,8 @@
     }
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born 22 September 1893, recorded as Wilno (today's Vilnius, Lithuania). He was part of the Polish community around Divine Providence church in Norwich and died there on 8 March 1950. When and how he came to America has not been found."
   },
   "grant-13": {
    "id": "grant-13",
@@ -624,7 +632,8 @@
     60
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "A Polish immigrant who settled in Norwich and married Nicholas Kozak. She probably died in Norwich on 14 November 1981. Her own family were not Norwich people: no Byczkowski has ever died in Connecticut, so she came there from somewhere else."
   },
   "grant-cg0-1": {
    "id": "grant-cg0-1",
@@ -2082,7 +2091,8 @@
     "tpr-4",
     "tpr-5"
    ],
-   "sameAs": "grant-8"
+   "sameAs": "grant-8",
+   "summary": "Head of a Bridgeport family of five children, Thomas among them. In 1940 the family lived at 161 Prospect Street and by 1950 at 765 Myrtle Avenue. He died in Bridgeport in May 1955. He may be the 'John', aged 18, in Maurice Relihan's Derby household in 1910, but that is not proven yet, so the link to Maurice is shown as likely."
   },
   "tpr-3": {
    "id": "tpr-3",
@@ -2144,7 +2154,8 @@
     }
    ],
    "sameAs": "grant-9",
-   "parents": []
+   "parents": [],
+   "summary": "Wife of John Relihan of Bridgeport and mother of his five children. Her maiden name is spelled Duley in her daughter's obituary and Dooley elsewhere. She outlived her husband by about fifteen years and died in Waterbury on 27 February 1970. Where they married is still unknown; it was not in Connecticut."
   },
   "tpr-4": {
    "id": "tpr-4",
@@ -2246,7 +2257,8 @@
     "tpr-6",
     "tpr-7"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born in 1856 in County Kerry, Ireland, the son of James Relihan and Mary O'Connor. He married Mary Dolan and raised four children in Derby, Connecticut, and died in Shelton on 2 August 1921."
   },
   "tpr-5": {
    "id": "tpr-5",
@@ -2283,7 +2295,8 @@
     38
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born 5 April 1866 in County Roscommon, Ireland, the daughter of Thomas Dolan and Mary Towie. She married Maurice Relihan and died in Derby, Connecticut, on 8 January 1911, aged 44."
   },
   "tpr-6": {
    "id": "tpr-6",
@@ -2318,7 +2331,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Lived in County Kerry, Ireland. Husband of Mary O'Connor and father of Maurice Relihan, who emigrated to Connecticut."
   },
   "tpr-7": {
    "id": "tpr-7",
@@ -2353,7 +2367,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Lived in County Kerry, Ireland. Wife of James Relihan and mother of Maurice Relihan."
   },
   "tpr-cg0-0": {
    "id": "tpr-cg0-0",
@@ -6050,7 +6065,8 @@
     "tpr-2",
     "tpr-3"
    ],
-   "sameAs": "tpr-1"
+   "sameAs": "tpr-1",
+   "summary": "Born 16 September 1930 in Bridgeport and died 16 December 1990 in Woodbridge, aged 60. He married Dorothy Shomsky in 1953, and they had four children, Nancy among them. He was one of five children of John and Ann Relihan of Bridgeport; his older brother John was a Connecticut state senator. His dates come from his gravestone, but the record keeps him at 'likely' until a birth or death certificate is seen."
   },
   "grant-8": {
    "id": "grant-8",
@@ -7961,7 +7977,8 @@
     61
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born 20 September 1891 in the Kingdom of Hungary, in the Carpatho-Rusyn lands. He married Helen Kosch in 1914 and raised five children in Bridgeport, where the family's church for four generations was St. John the Baptist Carpatho-Russian Greek Catholic. He died in Bridgeport on 24 January 1977, aged 85."
   },
   "helen-kosch-demchak": {
    "id": "helen-kosch-demchak",
@@ -8002,7 +8019,8 @@
     61
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Born 12 May 1894 in the Carpatho-Rusyn region, recorded as Hungary on her grave and Czechoslovakia in her obituary (it was one before 1918 and the other after). She married George Demchak in 1914 and died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71."
   },
   "helen-semanchik-demchak": {
    "id": "helen-semanchik-demchak",

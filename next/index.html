@@ -56,6 +56,11 @@ svg{width:100%;height:100%;display:block}
 .rel a,.list a{color:var(--accent);text-decoration:none;cursor:pointer}
 .rel a:hover,.list a:hover{text-decoration:underline}
 .facts div{padding:5px 0;border-bottom:1px dashed var(--line)}
+.story{font-size:15.5px;line-height:1.55}
+details.facts summary{cursor:pointer;list-style:none}
+details.facts summary h3{display:inline}
+details.facts summary::after{content:" show";color:var(--accent);font-size:12px}
+details.facts[open] summary::after{content:" hide"}
 .facts b{font-weight:600}
 .src{padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
 .src .k{color:var(--muted);font-size:12px}
@@ -350,14 +355,21 @@ function select(id, center) {
     h += `<div class="life">${parts.join("<br>") || "Dates not yet found"}</div>`;
   } else h += `<div class="life">Living: dates kept private</div>`;
   h += `<span class="badge ${p.likely ? "likely" : "doc"}">${p.likely ? "Likely, not yet proven" : "Documented"}</span>`;
-  if (rel) h += `<div class="sect"><h3>Who they are</h3>${esc(rel)}</div>`;
+  const summary = p.recs.map(r => r.summary).find(Boolean);
+  if (summary) h += `<div class="sect story">${esc(summary)}</div>`;
+  else if (rel) h += `<div class="sect"><h3>Who they are</h3>${esc(rel)}</div>`;
   const rels = [];
   if (p.parents.length) rels.push(`<div>Parents: ${p.parents.map(link).join(" and ")}</div>`);
   if (spouses.length) rels.push(`<div>Children with: ${spouses.map(s => link(s.id)).join(", ")}</div>`);
   if (p.children.length) rels.push(`<div>Children: ${p.children.map(link).join(", ")}</div>`);
   if (rels.length) h += `<div class="sect rel"><h3>Family</h3>${rels.join("")}</div>`;
   else h += `<div class="sect"><h3>Family</h3><span class="sub">Not yet connected to anyone in the tree. The notes below say how they fit.</span></div>`;
-  if (facts2.length) h += `<div class="sect facts"><h3>What we know</h3>${facts2.slice(0, 14).map(([k, v]) => `<div><b>${esc(k)}:</b> ${esc(v)}</div>`).join("")}</div>`;
+  if (facts2.length) {
+    const body = facts2.slice(0, 16).map(([k, v]) => `<div><b>${esc(k)}:</b> ${esc(v)}</div>`).join("");
+    // With a plain summary on top, the research notes fold away; without one they stay open.
+    h += summary ? `<details class="sect facts"><summary><h3>Research notes</h3></summary>${body}</details>`
+                 : `<div class="sect facts"><h3>What we know</h3>${body}</div>`;
+  }
   if (p.likely && confirm) h += `<div class="sect"><h3>What would prove it</h3>${esc(confirm)}</div>`;
   if (qs.length) h += `<div class="sect"><h3>Still unknown</h3>${qs.map(q => `<div>${esc(q)}</div>`).join("")}</div>`;
   if (srcs.length) h += `<div class="sect"><h3>Where this comes from</h3>${srcs.slice(0, 12).map(s =>
