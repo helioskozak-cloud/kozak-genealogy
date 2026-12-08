@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Kozak Family Tree</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dagre/0.8.5/dagre.min.js"></script>
+<style>
+:root{
+  --paper:#f6f1e7; --paper2:#efe7d8; --ink:#2a2420; --muted:#7a6d62; --line:#cdbfa9;
+  --card:#fffdf8; --accent:#8a3b12;
+  --kozak:#2f6b3f; --rel:#6b3d8a; --shom:#1f5f8b; --mcg:#a0522d; --other:#8a6d1f; --none:#7a6d62;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
+header{display:flex;align-items:center;gap:18px;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--paper2);flex-wrap:wrap}
+h1{font:650 24px/1.1 Fraunces,Georgia,serif;margin:0;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:13px}
+.grow{flex:1}
+#search{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);width:200px;max-width:100%}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font:500 12.5px Inter;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;display:flex;align-items:center;gap:6px}
+.chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.seg button{font:500 13.5px Inter;padding:7px 13px;border:0;background:var(--card);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--paper)}
+.gen{font:600 11.5px Inter;fill:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+button.plain{font:inherit;font-size:13px;padding:6px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer}
+main{display:flex;height:calc(100% - 62px)}
+#stage{flex:1;position:relative;overflow:hidden;cursor:grab;touch-action:none}
+#stage.drag{cursor:grabbing}
+svg{width:100%;height:100%;display:block}
+.node rect{fill:var(--card);stroke:var(--line);stroke-width:1}
+.node .bar{stroke:none}
+.node.likely rect.box{stroke-dasharray:5 3}
+.node text.n{font:600 13.5px Fraunces,Georgia,serif;fill:var(--ink)}
+.node text.d{font:12px Inter;fill:var(--muted)}
+.node{cursor:pointer}
+.node.dim{opacity:.28}
+.node.sel rect.box{stroke:var(--accent);stroke-width:2.5}
+.node.hit rect.box{stroke:var(--accent);stroke-width:2;stroke-dasharray:none}
+.edge{fill:none;stroke:#b9a88e;stroke-width:1.4}
+.edge.dim{opacity:.18}
+.union{fill:#b9a88e}
+#panel{width:400px;max-width:100%;border-left:1px solid var(--line);background:var(--card);overflow:auto;padding:22px 24px}
+#panel h2{font:650 26px/1.15 Fraunces,Georgia,serif;margin:0 0 4px}
+#panel .life{color:var(--muted);margin-bottom:12px}
+.badge{display:inline-block;font:600 11.5px Inter;padding:3px 8px;border-radius:99px;margin-right:6px}
+.badge.doc{background:#e3efe2;color:#2f6b3f}
+.badge.likely{background:#f6e7c8;color:#80570e}
+.sect{margin-top:18px}
+.sect h3{font:600 12px Inter;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px}
+.rel a,.list a{color:var(--accent);text-decoration:none;cursor:pointer}
+.rel a:hover,.list a:hover{text-decoration:underline}
+.facts div{padding:5px 0;border-bottom:1px dashed var(--line)}
+.facts b{font-weight:600}
+.src{padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.src .k{color:var(--muted);font-size:12px}
+.intro p{margin:0 0 10px}
+.list{columns:2;column-gap:18px;font-size:14px}
+.list div{break-inside:avoid;padding:2px 0}
+.zoom{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:38px;height:38px;font-size:18px}
+.legend{position:absolute;left:14px;bottom:14px;background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px;margin-right:12px}
+.legend .solid,.legend .dash{width:22px;height:12px;border:1.5px solid #9b8c76;border-radius:3px;display:inline-block}
+.legend .dash{border-style:dashed}
+@media (max-width:820px){
+  main{flex-direction:column;height:auto}
+  #stage{height:62vh;flex:none}
+  #panel{width:100%;border-left:none;border-top:1px solid var(--line)}
+  .list{columns:1}
+  #search{width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>The Kozak Family Tree</h1>
+    <div class="sub" id="count">Loading the family…</div>
+  </div>
+  <div class="seg" id="modes"><button data-m="ped" class="on">Grant's ancestors</button><button data-m="all">Whole family</button></div>
+  <div class="grow"></div>
+  <div class="chips" id="chips"></div>
+  <input id="search" type="search" placeholder="Find a person…" list="names" autocomplete="off">
+  <datalist id="names"></datalist>
+  <button class="plain" id="unplacedBtn">Not yet placed</button>
+</header>
+<main>
+  <div id="stage">
+    <svg id="svg"><g id="vp"><g id="edges"></g><g id="nodes"></g></g></svg>
+    <div class="legend"><span><i class="solid"></i>documented</span><span><i class="dash"></i>likely, not yet proven</span>Drag to move · scroll to zoom · click a person</div>
+    <div class="zoom"><button class="plain" id="zin" title="Zoom in">+</button><button class="plain" id="zout" title="Zoom out">−</button><button class="plain" id="zfit" title="Show everyone">⤢</button></div>
+  </div>
+  <aside id="panel"></aside>
+</main>
+<script>
+const LINES = {
+  kozak: {label: "Kozak", color: "var(--kozak)"},
+  rel:   {label: "Relihan", color: "var(--rel)"},
+  shom:  {label: "Shomsky / Demchak", color: "var(--shom)"},
+  mcg:   {label: "McGivney", color: "var(--mcg)"},
+  other: {label: "Skerry, Cook, Appel & in-laws", color: "var(--other)"},
+};
+const NODE_W = 196, NODE_H = 58;
+let P = {}, SRC = {}, people = [], byId = {}, placed = new Set(), unplaced = [];
+let sel = null, lineFilter = null, view = {x: 0, y: 0, k: 1}, layoutBox = null;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Research shorthand out of display text: source numbers, "via S32", empty brackets.
+function plain(t) {
+  if (!t) return "";
+  return String(t)
+    .replace(/\(\s*(?:see\s+)?S\d{1,3}(?:\s*[-–,\/&]\s*S?\d{1,3})*\s*\)/gi, "")
+    .replace(/\b(?:confirmed|per|via|see)\s+(?:via\s+)?S\d{1,3}(?:\s*[-–,\/&]\s*S?\d{1,3})*/gi, "")
+    .replace(/\bS\d{1,3}\b/g, "")
+    .replace(/\(\s*\)/g, "").replace(/\s+([,.;·])/g, "$1").replace(/\s{2,}/g, " ")
+    .replace(/[—–-]\s*$/,"").trim();
+}
+function cleanName(n) {
+  return String(n || "").replace(/\s*\((?:b\.|d\.|c\.|~|WikiTree|Find a Grave|bur|aka)[^)]*\)/gi, "")
+    .replace(/\s*\([^)]*\d{3,4}[^)]*\)/g, "").replace(/\s{2,}/g, " ").trim();
+}
+function parseLife(p) {
+  const txt = [p.note, ...(p.facts || []).filter(f => /^(born|birth|died|death)/i.test(f[0])).map(f => f[0] + " " + f[1]), p.name].join(" · ");
+  const b = /\bb\.\s*([^·;|]+)/i.exec(txt), d = /\bd\.\s*([^·;|]+)/i.exec(txt);
+  const year = s => (s && /(\d{4})/.exec(s) || [])[1];
+  const place = s => s ? s.replace(/^[~c.\s]*/, "").replace(/(?:[A-Z][a-z]{2,8}\.?\s+)?(?:\d{1,2},?\s+)?~?\d{4}(?:\/\d{2,4})?/, "").replace(/^[\s,]+|[\s,]+$/g, "") : "";
+  const dUnk = d && /unknown|before|after|\?/i.test(d[1]);
+  return {by: year(b && b[1]), dy: dUnk ? null : year(d && d[1]), dBefore: dUnk ? year(d[1]) : null, bp: plain(place(b && b[1])), dp: plain(place(d && d[1])),
+          bRaw: b ? plain(b[1].trim()) : "", dRaw: d ? plain(d[1].trim()) : "", deadUnknown: d && /unknown/i.test(d[1])};
+}
+// Living people show by name only on this public site.
+function isLiving(L) { return !L.dy && !L.deadUnknown && !L.dBefore && (!L.by || +L.by >= 1926); }
+
+function lifeLine(L, living) {
+  if (living) return "";
+  if (L.by && L.dy) return `${L.by} – ${L.dy}`;
+  if (L.by && L.dBefore) return `${L.by} – before ${L.dBefore}`;
+  if (L.by) return `born ${L.by}`;
+  if (L.dy) return `died ${L.dy}`;
+  return "";
+}
+
+async function load() {
+  const d = await (await fetch("../data/family.json", {cache: "no-store"})).json();
+  P = d.persons;
+  (Array.isArray(d.sources) ? d.sources : Object.values(d.sources)).forEach(s => SRC["S" + s.num] = s);
+  // Merge "same person" records: the first id of each group stands for all.
+  const canon = {};
+  const find = x => canon[x] && canon[x] !== x ? (canon[x] = find(canon[x])) : x;
+  Object.values(P).forEach(p => {
+    canon[p.id] = canon[p.id] || p.id;
+    const s = p.sameAs; (Array.isArray(s) ? s : s ? [s] : []).forEach(q => { if (P[q]) { canon[q] = canon[q] || q; canon[find(q)] = find(p.id); } });
+  });
+  const groups = {};
+  Object.keys(P).forEach(id => (groups[find(id)] ||= []).push(id));
+  Object.entries(groups).forEach(([cid, ids]) => {
+    const recs = ids.map(i => P[i]);
+    const best = recs.slice().sort((a, b) => (b.facts || []).length - (a.facts || []).length)[0];
+    const parents = [...new Set(recs.flatMap(r => r.parents || []).map(find))].filter(x => x !== cid);
+    const L = parseLife(best);
+    recs.forEach(r => { const l2 = parseLife(r); for (const k in l2) if (!L[k] && l2[k]) L[k] = l2[k]; });
+    const living = isLiving(L);
+    const person = {id: cid, ids, recs, name: cleanName(best.name), branch: best.branch || recs.map(r => r.branch).find(Boolean) || "none",
+                    likely: recs.every(r => r.prob), parents, L, living, children: []};
+    people.push(person); byId[cid] = person; ids.forEach(i => byId[i] = person);
+  });
+  people.forEach(p => p.parents.forEach(q => byId[q] && byId[q].children.push(p.id)));
+  people.forEach(p => { if (p.parents.length || p.children.length) placed.add(p.id); });
+  unplaced = people.filter(p => !placed.has(p.id)).sort((a, b) => a.name.localeCompare(b.name));
+  document.getElementById("count").textContent =
+    `${people.length} people · ${placed.size} connected in the tree · ${unplaced.length} not yet placed · ${Object.keys(SRC).length} sources`;
+  document.getElementById("names").innerHTML = people.map(p => `<option value="${esc(p.name)}">`).join("");
+  drawChips(); render(); intro();
+}
+
+function drawChips() {
+  const el = document.getElementById("chips");
+  el.innerHTML = Object.entries(LINES).map(([k, v]) => `<span class="chip${lineFilter === k ? " on" : ""}" data-k="${k}"><i style="background:${v.color}"></i>${v.label}</span>`).join("");
+  el.querySelectorAll(".chip").forEach(c => c.onclick = () => { lineFilter = lineFilter === c.dataset.k ? null : c.dataset.k; drawChips(); paint(); });
+}
+
+function layout() {
+  const GAP = 14;
+  const g = new dagre.graphlib.Graph({multigraph: false});
+  g.setGraph({rankdir: "TB", nodesep: 30, ranksep: 70, marginx: 40, marginy: 40});
+  g.setDefaultEdgeLabel(() => ({}));
+  const live = people.filter(p => placed.has(p.id));
+  // COUPLES share one slot so spouses always stand side by side. A person with
+  // children by more than one partner keeps a slot of their own.
+  const partners = {};
+  live.forEach(p => { if (p.parents.length === 2) { const [a, b] = p.parents; (partners[a] ||= new Set()).add(b); (partners[b] ||= new Set()).add(a); } });
+  const slotOf = {}, slots = {};
+  live.forEach(p => {
+    if (slotOf[p.id]) return;
+    const ps = partners[p.id];
+    if (ps && ps.size === 1) {
+      const q = [...ps][0];
+      if (!slotOf[q] && partners[q] && partners[q].size === 1 && byId[q]) {
+        const pair = [p, byId[q]].sort((x, y) => (x.branch === "kozak" ? -1 : 0) - (y.branch === "kozak" ? -1 : 0));
+        const key = "c:" + pair.map(x => x.id).join("+");
+        slots[key] = pair.map(x => x.id); pair.forEach(x => slotOf[x.id] = key); return;
+      }
+    }
+    slotOf[p.id] = "s:" + p.id; slots["s:" + p.id] = [p.id];
+  });
+  Object.entries(slots).forEach(([k, ids]) => g.setNode(k, {width: ids.length * NODE_W + (ids.length - 1) * GAP, height: NODE_H}));
+  const childEdges = [];
+  live.filter(p => p.parents.length).forEach(p => {
+    const from = [...new Set(p.parents.map(q => slotOf[q]).filter(Boolean))];
+    from.forEach(f => { if (f !== slotOf[p.id]) { g.setEdge(f, slotOf[p.id]); childEdges.push([f, p.id, p.parents]); } });
+  });
+  dagre.layout(g);
+  // person positions inside their slot
+  Object.entries(slots).forEach(([k, ids]) => {
+    const n = g.node(k), w = ids.length * NODE_W + (ids.length - 1) * GAP;
+    ids.forEach((id, i) => { const p = byId[id]; p.x = n.x - w / 2 + NODE_W / 2 + i * (NODE_W + GAP); p.y = n.y; p.slot = k; });
+  });
+  const E = document.getElementById("edges");
+  let eh = "";
+  Object.entries(slots).forEach(([k, ids]) => { if (ids.length === 2) { const a = byId[ids[0]], b = byId[ids[1]];
+    eh += `<path class="edge" data-a="${esc(a.id)}" data-b="${esc(b.id)}" d="M${a.x + NODE_W / 2},${a.y} H${b.x - NODE_W / 2}"/>`; } });
+  childEdges.forEach(([slotKey, childId, parents]) => {
+    const n = g.node(slotKey), c = byId[childId];
+    const both = slots[slotKey].length === 2 && parents.every(q => slots[slotKey].includes(byId[q]?.id));
+    const sx = both ? n.x : byId[slots[slotKey].find(id => parents.map(q => byId[q]?.id).includes(id))]?.x ?? n.x;
+    const y1 = both ? n.y : n.y + NODE_H / 2, y2 = c.y - NODE_H / 2, my = (y1 + y2) / 2;
+    // One curve per parent-to-child link, so two families never share a bar.
+    eh += `<path class="edge" data-a="${esc(slots[slotKey].join(","))}" data-b="${esc(childId)}" d="M${sx},${y1} C${sx},${my} ${c.x},${my} ${c.x},${y2}"/>`;
+    if (both) eh += `<circle class="union" cx="${n.x}" cy="${n.y}" r="3.5"/>`;
+  });
+  E.innerHTML = eh;
+  drawNodes(live);
+  layoutBox = {w: g.graph().width, h: g.graph().height};
+  // Open on Grant, readable, with his parents and grandparents in view.
+  const home = byId["grant-1"];
+  if (home && home.x != null) { const r = stage.getBoundingClientRect(); view.k = 0.72; view.x = r.width / 2 - home.x * view.k; view.y = r.height * 0.78 - home.y * view.k; apply(); }
+  else fit();
+}
+
+
+function drawNodes(list) {
+  const N = document.getElementById("nodes");
+  let nh = "";
+  list.forEach(p => {
+    const x = p.x - NODE_W / 2, y = p.y - NODE_H / 2;
+    const col = (LINES[p.branch] || {color: "var(--none)"}).color;
+    const nm = p.name.length > 26 ? p.name.slice(0, 25) + "…" : p.name;
+    nh += `<g class="node${p.likely ? " likely" : ""}" data-id="${esc(p.id)}" transform="translate(${x},${y})">
+      <rect class="box" width="${NODE_W}" height="${NODE_H}" rx="8"/><rect class="bar" width="5" height="${NODE_H}" rx="2" fill="${col}"/>
+      <text class="n" x="14" y="24">${esc(nm)}</text><text class="d" x="14" y="43">${esc(lifeLine(p.L, p.living) || (p.living ? "" : "dates not yet found"))}</text>
+      <title>${esc(p.name)}</title></g>`;
+  });
+  N.innerHTML = nh;
+  N.querySelectorAll(".node").forEach(el => el.addEventListener("click", ev => { ev.stopPropagation(); select(el.dataset.id, false); }));
+}
+
+const GEN_NAMES = ["", "Parents", "Grandparents", "Great-grandparents", "2nd great-grandparents", "3rd great-grandparents",
+                   "4th great-grandparents", "5th great-grandparents", "6th great-grandparents"];
+function pedigree() {   // Grant on the left; each generation of parents one column to the right
+  const home = byId["grant-1"]; if (!home) return layout();
+  const COLW = NODE_W + 70, ROWH = NODE_H + 16;
+  const slots = []; let maxGen = 0;
+  const walk = (p, gen, idx) => { if (!p || gen > 9) return; slots.push({p, gen, idx}); maxGen = Math.max(maxGen, gen);
+    const [a, b] = p.parents.map(q => byId[q]).filter(Boolean).sort((x, y) => (x.branch === p.branch ? -1 : 0) - (y.branch === p.branch ? -1 : 0));
+    walk(a, gen + 1, idx * 2); walk(b, gen + 1, idx * 2 + 1); };
+  walk(home, 0, 0);
+  // Tidy placement: the earliest known ancestors stack one under another; each
+  // child sits midway between its parents, so no row is left empty.
+  const shown = []; let nextY = 60;
+  const place = (p, gen) => {
+    p.x = 40 + NODE_W / 2 + gen * COLW; shown.push(p);
+    const par = gen < 9 ? p.parents.map(q => byId[q]).filter(Boolean)
+      .sort((x, y) => (x.branch === p.branch ? -1 : 0) - (y.branch === p.branch ? -1 : 0)) : [];
+    if (!par.length) { p.y = nextY + NODE_H / 2; nextY += ROWH; return p.y; }
+    const ys = par.map(q => place(q, gen + 1));
+    p.y = (Math.min(...ys) + Math.max(...ys)) / 2; return p.y;
+  };
+  place(home, 0);
+  const H = nextY;
+  let eh = "";
+  for (let gen = 1; gen <= maxGen; gen++) eh += `<text class="gen" x="${40 + gen * COLW}" y="30">${GEN_NAMES[gen] || gen + " generations back"}</text>`;
+  slots.forEach(s => s.p.parents.map(q => byId[q]).filter(Boolean).forEach(par => {
+    if (!shown.includes(par)) return;
+    const x1 = s.p.x + NODE_W / 2, x2 = par.x - NODE_W / 2, mx = x1 + 30;
+    eh += `<path class="edge" data-a="${esc(par.id)}" data-b="${esc(s.p.id)}" d="M${x1},${s.p.y} H${mx} V${par.y} H${x2}"/>`;
+  }));
+  document.getElementById("edges").innerHTML = eh;
+  drawNodes(shown);
+  layoutBox = {w: 80 + (maxGen + 1) * COLW, h: H + 80};
+  const r = stage.getBoundingClientRect();
+  view.k = Math.min(1, r.height / layoutBox.h * 1.6, r.width / layoutBox.w);
+  view.x = 20; view.y = r.height / 2 - home.y * view.k; apply();
+}
+let mode = "ped";
+function render() { sel = null; mode === "ped" ? pedigree() : layout(); paint(); }
+document.querySelectorAll("#modes button").forEach(b => b.onclick = () => {
+  mode = b.dataset.m; document.querySelectorAll("#modes button").forEach(x => x.classList.toggle("on", x === b)); render(); intro(); });
+
+function family(id) {   // the selected person, all their ancestors and descendants
+  const keep = new Set([id]);
+  const up = x => byId[x].parents.forEach(q => { if (!keep.has(q)) { keep.add(q); up(q); } });
+  const down = x => byId[x].children.forEach(c => { if (!keep.has(c)) { keep.add(c); down(c); } });
+  up(id); down(id); return keep;
+}
+
+function paint() {
+  const keep = sel && placed.has(sel) ? family(sel) : null;
+  document.querySelectorAll(".node").forEach(el => {
+    const p = byId[el.dataset.id];
+    const off = (keep && !keep.has(p.id)) || (lineFilter && p.branch !== lineFilter);
+    el.classList.toggle("dim", !!off); el.classList.toggle("sel", p.id === sel);
+  });
+  document.querySelectorAll(".edge").forEach(el => {
+    const a = el.dataset.a, b = el.dataset.b;
+    const ids = [...a.split(","), b];
+    const off = (keep && !(keep.has(byId[b]?.id) && ids.some(i => keep.has(byId[i]?.id)))) || (lineFilter && !ids.some(i => byId[i]?.branch === lineFilter));
+    el.classList.toggle("dim", !!off);
+  });
+}
+
+function link(id) { const p = byId[id]; return p ? `<a data-go="${esc(p.id)}">${esc(p.name)}</a>` : ""; }
+
+function select(id, center) {
+  const p = byId[id]; if (!p) return;
+  sel = p.id; paint();
+  if (center && placed.has(p.id)) centerOn(p);
+  const L = p.L, living = p.living;
+  const spouses = [...new Set(p.children.flatMap(c => byId[c].parents).filter(q => q !== p.id))].map(q => byId[q]).filter(Boolean);
+  const facts = p.recs.flatMap(r => r.facts || []).filter(([k, v]) => !/^(born|birth|died|death)$/i.test(k))
+    .map(([k, v]) => [plain(k), plain(v)]).filter(([k, v]) => v && !(living && /born|birth|b\./i.test(k)));
+  const seen = new Set(); const facts2 = facts.filter(f => { const s = f.join("|"); if (seen.has(s)) return false; seen.add(s); return true; });
+  const text = JSON.stringify(p.recs);
+  const srcs = [...new Set(text.match(/\bS\d{1,3}\b/g) || [])].map(k => SRC[k]).filter(Boolean);
+  const rel = p.recs.map(r => plain(r.relation)).find(Boolean);
+  const confirm = p.recs.map(r => plain(r.confirm)).find(Boolean);
+  const qs = p.recs.flatMap(r => r.openQuestions || []).map(q => plain(typeof q === "string" ? q : (q.question || q.q || q.text || ""))).filter(Boolean);
+  let h = `<h2>${esc(p.name)}</h2>`;
+  if (!living) {
+    const parts = [];
+    if (L.bRaw) parts.push("Born " + esc(L.bRaw)); if (L.dRaw) parts.push("Died " + esc(L.dRaw));
+    h += `<div class="life">${parts.join("<br>") || "Dates not yet found"}</div>`;
+  } else h += `<div class="life">Living: dates kept private</div>`;
+  h += `<span class="badge ${p.likely ? "likely" : "doc"}">${p.likely ? "Likely, not yet proven" : "Documented"}</span>`;
+  if (rel) h += `<div class="sect"><h3>Who they are</h3>${esc(rel)}</div>`;
+  const rels = [];
+  if (p.parents.length) rels.push(`<div>Parents: ${p.parents.map(link).join(" and ")}</div>`);
+  if (spouses.length) rels.push(`<div>Children with: ${spouses.map(s => link(s.id)).join(", ")}</div>`);
+  if (p.children.length) rels.push(`<div>Children: ${p.children.map(link).join(", ")}</div>`);
+  if (rels.length) h += `<div class="sect rel"><h3>Family</h3>${rels.join("")}</div>`;
+  else h += `<div class="sect"><h3>Family</h3><span class="sub">Not yet connected to anyone in the tree. The notes below say how they fit.</span></div>`;
+  if (facts2.length) h += `<div class="sect facts"><h3>What we know</h3>${facts2.slice(0, 14).map(([k, v]) => `<div><b>${esc(k)}:</b> ${esc(v)}</div>`).join("")}</div>`;
+  if (p.likely && confirm) h += `<div class="sect"><h3>What would prove it</h3>${esc(confirm)}</div>`;
+  if (qs.length) h += `<div class="sect"><h3>Still unknown</h3>${qs.map(q => `<div>${esc(q)}</div>`).join("")}</div>`;
+  if (srcs.length) h += `<div class="sect"><h3>Where this comes from</h3>${srcs.slice(0, 12).map(s =>
+      `<div class="src">${esc(plain(s.type) || "Record")}${s.citation ? ": " + esc(plain(s.citation)) : ""}${s.date ? `, ${esc(s.date)}` : ""}<div class="k">${esc(s.confidence || "")}${s.clue ? " · " + esc(plain(s.clue)) : ""}</div></div>`).join("")}</div>`;
+  const panel = document.getElementById("panel");
+  panel.innerHTML = h; panel.scrollTop = 0;
+  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
+}
+
+function intro() {
+  sel = null; paint();
+  const panel = document.getElementById("panel");
+  panel.innerHTML = `<div class="intro"><h2>The Kozak family</h2>
+    <p>Grant Kozak's ancestors and relatives on both sides: the Kozaks of Norwich, the Relihans of Derby and Bridgeport, the Shomskys and Demchaks, and the families that married in, among them the Skerrys and Cooks.</p>
+    <p>Each box is a person, with parents above their children. A solid box is backed by a record; a dashed one is likely but not yet proven.</p>
+    <p>Click anyone to see what is known about them, where it comes from, and what is still missing. Use the coloured buttons to show one family line.</p>
+    <div class="sect"><h3>Start with</h3><div class="rel">${["grant-1"].map(link).join("")}</div></div></div>`;
+  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
+}
+
+function showUnplaced() {
+  sel = null; paint();
+  const panel = document.getElementById("panel");
+  panel.innerHTML = `<h2>Not yet in the tree</h2><p class="sub">${unplaced.length} people the research has found but not yet linked to their parents or children. Their notes say how they fit.</p>
+    <div class="list">${unplaced.map(p => `<div>${link(p.id)}</div>`).join("")}</div>`;
+  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
+}
+
+/* pan and zoom */
+const svg = document.getElementById("svg"), vp = document.getElementById("vp"), stage = document.getElementById("stage");
+function apply() { vp.setAttribute("transform", `translate(${view.x},${view.y}) scale(${view.k})`); }
+function fit() {
+  const r = stage.getBoundingClientRect(); if (!layoutBox) return;
+  view.k = Math.min(r.width / layoutBox.w, r.height / layoutBox.h, 1) * 0.95;
+  view.x = (r.width - layoutBox.w * view.k) / 2; view.y = (r.height - layoutBox.h * view.k) / 2; apply();
+}
+function centerOn(p) {
+  const r = stage.getBoundingClientRect(); view.k = Math.max(view.k, 0.85);
+  view.x = r.width / 2 - p.x * view.k; view.y = r.height / 2 - p.y * view.k; apply();
+}
+function zoomAt(f, cx, cy) {
+  const k = Math.min(2.5, Math.max(0.12, view.k * f)); f = k / view.k;
+  view.x = cx - (cx - view.x) * f; view.y = cy - (cy - view.y) * f; view.k = k; apply();
+}
+stage.addEventListener("wheel", e => { e.preventDefault(); const r = stage.getBoundingClientRect(); zoomAt(e.deltaY < 0 ? 1.12 : 1 / 1.12, e.clientX - r.left, e.clientY - r.top); }, {passive: false});
+let drag = null;
+stage.addEventListener("pointerdown", e => { if (e.target.closest(".node,.zoom,.legend")) return; drag = {x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: false}; stage.classList.add("drag"); stage.setPointerCapture(e.pointerId); });
+stage.addEventListener("pointermove", e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true; view.x = drag.vx + dx; view.y = drag.vy + dy; apply(); });
+stage.addEventListener("pointerup", e => { if (drag && !drag.moved) intro(); drag = null; stage.classList.remove("drag"); });
+document.getElementById("zin").onclick = () => { const r = stage.getBoundingClientRect(); zoomAt(1.25, r.width / 2, r.height / 2); };
+document.getElementById("zout").onclick = () => { const r = stage.getBoundingClientRect(); zoomAt(0.8, r.width / 2, r.height / 2); };
+document.getElementById("zfit").onclick = fit;
+document.getElementById("unplacedBtn").onclick = showUnplaced;
+document.getElementById("search").addEventListener("change", e => {
+  const q = e.target.value.trim().toLowerCase(); if (!q) return;
+  const p = people.find(x => x.name.toLowerCase() === q) || people.find(x => x.name.toLowerCase().includes(q));
+  if (p) select(p.id, true);
+});
+window.addEventListener("resize", () => sel ? null : fit());
+load().catch(err => { document.getElementById("count").textContent = "The family data could not load: " + err.message; });
+</script>
+</body>
+</html>
