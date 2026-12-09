@@ -20,9 +20,12 @@ header{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:
 h1{font:650 24px/1.1 Fraunces,Georgia,serif;margin:0;letter-spacing:-.01em}
 .sub{color:var(--muted);font-size:13px}
 .grow{flex:1}
-#search{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);width:170px;max-width:100%}
+#search{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);width:140px;max-width:100%}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
-.chip{font:500 12.5px Inter;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;display:flex;align-items:center;gap:6px}
+#chipLbl{margin-right:-6px}
+@media (max-width:1750px){#chipLbl{display:none}}
+@media (min-width:1200px){header{gap:8px}}
+.chip{font:500 12.5px Inter;padding:5px 9px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;display:flex;align-items:center;gap:6px}
 .chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
 .chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
@@ -82,6 +85,7 @@ details.facts[open] summary::after{content:" hide"}
   #panel{width:100%;border-left:none;border-top:1px solid var(--line)}
   .list{columns:1}
   #search{width:100%}
+  .legend{right:62px;font-size:11.5px}
 }
 </style>
 </head>
@@ -93,7 +97,7 @@ details.facts[open] summary::after{content:" hide"}
   </div>
   <div class="seg" id="modes"><button data-m="ped" class="on">Grant's ancestors</button><button data-m="all">Whole family</button></div>
   <div class="grow"></div>
-  <div class="chips" id="chips"></div>
+  <span class="sub" id="chipLbl">Show one line:</span><div class="chips" id="chips"></div>
   <input id="search" type="search" placeholder="Find a person…" list="names" autocomplete="off">
   <datalist id="names"></datalist>
   <button class="plain" id="questionsBtn">Open questions</button>
@@ -102,7 +106,7 @@ details.facts[open] summary::after{content:" hide"}
 <main>
   <div id="stage">
     <svg id="svg"><g id="vp"><g id="edges"></g><g id="nodes"></g></g></svg>
-    <div class="legend"><span><i class="solid"></i>documented</span><span><i class="dash"></i>likely, not yet proven</span>Drag to move · scroll to zoom · click a person</div>
+    <div class="legend"><span><i class="solid"></i>documented</span><span><i class="dash"></i>likely, not yet proven</span><span>faded = not in the picked person's line</span>Drag to move · scroll to zoom · click a person</div>
     <div class="zoom"><button class="plain" id="zin" title="Zoom in">+</button><button class="plain" id="zout" title="Zoom out">−</button><button class="plain" id="zfit" title="Show everyone">⤢</button></div>
   </div>
   <aside id="panel"></aside>
@@ -127,11 +131,13 @@ function plain(t) {
     .replace(/\(\s*(?:see\s+)?S\d{1,3}(?:\s*[-–,\/&]\s*S?\d{1,3})*\s*\)/gi, "")
     .replace(/\b(?:confirmed|per|via|see)\s+(?:via\s+)?S\d{1,3}(?:\s*[-–,\/&]\s*S?\d{1,3})*/gi, "")
     .replace(/\bS\d{1,3}\b/g, "")
+    .replace(/[(\[,;·—–-]?\s*\bTIER\s*\d\b[^.;·)\]]*[)\]]?/gi, "")
+    .replace(/[(\[]?[^.;·()]*HTTP 403[^.;·()]*[)\]]?/gi, "")
     .replace(/\(\s*\)/g, "").replace(/\s+([,.;·])/g, "$1").replace(/\s{2,}/g, " ")
     .replace(/[—–-]\s*$/,"").trim();
 }
 function cleanName(n) {
-  return String(n || "").replace(/\s*\((?:b\.|d\.|c\.|~|WikiTree|Find a Grave|bur|aka)[^)]*\)/gi, "")
+  return String(n || "").replace(/^Bl\. /, "Blessed ").replace(/\s*\((?:[^)]*branch|AZ|Derrylahan|Creenow|Kilnaleck|Drumbee|Malone NY)\)/g, "").replace(/\s*\((?:b\.|d\.|c\.|~|WikiTree|Find a Grave|bur|aka)[^)]*\)/gi, "")
     .replace(/\s*\([^)]*\d{3,4}[^)]*\)/g, "").replace(/\s{2,}/g, " ").trim();
 }
 function parseLife(p) {
@@ -154,7 +160,7 @@ function isLiving(L) { return !L.dy && !L.deadUnknown && !L.dBefore && (!L.by ||
 
 function lifeLine(L, living) {
   if (living) return "";
-  if (L.by && L.dy) return `${L.by} – ${L.dy}${L.dProb ? "?" : ""}`;
+  if (L.by && L.dy) return L.dProb ? `${L.by} – about ${L.dy}` : `${L.by} – ${L.dy}`;
   if (L.by && L.dBefore) return `${L.by} – before ${L.dBefore}`;
   if (L.by) return `born ${L.by}`;
   if (L.dy) return `died ${L.dy}`;
@@ -162,7 +168,9 @@ function lifeLine(L, living) {
 }
 
 async function load() {
-  const d = await (await fetch("../data/family.json", {cache: "no-store"})).json();
+  // Works both at /next/ and when this page becomes the front page (data/ beside it).
+  const dataUrl = /\/next\/(index\.html)?$/.test(location.pathname) ? "../data/family.json" : "data/family.json";
+  const d = await (await fetch(dataUrl, {cache: "no-store"})).json();
   P = d.persons;
   (Array.isArray(d.sources) ? d.sources : Object.values(d.sources)).forEach(s => SRC["S" + s.num] = s);
   // Merge "same person" records: the first id of each group stands for all.
@@ -195,7 +203,7 @@ async function load() {
       p.parents.some(q => (yr(q) && yr(q) < 1890) || (byId[q] && byId[q].children.some(c => yr(c) && yr(c) < 1900))) ||
       p.recs.some(r => [...String((r.note || "") + " " + (r.relation || "")).matchAll(/\b(1[5-8]\d\d|190\d)\b/g)].length);
     if (old) p.living = false; });
-  people.forEach(p => { p.spouseIds = p.spouseIds.map(q => byId[q]?.id).filter(Boolean); });
+  people.forEach(p => { p.spouseIds = [...new Set(p.spouseIds.map(q => byId[q]?.id).filter(Boolean))].filter(q => q !== p.id); });
   // The main chart holds everyone joined to Grant through parents, children or a
   // marriage; other branches wait in a list until a link joins them (owner 12-08).
   const seen = new Set(), queue = [byId["grant-1"]?.id].filter(Boolean);
@@ -213,7 +221,7 @@ async function load() {
   const inIsland = new Set(islands.flat().map(p => p.id));
   unplaced = people.filter(p => !placed.has(p.id) && !inIsland.has(p.id)).sort((a, b) => a.name.localeCompare(b.name));
   document.getElementById("count").textContent =
-    `${people.length} people · ${placed.size} in the family tree · ${islands.flat().length + unplaced.length} not yet joined`;
+    `${people.length} people · ${placed.size} in the tree · ${islands.flat().length + unplaced.length} not yet joined`;
   document.getElementById("names").innerHTML = people.map(p => `<option value="${esc(p.name)}">`).join("");
   drawChips(); render(); intro();
 }
@@ -293,7 +301,7 @@ function drawNodes(list) {
     const nm = p.name.length > 26 ? p.name.slice(0, 25) + "…" : p.name;
     nh += `<g class="node${p.likely ? " likely" : ""}" data-id="${esc(p.id)}" transform="translate(${x},${y})">
       <rect class="box" width="${NODE_W}" height="${NODE_H}" rx="8"/><rect class="bar" width="5" height="${NODE_H}" rx="2" fill="${col}"/>
-      <text class="n" x="14" y="24">${esc(nm)}</text><text class="d" x="14" y="43">${esc(lifeLine(p.L, p.living) || (p.living ? "" : "dates not yet found"))}</text>
+      <text class="n" x="14" y="24">${esc(nm)}</text><text class="d" x="14" y="43">${esc(lifeLine(p.L, p.living) || (p.living ? "living" : "dates not yet found"))}</text>
       <title>${esc(p.name)}</title></g>`;
   });
   N.innerHTML = nh; onChart = new Set(list.map(p => p.id));
@@ -335,6 +343,7 @@ function pedigree() {   // Grant on the left; each generation of parents one col
   layoutBox = {w: 80 + (maxGen + 1) * COLW, h: H + 80};
   const r = stage.getBoundingClientRect();
   view.k = Math.min(1, r.height / layoutBox.h * 1.6, r.width / layoutBox.w);
+  if (r.width < 600) view.k = Math.max(view.k, 0.7);   // phone: readable names; drag to see older generations
   view.x = 20; view.y = r.height / 2 - home.y * view.k; apply();
 }
 let mode = "ped", onChart = new Set();
@@ -412,8 +421,8 @@ function select(id, center) {
   }
   if (p.likely && confirm) h += `<div class="sect"><h3>What would prove it</h3>${esc(confirm)}</div>`;
   if (qs.length) h += `<div class="sect"><h3>Still unknown</h3>${qs.map(q => `<div>${esc(q)}</div>`).join("")}</div>`;
-  if (srcs.length) h += `<div class="sect"><h3>Where this comes from</h3>${srcs.slice(0, 12).map(s =>
-      `<div class="src">${esc(plain(s.type) || "Record")}${s.citation ? ": " + esc(plain(s.citation)) : ""}${s.date ? `, ${esc(s.date)}` : ""}<div class="k">${esc(s.confidence || "")}${s.clue ? " · " + esc(plain(s.clue)) : ""}</div></div>`).join("")}</div>`;
+  if (srcs.length) h += `<details class="sect facts"><summary><h3>Where this comes from</h3></summary>${srcs.slice(0, 12).map(s =>
+      `<div class="src">${esc(plain(s.type) || "Record")}${s.citation ? ": " + esc(plain(s.citation)) : ""}${s.date ? `, ${esc(s.date)}` : ""}<div class="k">${esc(s.confidence || "")}${s.clue ? " · " + esc(plain(s.clue)) : ""}</div></div>`).join("")}</details>`;
   const panel = document.getElementById("panel");
   panel.innerHTML = h; panel.scrollTop = 0;
   panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
