@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%238a3b12'/%3E%3Cpath%20d='M32%2012a11%2011%200%200%201%2010.6%208.1A10%2010%200%200%201%2044%2040H20a10%2010%200%200%201%201.4-19.9A11%2011%200%200%201%2032%2012z'%20fill='%23f6f1e7'/%3E%3Crect%20x='29'%20y='36'%20width='6'%20height='16'%20rx='2'%20fill='%23f6f1e7'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Kozak Family Tree</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -138,6 +139,11 @@ function parseLife(p) {
   const b = /\bb\.\s*([^·;|]+)/i.exec(txt), d = /\bd\.\s*([^·;|]+)/i.exec(txt);
   const year = s => (s && /(\d{4})/.exec(s) || [])[1];
   const place = s => s ? s.replace(/^[~c.\s]*/, "").replace(/(?:[A-Z][a-z]{2,8}\.?\s+)?(?:\d{1,2},?\s+)?~?\d{4}(?:\/\d{2,4})?/, "").replace(/^[\s,]+|[\s,]+$/g, "") : "";
+  // Notes written as a range, "1838–1928 · Brome" or "?–1930", carry both years.
+  const rg = /^\s*(?:(~?\d{4})|\?)\s*[–-]\s*(?:[A-Z][a-z]{2,8}\.?\s+\d{1,2},?\s+)?(\d{4})\b/.exec(p.note || "") ||
+             /^\s*(?:(~?\d{4})|\?)\s*[–-]\s*(?:\d{1,2}\s+[A-Z][a-z]{2,8}\s+)?(\d{4})\b/.exec(((p.facts || []).find(f => /^dates$/i.test(f[0])) || [])[1] || "");
+  if (rg && !d) { const r = {by: rg[1] ? rg[1].replace("~", "") : null, dy: rg[2], dBefore: null, dProb: false, deadUnknown: false, bp: "", dp: "",
+                               bRaw: rg[1] || "", dRaw: rg[2]}; return r; }
   const dProb = d && /probabl|likely/i.test(d[1]);
   const dUnk = d && !dProb && /unknown|before|after|\?/i.test(d[1]);
   return {dProb, by: year(b && b[1]), dy: dUnk ? null : year(d && d[1]), dBefore: dUnk ? year(d[1]) : null, bp: plain(place(b && b[1])), dp: plain(place(d && d[1])),
@@ -181,6 +187,14 @@ async function load() {
     people.push(person); byId[cid] = person; ids.forEach(i => byId[i] = person);
   });
   people.forEach(p => p.parents.forEach(q => byId[q] && byId[q].children.push(p.id)));
+  // No dates on file is not the same as living: a parent of someone born before 1945,
+  // or anyone recorded before 1910, is not a living person.
+  people.forEach(p => { if (!p.living) return;
+    const yr = id => +(byId[id] && byId[id].L.by) || 0;
+    const old = p.children.some(c => yr(c) && yr(c) < 1945) ||
+      p.parents.some(q => (yr(q) && yr(q) < 1890) || (byId[q] && byId[q].children.some(c => yr(c) && yr(c) < 1900))) ||
+      p.recs.some(r => [...String((r.note || "") + " " + (r.relation || "")).matchAll(/\b(1[5-8]\d\d|190\d)\b/g)].length);
+    if (old) p.living = false; });
   people.forEach(p => { p.spouseIds = p.spouseIds.map(q => byId[q]?.id).filter(Boolean); });
   // The main chart holds everyone joined to Grant through parents, children or a
   // marriage; other branches wait in a list until a link joins them (owner 12-08).
