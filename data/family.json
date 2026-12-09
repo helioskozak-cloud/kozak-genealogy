@@ -8812,11 +8812,21 @@
      "Family knowledge from Grant Kozak, 2026-12-09"
     ]
    ],
-   "parents": [],
+   "parents": [
+    "estelle-horton"
+   ],
    "spouses": [
     "kristy-walsh-horton"
    ],
-   "summary": "Jessica Horton Kozak's father. Living."
+   "summary": "Jessica Horton Kozak's father. Living.",
+   "linkNotes": [
+    {
+     "parent": "estelle-horton",
+     "rule": "owner, 2026-12-09",
+     "from": "her paternal Grandmother went by Estelle Horton",
+     "added": "2026-12-09"
+    }
+   ]
   },
   "kristy-walsh-horton": {
    "id": "kristy-walsh-horton",
@@ -8943,7 +8953,7 @@
    "kind": "prose",
    "name": "Walsh (Kristy's father, first name not yet known)",
    "branch": "grant",
-   "relation": "Father of Kristy (Walsh) Horton and Kimmy (Walsh) Parker",
+   "relation": "Jessica's maternal grandfather; Diane Lindsey Walsh's husband",
    "note": "name and dates not yet found",
    "prob": false,
    "facts": [
@@ -8963,22 +8973,26 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Kristy's mother (name not yet known)",
+   "name": "Diane Lindsey Walsh",
    "branch": "grant",
-   "relation": "Mother of Kristy (Walsh) Horton and Kimmy (Walsh) Parker",
-   "note": "name and dates not yet found",
+   "relation": "Jessica Horton Kozak's maternal grandmother; mother of Kristy (Walsh) Horton and Kimmy (Walsh) Parker",
+   "note": "dates not yet found",
    "prob": false,
    "facts": [
     [
      "Source",
      "Family knowledge from Grant Kozak, 2026-12-09"
+    ],
+    [
+     "Name",
+     "Diane Lindsey Walsh, as Grant gives it. Whether Lindsey is her middle name or her maiden name is not yet known."
     ]
    ],
    "parents": [],
    "spouses": [
     "walsh-father-of-kristy"
    ],
-   "summary": "Kristy and Kimmy's mother. Her name is not yet known; added so the two sisters connect."
+   "summary": "Jessica's grandmother on her mother's side, the mother of Kristy and Kimmy. Whether Lindsey was her middle or maiden name, and her dates, are still to be found."
   },
   "kimmy-walsh-parker": {
    "id": "kimmy-walsh-parker",
@@ -9175,6 +9189,30 @@
     "charley-parker"
    ],
    "summary": "Charley Parker's husband. Living."
+  },
+  "estelle-horton": {
+   "id": "estelle-horton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Estelle Horton",
+   "branch": "grant",
+   "relation": "Jessica Horton Kozak's paternal grandmother; David Christopher Horton's mother",
+   "note": "dates not yet found",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ],
+    [
+     "Name",
+     "Went by Estelle Horton. Grant: she had an old Polish name that may or may not have been legally changed at some point in her life."
+    ]
+   ],
+   "parents": [],
+   "spouses": [],
+   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton but was born with a Polish name, not yet found, that may or may not have been changed legally."
   }
  },
  "sources": {
