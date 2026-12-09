@@ -9295,6 +9295,14 @@
     [
      "Her parents' graves (S202, probable)",
      "George Orwat (1888-1955) and Emily Orwat (1892-1975) are buried side by side at Resurrection Catholic Cemetery, Justice, Cook County, Illinois. If they are her parents, her father died in 1955, the year David was born in Los Angeles, and her mother lived until 1975: Emily's 1975 obituary would name Estelle under her married name at the time."
+    ],
+    [
+     "Mrs. Sykes in 1975 (S205)",
+     "Her mother Emily Orwat's death notice (Chicago Tribune, 21 July 1975) lists 'Estelle Sykes' among Emily's children, with Helen, Genevieve and Raymond. So by 1975 Estelle's married name was Sykes: very probably the later marriage Grant remembers, after Horton. It also confirms the Orwat family of Cicero as hers, since this is the same set of children as the 1930 and 1940 censuses."
+    ],
+    [
+     "A candidate grave, not adopted (S206)",
+     "An Estelle Sykes born 9 August 1924, died 4 January 2025 aged 100, is buried at Elm Lawn Memorial Park, Elmhurst, Illinois. The name, the year and the Chicago area fit; nothing on the memorial ties her to the Orwats or Hortons, and Grant remembers Estelle living in California. David Horton would know."
     ]
    ],
    "parents": [
@@ -9302,14 +9310,24 @@
     "emily-orwat"
    ],
    "spouses": [],
-   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton and married at least twice, possibly three times. Born Estelle Orwat, probably about 1925 in Illinois: she spoke of growing up around Chicago, and an Estelle (Stella) Orwat of that age lived with George and Emily Orwat in Cicero, beside Chicago, in 1930 and 1940. That link is likely, not yet proven. She stayed around Chicago into her twenties or thirties, then moved to California suddenly, for a reason nobody knows, before her son David was born in Los Angeles in 1955.",
+   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton and married at least twice, possibly three times. Born Estelle Orwat, probably about 1925 in Illinois: she spoke of growing up around Chicago, and an Estelle (Stella) Orwat of that age lived with George and Emily Orwat in Cicero, beside Chicago, in 1930 and 1940. That link is likely, not yet proven. She stayed around Chicago into her twenties or thirties, then moved to California suddenly, for a reason nobody knows, before her son David was born in Los Angeles in 1955. Her mother's 1975 death notice lists her as Estelle Sykes, so Sykes was a later married name.",
    "linkNotes": [
     {
      "parent": "george-orwat + emily-orwat",
      "rule": "probable, 2026-12-09",
      "from": "Orwat birth surname (CA Birth Index, her sons) + Estelle/Stella Orwat b. ~1925 IL in George and Emily Orwat's Cicero household 1930/1940 + Grant: she grew up in the Chicago area",
      "added": "2026-12-09"
+    },
+    {
+     "parent": "george-orwat + emily-orwat",
+     "rule": "probable (strengthened), 2026-12-09",
+     "from": "S205: Emily Orwat's 1975 death notice names a daughter Estelle (Sykes) with Helen, Genevieve and Raymond, the same children as the Cicero 1930/1940 household. Not yet a record naming her as both Orwat and Horton.",
+     "added": "2026-12-09"
     }
+   ],
+   "altNames": [
+    "Estelle Sykes",
+    "Stella Orwat"
    ]
   },
   "phillip-horton": {
@@ -9422,6 +9440,10 @@
     [
      "Born and died (S202, probable identification)",
      "1888-1955, on the Find a Grave memorial at Resurrection Catholic Cemetery, Justice, Cook County, Illinois, Section 45, linked to Emily Orwat as spouse."
+    ],
+    [
+     "Widow's death notice (S205)",
+     "Emily Orwat's 1975 Chicago Tribune notice calls her the widow of 'the late George' and lists their children Helen, Genevieve, Raymond and Estelle."
     ]
    ],
    "parents": [],
@@ -9435,9 +9457,9 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Emily Orwat",
+   "name": "Emily (Bator) Orwat",
    "branch": "hort",
-   "relation": "Probable mother of Estelle (Orwat) Horton; Cicero, Illinois",
+   "relation": "Probable mother of Estelle (Orwat) Horton; Cicero, Illinois; born Emily BATOR",
    "note": "b. 1892 · d. 1975 · Cicero, Cook County, Illinois, 1930 and 1940 · buried Resurrection Cemetery, Justice IL",
    "prob": true,
    "facts": [
@@ -9448,13 +9470,20 @@
     [
      "Born and died (S202, probable identification)",
      "1892-1975, on the Find a Grave memorial at Resurrection Catholic Cemetery, Justice, Cook County, Illinois, Section 45, linked to George Orwat as spouse."
+    ],
+    [
+     "Maiden name and family (S205)",
+     "Her Chicago Tribune death notice of 21 July 1975 calls her 'Emily Orwat, nee Bator, beloved wife of the late George', mother of Helen (Wesley), Genevieve (Szaiek), Raymond and Estelle Sykes, and sister of Sophie Ksiazkiewicz (born Bator, died 1993). Funeral Mass at Our Lady of Charity, Cicero."
     ]
    ],
    "parents": [],
    "spouses": [
     "george-orwat"
    ],
-   "summary": "Emily Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton. Very probably the Emily Orwat (1892-1975) buried at Resurrection Cemetery in Justice, Illinois, beside George."
+   "summary": "Emily Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton. Very probably the Emily Orwat (1892-1975) buried at Resurrection Cemetery in Justice, Illinois, beside George. Her 1975 death notice gives her maiden name, Bator, and names her children Helen, Genevieve, Raymond and Estelle, who by then was Mrs. Sykes.",
+   "altNames": [
+    "Emily Orwat"
+   ]
   },
   "jane-m-ustaseski": {
    "id": "jane-m-ustaseski",
@@ -9596,6 +9625,126 @@
    "summary": "Mary Towie (probably Towey) of County Roscommon, named in a family tree as the mother of Mary Dolan Relihan. Not yet confirmed by a record.",
    "altNames": [
     "Mary Towey"
+   ]
+  },
+  "raymond-orwat": {
+   "id": "raymond-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Raymond Orwat",
+   "branch": "hort",
+   "relation": "Estelle (Orwat) Horton's brother",
+   "note": "Cicero, Illinois",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S205)",
+     "Named as Emily Orwat's son in her 1975 death notice and in the Cicero household in 1930 and 1940."
+    ],
+    [
+     "Privacy",
+     "Name only: birth and death not recorded here."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "george-orwat",
+    "emily-orwat"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Raymond Orwat, a child of George and Emily Orwat of Cicero, Illinois, and so Estelle Horton's brother. Named in their mother's 1975 death notice.",
+   "linkNotes": [
+    {
+     "parent": "george-orwat + emily-orwat",
+     "rule": "probable, 2026-12-09",
+     "from": "S205: named as Emily Orwat's child in her 1975 death notice; in the 1930/1940 Cicero household (day session, FamilySearch).",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "genevieve-orwat": {
+   "id": "genevieve-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Genevieve (Orwat) Szaiek",
+   "branch": "hort",
+   "relation": "Estelle (Orwat) Horton's sister",
+   "note": "Cicero, Illinois",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S205)",
+     "Named as 'Genevieve (Szaiek)' in her mother Emily's 1975 death notice; the day session saw Seajek children in the 1940 Cicero household, probably the same surname."
+    ],
+    [
+     "Privacy",
+     "Name only: birth and death not recorded here."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "george-orwat",
+    "emily-orwat"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Genevieve, a child of George and Emily Orwat of Cicero, Illinois, and so Estelle Horton's sister. Named in their mother's 1975 death notice.",
+   "linkNotes": [
+    {
+     "parent": "george-orwat + emily-orwat",
+     "rule": "probable, 2026-12-09",
+     "from": "S205: named as Emily Orwat's child in her 1975 death notice; in the 1930/1940 Cicero household (day session, FamilySearch).",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "helen-orwat": {
+   "id": "helen-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Helen Orwat",
+   "branch": "hort",
+   "relation": "Estelle (Orwat) Horton's sister",
+   "note": "Cicero, Illinois",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S205)",
+     "Named as 'Helen (Wesley)' in her mother Emily's 1975 death notice; in the Chicago Tribune style the name in brackets is usually the husband's first name, so her married surname is not given."
+    ],
+    [
+     "Privacy",
+     "Name only: birth and death not recorded here."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "george-orwat",
+    "emily-orwat"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Helen Orwat, a child of George and Emily Orwat of Cicero, Illinois, and so Estelle Horton's sister. Named in their mother's 1975 death notice.",
+   "linkNotes": [
+    {
+     "parent": "george-orwat + emily-orwat",
+     "rule": "probable, 2026-12-09",
+     "from": "S205: named as Emily Orwat's child in her 1975 death notice; in the 1930/1940 Cicero household (day session, FamilySearch).",
+     "added": "2026-12-09"
+    }
    ]
   }
  },
@@ -13296,6 +13445,65 @@
     "mary-towie-dolan"
    ],
    "url": null
+  },
+  "S205": {
+   "num": 205,
+   "person": "Emily Orwat, nee Bator: death notice, Chicago Tribune, Monday 21 July 1975, page 62",
+   "relatedPerson": "Emily (Bator) Orwat; George Orwat; their children Helen, Genevieve, Raymond and Estelle",
+   "clue": "Names Emily's maiden name BATOR, confirms her as George's widow, and lists a daughter ESTELLE SYKES",
+   "type": "Contemporary newspaper death notice (Tier 2), read through search-engine OCR snippets only",
+   "citation": "Chicago Tribune, Monday 21 July 1975, page 62, death notices, 'ORWAT, Emily Orwat, nee Bator'. Newspapers.com page 382294232 (https://www.newspapers.com/newspage/382294232/). The page is behind the Newspapers.com paywall and refused a direct fetch; its OCR text was read through two independent web-search snippet reads on 2026-12-09. Corroborated by a Chicago Tribune notice of September 1993 for Sophia Ksiazkiewicz, nee Bator, 'sister of the late Emily Orwat' (Newspapers.com page 241439377).",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "WHAT THE SNIPPETS GIVE, consistently across both reads: 'Emily Orwat, nee Bator, beloved wife of the late George'; her children Helen (Wesley), Genevieve (Szaiek), Raymond, and Estelle Sykes; grandchildren; a sister Sophie (Ksiazkiewicz); funeral Wednesday [23 July 1975] with Mass at Our Lady of Charity Church, Cicero. WHY IT MATTERS: (1) It confirms that the George and Emily Orwat of the Cicero censuses are the couple who died in 1955 and 1975 (S202): same names, the late George, Cicero parish, and exactly the children the day session found in their 1930/1940 household (Raymond, Genevieve, Helen, Estelle/Stella). (2) It gives Emily's maiden name, BATOR, opening her own line. (3) It gives ESTELLE's married name in July 1975: SYKES. Grant says Estelle married two or three times and Horton was one of the names; Horton fits the 1950s (David, Los Angeles, 1955) and Sykes fits a later marriage. 'Szaiek' for Genevieve matches the Seajek children the day session saw in the 1940 household (OCR or census spelling). WHAT IS NOT SETTLED: the snippets disagree on the burial (one read gives Mount Carmel, another a Berwyn chapel and Bohemian National Cemetery, which probably belong to neighbouring notices), while Find a Grave has Emily at Resurrection beside George; and a notice that does not mention Horton cannot by itself prove that Estelle Sykes is Estelle Horton. It is held at PROBABLE because the identification now rests on three independent fits (Orwat birth surname on David's Los Angeles birth entry, the Chicago upbringing Grant remembers, and an Estelle in exactly this family) rather than on one.",
+   "dataQuirk": "Read from OCR snippets, not from the page image. Exact wording should be checked on the image (Chicago Public Library and many public libraries give free Newspapers.com or ProQuest Historical Chicago Tribune access).",
+   "personRefs": [
+    "emily-orwat",
+    "george-orwat",
+    "estelle-horton",
+    "raymond-orwat",
+    "genevieve-orwat",
+    "helen-orwat"
+   ],
+   "url": "https://www.newspapers.com/newspage/382294232/"
+  },
+  "S206": {
+   "num": 206,
+   "person": "Estelle Horton / Sykes / Orwat and Diane Walsh: grave and obituary searches, with one candidate recorded and not adopted",
+   "relatedPerson": "Estelle (Orwat) Horton; Diane (Lindsey) Walsh",
+   "clue": "An Estelle Sykes, 9 Aug 1924 - 4 Jan 2025, buried Elmhurst, Illinois: a candidate only",
+   "type": "Cemetery index survey and web search (Tier 3 for the candidate; Tier 1 negatives)",
+   "citation": "Find a Grave (browser-rendered), searched 2026-12-09: Estelle Sykes, Stella Sykes, Estelle Orwat (with maiden names), Estelle Horton (California and nationwide), Diane Walsh (California), Bator and Seajek (Cook County); memorial 317093574 (Estelle Sykes, Elm Lawn Memorial Park, Elmhurst, DuPage County IL, Section 11/41/8, created 10 Oct 2026 by 'Quilted Treasures', no photo, no family links). Web searches for obituaries of Estelle Sykes (2025), Estelle Horton, Diane Walsh (Arcadia, Pasadena, San Gabriel Valley).",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "CANDIDATE, NOT ADOPTED: Find a Grave has an ESTELLE SYKES born 9 August 1924, died 4 January 2025 aged 100, buried at Elm Lawn Memorial Park, Elmhurst, a western suburb of Chicago. Born 1924, named Estelle Sykes, Chicago area: she fits Emily Orwat's daughter 'Estelle Sykes' of 1975 (S205) well. Against: Grant remembers Estelle moving to California, and nothing on the memorial (no bio, no family, no photo) ties it to the Orwats or to the Hortons; no 2025 obituary was found. If she is Jessica's grandmother, Jessica's father David would know at once. NEGATIVES (each a finding): no Find a Grave memorial for any Estelle Horton in California that fits (the one California Estelle Horton was born 1919 and died 1989 in Santa Maria); no Estelle Orwat under any surname; no Diane Walsh in California who fits (two found, born 1933 and 1947, neither with a Lindsey link); no web obituary for Diane Walsh naming daughters Kristy and Kimmy; no Bator or Seajek graves indexed in Cook County. Diane's death and her parents need the California Death Index or an obituary on FamilySearch or in the Pasadena Star-News / San Gabriel Valley Tribune.",
+   "dataQuirk": null,
+   "personRefs": [
+    "estelle-horton",
+    "mother-of-kristy-walsh"
+   ],
+   "url": "https://www.findagrave.com/memorial/317093574/estelle-sykes"
+  },
+  "S207": {
+   "num": 207,
+   "person": "George Demchak and Helen Kosch: passenger-index survey (Ellis Island Foundation)",
+   "relatedPerson": "George Michael Demchak Sr.; Helen (Kosch) Demchak; Joseph Demchak",
+   "clue": "No arrival identified for George (b. 1891) or Helen (b. 1894); a Josef Demcak of Bridgeport, b. about 1889, returned in 1919",
+   "type": "Passenger-list index survey (Tier 1 negative; one Tier 3 lead)",
+   "citation": "Statue of Liberty-Ellis Island Foundation arrival search, www.statueofliberty.org/arrival-search/, searched 2026-12-09 with Playwright: surnames Demcak, Demcsak, Demchak with birth years 1885-1897; Ilona Kosch born 1892-1896; quick views opened for Bridgeport and George/Gyorgy entries.",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The free index matches loosely (Demchak returns Mejcharek, Halushchak and so on), and many records have no birth year, so a birth-year filter drops them. George was NOT identified: the one Gyorgy Demcak opened (arrived 14 January 1909 from Csorvas, Hungary, married, 24, born about 1885) is six years too old and from the Great Plain, not the Carpatho-Rusyn north. Helen Kosch (Ilona Kos/Kosch) was NOT found. ONE LEAD: Josef Demcak, arrived Ellis Island 6 September 1919 on the Chicago from Bordeaux, age 30 (born about 1889), married, Czechoslovak, last residence 'Bridgeport, Conn.'. A Joseph Demchak Sr. and his wife Helen Semanchik (1889-1972) are buried in the Demchak family's cemetery, so this Josef may be George's brother or cousin, returning after the war. Nothing links them yet. THE RECORD THAT WOULD SETTLE GEORGE'S ORIGIN: his naturalization petition (Bridgeport, Superior Court or US District Court, New Haven) or his WWI/WWII draft card, both of which state the birthplace village; FamilySearch has both collections.",
+   "dataQuirk": null,
+   "personRefs": [
+    "george-demchak-sr",
+    "helen-kosch-demchak",
+    "helen-semanchik-demchak"
+   ],
+   "url": "https://www.statueofliberty.org/arrival-search/"
   }
  },
  "businesses": {
