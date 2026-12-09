@@ -2,7 +2,7 @@
  "meta": {
   "schemaVersion": 15,
   "description": "Night 1 mechanically extracted BRANCHES + Sources. Night 2 mined Overview-tab Parts 43-22. Night 3 finished prose-mining Parts 21 down through 1 (including two un-numbered pre-numbering sessions and a duplicate 'Part 2' pedigree-tables box, recorded under disambiguating keys '1-addendum-jul1', '2-pinned-pedigree', '2-addendum-jul2' rather than silently merged or dropped), added 10 new persons named only in prose (Malone NY McGivney generations: Bridget Lynch, Nicholas McGivney b.~1820, Catherine McCabe, Patrick Gibny of Kilnaleck; Dooley-branch Relihan siblings: Sen. John J. Relihan Jr., Edward A. Relihan, Ann Relihan Lang, Margaret Relihan Mellott; plus Rose McBride and Sean Relihan as open-identity/probable-descendant records), and folded the Missing Links tab's 17 cards and the Search Queue tab's ~24 groups into person-linked openQuestions[] arrays (id/title/status/priority/origin/summary/exactSearches/sourceRefs) instead of leaving them as separate unstructured HTML-only content. All 43 Parts (1-43) now have a parts{} entry with sourceRefs/personRefs/summary. All 123 sources (S01-S123) are referenced somewhere in the file (as a sources{} entry plus at least one cross-reference in parts{}, a person's facts, or an openQuestions[] entry). index.html's live rendering is untouched. || 2026-08-25: added the Appel/Skerry/Cook/Spalding in-law line — Parts 44-51, sources S124-S143, and 15 person records (Elizabeth Anna Appel and her ancestry back to Clarence Edmund Skerry of Lakeville, Kings County, Nova Scotia). This research had previously been written ONLY into index.html as hand-authored session blocks, so it never reached this file — which is the source the Sources tab, the person records and the part index all render from. Derived is not source. || 2026-08-25 (b): relationships made EXPLICIT. Every person now carries `parents` (ids) and `sameAs` (the same human in another tree). They were previously implied by ahnentafel position, which had James Relihan -- annotated 'Maurice Relihan's father' -- rendering as Ann Duley's father. Also upserted the branch persons that existed only in index.html's inline BRANCHES copy and had never reached this file (grant-4, 8, 9 among them).",
-  "personRecordCount": 174,
+  "personRecordCount": 186,
   "crossRefCount": 4,
   "sourceRecordCount": 123,
   "partsMined": [
@@ -8834,11 +8834,347 @@
      "Family knowledge from Grant Kozak, 2026-12-09"
     ]
    ],
-   "parents": [],
+   "parents": [
+    "walsh-father-of-kristy",
+    "mother-of-kristy-walsh"
+   ],
    "spouses": [
     "david-christopher-horton"
    ],
    "summary": "Jessica Horton Kozak's mother. Living."
+  },
+  "tiffany-horton": {
+   "id": "tiffany-horton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Tiffany Horton",
+   "branch": "grant",
+   "relation": "Jessica Horton Kozak's sibling",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [
+    "david-christopher-horton",
+    "kristy-walsh-horton"
+   ],
+   "spouses": [],
+   "summary": "Jessica Horton Kozak's sibling. Living.",
+   "linkNotes": [
+    {
+     "parent": "david-christopher-horton + kristy-walsh-horton",
+     "rule": "owner, 2026-12-09",
+     "from": "Grant's description of Jessica's family",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "ryan-horton": {
+   "id": "ryan-horton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ryan Horton",
+   "branch": "grant",
+   "relation": "Jessica Horton Kozak's sibling",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [
+    "david-christopher-horton",
+    "kristy-walsh-horton"
+   ],
+   "spouses": [],
+   "summary": "Jessica Horton Kozak's sibling. Living.",
+   "linkNotes": [
+    {
+     "parent": "david-christopher-horton + kristy-walsh-horton",
+     "rule": "owner, 2026-12-09",
+     "from": "Grant's description of Jessica's family",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "kevin-horton": {
+   "id": "kevin-horton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Kevin Horton",
+   "branch": "grant",
+   "relation": "Jessica Horton Kozak's sibling",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [
+    "david-christopher-horton",
+    "kristy-walsh-horton"
+   ],
+   "spouses": [],
+   "summary": "Jessica Horton Kozak's sibling. Living.",
+   "linkNotes": [
+    {
+     "parent": "david-christopher-horton + kristy-walsh-horton",
+     "rule": "owner, 2026-12-09",
+     "from": "Grant's description of Jessica's family",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "walsh-father-of-kristy": {
+   "id": "walsh-father-of-kristy",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Walsh (Kristy's father, first name not yet known)",
+   "branch": "grant",
+   "relation": "Father of Kristy (Walsh) Horton and Kimmy (Walsh) Parker",
+   "note": "name and dates not yet found",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [],
+   "spouses": [
+    "mother-of-kristy-walsh"
+   ],
+   "summary": "Kristy and Kimmy's father, a Walsh. His first name is not yet known; added so the two sisters connect."
+  },
+  "mother-of-kristy-walsh": {
+   "id": "mother-of-kristy-walsh",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Kristy's mother (name not yet known)",
+   "branch": "grant",
+   "relation": "Mother of Kristy (Walsh) Horton and Kimmy (Walsh) Parker",
+   "note": "name and dates not yet found",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [],
+   "spouses": [
+    "walsh-father-of-kristy"
+   ],
+   "summary": "Kristy and Kimmy's mother. Her name is not yet known; added so the two sisters connect."
+  },
+  "kimmy-walsh-parker": {
+   "id": "kimmy-walsh-parker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Kimmy (Walsh) Parker",
+   "branch": "grant",
+   "relation": "Kristy Horton's sister; Jessica's aunt",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [
+    "walsh-father-of-kristy",
+    "mother-of-kristy-walsh"
+   ],
+   "spouses": [
+    "joe-parker"
+   ],
+   "summary": "Kristy Horton's sister; Jessica's aunt. Living.",
+   "linkNotes": [
+    {
+     "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
+     "rule": "owner, 2026-12-09",
+     "from": "Grant's description of Jessica's family",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "joe-parker": {
+   "id": "joe-parker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joe Parker",
+   "branch": "grant",
+   "relation": "Kimmy Parker's husband",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [],
+   "spouses": [
+    "kimmy-walsh-parker"
+   ],
+   "summary": "Kimmy Parker's husband. Living."
+  },
+  "jt-parker": {
+   "id": "jt-parker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joe “JT” Parker",
+   "branch": "grant",
+   "relation": "Kimmy and Joe Parker's son; Jessica's cousin",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [
+    "joe-parker",
+    "kimmy-walsh-parker"
+   ],
+   "spouses": [],
+   "summary": "Kimmy and Joe Parker's son; Jessica's cousin. Living.",
+   "linkNotes": [
+    {
+     "parent": "joe-parker + kimmy-walsh-parker",
+     "rule": "owner, 2026-12-09",
+     "from": "Grant's description of Jessica's family",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "lexie-parker": {
+   "id": "lexie-parker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lexie Parker",
+   "branch": "grant",
+   "relation": "Kimmy and Joe Parker's daughter; Jessica's cousin",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [
+    "joe-parker",
+    "kimmy-walsh-parker"
+   ],
+   "spouses": [
+    "joey-husband-of-lexie"
+   ],
+   "summary": "Kimmy and Joe Parker's daughter; Jessica's cousin. Living.",
+   "linkNotes": [
+    {
+     "parent": "joe-parker + kimmy-walsh-parker",
+     "rule": "owner, 2026-12-09",
+     "from": "Grant's description of Jessica's family",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "joey-husband-of-lexie": {
+   "id": "joey-husband-of-lexie",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joey (surname not given)",
+   "branch": "grant",
+   "relation": "Lexie Parker's husband",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [],
+   "spouses": [
+    "lexie-parker"
+   ],
+   "summary": "Lexie Parker's husband. Living."
+  },
+  "charley-parker": {
+   "id": "charley-parker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Charley Parker",
+   "branch": "grant",
+   "relation": "Kimmy and Joe Parker's daughter; Jessica's cousin",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [
+    "joe-parker",
+    "kimmy-walsh-parker"
+   ],
+   "spouses": [
+    "franklin-husband-of-charley"
+   ],
+   "summary": "Kimmy and Joe Parker's daughter; Jessica's cousin. Living.",
+   "linkNotes": [
+    {
+     "parent": "joe-parker + kimmy-walsh-parker",
+     "rule": "owner, 2026-12-09",
+     "from": "Grant's description of Jessica's family",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "franklin-husband-of-charley": {
+   "id": "franklin-husband-of-charley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Franklin (surname not given)",
+   "branch": "grant",
+   "relation": "Charley Parker's husband",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09"
+    ]
+   ],
+   "parents": [],
+   "spouses": [
+    "charley-parker"
+   ],
+   "summary": "Charley Parker's husband. Living."
   }
  },
  "sources": {
