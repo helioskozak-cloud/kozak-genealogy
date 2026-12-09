@@ -9214,17 +9214,28 @@
      "ORWAT: the California Birth Index (1905-1995) gives Orwat as the mother's maiden name on her sons' entries (Los Angeles). FamilySearch, searched 2026-12-09. Fits Grant's 'old Polish name'."
     ],
     [
-     "A candidate, not yet linked",
-     "Estelle ('Stella') Orwat, born about 1925 in Illinois, daughter of George and Emily Orwat, in Cicero, Illinois in the 1930 and 1940 censuses (FamilySearch). Same name and a fitting age; nothing yet ties her to the Hortons."
-    ],
-    [
      "Marriages",
      "Grant, 2026-12-09: Estelle was married at least two, maybe three times. Horton was one married name; the others are not yet known."
+    ],
+    [
+     "Chicago upbringing",
+     "Grant, 2026-12-09: Estelle spoke of growing up in the Chicago area. That fits the Orwat family of Cicero, a town bordering Chicago."
     ]
    ],
-   "parents": [],
+   "parents": [
+    "george-orwat",
+    "emily-orwat"
+   ],
    "spouses": [],
-   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton; her birth surname was probably Orwat, a Polish name, from the California birth index entries for her sons. Where she was born is not yet proven: an Estelle (Stella) Orwat born about 1925 in Cicero, Illinois, daughter of George and Emily Orwat, is a candidate. She married at least twice, possibly three times."
+   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton and married at least twice, possibly three times. Born Estelle Orwat, probably about 1925 in Illinois: she spoke of growing up around Chicago, and an Estelle (Stella) Orwat of that age lived with George and Emily Orwat in Cicero, beside Chicago, in 1930 and 1940. That link is likely, not yet proven.",
+   "linkNotes": [
+    {
+     "parent": "george-orwat + emily-orwat",
+     "rule": "probable, 2026-12-09",
+     "from": "Orwat birth surname (CA Birth Index, her sons) + Estelle/Stella Orwat b. ~1925 IL in George and Emily Orwat's Cicero household 1930/1940 + Grant: she grew up in the Chicago area",
+     "added": "2026-12-09"
+    }
+   ]
   },
   "phillip-horton": {
    "id": "phillip-horton",
@@ -9317,6 +9328,50 @@
      "added": "2026-12-09"
     }
    ]
+  },
+  "george-orwat": {
+   "id": "george-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Orwat",
+   "branch": "grant",
+   "relation": "Probable father of Estelle (Orwat) Horton; Cicero, Illinois",
+   "note": "Cicero, Cook County, Illinois, 1930 and 1940",
+   "prob": true,
+   "facts": [
+    [
+     "Source",
+     "United States Census 1930 and 1940, Cicero, Cook County, Illinois (FamilySearch, searched 2026-12-09): Estelle ('Stella') Orwat, born about 1925 in Illinois, in the household of George and Emily Orwat"
+    ]
+   ],
+   "parents": [],
+   "spouses": [
+    "emily-orwat"
+   ],
+   "summary": "George Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton."
+  },
+  "emily-orwat": {
+   "id": "emily-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Emily Orwat",
+   "branch": "grant",
+   "relation": "Probable mother of Estelle (Orwat) Horton; Cicero, Illinois",
+   "note": "Cicero, Cook County, Illinois, 1930 and 1940",
+   "prob": true,
+   "facts": [
+    [
+     "Source",
+     "United States Census 1930 and 1940, Cicero, Cook County, Illinois (FamilySearch, searched 2026-12-09): Estelle ('Stella') Orwat, born about 1925 in Illinois, in the household of George and Emily Orwat"
+    ]
+   ],
+   "parents": [],
+   "spouses": [
+    "george-orwat"
+   ],
+   "summary": "Emily Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton."
   }
  },
  "sources": {
