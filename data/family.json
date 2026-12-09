@@ -387,6 +387,14 @@
     [
      "Parents",
      "Frank Ustaseski and M. G. (Mary) Ustaszewska remain PROBABLE and unproven (S183). Frank's 1956 obituary is the document that would settle it."
+    ],
+    [
+     "Her father's household, 1940 (S198)",
+     "The 1940 census of Norwich, in the district bounded by Golden Street, has Helen S. Ustaseski, 17, as the daughter of Frank Ustaseski, a 54-year-old widower born in Poland, with her sister Jane M., 22, and her uncle William Gill. Her mother was dead by then. The age is two years off her recorded birth date, so this stays probable until the image is checked or the 1930 census agrees."
+    ],
+    [
+     "Her mother's maiden name, probably Gill (S199)",
+     "Frank Ustaseski's wife is named as Mary Gill on Jane's Social Security record, and a Gill lived with them as Frank's brother-in-law. The 'M. G.' on the Divine Providence headstone of Mary Ustaszewska (died 1937) fits Mary Gill."
     ]
    ],
    "confirm": null,
@@ -396,11 +404,22 @@
     53,
     59
    ],
-   "parents": [],
+   "parents": [
+    "frank-ustaseski",
+    "mary-ustaszewski"
+   ],
    "sameAs": null,
-   "summary": "Born 25 September 1924. She married John Kozak in November 1955, the 'Golden Street neighbor' in Norwich, and they raised their children there. Grant remembers her dying when he was about eight, and the state death index has a Helen Kozak dying in New London on 4 January 1999, which fits, so that is the likely date. A look at the family headstone in Divine Providence Cemetery, or a word from Mark, would confirm it.",
+   "summary": "Born 25 September 1924. She married John Kozak in November 1955, the 'Golden Street neighbor' in Norwich, and they raised their children there. Grant remembers her dying when he was about eight, and the state death index has a Helen Kozak dying in New London on 4 January 1999, which fits, so that is the likely date. A look at the family headstone in Divine Providence Cemetery, or a word from Mark, would confirm it. Her parents were most likely Frank Ustaseski, a Polish-born widower, and Mary Gill, who died in 1937: the 1940 census lists Helen as Frank's daughter on Golden Street with her sister Jane.",
    "spouses": [
     "grant-6"
+   ],
+   "linkNotes": [
+    {
+     "parent": "frank-ustaseski + mary-ustaszewski",
+     "rule": "probable, 2026-12-09",
+     "added": "2026-12-09",
+     "from": "S198: 1940 census, Norwich, Golden Street district: Helen S., 17, daughter of Frank Ustaseski (widowed), with sister Jane M. and uncle William Gill. S199: Frank's wife was Mary Gill. S146/S154: M. G. Ustaszewska died in Norwich 6 Sep 1937. Held at probable: Helen's census age is two years off her recorded birth date and no record yet names her mother."
+    }
    ]
   },
   "grant-10": {
@@ -2390,11 +2409,22 @@
    "partRefs": [
     38
    ],
-   "parents": [],
+   "parents": [
+    "thomas-dolan-roscommon",
+    "mary-towie-dolan"
+   ],
    "sameAs": null,
    "summary": "Born 5 April 1866 in County Roscommon, Ireland, the daughter of Thomas Dolan and Mary Towie. She married Maurice Relihan and died in Derby, Connecticut, on 8 January 1911, aged 44.",
    "spouses": [
     "tpr-4"
+   ],
+   "linkNotes": [
+    {
+     "parent": "thomas-dolan-roscommon + mary-towie-dolan",
+     "rule": "probable, 2026-12-09",
+     "added": "2026-12-09",
+     "from": "S204 / S54: Ancestry member-tree card photographed by Betsy Relihan Gross: 'Mother Mary Towie; Father Thomas Dolan'. Already in Mary's facts; now as records. User tree, so probable."
+    }
    ]
   },
   "tpr-6": {
@@ -6624,8 +6654,8 @@
    "kind": "prose",
    "name": "Frank Ustaseski",
    "branch": "kozak",
-   "relation": "CANDIDATE father of Helen Ustaseski Kozak",
-   "note": "d.Feb 12 1956 Norwich CT — candidate, not confirmed",
+   "relation": "Probable father of Helen Ustaseski Kozak (was: candidate)",
+   "note": "b. 15 Mar 1884, Poland · d. Feb 12 1956 Norwich CT · Golden Street area, Norwich, 1935-1940",
    "prob": true,
    "facts": [
     [
@@ -6647,6 +6677,22 @@
     [
      "Batch D re-checked and found nothing new",
      "Frank has no Find a Grave memorial anywhere in the world; Mary's has no family section at all — no spouse, no children, no parents. No other Ustaszewski or Ustaszewska is buried anywhere in Connecticut. The parentage claim rests exactly where S146 left it (S183)."
+    ],
+    [
+     "Born (S199, S200)",
+     "15 March 1884, Poland (his Social Security index entry); the 1949-2001 death index gives 1885 and the 1940 census age 54."
+    ],
+    [
+     "1940 census (S198)",
+     "Head of household in Norwich, 54, born Poland, widowed, same house in 1935, with daughters Jane M. (22) and Helen S. (17) and brother-in-law William Gill (48, born Poland)."
+    ],
+    [
+     "Wife (S199)",
+     "Mary Gill, named as the mother on his daughter Jane Marie's Social Security record."
+    ],
+    [
+     "Death, with middle initial (S200)",
+     "Frank J. Ustaseski, 12 February 1956, Norwich. A FamilySearch user tree calls him Frank Joseph and attaches the 1930 census (as Frank Ustaski) and the 1950 census (as Frank Ustasiewski); not yet opened."
     ]
    ],
    "confirm": null,
@@ -6659,7 +6705,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Frank Ustaseski died in Norwich on 12 February 1956. Because the surname is so rare, he may be Helen Ustaseski Kozak's father, but nothing yet proves it."
+   "summary": "Frank Ustaseski died in Norwich on 12 February 1956. Because the surname is so rare, he may be Helen Ustaseski Kozak's father, but nothing yet proves it. New in December 2026: born in Poland on 15 March 1884, he was a widower in 1940 living near Golden Street in Norwich with his daughters Jane and Helen, and his wife's name was Mary Gill. That makes him very probably Helen Kozak's father.",
+   "spouses": [
+    "mary-ustaszewski"
+   ]
   },
   "mary-ustaszewski": {
    "id": "mary-ustaszewski",
@@ -6668,7 +6717,7 @@
    "kind": "prose",
    "name": "M. G. (Mary) Ustaszewska",
    "branch": "kozak",
-   "relation": "CANDIDATE mother of Helen Ustaseski Kozak",
+   "relation": "Probable mother of Helen Ustaseski Kozak; probably born Mary GILL",
    "note": "b.Aug 15 1883 · d.Sep 6 1937 · buried Divine Providence Cemetery, Norwich CT",
    "prob": true,
    "facts": [
@@ -6699,6 +6748,14 @@
     [
      "Batch D re-checked and found nothing new",
      "Frank has no Find a Grave memorial anywhere in the world; Mary's has no family section at all — no spouse, no children, no parents. No other Ustaszewski or Ustaszewska is buried anywhere in Connecticut. The parentage claim rests exactly where S146 left it (S183)."
+    ],
+    [
+     "Maiden name probably GILL (S198, S199)",
+     "Frank Ustaseski's wife is named Mary Gill on their daughter Jane's Social Security record, and a William Gill, born Poland, lived with Frank as his brother-in-law in 1940. 'M. G.' on this headstone fits Mary Gill. Joining the two names still rests on that fit, not on a record."
+    ],
+    [
+     "Widowed husband (S198)",
+     "Frank Ustaseski was a widower by April 1940, which fits her death in September 1937."
     ]
    ],
    "confirm": null,
@@ -6711,7 +6768,13 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Mary Ustaszewska was born on 15 August 1883 and died in Norwich on 6 September 1937, aged 54, and is buried at Divine Providence Cemetery, the Kozak family's parish. She may be Helen Ustaseski Kozak's mother, but her gravestone names no family and nothing yet proves it."
+   "summary": "Mary Ustaszewska was born on 15 August 1883 and died in Norwich on 6 September 1937, aged 54, and is buried at Divine Providence Cemetery, the Kozak family's parish. She may be Helen Ustaseski Kozak's mother, but her gravestone names no family and nothing yet proves it. She was very probably born Mary Gill and was Frank Ustaseski's wife: Frank was a widower by 1940 and his wife is named Mary Gill on a daughter's Social Security record.",
+   "altNames": [
+    "Mary Gill"
+   ],
+   "spouses": [
+    "frank-ustaseski"
+   ]
   },
   "david-skerry": {
    "id": "david-skerry",
@@ -9228,6 +9291,10 @@
     [
      "Move to California",
      "Grant, 2026-12-09: she lived in the Chicago area until her twenties, possibly into her thirties, then moved to California suddenly, for a reason the family does not know. Her son David was born in Los Angeles in 1955, so the move came before then."
+    ],
+    [
+     "Her parents' graves (S202, probable)",
+     "George Orwat (1888-1955) and Emily Orwat (1892-1975) are buried side by side at Resurrection Catholic Cemetery, Justice, Cook County, Illinois. If they are her parents, her father died in 1955, the year David was born in Los Angeles, and her mother lived until 1975: Emily's 1975 obituary would name Estelle under her married name at the time."
     ]
    ],
    "parents": [
@@ -9345,19 +9412,23 @@
    "name": "George Orwat",
    "branch": "hort",
    "relation": "Probable father of Estelle (Orwat) Horton; Cicero, Illinois",
-   "note": "Cicero, Cook County, Illinois, 1930 and 1940",
+   "note": "b. 1888 · d. 1955 · Cicero, Cook County, Illinois, 1930 and 1940 · buried Resurrection Cemetery, Justice IL",
    "prob": true,
    "facts": [
     [
      "Source",
      "United States Census 1930 and 1940, Cicero, Cook County, Illinois (FamilySearch, searched 2026-12-09): Estelle ('Stella') Orwat, born about 1925 in Illinois, in the household of George and Emily Orwat"
+    ],
+    [
+     "Born and died (S202, probable identification)",
+     "1888-1955, on the Find a Grave memorial at Resurrection Catholic Cemetery, Justice, Cook County, Illinois, Section 45, linked to Emily Orwat as spouse."
     ]
    ],
    "parents": [],
    "spouses": [
     "emily-orwat"
    ],
-   "summary": "George Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton."
+   "summary": "George Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton. Very probably the George Orwat (1888-1955) buried at Resurrection Cemetery in Justice, Illinois, beside Emily."
   },
   "emily-orwat": {
    "id": "emily-orwat",
@@ -9367,19 +9438,165 @@
    "name": "Emily Orwat",
    "branch": "hort",
    "relation": "Probable mother of Estelle (Orwat) Horton; Cicero, Illinois",
-   "note": "Cicero, Cook County, Illinois, 1930 and 1940",
+   "note": "b. 1892 · d. 1975 · Cicero, Cook County, Illinois, 1930 and 1940 · buried Resurrection Cemetery, Justice IL",
    "prob": true,
    "facts": [
     [
      "Source",
      "United States Census 1930 and 1940, Cicero, Cook County, Illinois (FamilySearch, searched 2026-12-09): Estelle ('Stella') Orwat, born about 1925 in Illinois, in the household of George and Emily Orwat"
+    ],
+    [
+     "Born and died (S202, probable identification)",
+     "1892-1975, on the Find a Grave memorial at Resurrection Catholic Cemetery, Justice, Cook County, Illinois, Section 45, linked to George Orwat as spouse."
     ]
    ],
    "parents": [],
    "spouses": [
     "george-orwat"
    ],
-   "summary": "Emily Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton."
+   "summary": "Emily Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton. Very probably the Emily Orwat (1892-1975) buried at Resurrection Cemetery in Justice, Illinois, beside George."
+  },
+  "jane-m-ustaseski": {
+   "id": "jane-m-ustaseski",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane Marie Ustaseski",
+   "branch": "kozak",
+   "relation": "Helen Ustaseski Kozak's elder sister (probable)",
+   "note": "b. about 1918, Connecticut · d. unknown · Norwich CT, 1940",
+   "prob": true,
+   "facts": [
+    [
+     "1940 census (S198)",
+     "Daughter Jane M., 22, born Connecticut, in Frank Ustaseski's household in Norwich, with her sister Helen S., 17."
+    ],
+    [
+     "Parents named (S199)",
+     "Her Social Security application index names her parents as Frank Ustaseski and Mary Gill."
+    ],
+    [
+     "Still unknown",
+     "Her married name, her death, and where she lived after 1940. Jennie and Helen's generation: her obituary would name Helen (Mrs. John Kozak) as a sister."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "frank-ustaseski",
+    "mary-ustaszewski"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Helen Kozak's older sister, born about 1918 in Connecticut. In 1940 she lived with her father Frank and her sister Helen in Norwich. Her Social Security record names her parents as Frank Ustaseski and Mary Gill. Who she married and when she died are not yet known.",
+   "linkNotes": [
+    {
+     "parent": "frank-ustaseski + mary-ustaszewski",
+     "rule": "probable, 2026-12-09",
+     "added": "2026-12-09",
+     "from": "S199 NUMIDENT: parents Frank Ustaseski and Mary Gill; S198: daughter Jane M. in Frank's 1940 household. Mary Gill = M. G. Ustaszewska is a reading of initials and dates, not yet a record."
+    }
+   ]
+  },
+  "william-gill-norwich": {
+   "id": "william-gill-norwich",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Gill",
+   "branch": "kozak",
+   "relation": "Frank Ustaseski's brother-in-law in 1940; probably Mary Gill Ustaszewska's brother, so Helen Kozak's uncle",
+   "note": "b. about 1892, Poland · d. probably 19 Feb 1963, Norwich CT (candidate) · Norwich CT, 1940",
+   "prob": true,
+   "facts": [
+    [
+     "1940 census (S198)",
+     "Brother-in-law William Gill, 48, born Poland, in Frank Ustaseski's household, Norwich."
+    ],
+    [
+     "Death, candidate only (S201)",
+     "The Connecticut death index has a William Gill dying in Norwich on 19 February 1963. No age is given, so this is not adopted."
+    ],
+    [
+     "Why he matters",
+     "If he was Mary's brother, his death certificate or obituary would name their parents: Helen's maternal grandparents."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Gill, born about 1892 in Poland, lived with Frank Ustaseski and his daughters in Norwich in 1940, listed as Frank's brother-in-law. He was most likely the brother of Frank's late wife Mary Gill, which would make him Helen Kozak's uncle. A William Gill died in Norwich in 1963, possibly him."
+  },
+  "thomas-dolan-roscommon": {
+   "id": "thomas-dolan-roscommon",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Dolan",
+   "branch": "tpr",
+   "relation": "Mary Dolan Relihan's father (from a family tree, not yet a record)",
+   "note": "County Roscommon, Ireland · dates unknown",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S204)",
+     "An Ancestry member tree, photographed by Betsy Relihan Gross, names Mary Dolan's parents as Thomas Dolan and Mary Towie, both of County Roscommon."
+    ],
+    [
+     "What would prove it",
+     "Mary Dolan's civil birth entry, Roscommon, April 1866 (irishgenealogy.ie, free), which names both parents."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-towie-dolan"
+   ],
+   "summary": "Thomas Dolan of County Roscommon, Ireland, named in a family tree as the father of Mary Dolan, who married Maurice Relihan and died in Derby, Connecticut, in 1911. Not yet confirmed by a record."
+  },
+  "mary-towie-dolan": {
+   "id": "mary-towie-dolan",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Towie) Dolan",
+   "branch": "tpr",
+   "relation": "Mary Dolan Relihan's mother (from a family tree, not yet a record)",
+   "note": "County Roscommon, Ireland · dates unknown",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S204)",
+     "An Ancestry member tree, photographed by Betsy Relihan Gross, names her as Mary Towie, mother of Mary Dolan (b. 5 April 1866, Roscommon)."
+    ],
+    [
+     "Spelling",
+     "Towie is probably Towey, a common Roscommon surname; records keep their own spelling."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-dolan-roscommon"
+   ],
+   "summary": "Mary Towie (probably Towey) of County Roscommon, named in a family tree as the mother of Mary Dolan Relihan. Not yet confirmed by a record.",
+   "altNames": [
+    "Mary Towey"
+   ]
   }
  },
  "sources": {
@@ -12948,6 +13165,137 @@
     "helen-demchak-karaffa"
    ],
    "url": "https://www.findagrave.com/memorial/77119929/helen-demchak"
+  },
+  "S198": {
+   "num": 198,
+   "person": "Frank Ustaseski household, Norwich CT, 1940 US census: daughters Jane M. and Helen S., brother-in-law William Gill",
+   "relatedPerson": "Helen Ustaseski Kozak; Frank Ustaseski; Mary Gill Ustaszewska",
+   "clue": "The first record that puts Helen in Frank Ustaseski's household as his daughter",
+   "type": "Federal census, population schedule (primary record for the household; informant not stated)",
+   "citation": "United States Census, 1940, Norwich City, New London County, Connecticut, enumeration district 6-77 (bounded on the west by Golden Street and Hickory), sheet 9B, line 60. FamilySearch record https://www.familysearch.org/ark:/61903/1:1:KWMH-95T, viewed signed in by the day session with Grant on 2026-12-09; transcribed in the night-agents notes the same day. Not re-opened tonight (FamilySearch was not reachable from the overnight run).",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "As read on 2026-12-09: Frank Ustaseski, head, 54, born Poland, WIDOWED, living in the same house in 1935; daughter Jane M., 22, born Connecticut; daughter Helen S., 17, born Connecticut; brother-in-law William Gill, 48, born Poland. WHY IT MATTERS: Helen's own record puts her at 103 Golden Street, Norwich, and says John Kozak married 'his Golden Street neighbor' (S152); this household is in the district bounded by Golden Street. Frank being WIDOWED in 1940 fits M. G. (Mary) Ustaszewska dying in Norwich on 6 September 1937 (S146, S154). A brother-in-law named GILL makes the mother's maiden name Gill (see S199), which would explain the 'G.' on Mary's headstone. WHAT KEEPS IT AT PROBABLE: Helen is 17 here, which points to a birth about 1922-23, while our record says 25 September 1924 (a FamilySearch user tree also gives 1923); and the census does not say who gave the answers. The 1930 census, or Helen's own Social Security application, would settle the age and the parents together.",
+   "dataQuirk": "Ages in a census are often a year or two off; the Golden Street match carries more weight than the age.",
+   "personRefs": [
+    "grant-7",
+    "frank-ustaseski",
+    "mary-ustaszewski",
+    "jane-m-ustaseski",
+    "william-gill-norwich"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KWMH-95T"
+  },
+  "S199": {
+   "num": 199,
+   "person": "Social Security applications (NUMIDENT): Jane Marie Ustaseski's parents Frank Ustaseski and Mary Gill; Frank J. Ustaseski born 15 March 1884, Poland",
+   "relatedPerson": "Frank Ustaseski; Mary Gill; Jane Marie Ustaseski",
+   "clue": "Names Frank's wife as MARY GILL, the mother of Helen's sister Jane",
+   "type": "Social Security Numerical Identification file, index (derived from the applicant's own SS-5 form)",
+   "citation": "United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007, FamilySearch index: entry naming Frank Ustaseski as father, Mary Gill as mother, child Jane Marie Ustaseski; and Frank J. Ustaseski's own entry, born 15 March 1884, Poland. Viewed signed in by the day session on 2026-12-09; transcribed in the night-agents notes. Not re-opened tonight.",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "As read on 2026-12-09: a NUMIDENT entry with Frank Ustaseski as parent, spouse 'Mary Gill', child 'Jane Marie Ustaseski' (Jane is Helen's sister in the 1940 household, S198); and Frank J. Ustaseski, born 15 March 1884, Poland. Together with S198 this makes Frank's wife Mary GILL. That Mary Gill is the same woman as M. G. Ustaszewska (headstone, born 15 August 1883, died 6 September 1937, Divine Providence, Norwich) is the natural reading of the initials and the dates, and it is still a reading: no record seen so far joins the two names. Helen's OWN NUMIDENT entry (as Helen S. Ustaseski or Helen Kozak) would name her parents directly and is the single record that settles her parentage.",
+   "dataQuirk": null,
+   "personRefs": [
+    "frank-ustaseski",
+    "mary-ustaszewski",
+    "jane-m-ustaseski",
+    "grant-7"
+   ],
+   "url": null
+  },
+  "S200": {
+   "num": 200,
+   "person": "Frank J. Ustaseski's death, Norwich, 12 February 1956 (Connecticut Death Index 1949-2001)",
+   "relatedPerson": "Frank Ustaseski",
+   "clue": "Gives his middle initial and a birth year, which the state index (S146) lacks",
+   "type": "State death index (derived)",
+   "citation": "Connecticut Death Index, 1949-2001, FamilySearch index: Frank J Ustaseski, died 12 February 1956, Norwich, born 1885. Viewed by the day session on 2026-12-09.",
+   "date": "2026-12-09",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Same death as S146 (12 February 1956, Norwich), now with the middle initial J. and a birth year of 1885 (his NUMIDENT gives 15 March 1884; a one-year difference is normal between indexes). The 1940 census age of 54 fits a birth in 1885-86. A FamilySearch user tree calls him Frank Joseph Ustasieski, 1884-1956, and attaches the 1930 census (as 'Frank Ustaski') and the 1950 census (as 'Frank Ustasiewski'): those are leads only until opened.",
+   "dataQuirk": null,
+   "personRefs": [
+    "frank-ustaseski"
+   ],
+   "url": null
+  },
+  "S201": {
+   "num": 201,
+   "person": "Gill deaths in Norwich in the Connecticut death index, searched for Helen's uncle William Gill",
+   "relatedPerson": "William Gill (Frank Ustaseski's brother-in-law in 1940)",
+   "clue": "One William Gill death in Norwich, 19 February 1963: a candidate only",
+   "type": "State death index (derived), Tier 3 for the identification",
+   "citation": "Connecticut Vital Records, Index of Deaths 1897-2001, data.ct.gov resource psf6-3vsu, queried 2026-12-09: lastname GILL, city NORWICH (21 entries).",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "Twenty-one Gill deaths in Norwich 1897-2001. One is 'WILLI GILL, 1963-02-19, NORWICH' (the index cuts first names at five letters). The index carries no age, so this is a candidate for the William Gill, born about 1892 in Poland, who lived with Frank Ustaseski in 1940; it is not adopted. A 'MARY GILL, 1930-06-07, NORWICH' is in the same list and is NOT Helen's mother (she died in 1937 as Ustaszewski). WHY GILL IS WORTH CHASING: if William was Mary's brother, his obituary or death certificate would name their parents, Helen's maternal grandparents, and possibly their village in Poland.",
+   "dataQuirk": null,
+   "personRefs": [
+    "william-gill-norwich",
+    "mary-ustaszewski"
+   ],
+   "url": "https://data.ct.gov/resource/psf6-3vsu.json"
+  },
+  "S202": {
+   "num": 202,
+   "person": "George Orwat (1888-1955) and Emily Orwat (1892-1975), Resurrection Catholic Cemetery, Justice, Cook County IL",
+   "relatedPerson": "George and Emily Orwat, probable parents of Estelle (Orwat) Horton",
+   "clue": "Gives George and Emily Orwat birth and death years and a shared grave",
+   "type": "Cemetery transcription with photograph (Tier 2 for the dates; Tier 3 for the identification with the Cicero couple)",
+   "citation": "Find a Grave memorials 269356940 (George Orwat, b. 1888, d. 1955) and 269356958 (Emily Orwat, b. 1892, d. 1975), Resurrection Catholic Cemetery and Mausoleums, Justice, Cook County, Illinois, Section 45; each linked to the other as spouse; created by contributor 'Lacey' 14 April 2024, one photograph each. Browser-rendered 2026-12-09.",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Find a Grave has exactly two Orwat burials in Resurrection Cemetery, and no other George or Emily Orwat anywhere in its index: George Orwat 1888-1955 and Emily Orwat 1892-1975, same section, linked as husband and wife. Resurrection, in Justice, is the big Catholic cemetery of the Chicago Archdiocese's southwest side, where Polish families from Cicero were commonly buried. WHY ONLY PROBABLE: the memorials carry no birthplace, no children and no bio, so the identification with the George and Emily Orwat of Cicero in the 1930 and 1940 censuses rests on the names, the county and the lack of any other couple of those names; the census ages were not transcribed by the day session and should be compared (George about 41-42 in 1930, Emily about 37-38, if this is them). IF IT HOLDS: Estelle's father died in 1955, the year her son David was born in Los Angeles, and her mother lived until 1975. George's 1955 death certificate (Cook County) would name his birthplace and parents; Emily's 1975 obituary would name her surviving daughters by their married names, which is the most direct route to Estelle's later married names.",
+   "dataQuirk": null,
+   "personRefs": [
+    "george-orwat",
+    "emily-orwat",
+    "estelle-horton"
+   ],
+   "url": "https://www.findagrave.com/memorial/269356940/george-orwat"
+  },
+  "S203": {
+   "num": 203,
+   "person": "Orwat arrivals in the Ellis Island Foundation index: a Marja Orwat returning to Cicero in 1924",
+   "relatedPerson": "The Orwat family of Cicero, Illinois",
+   "clue": "An Orwat household was established in Cicero by 1924; no arrival found for George or Emily",
+   "type": "Passenger-list index survey (Tier 3 context; nothing linked)",
+   "citation": "Statue of Liberty-Ellis Island Foundation arrival search, www.statueofliberty.org/arrival-search/, searched 2026-12-09 with Playwright: surname Orwat, arrivals 1900-1930; George Orwat (any year).",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The free index does fuzzy matching (a search for George Orwat returns 222 Horwaths and Horvats), so it was read for exact Orwats only. No George Orwat arrival with a usable residence was found ('Georges Orwat', no date, no residence, is the only exact hit). The one Cicero entry: Marja Orwat, arrived Ellis Island 15 October 1924 on the Estonia from Danzig, age 23, born about 1901, single, a United States citizen, last residence 'Cicero, Ill.'. Born about 1901 she cannot be George and Emily's daughter (Emily was born about 1892); she may be a niece or a sister of George. Recorded only because it shows Orwats were settled in Cicero by 1924, and because she was a citizen returning from a visit to Poland via Danzig, which hints at the family's region. Other Orwats in the index come from Borki in Galicia (1902, 1907); nothing links them to George.",
+   "dataQuirk": null,
+   "personRefs": [
+    "george-orwat"
+   ],
+   "url": "https://www.statueofliberty.org/arrival-search/"
+  },
+  "S204": {
+   "num": 204,
+   "person": "Mary Dolan's parents, Thomas Dolan and Mary Towie, as given on an Ancestry member-tree card",
+   "relatedPerson": "Mary Dolan Relihan",
+   "clue": "Names Grant's probable 3rd-great-grandparents on the Dolan side; a tree, not a record",
+   "type": "Ancestry member-tree profile card, photographed by Betsy Relihan Gross (Tier 3: user-contributed)",
+   "citation": "Photograph of an Ancestry profile card, 'Mary Dolan, April 5, 1866 - January 8, 1911; Spouse Maurice Relihan; Mother Mary Towie; Father Thomas Dolan; Born Roscommon, Ireland; Died 9 Seventh St, Derby, New Haven County, CT; Residence Derby, New Haven, Connecticut, USA', C:\\Portfolizer\\betsy\\ (one of the 17 images shared by Betsy Relihan Gross), re-read 2026-12-09.",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The card is the source already summarised in S54. It is a member tree (the 'This is my grandparent' button), so the names Thomas Dolan and Mary Towie are recorded as PROBABLE persons and not as documented. 'Towie' is an unusual spelling; in Roscommon it may stand for Towey, a common surname there. Mary was born 5 April 1866, after Irish civil birth registration began (1864), so her Roscommon birth entry would name both parents and settle this: irishgenealogy.ie civil records, births 1866, Mary Dolan, mother's surname Towey/Towie. That site sits behind a bot check the overnight run cannot pass.",
+   "dataQuirk": null,
+   "personRefs": [
+    "tpr-5",
+    "thomas-dolan-roscommon",
+    "mary-towie-dolan"
+   ],
+   "url": null
   }
  },
  "businesses": {
