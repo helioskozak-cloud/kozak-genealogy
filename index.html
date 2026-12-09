@@ -12,7 +12,7 @@
 :root{
   --paper:#f6f1e7; --paper2:#efe7d8; --ink:#2a2420; --muted:#7a6d62; --line:#cdbfa9;
   --card:#fffdf8; --accent:#8a3b12;
-  --kozak:#2f6b3f; --rel:#6b3d8a; --shom:#1f5f8b; --mcg:#a0522d; --other:#8a6d1f; --none:#7a6d62;
+  --kozak:#2f6b3f; --rel:#6b3d8a; --shom:#1f5f8b; --mcg:#a0522d; --other:#8a6d1f; --hort:#b0476b; --none:#7a6d62;
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
@@ -145,6 +145,7 @@ const LINES = {
   shom:  {label: "Shomsky / Demchak", color: "var(--shom)"},
   mcg:   {label: "McGivney", color: "var(--mcg)"},
   other: {label: "Skerry · Cook · Appel", color: "var(--other)"},
+  hort:  {label: "Horton · Walsh (Jessica)", color: "var(--hort)"},
 };
 const NODE_W = 196, NODE_H = 58;
 let P = {}, SRC = {}, people = [], byId = {}, placed = new Set(), unplaced = [], islands = [];
@@ -312,10 +313,59 @@ function showFocus(id) {
   };
 }
 
+/* WHAT "ONE LINE" MEANS (owner, 2026-12-09). The records' own branch tags are
+   uneven (the Demchaks were filed under Kozak), so a line is built from the tree
+   itself: start from the person the line comes in through (John and Helen Kozak,
+   Thomas Relihan, Dorothy Shomsky, Elizabeth Appel, Jessica; the McGivneys from
+   their own records), take all of their ancestors, then everyone descended from
+   those ancestors, then the husbands and wives of all of them. Grant and his
+   parents are in every line, so each line hangs off him; the people linking a
+   line to him are added too. */
+const LINE_SEEDS = {kozak: ["grant-6", "grant-7"], rel: ["grant-4"], shom: ["grant-5"],
+                    other: ["elizabeth-anna-appel"], hort: ["jessica-horton-kozak"]};
+const lineCache = {};
+function lineMembers(line) {
+  if (lineCache[line]) return lineCache[line];
+  const id = x => byId[x] && byId[x].id;
+  const seeds = line === "mcg" ? people.filter(p => p.branch === "mcg").map(p => p.id)
+              : (LINE_SEEDS[line] || []).map(id).filter(Boolean);
+  const anc = new Set(seeds);
+  const up = x => byId[x].parents.forEach(q => { const k = id(q); if (k && !anc.has(k)) { anc.add(k); up(k); } });
+  seeds.forEach(up);
+  const mem = new Set(anc);
+  const down = x => byId[x].children.forEach(c => { const k = id(c); if (k && !mem.has(k)) { mem.add(k); down(k); } });
+  [...anc].forEach(down);
+  [...mem].forEach(x => byId[x].spouseIds.forEach(q => { const k = id(q); if (k) mem.add(k); }));
+  const g = byId["grant-1"];
+  if (g) {
+    [g.id, ...g.parents.map(id)].filter(Boolean).forEach(k => mem.add(k));
+    // Connect to Grant: the shortest chain of parents, children and marriages from him into the line.
+    const prev = {[g.id]: null}, q = [g.id];
+    let hit = null;
+    while (q.length && !hit) {
+      const x = q.shift(), p = byId[x];
+      for (const y of [...p.parents, ...p.children, ...p.spouseIds].map(id).filter(Boolean)) {
+        if (y in prev) continue; prev[y] = x;
+        if (anc.has(y) || (line === "mcg" && mem.has(y) && !g.parents.map(id).includes(y) && y !== g.id)) { hit = y; break; }
+        q.push(y);
+      }
+    }
+    for (let x = hit; x; x = prev[x]) mem.add(x);
+  }
+  return (lineCache[line] = mem);
+}
+function inLine(p, line) { return lineMembers(line).has(p.id); }
+
 function drawChips() {
   const el = document.getElementById("chips");
   el.innerHTML = Object.entries(LINES).map(([k, v]) => `<span class="chip${lineFilter === k ? " on" : ""}" data-k="${k}"><i style="background:${v.color}"></i>${v.label}</span>`).join("");
-  el.querySelectorAll(".chip").forEach(c => c.onclick = () => { lineFilter = lineFilter === c.dataset.k ? null : c.dataset.k; drawChips(); paint(); });
+  el.querySelectorAll(".chip").forEach(c => c.onclick = () => {
+    lineFilter = lineFilter === c.dataset.k ? null : c.dataset.k;
+    // ONE LINE MEANS ONE LINE (owner, 2026-12-09): redraw the family with only that
+    // line, joined to Grant, instead of fading everyone else.
+    if (lineFilter && mode === "ped") { mode = "all"; document.querySelectorAll("#modes button").forEach(x => x.classList.toggle("on", x.dataset.m === "all")); }
+    drawChips(); render(); intro();
+  });
 }
 
 function layout() {
@@ -323,12 +373,14 @@ function layout() {
   const g = new dagre.graphlib.Graph({multigraph: false});
   g.setGraph({rankdir: "TB", nodesep: 30, ranksep: 70, marginx: 40, marginy: 40});
   g.setDefaultEdgeLabel(() => ({}));
-  const live = people.filter(p => placed.has(p.id));
+  let live = people.filter(p => placed.has(p.id));
+  if (lineFilter) live = live.filter(p => inLine(p, lineFilter));
+  const liveSet = new Set(live.map(p => p.id));
   // COUPLES share one slot so spouses always stand side by side. A person with
   // children by more than one partner keeps a slot of their own.
   const partners = {};
   live.forEach(p => { if (p.parents.length === 2) { const [a, b] = p.parents; (partners[a] ||= new Set()).add(b); (partners[b] ||= new Set()).add(a); } });
-  live.forEach(p => p.spouseIds.forEach(q => { if (placed.has(q)) { (partners[p.id] ||= new Set()).add(q); (partners[q] ||= new Set()).add(p.id); } }));
+  live.forEach(p => p.spouseIds.forEach(q => { if (liveSet.has(byId[q]?.id)) { (partners[p.id] ||= new Set()).add(q); (partners[q] ||= new Set()).add(p.id); } }));
   const slotOf = {}, slots = {};
   live.forEach(p => {
     if (slotOf[p.id]) return;
@@ -373,7 +425,7 @@ function layout() {
   layoutBox = {w: g.graph().width, h: g.graph().height};
   // Open on Grant, readable, with his parents and grandparents in view.
   const home = byId["grant-1"];
-  if (home && home.x != null) { const r = stage.getBoundingClientRect(); view.k = 0.72; view.x = r.width / 2 - home.x * view.k; view.y = r.height * 0.78 - home.y * view.k; apply(); }
+  if (home && home.x != null && liveSet.has(home.id) && !lineFilter) { const r = stage.getBoundingClientRect(); view.k = 0.72; view.x = r.width / 2 - home.x * view.k; view.y = r.height * 0.78 - home.y * view.k; apply(); }
   else fit();
 }
 
@@ -453,13 +505,13 @@ function paint() {
   const keep = sel && placed.has(sel) ? family(sel) : null;
   document.querySelectorAll(".node").forEach(el => {
     const p = byId[el.dataset.id];
-    const off = (keep && !keep.has(p.id)) || (lineFilter && p.branch !== lineFilter);
+    const off = keep && !keep.has(p.id);
     el.classList.toggle("dim", !!off); el.classList.toggle("sel", p.id === sel);
   });
   document.querySelectorAll(".edge").forEach(el => {
     const a = el.dataset.a, b = el.dataset.b;
     const ids = [...a.split(","), b];
-    const off = (keep && !(keep.has(byId[b]?.id) && ids.some(i => keep.has(byId[i]?.id)))) || (lineFilter && !ids.some(i => byId[i]?.branch === lineFilter));
+    const off = keep && !(keep.has(byId[b]?.id) && ids.some(i => keep.has(byId[i]?.id)));
     el.classList.toggle("dim", !!off);
   });
 }
