@@ -9216,11 +9216,107 @@
     [
      "A candidate, not yet linked",
      "Estelle ('Stella') Orwat, born about 1925 in Illinois, daughter of George and Emily Orwat, in Cicero, Illinois in the 1930 and 1940 censuses (FamilySearch). Same name and a fitting age; nothing yet ties her to the Hortons."
+    ],
+    [
+     "Marriages",
+     "Grant, 2026-12-09: Estelle was married at least two, maybe three times. Horton was one married name; the others are not yet known."
     ]
    ],
    "parents": [],
    "spouses": [],
-   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton; her birth surname was probably Orwat, a Polish name, from the California birth index entries for her sons. Where she was born is not yet proven: an Estelle (Stella) Orwat born about 1925 in Cicero, Illinois, daughter of George and Emily Orwat, is a candidate."
+   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton; her birth surname was probably Orwat, a Polish name, from the California birth index entries for her sons. Where she was born is not yet proven: an Estelle (Stella) Orwat born about 1925 in Cicero, Illinois, daughter of George and Emily Orwat, is a candidate. She married at least twice, possibly three times."
+  },
+  "phillip-horton": {
+   "id": "phillip-horton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Phillip Horton",
+   "branch": "grant",
+   "relation": "David Horton's brother; Jessica's uncle",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09 (Desk Queue Q274 = a), after FamilySearch's California Birth Index showed the same mother's maiden name"
+    ]
+   ],
+   "parents": [
+    "estelle-horton"
+   ],
+   "spouses": [],
+   "summary": "David Horton's brother; Jessica's uncle. Living.",
+   "linkNotes": [
+    {
+     "parent": "estelle-horton",
+     "rule": "owner Q274 = a, 2026-12-09",
+     "from": "same mother's maiden name in the California Birth Index; Grant confirmed",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "steven-walsh": {
+   "id": "steven-walsh",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Steven Walsh",
+   "branch": "grant",
+   "relation": "Kristy Horton's brother; Jessica's uncle",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09 (Desk Queue Q274 = a), after FamilySearch's California Birth Index showed the same mother's maiden name"
+    ]
+   ],
+   "parents": [
+    "walsh-father-of-kristy",
+    "mother-of-kristy-walsh"
+   ],
+   "spouses": [],
+   "summary": "Kristy Horton's brother; Jessica's uncle. Living.",
+   "linkNotes": [
+    {
+     "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
+     "rule": "owner Q274 = a, 2026-12-09",
+     "from": "same mother's maiden name in the California Birth Index; Grant confirmed",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "sandra-walsh": {
+   "id": "sandra-walsh",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sandra Walsh",
+   "branch": "grant",
+   "relation": "Kristy Horton's sister; Jessica's aunt",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-09 (Desk Queue Q274 = a), after FamilySearch's California Birth Index showed the same mother's maiden name"
+    ]
+   ],
+   "parents": [
+    "walsh-father-of-kristy",
+    "mother-of-kristy-walsh"
+   ],
+   "spouses": [],
+   "summary": "Kristy Horton's sister; Jessica's aunt. Living.",
+   "linkNotes": [
+    {
+     "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
+     "rule": "owner Q274 = a, 2026-12-09",
+     "from": "same mother's maiden name in the California Birth Index; Grant confirmed",
+     "added": "2026-12-09"
+    }
+   ]
   }
  },
  "sources": {
