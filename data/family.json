@@ -1021,7 +1021,8 @@
    "sameAs": null,
    "spouses": [
     "tpr-cg0-2"
-   ]
+   ],
+   "summary": "Peter George McGivney was born in Derby on 7 February 1891, the son of Peter McGivney Sr. and Ann Clark. On 14 June 1921 he married Helen Relihan, Maurice Relihan's daughter; they had no children and share a grave at Mount St. Peter's Cemetery in Derby. He died on 25 March 1973. He was a second cousin of Blessed Michael McGivney, the founder of the Knights of Columbus, which is how the Relihans connect to the McGivneys."
   },
   "mcgivney_family-2": {
    "id": "mcgivney_family-2",
@@ -1134,7 +1135,8 @@
    ],
    "spouses": [
     "mcgivney_family-3"
-   ]
+   ],
+   "summary": "Peter McGivney Sr. was born in 1844 in Crosserlough Parish, County Cavan, Ireland, the son of Bryan McGivney of Creenow. He came to Derby, Connecticut, worked as a gardener and florist, and with his wife Ann Clark had several children, among them Peter George, Bernard, John, James and Philip. He died in Derby on 15 September 1898 and is buried in Ansonia. He was a first cousin of Patrick McGivney Sr., the father of Blessed Michael McGivney."
   },
   "mcgivney_family-3": {
    "id": "mcgivney_family-3",
@@ -1190,7 +1192,8 @@
    "sameAs": null,
    "spouses": [
     "mcgivney_family-2"
-   ]
+   ],
+   "summary": "Ann Clark McGivney was born in County Cavan, Ireland, on 10 July 1867. She married Peter McGivney Sr. about 1890, worked as a seamstress, and raised their children on her own after Peter died in 1898. She died in Derby on 13 February 1948 and is buried at St. Mary's Cemetery in Ansonia."
   },
   "mcgivney_family-4": {
    "id": "mcgivney_family-4",
@@ -1337,7 +1340,8 @@
      "from": "John McGivney's wife, Patrick McGivney Sr.'s mother — CONFIRMED S121",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Patrick McGivney Sr. was born about 1832 at Drumbee in Crosserlough Parish, County Cavan, the son of John McGivney and Bridget Gibney. He married Mary Lynch in Waterbury, Connecticut, on 22 November 1850 and worked as an iron molder at the Scovill factory there. They had seven children, among them Blessed Michael McGivney and two other priests. He died in Waterbury on 6 June 1878."
   },
   "mcgivney_family-5": {
    "id": "mcgivney_family-5",
@@ -1382,7 +1386,8 @@
     25
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Mary Lynch McGivney was born in August 1834 in Castlerahan Parish, County Cavan. She married Patrick McGivney Sr. in Waterbury in 1850 and was the mother of Blessed Michael McGivney and his six brothers and sisters. She died in Waterbury on 8 December 1888 and is buried with Patrick at Old St. Joseph Cemetery."
   },
   "mcgivney_family-6": {
    "id": "mcgivney_family-6",
@@ -1417,7 +1422,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Ann Clark McGivney's father, from County Cavan, Ireland. The record of Ann's parents names him John McGivney, but Ann's maiden name was Clark, so his real surname is uncertain."
   },
   "mcgivney_family-7": {
    "id": "mcgivney_family-7",
@@ -1448,7 +1454,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Ann Clark McGivney's mother, Rose Clark, of County Cavan, Ireland. Nothing more about her has been found yet."
   },
   "mcgivney_family-cg0-0": {
    "id": "mcgivney_family-cg0-0",
@@ -1512,7 +1519,8 @@
      "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Blessed Michael J. McGivney was born in Waterbury, Connecticut, on 12 August 1852, the son of Patrick and Mary McGivney. He became a priest, founded the Knights of Columbus in 1882, and died on 14 August 1890, aged 38. He was beatified on 31 October 2020. He was a second cousin of Peter George McGivney, who married Helen Relihan."
   },
   "mcgivney_family-cg0-1": {
    "id": "mcgivney_family-cg0-1",
@@ -1589,7 +1597,8 @@
      "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Mary Ann McGivney Lawlor was a sister of Blessed Michael McGivney, born on 25 September 1853. She married Michael J. Lawlor Sr., who was born in Ireland, and their son Michael J. Lawlor Jr. became a doctor. She died on 10 July 1927."
   },
   "mcgivney_family-cg0-2": {
    "id": "mcgivney_family-cg0-2",
@@ -1788,7 +1797,8 @@
      "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Margaret McGivney Dwyer was a sister of Blessed Michael McGivney, born in Waterbury in 1858. Her granddaughter Marianna Dwyer Phillips attended Father McGivney's beatification in 2020."
   },
   "mcgivney_family-cg0-4": {
    "id": "mcgivney_family-cg0-4",
@@ -1843,7 +1853,8 @@
      "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Monsignor John J. McGivney was a younger brother of Blessed Michael McGivney, born about 1864. He was pastor of St. Charles Borromeo in Bridgeport and Supreme Chaplain of the Knights of Columbus from 1928 until he died in Bridgeport on 16 March 1939."
   },
   "mcgivney_family-cg0-5": {
    "id": "mcgivney_family-cg0-5",
@@ -1898,7 +1909,8 @@
      "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Father Patrick James McGivney was a younger brother of Blessed Michael McGivney, born on 25 September 1867. He was pastor of St. Charles Borromeo in Bridgeport and served as Supreme Chaplain of the Knights of Columbus from 1901 until his death on 7 May 1928, the longest of anyone."
   },
   "mcgivney_family-cg0-6": {
    "id": "mcgivney_family-cg0-6",
@@ -1961,7 +1973,8 @@
      "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "A sister of Blessed Michael McGivney whose name has not been confirmed. One lead is an Anna A. McGivney whose obituary appeared in the Naugatuck Daily News in February 1944."
   },
   "tpr-1": {
    "id": "tpr-1",
@@ -3123,7 +3136,8 @@
     41
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Bryan McGivney was born about 1808 at Creenow in Crosserlough Parish, County Cavan, and is recorded there in 1828 and 1857. His wife's first name is unknown, but she was born a Reilly. Their son Peter emigrated to Derby, Connecticut, while Andrew, Bernard and Anne stayed in Ireland. He died before 1901, and is probably a brother of John McGivney, Father McGivney's grandfather."
   },
   "john-mcgivney-derrylahan": {
    "id": "john-mcgivney-derrylahan",
@@ -3181,7 +3195,8 @@
    "sameAs": null,
    "spouses": [
     "bridget-gibney-mcgivney"
-   ]
+   ],
+   "summary": "John McGivney was born about 1810 to 1815 in County Cavan and settled at Derrylahan in Crosserlough Parish, where he is recorded in 1857. With his wife Bridget Gibney he was the father of Patrick McGivney Sr., which makes him Blessed Michael McGivney's grandfather. He was probably a brother of Bryan McGivney of Creenow."
   },
   "bridget-gibney-mcgivney": {
    "id": "bridget-gibney-mcgivney",
@@ -3227,7 +3242,8 @@
    "sameAs": null,
    "spouses": [
     "john-mcgivney-derrylahan"
-   ]
+   ],
+   "summary": "Bridget Gibney was the wife of John McGivney and the mother of Patrick McGivney Sr., so Blessed Michael McGivney's grandmother. She is probably the Bridget Gibney, aged 20, living in Kilnaleck village with her parents Patrick and Anne in the 1821 census, which would put her birth about 1801."
   },
   "patrick-mcgivney-b1782": {
    "id": "patrick-mcgivney-b1782",
@@ -3292,7 +3308,8 @@
    ],
    "spouses": [
     "bridget-lynch-malone"
-   ]
+   ],
+   "summary": "Patrick McGivney was born about 1782 in County Cavan and died in Malone, New York, on 26 January 1857. His wife was Bridget Lynch, and their sons Andrew and Nicholas also settled in Malone. He may have been the head of the Creenow McGivney family, but how he fits with Bryan and John McGivney is not proven."
   },
   "nicholas-mcgivney-b1760": {
    "id": "nicholas-mcgivney-b1760",
@@ -3325,7 +3342,8 @@
     22
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Nicholas McGivney, born about 1760 in Ireland, is the earliest McGivney found in this line. He is known only as the father of Patrick McGivney (born about 1782), from an online family-tree profile with no other details."
   },
   "andrew-mcgivney-b1801-malone": {
    "id": "andrew-mcgivney-b1801-malone",
@@ -3387,7 +3405,8 @@
    ],
    "spouses": [
     "catherine-mccabe-mcgivney"
-   ]
+   ],
+   "summary": "Andrew McGivney was born about 1801 in County Cavan, the son of Patrick McGivney. He married Catherine McCabe of Pottlebrack, next to Creenow, and in August 1833 they emigrated to Malone, New York. He died in Malone in March 1862; their children included Bernard and Ann."
   },
   "bernard-mcgivney-b1830-malone": {
    "id": "bernard-mcgivney-b1830-malone",
@@ -3438,7 +3457,8 @@
      "from": "Andrew McGivney (b.1801)'s son, born in Co. Cavan shortly before the family's 1833 emigration",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Bernard McGivney was born about 1830 in County Cavan, the son of Andrew McGivney and Catherine McCabe, and went to Malone, New York, with them as a small child. He married Ann Lawless, and they had a daughter, Catherine, born in Malone in 1863."
   },
   "ellen-mcgivney-drumbee": {
    "id": "ellen-mcgivney-drumbee",
@@ -3476,7 +3496,8 @@
     34
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Ellen McGivney held land in her own name at Drumbee, Crosserlough Parish, in 1857, right next to John McGivney's farm at Derrylahan. She may have been his daughter or daughter-in-law, or from another McGivney family altogether; no record has settled it."
   },
   "bridget-lynch-malone": {
    "id": "bridget-lynch-malone",
@@ -3512,7 +3533,8 @@
    "sameAs": null,
    "spouses": [
     "patrick-mcgivney-b1782"
-   ]
+   ],
+   "summary": "Bridget Lynch was the wife of Patrick McGivney (born about 1782) and the mother of Nicholas McGivney. She was born about 1793 in Ireland and died in Malone, New York, on 20 January 1879, aged 86. She is not known to be related to Mary Lynch, Father McGivney's mother."
   },
   "nicholas-mcgivney-b1820-malone": {
    "id": "nicholas-mcgivney-b1820-malone",
@@ -3566,7 +3588,8 @@
      "from": "Son of Patrick McGivney (b.~1782) + Bridget Lynch; brother of Andrew McGivney (b.~1801, Malone NY)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Nicholas McGivney was born about 1820 in County Cavan, a son of Patrick McGivney and Bridget Lynch. He lived in Malone, New York, with his wife Ann and died there on 6 December 1905, aged 85; he shares a gravestone with his parents."
   },
   "catherine-mccabe-mcgivney": {
    "id": "catherine-mccabe-mcgivney",
@@ -3610,7 +3633,8 @@
    "sameAs": null,
    "spouses": [
     "andrew-mcgivney-b1801-malone"
-   ]
+   ],
+   "summary": "Catherine McCabe was born about 1803 at Pottlebrack, County Cavan, the daughter of Dennis McCabe. She married Andrew McGivney and emigrated with him to Malone, New York, in 1833, where she died on 9 June 1891, aged 88."
   },
   "patrick-gibny-kilnaleck": {
    "id": "patrick-gibny-kilnaleck",
@@ -5440,7 +5464,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Thomas Francis McGivney was born in Derby on 26 July 1875, the son of Peter McGivney Sr. and Catherine O'Shey. That makes him a half-brother of Peter George McGivney."
   },
   "donald-jay-irwin": {
    "id": "donald-jay-irwin",
@@ -5626,7 +5651,8 @@
    "spouses": [
     "grant-cg1-2",
     "david-john-kozak"
-   ]
+   ],
+   "summary": "Grant's aunt by marriage, the wife of his uncle David Kozak, and the mother of John William and Collin. She is the daughter of William Herr Appel and Susan Skerry Appel, and through her mother she brings the Skerry, Cook and Spaulding families into the tree. These are her family lines, not Kozak ones."
   },
   "david-john-kozak": {
    "id": "david-john-kozak",
@@ -5697,7 +5723,8 @@
     "david-john-kozak",
     "elizabeth-anna-appel"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's first cousin, the son of David Kozak and Elizabeth Appel. His middle name, Appel, is his mother's maiden name."
   },
   "william-herr-appel": {
    "id": "william-herr-appel",
@@ -5736,7 +5763,8 @@
     49
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Elizabeth Appel's father. He married Susan Skerry in 1960 and they had four children: Elizabeth, Sarah, William Jr. and Edmund. He probably died in 1999; no obituary has been found. His middle name, Herr, may point to a Pennsylvania German family on his mother's side."
   },
   "susan-skerry-appel": {
    "id": "susan-skerry-appel",
@@ -5784,7 +5812,8 @@
     "clarence-edmund-skerry",
     "marion-anna-cook-skerry"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Elizabeth Appel's mother, born on 17 March 1926 in Canaan, Vermont, to Clarence and Marion Skerry. She trained as a nurse and worked in New York City and at the Putney School, married William Herr Appel in 1960, and lived for many years in Atlanta and then about 35 years in Keene, New Hampshire, where she died on 23 February 2018. Her obituary gave her maiden name, Skerry, which opened up her whole family line."
   },
   "clarence-edmund-skerry": {
    "id": "clarence-edmund-skerry",
@@ -5856,7 +5885,8 @@
    "sameAs": null,
    "spouses": [
     "marion-anna-cook-skerry"
-   ]
+   ],
+   "summary": "Susan Skerry Appel's father. He married Marion Cook in Cavendish, Vermont, in 1919, had three daughters, Jane, Prudence and Susan, and died in Canaan, Vermont, on 2 February 1936. His Vermont records say he was born in Chicago in 1877, but Nova Scotia birth records show a Clarence Edmund Skerry with the same parents and the same birthday born there in 1872, so where and when he was born is still an open question. He is buried at Hillcrest Cemetery in Proctorsville, Vermont."
   },
   "marion-anna-cook-skerry": {
    "id": "marion-anna-cook-skerry",
@@ -5930,7 +5960,8 @@
    "sameAs": null,
    "spouses": [
     "clarence-edmund-skerry"
-   ]
+   ],
+   "summary": "Susan Skerry Appel's mother, born on 6 August 1890 in Proctorsville, Vermont, the daughter of Merrill and Addie Cook. She married Clarence Skerry in 1919 and raised three daughters, Jane, Prudence and Susan. She joined the Daughters of the American Revolution through her Spaulding ancestor William Spalding, and died at home in Brattleboro on 21 November 1978, aged 88."
   },
   "jane-skerry-shumway": {
    "id": "jane-skerry-shumway",
@@ -5971,7 +6002,8 @@
     "clarence-edmund-skerry",
     "marion-anna-cook-skerry"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Susan Skerry Appel's older sister, born in Brattleboro, Vermont, on 24 October 1921. She married William E. Shumway in Brattleboro on New Year's Eve 1947 and died in Keene, New Hampshire, on 4 September 2007. Her obituary is the one that gave her father's first name in full: Clarence."
   },
   "prudence-skerry-mitchell": {
    "id": "prudence-skerry-mitchell",
@@ -6003,7 +6035,8 @@
     "clarence-edmund-skerry",
     "marion-anna-cook-skerry"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Susan Skerry Appel's sister, a daughter of Clarence and Marion Skerry. She married William Mitchell on 17 May 1949 and died in May 2003. Only a short summary of her obituary has been read so far."
   },
   "lucy-bentley-skerry": {
    "id": "lucy-bentley-skerry",
@@ -6072,7 +6105,8 @@
    "sameAs": null,
    "spouses": [
     "thomas-g-gardner"
-   ]
+   ],
+   "summary": "Elizabeth Appel's sister, a daughter of William and Susan Appel. Her late husband was Thomas G. Gardner, and they have two children, William and Gracelyn."
   },
   "thomas-g-gardner": {
    "id": "thomas-g-gardner",
@@ -6149,7 +6183,8 @@
     "william-herr-appel",
     "susan-skerry-appel"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Elizabeth Appel's brother. His middle name, Skerry, comes from his grandfather Clarence Edmund Skerry. He is married to Lisa Holmes Appel and has two children, Nathan and Madeline."
   },
   "william-herr-appel-jr": {
    "id": "william-herr-appel-jr",
@@ -6186,7 +6221,8 @@
     "william-herr-appel",
     "susan-skerry-appel"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Elizabeth Appel's brother, named for their father. He is married to Suzanne Brown Appel and has two children, Carson and Emmett."
   },
   "grant-4": {
    "id": "grant-4",
@@ -6532,7 +6568,8 @@
     57
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Clarence Skerry's father, probably. He was born about 1837 on the south shore of Nova Scotia, married Paulina Rockwell, worked as a carpenter and then a farmer, and died at Billtown, Nova Scotia, on 30 September 1909, aged 72. His own record of Clarence's birth says he and Paulina married in Boston in 1866. Their known children are Aubrey, Frederick and Clarence."
   },
   "pauline-skerry": {
    "id": "pauline-skerry",
@@ -6574,7 +6611,8 @@
     57
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Clarence Skerry's mother, probably. She was born Pauline Rockwell in Kings County, Nova Scotia, in 1837, married David Skerry, and died in 1909, a few months before him. She is buried with David at Lakeview Cemetery in Billtown. She registered Clarence's birth herself, giving his birthday as 21 September."
   },
   "merrill-alonzo-cook": {
    "id": "merrill-alonzo-cook",
@@ -6650,7 +6688,8 @@
    "sameAs": null,
    "spouses": [
     "addie-spaulding-cook"
-   ]
+   ],
+   "summary": "Marion Cook Skerry's father, born on 9 February 1855 at Iron Hill in Québec, Canada. He married Addie Spaulding on 12 February 1881 and they had two daughters, Marion and Adelaide. He died in Proctorsville, Vermont, on 16 June 1945, aged 90. His mother was Pemlia Shufelt Cook; his father has not been found."
   },
   "addie-spaulding-cook": {
    "id": "addie-spaulding-cook",
@@ -6710,7 +6749,8 @@
    "sameAs": null,
    "spouses": [
     "merrill-alonzo-cook"
-   ]
+   ],
+   "summary": "Marion Cook Skerry's mother, born Adelaide Spaulding in Cavendish, Vermont, on 20 January 1858, the daughter of Charles and Amantha Spaulding. She married Merrill Cook in 1881 and died in Proctorsville on 12 June 1934. Both of her daughters joined the Daughters of the American Revolution through her Spaulding line."
   },
   "charles-elliot-spaulding": {
    "id": "charles-elliot-spaulding",
@@ -6763,7 +6803,8 @@
    "sameAs": null,
    "spouses": [
     "amantha-putnam-spaulding"
-   ]
+   ],
+   "summary": "Addie Spaulding Cook's father, born in Cavendish, Vermont, on 24 July 1833 to Nathaniel and Anna Spaulding. He married Amantha Putnam in 1856 and they had six children. He died in Cavendish on 26 March 1890."
   },
   "amantha-putnam-spaulding": {
    "id": "amantha-putnam-spaulding",
@@ -6817,7 +6858,8 @@
    "sameAs": null,
    "spouses": [
     "charles-elliot-spaulding"
-   ]
+   ],
+   "summary": "Addie Spaulding Cook's mother, born Amantha Putnam in Springfield, Vermont, on 9 September 1837. She married Charles Spaulding in 1856 and had six children, and was widowed in 1890. She died in Proctorsville on 30 May 1926; her own parents are not yet known."
   },
   "pemlia-shufelt-cook": {
    "id": "pemlia-shufelt-cook",
@@ -6862,7 +6904,8 @@
     "john-shufelt",
     "jane-salls-shufelt"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Merrill Cook's mother, born in Brome County, Québec, on 3 December 1815, the daughter of John and Jane Shufelt. She had seven children, Harris, Silas, Polly, Fannie, Merrill, Candace and David. She later moved to Iowa and died at Green Brier, Greene County, on 22 October 1899, aged 83. Her husband has not been found."
   },
   "stanley-ustaseski": {
    "id": "stanley-ustaseski",
@@ -7042,7 +7085,8 @@
    "sameAs": null,
    "spouses": [
     "eunice-jones-spaulding"
-   ]
+   ],
+   "summary": "The son of William Spalding, the Revolutionary War corporal. He was born in Westford, Massachusetts, on 29 December 1760, moved the family to Cavendish, Vermont, and died there on 27 October 1859, aged 98. His second wife, Eunice Jones, was Nathaniel's mother."
   },
   "eunice-jones-spaulding": {
    "id": "eunice-jones-spaulding",
@@ -7082,7 +7126,8 @@
    "sameAs": null,
    "spouses": [
     "john-spaulding"
-   ]
+   ],
+   "summary": "John Spaulding's second wife, born in Cavendish, Vermont, and married to him about 1796. She was the mother of Nathaniel Spaulding and died in Cavendish on 28 July 1813."
   },
   "nathaniel-spaulding": {
    "id": "nathaniel-spaulding",
@@ -7125,7 +7170,8 @@
    "sameAs": null,
    "spouses": [
     "anna-swift-spaulding"
-   ]
+   ],
+   "summary": "Charles Spaulding's father, born in Cavendish, Vermont, on 7 October 1801, the son of John and Eunice Spaulding. He married Anna Swift in 1826 and died in nearby Springfield on 1 January 1879."
   },
   "anna-swift-spaulding": {
    "id": "anna-swift-spaulding",
@@ -7165,7 +7211,8 @@
    "sameAs": null,
    "spouses": [
     "nathaniel-spaulding"
-   ]
+   ],
+   "summary": "Nathaniel Spaulding's wife, born Anna Swift in Cavendish, Vermont, on 14 October 1802. She married Nathaniel in 1826, was the mother of Charles Spaulding, and died in Springfield, Vermont, on 13 December 1880."
   },
   "adelaide-cook-brittain": {
    "id": "adelaide-cook-brittain",
@@ -7213,7 +7260,8 @@
    "sameAs": null,
    "spouses": [
     "clifford-brittain"
-   ]
+   ],
+   "summary": "Marion Cook Skerry's younger sister, born in Vermont on 31 May 1893. She married Clifford Samuel Brittain and lived to 103, dying on 1 July 1996. Her application to the Daughters of the American Revolution recorded where five generations of Spauldings were born and died."
   },
   "aubrey-eaton-skerry": {
    "id": "aubrey-eaton-skerry",
@@ -7253,7 +7301,8 @@
     "david-skerry",
     "pauline-skerry"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Clarence Skerry's older brother, probably, born in 1867 at Billtown, Nova Scotia, to David and Pauline Skerry. He stayed in Nova Scotia, reported his father's death in 1909, and died at Lakeville on 3 October 1936."
   },
   "frederick-leander-skerry": {
    "id": "frederick-leander-skerry",
@@ -7289,7 +7338,8 @@
     "david-skerry",
     "pauline-skerry"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "A brother of Clarence Skerry who died as a baby, probably. He was born in 1869 at Lakeville, Nova Scotia, and died the next year at Billtown."
   },
   "john-shufelt": {
    "id": "john-shufelt",
@@ -7340,7 +7390,8 @@
    "sameAs": null,
    "spouses": [
     "jane-salls-shufelt"
-   ]
+   ],
+   "summary": "Pemlia Shufelt Cook's father, born in Québec on 1 November 1788. He married Jane Salls in 1815 and died at Brome, Québec, on 24 August 1858; he is buried at Union Cemetery there. A note on his memorial names his parents as William Shufelt and Catherine Church."
   },
   "jane-salls-shufelt": {
    "id": "jane-salls-shufelt",
@@ -7380,7 +7431,8 @@
    "sameAs": null,
    "spouses": [
     "john-shufelt"
-   ]
+   ],
+   "summary": "Pemlia Shufelt Cook's mother, born in Québec on 1 May 1791. She married John Shufelt in 1815, outlived him by 18 years, and died at Brome on 2 August 1876. She is buried beside John at Union Cemetery, Brome."
   },
   "william-shufelt": {
    "id": "william-shufelt",
@@ -7409,7 +7461,8 @@
     58
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Possibly John Shufelt's father. He is known only from one line on John's memorial naming his parents as William Shufelt and Catherine Church; no dates or records have been found."
   },
   "catherine-church": {
    "id": "catherine-church",
@@ -7442,7 +7495,8 @@
     58
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Possibly John Shufelt's mother. She is known only from one line on John's memorial naming his parents as William Shufelt and Catherine Church; no dates or records have been found."
   },
   "candace-shufelt-boright": {
    "id": "candace-shufelt-boright",
@@ -7478,7 +7532,8 @@
     "john-shufelt",
     "jane-salls-shufelt"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Pemlia Shufelt Cook's sister, probably, and so an aunt of Merrill Cook. She lived from 1817 to 1914 in Brome County, Québec, and married a man named Boright."
   },
   "david-shufelt": {
    "id": "david-shufelt",
@@ -7517,7 +7572,8 @@
    "sameAs": null,
    "spouses": [
     "polly-cook-shufelt"
-   ]
+   ],
+   "summary": "Pemlia Shufelt Cook's brother, probably, who lived from 1819 to 1911 in Brome County, Québec. He married Polly Cook, the daughter of Silas Cook, so two Shufelts married into Cook families."
   },
   "john-daniel-shufelt": {
    "id": "john-daniel-shufelt",
@@ -7549,7 +7605,8 @@
     "john-shufelt",
     "jane-salls-shufelt"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Pemlia Shufelt Cook's brother, probably, who lived from 1829 to 1875 in Brome County, Québec."
   },
   "lana-ann-shufelt-bull": {
    "id": "lana-ann-shufelt-bull",
@@ -7585,7 +7642,8 @@
     "john-shufelt",
     "jane-salls-shufelt"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Pemlia Shufelt Cook's sister, probably, who lived from 1834 to 1913 in Brome County, Québec, and married a man named Bull."
   },
   "harriet-shufelt-mccoy": {
    "id": "harriet-shufelt-mccoy",
@@ -7621,7 +7679,8 @@
     "john-shufelt",
     "jane-salls-shufelt"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Pemlia Shufelt Cook's sister, probably, who lived from 1836 to 1922 in Brome County, Québec. She married first a Willis and then a McCoy."
   },
   "harris-cook": {
    "id": "harris-cook",
@@ -7656,7 +7715,8 @@
    "parents": [
     "pemlia-shufelt-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Merrill Cook's eldest brother, probably, born in Brome County, Québec, in 1838 to Pemlia Shufelt Cook. He married Alice Angeline Hurlbut and died in 1928."
   },
   "silas-jackson-cook": {
    "id": "silas-jackson-cook",
@@ -7691,7 +7751,8 @@
    "parents": [
     "pemlia-shufelt-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Merrill Cook's brother, probably, born in Brome County, Québec, in 1840 to Pemlia Shufelt Cook. He married three times and died in 1919. His first name, Silas, is one of the clues that the family may descend from Silas Cook of Brome."
   },
   "polly-jane-cook-newton": {
    "id": "polly-jane-cook-newton",
@@ -7726,7 +7787,8 @@
    "parents": [
     "pemlia-shufelt-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1849 to Pemlia Shufelt Cook. She married a Newton and lived to 98, dying in 1947."
   },
   "fannie-maria-cook-newton": {
    "id": "fannie-maria-cook-newton",
@@ -7761,7 +7823,8 @@
    "parents": [
     "pemlia-shufelt-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1849, the same year as her sister Polly, so the two may have been twins. She also married a Newton and died in 1922."
   },
   "candace-lucy-cook": {
    "id": "candace-lucy-cook",
@@ -7796,7 +7859,8 @@
    "parents": [
     "pemlia-shufelt-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1855, the same year as Merrill, so the two may have been twins. She married a man who was also named Cook and died in 1950."
   },
   "david-s-cook": {
    "id": "david-s-cook",
@@ -7831,7 +7895,8 @@
    "parents": [
     "pemlia-shufelt-cook"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Merrill Cook's brother, probably, born in Brome County, Québec, to Pemlia Shufelt Cook. His birth date has not been found; he died in 1930."
   },
   "ida-j-spaulding": {
    "id": "ida-j-spaulding",
@@ -7867,7 +7932,8 @@
     "charles-elliot-spaulding",
     "amantha-putnam-spaulding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Addie Spaulding Cook's little sister, probably, born in Cavendish, Vermont, in 1860. She died in 1863, aged three."
   },
   "alice-spaulding-magwire": {
    "id": "alice-spaulding-magwire",
@@ -7903,7 +7969,8 @@
     "charles-elliot-spaulding",
     "amantha-putnam-spaulding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Addie Spaulding Cook's sister, probably, a daughter of Charles and Amantha Spaulding of Cavendish, Vermont. She lived from 1866 to 1951 and married a Magwire."
   },
   "frank-charles-spaulding": {
    "id": "frank-charles-spaulding",
@@ -7939,7 +8006,8 @@
     "charles-elliot-spaulding",
     "amantha-putnam-spaulding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Addie Spaulding Cook's brother, probably, a son of Charles and Amantha Spaulding of Cavendish, Vermont, who carried his father's name. He lived from 1869 to 1925."
   },
   "lillian-m-spaulding": {
    "id": "lillian-m-spaulding",
@@ -7971,7 +8039,8 @@
     "charles-elliot-spaulding",
     "amantha-putnam-spaulding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Addie Spaulding Cook's sister, probably, a daughter of Charles and Amantha Spaulding of Cavendish, Vermont. She lived from 1875 to 1947."
   },
   "gertrude-spaulding-jewell": {
    "id": "gertrude-spaulding-jewell",
@@ -8007,7 +8076,8 @@
     "charles-elliot-spaulding",
     "amantha-putnam-spaulding"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Addie Spaulding Cook's youngest sister, probably, a daughter of Charles and Amantha Spaulding of Cavendish, Vermont. She lived from 1878 to 1967 and married a Jewell."
   },
   "clifford-brittain": {
    "id": "clifford-brittain",
@@ -8043,7 +8113,8 @@
    "sameAs": null,
    "spouses": [
     "adelaide-cook-brittain"
-   ]
+   ],
+   "summary": "The husband of Adelaide Cook Brittain, Marion Cook Skerry's sister. He was born on 2 December 1884 and died in March 1969, and the couple are buried at Hillcrest Cemetery in Proctorsville, Vermont."
   },
   "silas-cook": {
    "id": "silas-cook",
@@ -8083,7 +8154,8 @@
    "sameAs": null,
    "spouses": [
     "polly-allen-cook"
-   ]
+   ],
+   "summary": "A Cook of Brome, Québec, who may be Merrill Cook's grandfather; that is a lead, not a proven link. He was born on 15 May 1771, married Polly Allen in 1799, and died on 5 December 1839. He is buried at Union Cemetery in Brome, the same cemetery as the Shufelts."
   },
   "polly-allen-cook": {
    "id": "polly-allen-cook",
@@ -8123,7 +8195,8 @@
    "sameAs": null,
    "spouses": [
     "silas-cook"
-   ]
+   ],
+   "summary": "Silas Cook's wife, Polly Allen, who married him in 1799. She lived from 1781 to 1852 and is buried at Union Cemetery in Brome, Québec. Her link to Grant's family depends on the unproven Silas Cook lead."
   },
   "polly-cook-shufelt": {
    "id": "polly-cook-shufelt",
@@ -8166,7 +8239,8 @@
    "sameAs": null,
    "spouses": [
     "david-shufelt"
-   ]
+   ],
+   "summary": "A daughter of Silas and Polly Cook, probably, born in Québec on 4 August 1820. She married David Shufelt, the brother of Pemlia Shufelt Cook, and died at Brome on 15 November 1899."
   },
   "george-demchak-sr": {
    "id": "george-demchak-sr",
