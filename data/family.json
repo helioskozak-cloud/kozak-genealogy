@@ -155,7 +155,8 @@
    "sameAs": null,
    "spouses": [
     "jessica-horton-kozak"
-   ]
+   ],
+   "summary": "Grant Kozak, the person this family history is built around. He is the son of Mark Kozak and Nancy Relihan Kozak, his sister is Hilary, and he is married to Jessica Horton Kozak."
   },
   "grant-2": {
    "id": "grant-2",
@@ -207,7 +208,7 @@
     ],
     [
      "Siblings",
-     "Cindy Buckley (Avon CT); David Kozak + Elizabeth Appel (West Hartford CT); Jennie Kozak (b.May 8 1925, d.Feb 18 2009, organist, never married); Marion Kozak Little (d.1982)"
+     "Cindy Buckley (Avon CT); David Kozak + Elizabeth Appel (West Hartford CT). Corrected 2026-12-09: Jennie Kozak (b.May 8 1925, d.Feb 18 2009) and Marion Kozak Little (d.1982), once listed here, were his father's sisters: John J. Kozak's 2020 obituary names them as his sisters (S152, S18)."
     ]
    ],
    "confirm": null,
@@ -219,7 +220,7 @@
     "grant-7"
    ],
    "sameAs": null,
-   "summary": "Grant's father, one of John and Helen Kozak's five children, raised in Norwich. His brother David married Elizabeth Appel, which is how the Appel, Skerry and Spaulding families join the tree."
+   "summary": "Grant's father, raised in Norwich. He is one of John and Helen Kozak's three children, with his sister Cindy and his brother David. David married Elizabeth Appel, which is how the Appel, Skerry and Spaulding families join the tree."
   },
   "grant-5": {
    "id": "grant-5",
@@ -860,7 +861,8 @@
    "sameAs": "david-john-kozak",
    "spouses": [
     "elizabeth-anna-appel"
-   ]
+   ],
+   "summary": "Grant's uncle, Mark and Cindy's brother. He married Elizabeth Appel, and they had two sons, John William and Collin. Through Elizabeth, the Appel, Skerry, Cook and Spaulding families join the tree."
   },
   "grant-cg1-3": {
    "id": "grant-cg1-3",
@@ -938,11 +940,29 @@
    },
    "partRefs": [],
    "parents": [
-    "grant-6",
-    "grant-7"
+    "grant-12",
+    "grant-13"
    ],
    "sameAs": null,
-   "summary": "Mark's sister, who died in 1982. Her two children live in Massachusetts."
+   "summary": "Grant's great-aunt, a daughter of Nicholas and Anna Kozak and a sister of John J. Kozak and Jennie Kozak. She died in 1982. Her two children, Lee and Michael, live in Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "grant-12",
+     "rule": "M",
+     "replaced": [
+      "grant-6",
+      "grant-7"
+     ],
+     "added": "2026-12-09",
+     "from": "Corrected 2026-12-09: John J. Kozak's 2020 obituary (S152) says he was 'predeceased by his wife and by sisters Jennie Kozak and Marion Little', and Jennie's 2009 obituary (S18) names 'Marion Little (sister, predeceased 1982)'. She is a daughter of Nicholas and Anna Kozak, so Mark's aunt; the old child group had put her under John and Helen."
+    },
+    {
+     "parent": "grant-13",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "As above: Nicholas and Anna Kozak's daughter, sister of John J. and Jennie."
+    }
+   ]
   },
   "mcgivney_family-1": {
    "id": "mcgivney_family-1",
@@ -1341,7 +1361,10 @@
      "added": "2026-12-08"
     }
    ],
-   "summary": "Patrick McGivney Sr. was born about 1832 at Drumbee in Crosserlough Parish, County Cavan, the son of John McGivney and Bridget Gibney. He married Mary Lynch in Waterbury, Connecticut, on 22 November 1850 and worked as an iron molder at the Scovill factory there. They had seven children, among them Blessed Michael McGivney and two other priests. He died in Waterbury on 6 June 1878."
+   "summary": "Patrick McGivney Sr. was born about 1832 at Drumbee in Crosserlough Parish, County Cavan, the son of John McGivney and Bridget Gibney. He married Mary Lynch in Waterbury, Connecticut, on 22 November 1850 and worked as an iron molder at the Scovill factory there. They had seven children, among them Blessed Michael McGivney and two other priests. He died in Waterbury on 6 June 1878.",
+   "spouses": [
+    "mcgivney_family-5"
+   ]
   },
   "mcgivney_family-5": {
    "id": "mcgivney_family-5",
@@ -1387,7 +1410,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Mary Lynch McGivney was born in August 1834 in Castlerahan Parish, County Cavan. She married Patrick McGivney Sr. in Waterbury in 1850 and was the mother of Blessed Michael McGivney and his six brothers and sisters. She died in Waterbury on 8 December 1888 and is buried with Patrick at Old St. Joseph Cemetery."
+   "summary": "Mary Lynch McGivney was born in August 1834 in Castlerahan Parish, County Cavan. She married Patrick McGivney Sr. in Waterbury in 1850 and was the mother of Blessed Michael McGivney and his six brothers and sisters. She died in Waterbury on 8 December 1888 and is buried with Patrick at Old St. Joseph Cemetery.",
+   "spouses": [
+    "mcgivney_family-4"
+   ]
   },
   "mcgivney_family-6": {
    "id": "mcgivney_family-6",
@@ -1710,7 +1736,8 @@
      "from": "Patrick McGivney Sr.'s 7 Children (Waterbury CT) — which line connects to Relihan? (and that parent's partner)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Rosanna Frances Finn was a sister of Blessed Michael McGivney, born in Waterbury on 29 May 1857. She married Edward James Finn, and two of their sons were Father Vincent Finn and Dr. Alfred J. Finn. Many of the McGivney relatives alive today descend from her. She died on 27 December 1923."
   },
   "mcgivney_family-cg0-3": {
    "id": "mcgivney_family-cg0-3",
@@ -2713,7 +2740,8 @@
      "from": "Joan's mother — confirmed S01",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Joan B. Relihan was a daughter of John J. Relihan Sr. and Mabel McNamara, born about 1932. She went to Lauralton Hall and Dunbarton College in Washington, and died on 29 May 2024, aged 92. Her obituary is the record that identified this whole Relihan family."
   },
   "mcn-2": {
    "id": "mcn-2",
@@ -2777,7 +2805,11 @@
     }
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "mcn-3"
+   ],
+   "summary": "John J. Relihan Sr. married Mabel McNamara in Bridgeport on 15 September 1926, and they had four children: Sally, Joan, Ann Louise and John Jr. He is buried with Mabel at St. Michael's Cemetery in Stratford and probably died in Bridgeport on 31 July 1957. He is a different man from Grant's great-grandfather John Relihan of Bridgeport, and no family link between the two has been found."
   },
   "mcn-3": {
    "id": "mcn-3",
@@ -2811,7 +2843,11 @@
     38
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "spouses": [
+    "mcn-2"
+   ],
+   "summary": "Mabel McNamara Relihan married John J. Relihan Sr. in 1926 and was the mother of Sally, Joan, Ann Louise and John Jr. She is buried with her husband at St. Michael's Cemetery in Stratford. This Relihan family is not yet connected to Grant's."
   },
   "mcn-cg0-1": {
    "id": "mcn-cg0-1",
@@ -2894,7 +2930,8 @@
      "from": "John J. Relihan Sr. & Mabel McNamara: All Children (confirmed)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Sally Relihan Kelly was a daughter of John J. Relihan Sr. and Mabel McNamara, born about 1929. She went to Lauralton Hall, married John D. Kelly, and died on 18 May 2001."
   },
   "mcn-cg0-2": {
    "id": "mcn-cg0-2",
@@ -2995,7 +3032,8 @@
      "from": "John J. Relihan Sr. & Mabel McNamara: All Children (confirmed)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Ann Louise 'Nancy' Relihan Martini was a daughter of John J. Relihan Sr. and Mabel McNamara, born in Forest Hills, New York, on 7 March 1934. She married W. Curt Martini Sr., had three children, and died in Winnetka, Illinois, on 14 August 2024."
   },
   "mcn-cg0-3": {
    "id": "mcn-cg0-3",
@@ -3070,7 +3108,8 @@
      "from": "John J. Relihan Sr. & Mabel McNamara: All Children (confirmed)",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "John J. Relihan Jr. was the son of John J. Relihan Sr. and Mabel McNamara, born about 1940. He went to Fairfield Prep, Georgetown and the first law class at Arizona State, and directed Legal Aid in Phoenix from 1970. He died in Phoenix on 30 June 2007."
   },
   "bryan-mcgivney-creenow": {
    "id": "bryan-mcgivney-creenow",
@@ -3679,7 +3718,8 @@
     17
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Patrick Gibny was a farmer and mason in Kilnaleck, County Cavan, aged 48 in the 1821 census, living with his wife Anne and children including a Bridget, aged 20. That Bridget may be Bridget Gibney, Father McGivney's grandmother, which would make Patrick his great-grandfather, but no record yet connects them."
   },
   "rose-mcbride": {
    "id": "rose-mcbride",
@@ -3735,7 +3775,8 @@
     }
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Rose McBride was living with John Relihan's family on Myrtle Avenue in Bridgeport at the 1950 census, but how she was related to them is not known. She is not among the children named in their daughter Ann's obituary. She died in Bridgeport on 5 September 1967."
   },
   "senator-john-j-relihan-jr": {
    "id": "senator-john-j-relihan-jr",
@@ -4232,7 +4273,8 @@
     }
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Possibly a son of Edward A. Relihan, but that is not confirmed. He is married with two sons, Kyle and Kegan."
   },
   "james-m-relihan": {
    "id": "james-m-relihan",
@@ -4302,7 +4344,8 @@
      "from": "Wife of James T. Relihan; mother of James M. Relihan + Joseph R. Relihan",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "A son of James T. Relihan and Mary O'Connell, born in Derby on 19 August 1927. He restored furniture for a living as 'The Furniture Doctor', belonged to the Knights of Columbus, and with his wife Corinne had six children. He died in New Haven on 10 December 2021."
   },
   "joseph-r-relihan": {
    "id": "joseph-r-relihan",
@@ -4373,7 +4416,8 @@
      "from": "Wife of James T. Relihan; mother of James M. Relihan + Joseph R. Relihan",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "A son of James T. Relihan and Mary O'Connell, born in Bridgeport on 4 November 1928. He went to Fairfield Prep, retired as a sales manager for Carolina Freight in 1993, and co-founded a youth basketball league in Wakefield, Massachusetts. With his wife Marilyn he had four children. He died in Woburn, Massachusetts, on 8 May 2018."
   },
   "mary-oconnell-relihan": {
    "id": "mary-oconnell-relihan",
@@ -4406,7 +4450,8 @@
    "sameAs": null,
    "spouses": [
     "tpr-cg0-3"
-   ]
+   ],
+   "summary": "Mary O'Connell married James T. Relihan, Maurice Relihan's son, in Ansonia on 21 April 1926. They had two sons, James and Joseph. She died in Derby on 2 November 1972."
   },
   "john-wl-walshe": {
    "id": "john-wl-walshe",
@@ -4436,7 +4481,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "A relative of Blessed Michael McGivney through the Finn family; exactly which of Rosanna Finn's children he descends from is not yet known. He is an attorney and joined the Knights of Columbus in 1965. He is married to Kathleen McCaffrey Walshe and has two sons, Hugh and Jake."
   },
   "g-thomas-burns": {
    "id": "g-thomas-burns",
@@ -4474,7 +4520,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Monsignor G. Thomas Burns was a son of Gerald T. Burns and Zita Finn Burns, through whom he descends from Rosanna McGivney Finn. He was ordained on 25 May 1957, served parishes in Kearny and Livingston, New Jersey, and died on 23 June 2017."
   },
   "alfred-j-finn-md": {
    "id": "alfred-j-finn-md",
@@ -4503,8 +4550,19 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcgivney_family-cg0-2"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-cg0-2",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "His record: 'McGivney grandnephew via Rosanna Frances McGivney Finn'; the Finn search notes name 'Rosanna McGivney Finn's 4 married sons (Joseph Patrick, John William, Edward Jr., or Alfred MD)'. Born Waterbury Apr 19 1893, when Rosanna (b.1857) was 35."
+    }
+   ],
+   "summary": "Dr. Alfred Joseph Finn was a son of Rosanna McGivney Finn, born in Waterbury on 19 April 1893. He married Elizabeth Meuten, and their children were Patricia, Marcia, Mark, Alfred Jr. and Billy."
   },
   "patrick-relihan-az": {
    "id": "patrick-relihan-az",
@@ -4529,8 +4587,19 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "mcn-cg0-3"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "mcn-cg0-3",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "His record: 'Son of John J. Relihan Jr. (AZ, McNamara branch)'; 'Parent: John J. Relihan Jr. (AZ)' (S82), whose record lists 'Patrick Relihan' among his children."
+    }
+   ],
+   "summary": "A son of John J. Relihan Jr., of the McNamara Relihan family. He is a practising attorney."
   },
   "denise-mellott-barnes": {
    "id": "denise-mellott-barnes",
@@ -4570,7 +4639,8 @@
      "from": "Daughter of Margaret Relihan Mellott + James Mellott",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "A daughter of Margaret Relihan Mellott and James Mellott, born in Bridgeport in 1957. She married Charles Franklin Barnes Jr. and died on 11 March 2025."
   },
   "john-william-kozak": {
    "id": "john-william-kozak",
@@ -4613,7 +4683,8 @@
     "david-john-kozak",
     "elizabeth-anna-appel"
    ],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Grant's first cousin, the elder son of David Kozak and Elizabeth Appel, born in Hartford on 22 February 2000. He studied at UConn, Central Connecticut State, Holy Apostles Seminary and Thomas Aquinas College. He died in Santa Paula, California, on 24 August 2024, aged 24."
   },
   "ronald-g-shomsky": {
    "id": "ronald-g-shomsky",
@@ -4702,8 +4773,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "george-demchak-sr",
+    "helen-kosch-demchak"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "george-demchak-sr",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "His record: 'Son of George M. Demchak Sr. + Helen Kosch Demchak'; his obituary (S22) names his siblings Michael G. Demchak, Ann Demchak Vayser and Mary Demchak Shomsky."
+    },
+    {
+     "parent": "helen-kosch-demchak",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "As above."
+    }
+   ],
+   "summary": "A son of George and Helen Demchak and a brother of Mary Demchak Shomsky, Grant's great-grandmother. He married Eleanor Mudre and had three children, Mark, David and Susan. He died on 14 September 2010, aged about 82."
   },
   "patricia-finn-moriarty": {
    "id": "patricia-finn-moriarty",
@@ -4740,8 +4829,19 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "alfred-j-finn-md"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "alfred-j-finn-md",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "Her record: 'Parents: Dr. Alfred J. Finn MD + Elizabeth (Meuten) Finn' (S29); his record lists 'Patricia Ann Finn Moriarty (1933-2019)' among his children (S64)."
+    }
+   ],
+   "summary": "Patricia Finn Moriarty was a daughter of Dr. Alfred J. Finn and Elizabeth Meuten Finn, born on 7 June 1933. She married Joseph Moriarty at St. Margaret's in Waterbury in 1956, and they had seven children. She died in 2019, aged 86."
   },
   "margaret-ransom": {
    "id": "margaret-ransom",
@@ -4767,7 +4867,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Probably a relative of Blessed Michael McGivney through the Finn family, though the exact line is inferred, not proven. Her husband Bob Ransom has administered Father McGivney's cause for sainthood. They have two sons, Michael and Kevin."
   },
   "jessica-horton-kozak": {
    "id": "jessica-horton-kozak",
@@ -4925,7 +5026,8 @@
      "from": "Daughter of Marion Kozak Little",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "A daughter of Marion Kozak Little, and so a first cousin of Grant's father Mark. Her husband is David Courtemanche."
   },
   "michael-little": {
    "id": "michael-little",
@@ -4957,7 +5059,8 @@
      "from": "Son of Marion Kozak Little",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "A son of Marion Kozak Little, and so a first cousin of Grant's father Mark. His wife is Carol."
   },
   "mark-p-moriarty": {
    "id": "mark-p-moriarty",
@@ -4994,8 +5097,19 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "patricia-finn-moriarty"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "patricia-finn-moriarty",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "His record: 'Parents: Joseph Moriarty + Patricia Finn Moriarty' (S39)."
+    }
+   ],
+   "summary": "Mark P. Moriarty was a son of Joseph Moriarty and Patricia Finn Moriarty, born in Honolulu on 6 February 1958. He married Holly Townsend in 1985, and they had two daughters, Krista and Amanda. He died on 30 May 2024, aged 66."
   },
   "sister-louise-finn-cnd": {
    "id": "sister-louise-finn-cnd",
@@ -5025,7 +5139,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "A religious sister of the Congregation of Notre Dame and a relative of Blessed Michael McGivney through the Finn family; which Finn is her parent is not known. Her sister is Margaret Finn."
   },
   "alfred-j-finn-jr": {
    "id": "alfred-j-finn-jr",
@@ -5065,7 +5180,8 @@
      "from": "Son of Alfred Joseph Finn MD; McGivney great-grandnephew",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "A son of Dr. Alfred J. Finn and Elizabeth Meuten Finn, and so a great-grandnephew of Blessed Michael McGivney. He became a family doctor."
   },
   "michael-g-demchak": {
    "id": "michael-g-demchak",
@@ -5161,7 +5277,8 @@
    "sameAs": null,
    "spouses": [
     "michael-g-demchak"
-   ]
+   ],
+   "summary": "The wife of Michael G. Demchak, Mary Demchak Shomsky's brother. She was born in Bačkov, in what is now eastern Slovakia, to Michael and Mary Figula, married Michael about 1948, and died on 23 October 2016, aged 88."
   },
   "ann-demchak-vayser": {
    "id": "ann-demchak-vayser",
@@ -5242,8 +5359,19 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
-   "sameAs": null
+   "parents": [
+    "helen-demchak-karaffa"
+   ],
+   "sameAs": null,
+   "linkNotes": [
+    {
+     "parent": "helen-demchak-karaffa",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "His record: 'Grandson of George M. Demchak Sr. + Helen Kosch Demchak via Helen Demchak Karaffa'; 'Mother: Helen Demchak Karaffa' (S45)."
+    }
+   ],
+   "summary": "Archpriest Stephen Karaffa was a son of Helen Demchak Karaffa, so a grandson of George and Helen Demchak. He was rector of Saints Peter and Paul Orthodox Church in Burr Ridge, Illinois, and died in Pittsburgh on 11 November 2008, during his church's national council."
   },
   "robert-m-shomsky": {
    "id": "robert-m-shomsky",
@@ -5329,7 +5457,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "The grandfather of Malcolm Willis, Hilary's husband. He was born in Harrisburg, Pennsylvania, on 19 December 1927, founded his own company in 1970, and died in Greenwich, Connecticut, on 11 May 2014, aged 86. His children included Gregory, Malcolm's father."
   },
   "gregory-t-willis": {
    "id": "gregory-t-willis",
@@ -5372,7 +5501,8 @@
    ],
    "spouses": [
     "lois-cross-willis"
-   ]
+   ],
+   "summary": "Malcolm Willis's father, and so Hilary's father-in-law. He worked at IBM and was one of the founders of Food Network. He is married to Lois Cross Willis."
   },
   "lois-cross-willis": {
    "id": "lois-cross-willis",
@@ -5401,7 +5531,8 @@
    "sameAs": null,
    "spouses": [
     "gregory-t-willis"
-   ]
+   ],
+   "summary": "Malcolm Willis's mother, and so Hilary's mother-in-law. She is an interior designer and president of a family foundation, and is married to Gregory T. Willis."
   },
   "taylor-willis-mclaughlin": {
    "id": "taylor-willis-mclaughlin",
@@ -5438,7 +5569,8 @@
      "from": "Malcolm Willis's sister",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Malcolm Willis's sister. She went to Bucknell University and married Andrew James McLaughlin."
   },
   "thomas-francis-mcgivney": {
    "id": "thomas-francis-mcgivney",
@@ -5463,9 +5595,19 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "mcgivney_family-2"
+   ],
    "sameAs": null,
-   "summary": "Thomas Francis McGivney was born in Derby on 26 July 1875, the son of Peter McGivney Sr. and Catherine O'Shey. That makes him a half-brother of Peter George McGivney."
+   "summary": "Thomas Francis McGivney was born in Derby on 26 July 1875, the son of Peter McGivney Sr. and Catherine O'Shey. That makes him a half-brother of Peter George McGivney.",
+   "linkNotes": [
+    {
+     "parent": "mcgivney_family-2",
+     "rule": "M",
+     "added": "2026-12-09",
+     "from": "His record: 'Half-brother of Peter George McGivney; son of Peter McGivney Sr. + Catherine O'Shey' (born Derby, Jul 26 1875, S55); Peter Sr.'s record lists 'Catherine O'Shey (son Thomas Francis b.Jul 26 1875)'."
+    }
+   ]
   },
   "donald-jay-irwin": {
    "id": "donald-jay-irwin",
@@ -5499,7 +5641,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Not a relative: the law partner of Senator John J. Relihan Jr. in the firm Relihan & Irwin. Born in Rosario, Argentina, on 7 September 1926, he served in Congress for Connecticut, as State Treasurer and as Mayor of Norwalk, and died in East Norwalk on 7 July 2013."
   },
   "vincent-e-finn": {
    "id": "vincent-e-finn",
@@ -5539,7 +5682,8 @@
      "from": "Son of Rosanna Frances McGivney Finn; McGivney's grand-nephew",
      "added": "2026-12-08"
     }
-   ]
+   ],
+   "summary": "Father Vincent Edward Finn was a son of Rosanna McGivney Finn, so a nephew of Blessed Michael McGivney, born on 13 July 1896. He was assistant pastor at St. Mary's in Derby from 1924 to 1927 and later pastor of St. Joseph's in Shelton. He died at St. Mary's Hospital in Waterbury on 28 August 1958, aged 62."
   },
   "jean-p-schmidt-relihan": {
    "id": "jean-p-schmidt-relihan",
@@ -5577,7 +5721,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Jean Relihan Schmidt was born in Stafford Springs on 19 April 1931 to James C. Relihan and Evelyn Glazier, a separate Waterbury Relihan family. She married Gene Schmidt and died in Waterbury on 22 May 2023. No link to Grant's Relihans has been found."
   },
   "carla-guarino-relihan": {
    "id": "carla-guarino-relihan",
@@ -5606,7 +5751,8 @@
    "sameAs": null,
    "spouses": [
     "grant-cg0-1"
-   ]
+   ],
+   "summary": "The first wife of Thomas Relihan Jr., Grant's uncle. She worked as secretary and director of the Relihan landscape company."
   },
   "elizabeth-anna-appel": {
    "id": "elizabeth-anna-appel",
@@ -5764,7 +5910,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Elizabeth Appel's father. He married Susan Skerry in 1960 and they had four children: Elizabeth, Sarah, William Jr. and Edmund. He probably died in 1999; no obituary has been found. His middle name, Herr, may point to a Pennsylvania German family on his mother's side."
+   "summary": "Elizabeth Appel's father. He married Susan Skerry in 1960 and they had four children: Elizabeth, Sarah, William Jr. and Edmund. He probably died in 1999; no obituary has been found. His middle name, Herr, may point to a Pennsylvania German family on his mother's side.",
+   "spouses": [
+    "susan-skerry-appel"
+   ]
   },
   "susan-skerry-appel": {
    "id": "susan-skerry-appel",
@@ -5813,7 +5962,10 @@
     "marion-anna-cook-skerry"
    ],
    "sameAs": null,
-   "summary": "Elizabeth Appel's mother, born on 17 March 1926 in Canaan, Vermont, to Clarence and Marion Skerry. She trained as a nurse and worked in New York City and at the Putney School, married William Herr Appel in 1960, and lived for many years in Atlanta and then about 35 years in Keene, New Hampshire, where she died on 23 February 2018. Her obituary gave her maiden name, Skerry, which opened up her whole family line."
+   "summary": "Elizabeth Appel's mother, born on 17 March 1926 in Canaan, Vermont, to Clarence and Marion Skerry. She trained as a nurse and worked in New York City and at the Putney School, married William Herr Appel in 1960, and lived for many years in Atlanta and then about 35 years in Keene, New Hampshire, where she died on 23 February 2018. Her obituary gave her maiden name, Skerry, which opened up her whole family line.",
+   "spouses": [
+    "william-herr-appel"
+   ]
   },
   "clarence-edmund-skerry": {
    "id": "clarence-edmund-skerry",
@@ -6070,7 +6222,8 @@
     51
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Lucy A. Bentley married a Clarence E. Skerry in Kings County, Nova Scotia, in 1895, from an old local Bentley family. If that Clarence is Susan Skerry Appel's father, she was his first wife; that is still uncertain. No death for her has been found in Nova Scotia."
   },
   "sarah-appel-gardner": {
    "id": "sarah-appel-gardner",
@@ -6146,7 +6299,8 @@
    "sameAs": null,
    "spouses": [
     "sarah-appel-gardner"
-   ]
+   ],
+   "summary": "The husband of Sarah Appel Gardner, Elizabeth Appel's sister. He was born in Louisville, Kentucky, on 5 February 1952, and died in Keene, New Hampshire, on 26 July 2013. His obituary listed the whole Appel family, which helped confirm it."
   },
   "edmund-skerry-appel": {
    "id": "edmund-skerry-appel",
@@ -6467,7 +6621,8 @@
     59
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Frank Ustaseski died in Norwich on 12 February 1956. Because the surname is so rare, he may be Helen Ustaseski Kozak's father, but nothing yet proves it."
   },
   "mary-ustaszewski": {
    "id": "mary-ustaszewski",
@@ -6518,7 +6673,8 @@
     59
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Mary Ustaszewska was born on 15 August 1883 and died in Norwich on 6 September 1937, aged 54, and is buried at Divine Providence Cemetery, the Kozak family's parish. She may be Helen Ustaseski Kozak's mother, but her gravestone names no family and nothing yet proves it."
   },
   "david-skerry": {
    "id": "david-skerry",
@@ -6569,7 +6725,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Clarence Skerry's father, probably. He was born about 1837 on the south shore of Nova Scotia, married Paulina Rockwell, worked as a carpenter and then a farmer, and died at Billtown, Nova Scotia, on 30 September 1909, aged 72. His own record of Clarence's birth says he and Paulina married in Boston in 1866. Their known children are Aubrey, Frederick and Clarence."
+   "summary": "Clarence Skerry's father, probably. He was born about 1837 on the south shore of Nova Scotia, married Paulina Rockwell, worked as a carpenter and then a farmer, and died at Billtown, Nova Scotia, on 30 September 1909, aged 72. His own record of Clarence's birth says he and Paulina married in Boston in 1866. Their known children are Aubrey, Frederick and Clarence.",
+   "spouses": [
+    "pauline-skerry"
+   ]
   },
   "pauline-skerry": {
    "id": "pauline-skerry",
@@ -6612,7 +6771,10 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Clarence Skerry's mother, probably. She was born Pauline Rockwell in Kings County, Nova Scotia, in 1837, married David Skerry, and died in 1909, a few months before him. She is buried with David at Lakeview Cemetery in Billtown. She registered Clarence's birth herself, giving his birthday as 21 September."
+   "summary": "Clarence Skerry's mother, probably. She was born Pauline Rockwell in Kings County, Nova Scotia, in 1837, married David Skerry, and died in 1909, a few months before him. She is buried with David at Lakeview Cemetery in Billtown. She registered Clarence's birth herself, giving his birthday as 21 September.",
+   "spouses": [
+    "david-skerry"
+   ]
   },
   "merrill-alonzo-cook": {
    "id": "merrill-alonzo-cook",
@@ -6938,7 +7100,8 @@
     54
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Stanley Ustaseski lived from 1885 to 25 September 1943 and is buried in New Haven. The surname is rare enough that he is probably related to Helen Ustaseski Kozak somehow, but nothing links them yet."
   },
   "william-spalding": {
    "id": "william-spalding",
@@ -7002,7 +7165,8 @@
    "sameAs": null,
    "spouses": [
     "esther-dutton-spalding"
-   ]
+   ],
+   "summary": "William Spalding is the Revolutionary War ancestor of the Appel side of the family. Born in Westford, Massachusetts, on 11 September 1737, he married Esther Dutton in 1759, and in the autumn of 1777 he marched north as a corporal to support General Gates's army in the Saratoga campaign. He later settled in Cavendish, Vermont, and died there on 28 June 1805. He is Elizabeth Appel's 5th-great-grandfather, not Grant's own ancestor."
   },
   "esther-dutton-spalding": {
    "id": "esther-dutton-spalding",
@@ -7042,7 +7206,8 @@
    "sameAs": null,
    "spouses": [
     "william-spalding"
-   ]
+   ],
+   "summary": "Esther Dutton married William Spalding on 29 November 1759 and was the mother of John Spaulding, born the next year. She was born on 22 September 1738 and died on 13 January 1813."
   },
   "john-spaulding": {
    "id": "john-spaulding",
@@ -8371,7 +8536,8 @@
     61
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Not a relative as far as is known. She lived from 1889 to 1972, married Joseph Demchak Sr., and is buried in the same Stratford cemetery as Grant's Demchaks; she is recorded here so she isn't mixed up with Helen Kosch Demchak."
   },
   "basilius-somszky": {
    "id": "basilius-somszky",
@@ -8418,7 +8584,8 @@
    "sameAs": null,
    "spouses": [
     "catharina-mlynarczyk-shomsky"
-   ]
+   ],
+   "summary": "Basilius 'Wasko' Somszky, known in America as William Shomsky, was born at Kyjov in north-eastern Slovakia on 22 July 1876. He married Catharina Mlynarczyk in 1899 and died in Bridgeport on 7 August 1914, aged 38. He may be Michael Shomsky's father, which would make him Grant's great-great-grandfather, but no record yet proves it."
   },
   "catharina-mlynarczyk-shomsky": {
    "id": "catharina-mlynarczyk-shomsky",
@@ -8462,7 +8629,8 @@
    "sameAs": null,
    "spouses": [
     "basilius-somszky"
-   ]
+   ],
+   "summary": "Catharina 'Kattie' Mlynarczyk married Basilius Somszky in 1899. She was born on 28 September 1879 and died on 18 October 1962, and is buried in the Orthodox cemetery in Stratford. She may be Michael Shomsky's mother, but that is not proven."
   },
   "johannes-somszky": {
    "id": "johannes-somszky",
@@ -8491,7 +8659,8 @@
     61
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Possibly the father of Basilius Somszky, of Kyjov in Slovakia. He is known only from one line on Basilius's memorial, with no dates."
   },
   "susanna-petrik": {
    "id": "susanna-petrik",
@@ -8524,7 +8693,8 @@
     61
    ],
    "parents": [],
-   "sameAs": null
+   "sameAs": null,
+   "summary": "Possibly the mother of Basilius Somszky, of Kyjov in Slovakia. She is known only from one line on Basilius's memorial, with no dates."
   },
   "helen-demchak-karaffa": {
    "id": "helen-demchak-karaffa",
@@ -8811,7 +8981,7 @@
    "confidenceClass": "cc",
    "confidence": "Confirmed",
    "notes": "Born Jan 7, 1924, Norwich CT. Wife Helen Ustaseski. Children: Mark, Cindy, David + Jennie, Marion.",
-   "dataQuirk": null,
+   "dataQuirk": "Jennie and Marion are John's sisters, not his children: his own 2020 obituary (S152) and Jennie's (S18) say so.",
    "personRefs": [
     "grant-6"
    ],

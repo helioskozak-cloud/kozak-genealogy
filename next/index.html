@@ -296,7 +296,7 @@ function drawNodes(list) {
       <text class="n" x="14" y="24">${esc(nm)}</text><text class="d" x="14" y="43">${esc(lifeLine(p.L, p.living) || (p.living ? "" : "dates not yet found"))}</text>
       <title>${esc(p.name)}</title></g>`;
   });
-  N.innerHTML = nh;
+  N.innerHTML = nh; onChart = new Set(list.map(p => p.id));
   N.querySelectorAll(".node").forEach(el => el.addEventListener("click", ev => { ev.stopPropagation(); select(el.dataset.id, false); }));
 }
 
@@ -337,7 +337,7 @@ function pedigree() {   // Grant on the left; each generation of parents one col
   view.k = Math.min(1, r.height / layoutBox.h * 1.6, r.width / layoutBox.w);
   view.x = 20; view.y = r.height / 2 - home.y * view.k; apply();
 }
-let mode = "ped";
+let mode = "ped", onChart = new Set();
 function render() { sel = null; mode === "ped" ? pedigree() : layout(); paint(); }
 document.querySelectorAll("#modes button").forEach(b => b.onclick = () => {
   mode = b.dataset.m; document.querySelectorAll("#modes button").forEach(x => x.classList.toggle("on", x === b)); render(); intro(); });
@@ -368,8 +368,12 @@ function link(id) { const p = byId[id]; return p ? `<a data-go="${esc(p.id)}">${
 
 function select(id, center) {
   const p = byId[id]; if (!p) return;
+  // Someone in the family but not on Grant's ancestors chart: switch to the whole family to show them.
+  if (center && placed.has(p.id) && !onChart.has(p.id) && mode === "ped") {
+    mode = "all"; document.querySelectorAll("#modes button").forEach(x => x.classList.toggle("on", x.dataset.m === "all")); render();
+  }
   sel = p.id; paint();
-  if (center && placed.has(p.id)) centerOn(p);
+  if (center && onChart.has(p.id)) centerOn(p);
   const L = p.L, living = p.living;
   const spouses = [...new Set(p.children.flatMap(c => byId[c].parents).filter(q => q !== p.id))].map(q => byId[q]).filter(Boolean);
   const facts = p.recs.flatMap(r => r.facts || []).filter(([k, v]) => !/^(born|birth|died|death)$/i.test(k))
