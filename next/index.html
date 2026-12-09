@@ -42,6 +42,8 @@ svg{width:100%;height:100%;display:block}
 .node.likely rect.box{stroke-dasharray:5 3}
 .node text.n{font:600 13.5px Fraunces,Georgia,serif;fill:var(--ink)}
 .node text.d{font:12px Inter;fill:var(--muted)}
+.node text.a{font:italic 10.5px Inter;fill:var(--muted)}
+.alts{margin:-6px 0 10px;font-size:13px;color:var(--muted);font-style:italic}
 .node{cursor:pointer}
 .node.dim{opacity:.28}
 .node.sel rect.box{stroke:var(--accent);stroke-width:2.5}
@@ -191,7 +193,10 @@ async function load() {
     const living = isLiving(L);
     const spouseIds = [...new Set(recs.flatMap(r => r.spouses || []))];
     const person = {id: cid, ids, recs, spouseIds, name: cleanName(best.name), branch: best.branch || recs.map(r => r.branch).find(Boolean) || "none",
-                    likely: recs.every(r => r.prob), parents, L, living, children: []};
+                    likely: recs.every(r => r.prob), parents, L, living, children: [],
+                    // Other spellings (owner Q270, 2026-12-09): the record keeps its own
+                    // spelling; alternates show below it, smaller, in parentheses.
+                    alts: [...new Set(recs.flatMap(r => r.altNames || []))]};
     people.push(person); byId[cid] = person; ids.forEach(i => byId[i] = person);
   });
   people.forEach(p => p.parents.forEach(q => byId[q] && byId[q].children.push(p.id)));
@@ -301,7 +306,9 @@ function drawNodes(list) {
     const nm = p.name.length > 26 ? p.name.slice(0, 25) + "…" : p.name;
     nh += `<g class="node${p.likely ? " likely" : ""}" data-id="${esc(p.id)}" transform="translate(${x},${y})">
       <rect class="box" width="${NODE_W}" height="${NODE_H}" rx="8"/><rect class="bar" width="5" height="${NODE_H}" rx="2" fill="${col}"/>
-      <text class="n" x="14" y="24">${esc(nm)}</text><text class="d" x="14" y="43">${esc(lifeLine(p.L, p.living) || (p.living ? "living" : "dates not yet found"))}</text>
+      ${p.alts.length
+        ? `<text class="n" x="14" y="20">${esc(nm)}</text><text class="a" x="14" y="34">(${esc(p.alts.map(a => a.split(",")[0]).join("; ").slice(0, 34))})</text><text class="d" x="14" y="50">`
+        : `<text class="n" x="14" y="24">${esc(nm)}</text><text class="d" x="14" y="43">`}${esc(lifeLine(p.L, p.living) || (p.living ? "living" : "dates not yet found"))}</text>
       <title>${esc(p.name)}</title></g>`;
   });
   N.innerHTML = nh; onChart = new Set(list.map(p => p.id));
@@ -393,7 +400,7 @@ function select(id, center) {
   const rel = p.recs.map(r => plain(r.relation)).find(Boolean);
   const confirm = p.recs.map(r => plain(r.confirm)).find(Boolean);
   const qs = p.recs.flatMap(r => r.openQuestions || []).map(q => plain(typeof q === "string" ? q : (q.question || q.q || q.text || ""))).filter(Boolean);
-  let h = `<h2>${esc(p.name)}</h2>`;
+  let h = `<h2>${esc(p.name)}</h2>` + (p.alts.length ? `<div class="alts">(also ${p.alts.map(esc).join("; ")})</div>` : "");
   if (!living) {
     const parts = [];
     if (L.bRaw) parts.push("Born " + esc(L.bRaw));
@@ -507,7 +514,8 @@ document.getElementById("unplacedBtn").onclick = showUnplaced;
 document.getElementById("questionsBtn").onclick = showQuestions;
 document.getElementById("search").addEventListener("change", e => {
   const q = e.target.value.trim().toLowerCase(); if (!q) return;
-  const p = people.find(x => x.name.toLowerCase() === q) || people.find(x => x.name.toLowerCase().includes(q));
+  const p = people.find(x => x.name.toLowerCase() === q) || people.find(x => x.name.toLowerCase().includes(q))
+    || people.find(x => x.alts.some(a => a.toLowerCase().includes(q)));
   if (p) select(p.id, true);
 });
 window.addEventListener("resize", () => sel ? null : fit());

@@ -2,7 +2,7 @@
  "meta": {
   "schemaVersion": 15,
   "description": "Night 1 mechanically extracted BRANCHES + Sources. Night 2 mined Overview-tab Parts 43-22. Night 3 finished prose-mining Parts 21 down through 1 (including two un-numbered pre-numbering sessions and a duplicate 'Part 2' pedigree-tables box, recorded under disambiguating keys '1-addendum-jul1', '2-pinned-pedigree', '2-addendum-jul2' rather than silently merged or dropped), added 10 new persons named only in prose (Malone NY McGivney generations: Bridget Lynch, Nicholas McGivney b.~1820, Catherine McCabe, Patrick Gibny of Kilnaleck; Dooley-branch Relihan siblings: Sen. John J. Relihan Jr., Edward A. Relihan, Ann Relihan Lang, Margaret Relihan Mellott; plus Rose McBride and Sean Relihan as open-identity/probable-descendant records), and folded the Missing Links tab's 17 cards and the Search Queue tab's ~24 groups into person-linked openQuestions[] arrays (id/title/status/priority/origin/summary/exactSearches/sourceRefs) instead of leaving them as separate unstructured HTML-only content. All 43 Parts (1-43) now have a parts{} entry with sourceRefs/personRefs/summary. All 123 sources (S01-S123) are referenced somewhere in the file (as a sources{} entry plus at least one cross-reference in parts{}, a person's facts, or an openQuestions[] entry). index.html's live rendering is untouched. || 2026-08-25: added the Appel/Skerry/Cook/Spalding in-law line — Parts 44-51, sources S124-S143, and 15 person records (Elizabeth Anna Appel and her ancestry back to Clarence Edmund Skerry of Lakeville, Kings County, Nova Scotia). This research had previously been written ONLY into index.html as hand-authored session blocks, so it never reached this file — which is the source the Sources tab, the person records and the part index all render from. Derived is not source. || 2026-08-25 (b): relationships made EXPLICIT. Every person now carries `parents` (ids) and `sameAs` (the same human in another tree). They were previously implied by ahnentafel position, which had James Relihan -- annotated 'Maurice Relihan's father' -- rendering as Ann Duley's father. Also upserted the branch persons that existed only in index.html's inline BRANCHES copy and had never reached this file (grant-4, 8, 9 among them).",
-  "personRecordCount": 68,
+  "personRecordCount": 172,
   "crossRefCount": 4,
   "sourceRecordCount": 123,
   "partsMined": [
@@ -3174,9 +3174,19 @@
     40,
     41
    ],
-   "parents": [],
+   "parents": [
+    "mcgivney-father-of-bryan-and-john"
+   ],
    "sameAs": null,
-   "summary": "Bryan McGivney was born about 1808 at Creenow in Crosserlough Parish, County Cavan, and is recorded there in 1828 and 1857. His wife's first name is unknown, but she was born a Reilly. Their son Peter emigrated to Derby, Connecticut, while Andrew, Bernard and Anne stayed in Ireland. He died before 1901, and is probably a brother of John McGivney, Father McGivney's grandfather."
+   "summary": "Bryan McGivney was born about 1808 at Creenow in Crosserlough Parish, County Cavan, and is recorded there in 1828 and 1857. His wife's first name is unknown, but she was born a Reilly. Their son Peter emigrated to Derby, Connecticut, while Andrew, Bernard and Anne stayed in Ireland. He died before 1901, and is probably a brother of John McGivney, Father McGivney's grandfather.",
+   "linkNotes": [
+    {
+     "parent": "mcgivney-father-of-bryan-and-john",
+     "rule": "owner Q269 = a, 2026-12-09",
+     "from": "Peter McGivney Sr. and Patrick McGivney Sr. confirmed first cousins (Part 41, S121)",
+     "added": "2026-12-09"
+    }
+   ]
   },
   "john-mcgivney-derrylahan": {
    "id": "john-mcgivney-derrylahan",
@@ -3230,12 +3240,22 @@
     35,
     41
    ],
-   "parents": [],
+   "parents": [
+    "mcgivney-father-of-bryan-and-john"
+   ],
    "sameAs": null,
    "spouses": [
     "bridget-gibney-mcgivney"
    ],
-   "summary": "John McGivney was born about 1810 to 1815 in County Cavan and settled at Derrylahan in Crosserlough Parish, where he is recorded in 1857. With his wife Bridget Gibney he was the father of Patrick McGivney Sr., which makes him Blessed Michael McGivney's grandfather. He was probably a brother of Bryan McGivney of Creenow."
+   "summary": "John McGivney was born about 1810 to 1815 in County Cavan and settled at Derrylahan in Crosserlough Parish, where he is recorded in 1857. With his wife Bridget Gibney he was the father of Patrick McGivney Sr., which makes him Blessed Michael McGivney's grandfather. He was probably a brother of Bryan McGivney of Creenow.",
+   "linkNotes": [
+    {
+     "parent": "mcgivney-father-of-bryan-and-john",
+     "rule": "owner Q269 = a, 2026-12-09",
+     "from": "Peter McGivney Sr. and Patrick McGivney Sr. confirmed first cousins (Part 41, S121)",
+     "added": "2026-12-09"
+    }
+   ]
   },
   "bridget-gibney-mcgivney": {
    "id": "bridget-gibney-mcgivney",
@@ -6038,7 +6058,10 @@
    "spouses": [
     "marion-anna-cook-skerry"
    ],
-   "summary": "Susan Skerry Appel's father. He married Marion Cook in Cavendish, Vermont, in 1919, had three daughters, Jane, Prudence and Susan, and died in Canaan, Vermont, on 2 February 1936. His Vermont records say he was born in Chicago in 1877, but Nova Scotia birth records show a Clarence Edmund Skerry with the same parents and the same birthday born there in 1872, so where and when he was born is still an open question. He is buried at Hillcrest Cemetery in Proctorsville, Vermont."
+   "summary": "Susan Skerry Appel's father. He married Marion Cook in Cavendish, Vermont, in 1919, had three daughters, Jane, Prudence and Susan, and died in Canaan, Vermont, on 2 February 1936. His Vermont records say he was born in Chicago in 1877, but Nova Scotia birth records show a Clarence Edmund Skerry with the same parents and the same birthday born there in 1872, so where and when he was born is still an open question. He is buried at Hillcrest Cemetery in Proctorsville, Vermont.",
+   "altNames": [
+    "Clarence Edmund Skerry"
+   ]
   },
   "marion-anna-cook-skerry": {
    "id": "marion-anna-cook-skerry",
@@ -6113,7 +6136,10 @@
    "spouses": [
     "clarence-edmund-skerry"
    ],
-   "summary": "Susan Skerry Appel's mother, born on 6 August 1890 in Proctorsville, Vermont, the daughter of Merrill and Addie Cook. She married Clarence Skerry in 1919 and raised three daughters, Jane, Prudence and Susan. She joined the Daughters of the American Revolution through her Spaulding ancestor William Spalding, and died at home in Brattleboro on 21 November 1978, aged 88."
+   "summary": "Susan Skerry Appel's mother, born on 6 August 1890 in Proctorsville, Vermont, the daughter of Merrill and Addie Cook. She married Clarence Skerry in 1919 and raised three daughters, Jane, Prudence and Susan. She joined the Daughters of the American Revolution through her Spaulding ancestor William Spalding, and died at home in Brattleboro on 21 November 1978, aged 88.",
+   "altNames": [
+    "Marion A. Cook Skerry, on her own 1911 DAR application"
+   ]
   },
   "jane-skerry-shumway": {
    "id": "jane-skerry-shumway",
@@ -7166,7 +7192,10 @@
    "spouses": [
     "esther-dutton-spalding"
    ],
-   "summary": "William Spalding is the Revolutionary War ancestor of the Appel side of the family. Born in Westford, Massachusetts, on 11 September 1737, he married Esther Dutton in 1759, and in the autumn of 1777 he marched north as a corporal to support General Gates's army in the Saratoga campaign. He later settled in Cavendish, Vermont, and died there on 28 June 1805. He is Elizabeth Appel's 5th-great-grandfather, not Grant's own ancestor."
+   "summary": "William Spalding is the Revolutionary War ancestor of the Appel side of the family. Born in Westford, Massachusetts, on 11 September 1737, he married Esther Dutton in 1759, and in the autumn of 1777 he marched north as a corporal to support General Gates's army in the Saratoga campaign. He later settled in Cavendish, Vermont, and died there on 28 June 1805. He is Elizabeth Appel's 5th-great-grandfather, not Grant's own ancestor.",
+   "altNames": [
+    "Spaulding, as his descendants spelled it"
+   ]
   },
   "esther-dutton-spalding": {
    "id": "esther-dutton-spalding",
@@ -7207,7 +7236,10 @@
    "spouses": [
     "william-spalding"
    ],
-   "summary": "Esther Dutton married William Spalding on 29 November 1759 and was the mother of John Spaulding, born the next year. She was born on 22 September 1738 and died on 13 January 1813."
+   "summary": "Esther Dutton married William Spalding on 29 November 1759 and was the mother of John Spaulding, born the next year. She was born on 22 September 1738 and died on 13 January 1813.",
+   "altNames": [
+    "Spaulding"
+   ]
   },
   "john-spaulding": {
    "id": "john-spaulding",
@@ -8728,6 +8760,30 @@
    ],
    "sameAs": null,
    "summary": "Mary Demchak Shomsky's sister, born in 1918 and died in 1979, in Bridgeport. Her son became an archpriest, Father Stephen Karaffa."
+  },
+  "mcgivney-father-of-bryan-and-john": {
+   "id": "mcgivney-father-of-bryan-and-john",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "McGivney (first name unknown)",
+   "branch": "mcg",
+   "relation": "Probable father of Bryan McGivney (Creenow) and John McGivney (Derrylahan). Added 2026-12-09 at the owner's request (Desk Queue Q269 = a) so the two McGivney lines join; no record names him yet.",
+   "note": "Crosserlough Parish area, County Cavan, Ireland · dates unknown",
+   "prob": true,
+   "facts": [
+    [
+     "Why he is on the tree",
+     "Peter McGivney Sr. (Bryan's son) and Patrick McGivney Sr. (John's son) were first cousins (Part 41, S121). First cousins share grandparents, so Bryan and John were probably brothers, and this record stands for their father until a document names him."
+    ],
+    [
+     "What would confirm him",
+     "A baptism record for Bryan or John naming their father, or a Crosserlough Parish register entry linking the two households."
+    ]
+   ],
+   "parents": [],
+   "spouses": [],
+   "summary": "An unnamed McGivney of Crosserlough Parish, County Cavan, probably the father of the brothers Bryan and John McGivney. Bryan's son Peter came to Derby, Connecticut, and John's son Patrick to Waterbury, where Patrick's son became Blessed Michael McGivney. His name has not been found; he is on the tree as 'likely' so that both families connect."
   }
  },
  "sources": {
