@@ -8954,7 +8954,7 @@
    "name": "Walsh (Kristy's father, first name not yet known)",
    "branch": "grant",
    "relation": "Jessica's maternal grandfather; Diane Lindsey Walsh's husband",
-   "note": "name and dates not yet found",
+   "note": "living",
    "prob": false,
    "facts": [
     [
@@ -8966,7 +8966,7 @@
    "spouses": [
     "mother-of-kristy-walsh"
    ],
-   "summary": "Kristy and Kimmy's father, a Walsh. His first name is not yet known; added so the two sisters connect."
+   "summary": "Jessica's grandfather on her mother's side, Diane Lindsey Walsh's husband and the father of Kristy and Kimmy. Living."
   },
   "mother-of-kristy-walsh": {
    "id": "mother-of-kristy-walsh",
