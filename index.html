@@ -89,6 +89,30 @@ details.facts[open] summary::after{content:" hide"}
   #search{width:100%}
   .legend{right:62px;font-size:11.5px}
 }
+
+/* ONE-PERSON VIEW (owner, 2026-12-09): double-click someone to open a tab with only
+   that person and the people they are attached to. */
+#focus{position:absolute;inset:0;overflow:auto;background:var(--paper);padding:22px clamp(12px,3vw,40px) 40px;display:none}
+#focus.on{display:block}
+#stage:has(#focus.on) .zoom,#stage:has(#focus.on) .legend{display:none}
+#focus .back{font:500 13px Inter;color:var(--accent);cursor:pointer;text-decoration:underline}
+#focus .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:6px 0}
+#focus .lbl{font:600 11.5px Inter;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;text-align:center;margin:18px 0 4px}
+#focus .mid{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:start;margin-top:8px}
+#focus .side{display:flex;flex-direction:column;gap:10px}
+#focus .side.l{align-items:flex-end}
+#focus .side.r{align-items:flex-start}
+.fcard{width:196px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--bar,var(--line));border-radius:9px;padding:9px 12px;cursor:pointer;user-select:none}
+.fcard:hover{border-color:var(--ink)}
+.fcard .n{font:600 14px Fraunces,Georgia,serif}
+.fcard .a{font:italic 11px Inter;color:var(--muted)}
+.fcard .d{font:12px Inter;color:var(--muted)}
+.fcard .t{font:600 10.5px Inter;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:2px}
+.fcard.likely{border-style:dashed;border-left-style:solid}
+.fcard.me{width:260px;border-width:2px;border-left-width:7px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.fcard.me .n{font-size:18px}
+#focus .hint{font-size:12.5px;color:var(--muted);text-align:center;margin-top:22px}
+@media(max-width:700px){#focus .mid{grid-template-columns:1fr}#focus .side.l,#focus .side.r{align-items:center}}
 </style>
 </head>
 <body>
@@ -108,7 +132,8 @@ details.facts[open] summary::after{content:" hide"}
 <main>
   <div id="stage">
     <svg id="svg"><g id="vp"><g id="edges"></g><g id="nodes"></g></g></svg>
-    <div class="legend"><span><i class="solid"></i>documented</span><span><i class="dash"></i>likely, not yet proven</span><span>faded = not in the picked person's line</span>Drag to move · scroll to zoom · click a person</div>
+    <div class="legend"><span><i class="solid"></i>documented</span><span><i class="dash"></i>likely, not yet proven</span><span>faded = not in the picked person's line</span>Drag to move · scroll to zoom · click a person · double-click for their own page</div>
+    <div id="focus"></div>
     <div class="zoom"><button class="plain" id="zin" title="Zoom in">+</button><button class="plain" id="zout" title="Zoom out">−</button><button class="plain" id="zfit" title="Show everyone">⤢</button></div>
   </div>
   <aside id="panel"></aside>
@@ -229,6 +254,62 @@ async function load() {
     `${people.length} people · ${placed.size} in the tree · ${islands.flat().length + unplaced.length} not yet joined`;
   document.getElementById("names").innerHTML = people.map(p => `<option value="${esc(p.name)}">`).join("");
   drawChips(); render(); intro();
+  const want = new URLSearchParams(location.search).get("person");
+  if (want && byId[want]) showFocus(byId[want].id);
+}
+
+/* ONE-PERSON VIEW. ?person=<id> shows that person with their parents above,
+   brothers and sisters to the left, husband or wife to the right, and children
+   below. Click a card to move to that person; double-click opens another tab. */
+// In the one-person view a name in the side card moves the focus; otherwise it centres the chart.
+function goTo(id) {
+  if (document.getElementById("focus").classList.contains("on")) { history.replaceState(null, "", "?person=" + encodeURIComponent(id)); showFocus(id); }
+  else select(id, true);
+}
+function openPerson(id) {
+  const u = new URL(location.href); u.search = "?person=" + encodeURIComponent(id); u.hash = "";
+  window.open(u.toString(), "_blank");
+}
+function showFocus(id) {
+  const p = byId[id]; if (!p) return;
+  const box = document.getElementById("focus");
+  const card = (x, tag, me) => {
+    const col = (LINES[x.branch] || {color: "var(--none)"}).color;
+    const life = lifeLine(x.L, x.living) || (x.living ? "living" : "dates not yet found");
+    return `<div class="fcard${x.likely ? " likely" : ""}${me ? " me" : ""}" data-f="${esc(x.id)}" style="--bar:${col}" title="Click to move here · double-click for a new tab">
+      ${tag ? `<div class="t">${esc(tag)}</div>` : ""}<div class="n">${esc(x.name)}</div>
+      ${x.alts.length ? `<div class="a">(${esc(x.alts.map(a => a.split(",")[0]).join("; "))})</div>` : ""}<div class="d">${esc(life)}</div></div>`;
+  };
+  const get = ids => [...new Set(ids)].map(i => byId[i]).filter(Boolean);
+  const parents = get(p.parents);
+  const spouses = get([...p.spouseIds.map(i => byId[i]?.id), ...p.children.flatMap(c => byId[c].parents)].filter(q => q && q !== p.id));
+  const kids = get(p.children).sort((a, b) => (+a.L.by || 9999) - (+b.L.by || 9999));
+  const sibs = get(parents.flatMap(q => q.children).filter(c => c !== p.id)).sort((a, b) => (+a.L.by || 9999) - (+b.L.by || 9999));
+  const half = s => p.parents.length > 1 && !p.parents.every(q => s.parents.includes(q)) ? "half-sibling" : "";
+  const wed = s => p.spouseIds.includes(s.id) || byId[s.id].spouseIds.includes(p.id) ? "married" : "children together";
+  box.innerHTML = `<span class="back" id="fback">← the whole tree</span>
+    <div class="lbl">Parents</div>
+    <div class="row">${parents.length ? parents.map(x => card(x, "")).join("") : '<span class="sub">Not yet known</span>'}</div>
+    <div class="mid">
+      <div class="side l">${sibs.length ? '<div class="lbl" style="margin-top:0">Brothers and sisters</div>' + sibs.map(x => card(x, half(x))).join("") : ""}</div>
+      <div>${card(p, "", true)}</div>
+      <div class="side r">${spouses.length ? '<div class="lbl" style="margin-top:0">Husband or wife</div>' + spouses.map(x => card(x, wed(x))).join("") : ""}</div>
+    </div>
+    <div class="lbl">Children</div>
+    <div class="row">${kids.length ? kids.map(x => card(x, "")).join("") : '<span class="sub">None recorded</span>'}</div>
+    <div class="hint">Click a name to move to that person · double-click to open them in a new tab · the card on the right has their story and sources</div>`;
+  box.classList.add("on");
+  document.title = p.name + " · The Kozak Family Tree";
+  select(p.id, false);
+  box.querySelectorAll(".fcard").forEach(el => {
+    let t = null;
+    el.addEventListener("click", () => { clearTimeout(t); t = setTimeout(() => {
+      history.replaceState(null, "", "?person=" + encodeURIComponent(el.dataset.f)); showFocus(el.dataset.f); box.scrollTop = 0; }, 220); });
+    el.addEventListener("dblclick", () => { clearTimeout(t); openPerson(el.dataset.f); });
+  });
+  document.getElementById("fback").onclick = () => {
+    box.classList.remove("on"); history.replaceState(null, "", location.pathname); document.title = "The Kozak Family Tree"; select(p.id, true);
+  };
 }
 
 function drawChips() {
@@ -312,7 +393,10 @@ function drawNodes(list) {
       <title>${esc(p.name)}</title></g>`;
   });
   N.innerHTML = nh; onChart = new Set(list.map(p => p.id));
-  N.querySelectorAll(".node").forEach(el => el.addEventListener("click", ev => { ev.stopPropagation(); select(el.dataset.id, false); }));
+  N.querySelectorAll(".node").forEach(el => {
+    el.addEventListener("click", ev => { ev.stopPropagation(); select(el.dataset.id, false); });
+    el.addEventListener("dblclick", ev => { ev.stopPropagation(); openPerson(el.dataset.id); });
+  });
 }
 
 const GEN_NAMES = ["", "Parents", "Grandparents", "Great-grandparents", "2nd great-grandparents", "3rd great-grandparents",
@@ -432,7 +516,7 @@ function select(id, center) {
       `<div class="src">${esc(plain(s.type) || "Record")}${s.citation ? ": " + esc(plain(s.citation)) : ""}${s.date ? `, ${esc(s.date)}` : ""}<div class="k">${esc(s.confidence || "")}${s.clue ? " · " + esc(plain(s.clue)) : ""}</div></div>`).join("")}</details>`;
   const panel = document.getElementById("panel");
   panel.innerHTML = h; panel.scrollTop = 0;
-  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
+  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => goTo(a.dataset.go));
 }
 
 function intro() {
@@ -448,7 +532,7 @@ function intro() {
       <div class="find"><b>A line into Québec.</b> ${link("merrill-alonzo-cook")} was born in 1855 at Iron Hill, Québec; the Skerry family's Canadian story runs through him, not Nova Scotia.</div>
     </div>
     <div class="sect"><h3>Start with</h3><div class="rel">${["grant-1"].map(link).join("")}</div></div></div>`;
-  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
+  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => goTo(a.dataset.go));
 }
 
 
@@ -473,7 +557,7 @@ function showQuestions() {
   const panel = document.getElementById("panel");
   panel.innerHTML = `<h2>Open questions</h2><p class="sub">What the family history still doesn't know, and the single record or visit that would answer each.</p>` +
     QUESTIONS.map(([id, q, how]) => `<div class="find"><b>${esc(q)}</b><div style="margin-top:4px">${esc(how)}</div><div style="margin-top:4px">${link(id)}</div></div>`).join("");
-  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
+  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => goTo(a.dataset.go));
 }
 
 function showUnplaced() {
@@ -483,7 +567,7 @@ function showUnplaced() {
     <p class="sub">People the research has found who aren't yet linked to the main family. They're kept here until a record joins them.</p>
     ${islands.length ? `<div class="sect"><h3>Branches waiting for a link</h3>${islands.map(g => `<div class="find">${g.map(p => link(p.id)).join(" · ")}</div>`).join("")}</div>` : ""}
     <div class="sect"><h3>Single people</h3><div class="list">${unplaced.map(p => `<div>${link(p.id)}</div>`).join("")}</div></div>`;
-  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => select(a.dataset.go, true));
+  panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => goTo(a.dataset.go));
 }
 
 /* pan and zoom */
