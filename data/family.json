@@ -456,6 +456,10 @@
     [
      "A loose thread",
      "He is not linked as Mary's spouse on her memorial, and her mother's 1966 obituary calls her 'Mrs. Mary Werner'. See S197."
+    ],
+    [
+     "His mother's obituary names him (S208)",
+     "Mrs. Katherine Shomsky, 83, widow of William Shomsky, died in October 1962; her Bridgeport Post obituary lists her sons John of Southbury and Michael and Frank Shomsky of Bridgeport, and three daughters. Katherine is Catharina 'Kattie' Mlynarczyk, and William is Basilius Somszky of Kyjov, Slovakia. That makes them very probably Michael's parents, and Kyjov the family's village."
     ]
    ],
    "confirm": null,
@@ -465,9 +469,20 @@
     52,
     61
    ],
-   "parents": [],
+   "parents": [
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky"
+   ],
    "sameAs": null,
-   "summary": "Born in 1909 or 1910 (his gravestone and his daughter's memorial disagree by a year). He lived in the Bridgeport and Shelton area, died in Shelton on 8 January 1989, and is buried in the Saint John the Baptist Orthodox Cemetery in Stratford. Who his own parents were is not yet established."
+   "summary": "Born in 1909 or 1910 (his gravestone and his daughter's memorial disagree by a year). He lived in the Bridgeport and Shelton area, died in Shelton on 8 January 1989, and is buried in the Saint John the Baptist Orthodox Cemetery in Stratford. Who his own parents were is not yet established. His mother's 1962 obituary makes his parents very probably William (Basilius) Shomsky, from Kyjov in Slovakia, who died in 1914, and Katherine (Kattie) Mlynarczyk.",
+   "linkNotes": [
+    {
+     "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
+     "rule": "probable, 2026-12-09",
+     "from": "S208: obituary of Mrs. Katherine Shomsky, 83, widow of William Shomsky (Bridgeport Post, Oct 1962), names sons John, MICHAEL and Frank Shomsky of Bridgeport; S196: Basilius Somszky = William Shomsky, married Catharina (Kattie) 1899; the only Michael Shomsky in CT deaths; same Stratford cemetery. Obituary read from OCR snippets, so probable.",
+     "added": "2026-12-09"
+    }
+   ]
   },
   "grant-11": {
    "id": "grant-11",
@@ -8551,6 +8566,14 @@
     [
      "CONFIRMS the S147 candidate",
      "GEORGE DEMCHAK d. 24 January 1977 Bridgeport in the CT death index is him — exact date match against the gravestone."
+    ],
+    [
+     "Obituary (S209)",
+     "Bridgeport Post, 26 January 1977: George Demchak Sr., of Kent Avenue, 85, died in Bridgeport Hospital; husband of the late Helen 'Kotch' Demchak; services at St. John the Baptist Carpatho-Russian Orthodox Greek Catholic Church. The snippets did not show his birthplace."
+    ],
+    [
+     "A possible sister and village (S210, not linked)",
+     "Anna Demchak Semanchik, who died in Bridgeport in December 1964, was born in JASTREB, Czechoslovakia, and left brothers George and Michael Demchak of Bridgeport and John Demchak in Czechoslovakia. She may be George Sr.'s sister, which would make Jastreb (Jastrabie, eastern Slovakia) the Demchak village; but George Sr.'s own sons were also George and Michael, so this is not settled."
     ]
    ],
    "confirm": null,
@@ -8596,6 +8619,10 @@
     [
      "RESOLVES THE TWO-HELENS PROBLEM",
      "S147 could not choose between a Helen Demchak dying 23 Jan 1966 and one dying 22 May 1972. It is the 1966 one. The 1972 woman is Helen SEMANCHIK Demchak, a different man's wife, buried in the same cemetery (S193)."
+    ],
+    [
+     "Spelled KOTCH (S209)",
+     "Her husband's 1977 obituary calls her 'the late Helen Kotch Demchak'. Kotch may be the paper's or the OCR's spelling of Kosch (Slovak Koč, Hungarian Kocs)."
     ]
    ],
    "confirm": null,
@@ -8609,6 +8636,9 @@
    "summary": "Born 12 May 1894 in the Carpatho-Rusyn region, recorded as Hungary on her grave and Czechoslovakia in her obituary (it was one before 1918 and the other after). She married George Demchak in 1914 and died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71.",
    "spouses": [
     "george-demchak-sr"
+   ],
+   "altNames": [
+    "Helen Kotch"
    ]
   },
   "helen-semanchik-demchak": {
@@ -8652,7 +8682,7 @@
    "kind": "prose",
    "name": "Basilius “Wasko” Somszky (William Shomsky)",
    "branch": "kozak",
-   "relation": "POSSIBLE great-great-grandfather — Michael Shomsky's likely father, NOT established",
+   "relation": "PROBABLE great-great-grandfather: Michael Shomsky's father (his widow's 1962 obituary names Michael as her son)",
    "note": "b.Jul 22 1876 Kyjov, Stará Ľubovňa, Slovakia · d.Aug 7 1914 Bridgeport CT",
    "prob": true,
    "facts": [
@@ -8675,6 +8705,10 @@
     [
      "WHY HE IS ONLY POSSIBLE",
      "No memorial links him to Michael Shomsky. Read S196 before using this: the fit is good and it is still an inference."
+    ],
+    [
+     "Named as the late husband (S208)",
+     "His widow's obituary, October 1962, calls her 'Mrs. Katherine Shomsky, widow of William Shomsky', and lists sons John, Michael and Frank and daughters Mary, Susan and Catherine."
     ]
    ],
    "confirm": null,
@@ -8691,7 +8725,7 @@
    "spouses": [
     "catharina-mlynarczyk-shomsky"
    ],
-   "summary": "Basilius 'Wasko' Somszky, known in America as William Shomsky, was born at Kyjov in north-eastern Slovakia on 22 July 1876. He married Catharina Mlynarczyk in 1899 and died in Bridgeport on 7 August 1914, aged 38. He may be Michael Shomsky's father, which would make him Grant's great-great-grandfather, but no record yet proves it."
+   "summary": "Basilius 'Wasko' Somszky, known in America as William Shomsky, was born at Kyjov in north-eastern Slovakia on 22 July 1876. He married Catharina Mlynarczyk in 1899 and died in Bridgeport on 7 August 1914, aged 38. He may be Michael Shomsky's father, which would make him Grant's great-great-grandfather, but no record yet proves it. His widow's 1962 obituary names their son Michael, so he is now very probably Grant's great-great-grandfather."
   },
   "catharina-mlynarczyk-shomsky": {
    "id": "catharina-mlynarczyk-shomsky",
@@ -8700,7 +8734,7 @@
    "kind": "prose",
    "name": "Catharina “Kattie” (Mlynarczyk) Shomsky",
    "branch": "kozak",
-   "relation": "POSSIBLE great-great-grandmother — Michael Shomsky's likely mother, NOT established",
+   "relation": "PROBABLE great-great-grandmother: Michael Shomsky's mother (her 1962 obituary names him)",
    "note": "b.Sep 28 1879 · d.Oct 18 1962 · Saint John the Baptist Orthodox Cemetery, Stratford CT (Find a Grave cemetery 103638)",
    "prob": true,
    "facts": [
@@ -8723,6 +8757,10 @@
     [
      "Status",
      "Possible only — see S196."
+    ],
+    [
+     "Obituary (S208)",
+     "Bridgeport Post, October 1962: Mrs. Katherine Shomsky, 83, of 188 Ohio Avenue, widow of William Shomsky, born in Czechoslovakia, more than 50 years in Bridgeport; sons John (Southbury), Michael and Frank (Bridgeport); daughters Mrs. Mary Plavnicky, Mrs. Susan Schmilz [OCR] and Mrs. Catherine Bracket; nine grandchildren, seven great-grandchildren."
     ]
    ],
    "confirm": null,
@@ -8736,7 +8774,10 @@
    "spouses": [
     "basilius-somszky"
    ],
-   "summary": "Catharina 'Kattie' Mlynarczyk married Basilius Somszky in 1899. She was born on 28 September 1879 and died on 18 October 1962, and is buried in the Orthodox cemetery in Stratford. She may be Michael Shomsky's mother, but that is not proven."
+   "summary": "Catharina 'Kattie' Mlynarczyk married Basilius Somszky in 1899. She was born on 28 September 1879 and died on 18 October 1962, and is buried in the Orthodox cemetery in Stratford. She may be Michael Shomsky's mother, but that is not proven. Her obituary in October 1962, as Mrs. Katherine Shomsky, names her son Michael among six children, so she is very probably Grant's great-great-grandmother.",
+   "altNames": [
+    "Katherine Shomsky"
+   ]
   },
   "johannes-somszky": {
    "id": "johannes-somszky",
@@ -9743,6 +9784,186 @@
      "parent": "george-orwat + emily-orwat",
      "rule": "probable, 2026-12-09",
      "from": "S205: named as Emily Orwat's child in her 1975 death notice; in the 1930/1940 Cicero household (day session, FamilySearch).",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "john-shomsky": {
+   "id": "john-shomsky",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Shomsky",
+   "branch": "kozak",
+   "relation": "Michael Shomsky's brother",
+   "note": "Bridgeport CT, 1962",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S208)",
+     "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary (John of Southbury). Spellings as read from the newspaper's OCR."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Shomsky, a child of William and Katherine Shomsky of Bridgeport, and so Michael Shomsky's brother. Named in their mother's 1962 obituary.",
+   "linkNotes": [
+    {
+     "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
+     "rule": "probable, 2026-12-09",
+     "from": "S208: named as Katherine Shomsky's child in her 1962 obituary (OCR snippets).",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "frank-shomsky": {
+   "id": "frank-shomsky",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Frank Shomsky",
+   "branch": "kozak",
+   "relation": "Michael Shomsky's brother",
+   "note": "Bridgeport CT, 1962",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S208)",
+     "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary. Spellings as read from the newspaper's OCR."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Frank Shomsky, a child of William and Katherine Shomsky of Bridgeport, and so Michael Shomsky's brother. Named in their mother's 1962 obituary.",
+   "linkNotes": [
+    {
+     "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
+     "rule": "probable, 2026-12-09",
+     "from": "S208: named as Katherine Shomsky's child in her 1962 obituary (OCR snippets).",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "mary-shomsky-plavnicky": {
+   "id": "mary-shomsky-plavnicky",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Shomsky) Plavnicky",
+   "branch": "kozak",
+   "relation": "Michael Shomsky's sister",
+   "note": "Bridgeport CT, 1962",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S208)",
+     "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary. Spellings as read from the newspaper's OCR."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Mary, a child of William and Katherine Shomsky of Bridgeport, and so Michael Shomsky's sister. Named in their mother's 1962 obituary.",
+   "linkNotes": [
+    {
+     "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
+     "rule": "probable, 2026-12-09",
+     "from": "S208: named as Katherine Shomsky's child in her 1962 obituary (OCR snippets).",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "susan-shomsky": {
+   "id": "susan-shomsky",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susan (Shomsky) Schmilz",
+   "branch": "kozak",
+   "relation": "Michael Shomsky's sister (married surname as read from OCR)",
+   "note": "Bridgeport CT, 1962",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S208)",
+     "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary. Spellings as read from the newspaper's OCR."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Susan, a child of William and Katherine Shomsky of Bridgeport, and so Michael Shomsky's sister. Named in their mother's 1962 obituary.",
+   "linkNotes": [
+    {
+     "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
+     "rule": "probable, 2026-12-09",
+     "from": "S208: named as Katherine Shomsky's child in her 1962 obituary (OCR snippets).",
+     "added": "2026-12-09"
+    }
+   ]
+  },
+  "catherine-shomsky-bracket": {
+   "id": "catherine-shomsky-bracket",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Catherine (Shomsky) Bracket",
+   "branch": "kozak",
+   "relation": "Michael Shomsky's sister",
+   "note": "Bridgeport CT, 1962",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S208)",
+     "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary. Spellings as read from the newspaper's OCR."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Catherine, a child of William and Katherine Shomsky of Bridgeport, and so Michael Shomsky's sister. Named in their mother's 1962 obituary.",
+   "linkNotes": [
+    {
+     "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
+     "rule": "probable, 2026-12-09",
+     "from": "S208: named as Katherine Shomsky's child in her 1962 obituary (OCR snippets).",
      "added": "2026-12-09"
     }
    ]
@@ -13504,6 +13725,66 @@
     "helen-semanchik-demchak"
    ],
    "url": "https://www.statueofliberty.org/arrival-search/"
+  },
+  "S208": {
+   "num": 208,
+   "person": "Mrs. Katherine Shomsky, 83, widow of William Shomsky: obituary, Bridgeport Post, October 1962, naming her son MICHAEL Shomsky of Bridgeport",
+   "relatedPerson": "Michael Shomsky; Catharina 'Kattie' (Mlynarczyk) Shomsky; Basilius 'William' Somszky",
+   "clue": "The first document that names Michael Shomsky as a son of Katherine, widow of William Shomsky",
+   "type": "Contemporary newspaper obituary (Tier 2), read through search-engine OCR snippets",
+   "citation": "The Bridgeport Post, obituary of Mrs. Katherine Shomsky, of 188 Ohio Avenue, Bridgeport; Newspapers.com page 60190800 (https://www.newspapers.com/newspage/60190800/). The page is behind the Newspapers.com paywall; its OCR text was read through web-search snippets on 2026-12-09, not from the page image.",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "WHAT THE SNIPPETS GIVE (two reads agree): Mrs. Katherine Shomsky, 83, of 188 Ohio Avenue, widow of William Shomsky, died in Bridgeport Hospital; born in Czechoslovakia and in the city more than 50 years; survived by three sons, John of Southbury, and Michael and Frank Shomsky of Bridgeport; three daughters, Mrs. Mary Plavnicky, Mrs. Susan Schmilz [OCR; perhaps Schmitz] and Mrs. Catherine Bracket, all of Bridgeport; nine grandchildren and seven great-grandchildren. THE DATE: the snippet reader guessed 1967 from the page, but the age fixes it: Catharina 'Kattie' Shomsky, born 28 September 1879, died 18 October 1962 (Find a Grave, S196) and was 83 then; in 1967 she would have been 88. So this is her obituary, October 1962. WHY IT MATTERS: Basilius Somszky's memorial already says he was known in America as WILLIAM SHOMSKY and married Catharina (Kattie) in 1899 (S196). This notice makes Katherine, widow of William Shomsky, the mother of a Michael Shomsky of Bridgeport. Grant's great-grandfather Michael Shomsky (1909/1910-1989) is the only Michael Shomsky in the Connecticut death index and is buried in the same Stratford Orthodox cemetery as Kattie. It also resolves the S196 puzzle: John and Frank are her sons, Edward (1905-1996) is not named and is probably a cousin. WHY STILL PROBABLE: an obituary is not a birth or baptism record, and the text was read from OCR. Michael's own birth record (Bridgeport, 1909/1910) or his Social Security application would name both parents.",
+   "dataQuirk": "OCR spellings (Schmilz, Bracket, Soulhbury, Prank) should be checked on the page image.",
+   "personRefs": [
+    "grant-10",
+    "catharina-mlynarczyk-shomsky",
+    "basilius-somszky",
+    "john-shomsky",
+    "frank-shomsky",
+    "mary-shomsky-plavnicky",
+    "susan-shomsky",
+    "catherine-shomsky-bracket"
+   ],
+   "url": "https://www.newspapers.com/newspage/60190800/"
+  },
+  "S209": {
+   "num": 209,
+   "person": "George Demchak Sr., 85: obituary, Bridgeport Post, 26 January 1977, page 63",
+   "relatedPerson": "George Michael Demchak Sr.; Helen (Kosch) Demchak",
+   "clue": "Confirms his death and church, and spells his wife's maiden name KOTCH",
+   "type": "Contemporary newspaper obituary (Tier 2), read through search-engine OCR snippets",
+   "citation": "The Bridgeport Post, 26 January 1977, page 63, obituary of George Demchak Sr., of Kent Avenue, Bridgeport; Newspapers.com page 60190803 (https://www.newspapers.com/newspage/60190803/). The page is behind the Newspapers.com paywall; its OCR text was read through web-search snippets on 2026-12-09, not from the page image.",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "WHAT THE SNIPPETS GIVE: George Demchak Sr., of [3?] Kent Avenue, 85, died Monday [24 January 1977] in Bridgeport Hospital; husband of the late Helen Kotch Demchak; services at St. John the Baptist Carpatho-Russian Orthodox Greek Catholic Church. The snippets did not show his birthplace. Matches our record (born 20 September 1891, died 24 January 1977, Bridgeport). The maiden name appears as KOTCH, which may be the OCR or the paper's spelling of Kosch (in Slovak and Rusyn, Koč or Kocs would be pronounced 'Kotch'). Records keep their own spelling.",
+   "dataQuirk": null,
+   "personRefs": [
+    "george-demchak-sr",
+    "helen-kosch-demchak"
+   ],
+   "url": "https://www.newspapers.com/newspage/60190803/"
+  },
+  "S210": {
+   "num": 210,
+   "person": "Anna Demchak Semanchik: obituary, Bridgeport Post and Bridgeport Telegram, December 1964: born in JASTREB, Czechoslovakia; brothers George and Michael Demchak of Bridgeport and John Demchak in Czechoslovakia",
+   "relatedPerson": "George Michael Demchak Sr. (possible sister); the Demchak family's village",
+   "clue": "A named village, Jastreb, for a Demchak of Bridgeport with brothers named George and Michael",
+   "type": "Contemporary newspaper obituary (Tier 2 for her; Tier 3 for any link to George Sr.)",
+   "citation": "The Bridgeport Post, early December 1964, obituary of Anna Demchak Semanchik, wife of Andrew Semanchik, of 728 Shelton Street, died at Park City Hospital; a second version in the Bridgeport Telegram lists the same brothers. Found through web-search snippets of Newspapers.com pages on 2026-12-09; The page is behind the Newspapers.com paywall; its OCR text was read through web-search snippets on 2026-12-09, not from the page image.",
+   "date": "2026-12-09",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "WHAT THE SNIPPETS GIVE: Anna Demchak Semanchik, wife of Andrew Semanchik of 728 Shelton Street, died at Park City Hospital; born in JASTREB, Czechoslovakia, and had lived in Bridgeport many years; survived by brothers George and Michael Demchak of Bridgeport and John Demchak of Czechoslovakia. THE ATTRACTION: a Demchak sister married into the Semanchik family, and Joseph Demchak Sr.'s wife was also a Semanchik (Helen Semanchik Demchak, 1889-1972, same cemetery), so the two families intermarried; if Anna was George Sr.'s sister, the Demchak village is Jastreb (Jastrabie; there are several in eastern Slovakia, e.g. Jastrabie nad Topľou in the Vranov district, a Rusyn and Slovak Greek Catholic area). THE PROBLEM, stated plainly: in 1964 George Sr. (born 1891) was alive in Bridgeport, but so were his SONS George Jr. and Michael G. Demchak. 'Brothers George and Michael of Bridgeport' fits either pair, and a brother still living in Czechoslovakia fits an immigrant generation better. Not linked to anyone. George Sr.'s naturalization papers or WWII draft card, which state his birthplace, would settle whether Jastreb is the family's village.",
+   "dataQuirk": null,
+   "personRefs": [
+    "george-demchak-sr",
+    "helen-semanchik-demchak"
+   ],
+   "url": null
   }
  },
  "businesses": {
