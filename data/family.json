@@ -9195,11 +9195,11 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Estelle Horton",
+   "name": "Estelle (Orwat) Horton",
    "branch": "grant",
    "relation": "Jessica Horton Kozak's paternal grandmother; David Christopher Horton's mother",
    "note": "dates not yet found",
-   "prob": false,
+   "prob": true,
    "facts": [
     [
      "Source",
@@ -9208,11 +9208,19 @@
     [
      "Name",
      "Went by Estelle Horton. Grant: she had an old Polish name that may or may not have been legally changed at some point in her life."
+    ],
+    [
+     "Birth surname (probable)",
+     "ORWAT: the California Birth Index (1905-1995) gives Orwat as the mother's maiden name on her sons' entries (Los Angeles). FamilySearch, searched 2026-12-09. Fits Grant's 'old Polish name'."
+    ],
+    [
+     "A candidate, not yet linked",
+     "Estelle ('Stella') Orwat, born about 1925 in Illinois, daughter of George and Emily Orwat, in Cicero, Illinois in the 1930 and 1940 censuses (FamilySearch). Same name and a fitting age; nothing yet ties her to the Hortons."
     ]
    ],
    "parents": [],
    "spouses": [],
-   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton but was born with a Polish name, not yet found, that may or may not have been changed legally."
+   "summary": "Jessica's grandmother on her father's side, David Horton's mother. She went by Estelle Horton; her birth surname was probably Orwat, a Polish name, from the California birth index entries for her sons. Where she was born is not yet proven: an Estelle (Stella) Orwat born about 1925 in Cicero, Illinois, daughter of George and Emily Orwat, is a candidate."
   }
  },
  "sources": {
