@@ -8973,26 +8973,26 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Diane Lindsey Walsh",
+   "name": "Diane (Lindsey) Walsh",
    "branch": "grant",
    "relation": "Jessica Horton Kozak's maternal grandmother; mother of Kristy (Walsh) Horton and Kimmy (Walsh) Parker",
    "note": "dates not yet found",
-   "prob": false,
+   "prob": true,
    "facts": [
     [
      "Source",
-     "Family knowledge from Grant Kozak, 2026-12-09"
+     "Family knowledge from Grant Kozak, 2026-12-09: 'Diane Lindsey Walsh'"
     ],
     [
-     "Name",
-     "Diane Lindsey Walsh, as Grant gives it. Whether Lindsey is her middle name or her maiden name is not yet known."
+     "Maiden name (probable)",
+     "LINDSEY: the California Birth Index (1905-1995) gives Lindsey as the mother's maiden name on her daughters' Los Angeles birth entries. FamilySearch, searched 2026-12-09."
     ]
    ],
    "parents": [],
    "spouses": [
     "walsh-father-of-kristy"
    ],
-   "summary": "Jessica's grandmother on her mother's side, the mother of Kristy and Kimmy. Whether Lindsey was her middle or maiden name, and her dates, are still to be found."
+   "summary": "Jessica's grandmother on her mother's side, the mother of Kristy and Kimmy. She was born Diane Lindsey, from the California birth index entries for her daughters in Los Angeles. Her own dates are still to be found."
   },
   "kimmy-walsh-parker": {
    "id": "kimmy-walsh-parker",
