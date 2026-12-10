@@ -395,6 +395,18 @@
     [
      "Her mother's maiden name, probably Gill (S199)",
      "Frank Ustaseski's wife is named as Mary Gill on Jane's Social Security record, and a Gill lived with them as Frank's brother-in-law. The 'M. G.' on the Divine Providence headstone of Mary Ustaszewska (died 1937) fits Mary Gill."
+    ],
+    [
+     "Parents CONFIRMED (S222, S198, S224)",
+     "Helen appears as Frank Ustaseski's daughter in three censuses in a row: 1930 (aged 7, with her mother Mary), 1940 (17, Frank widowed) and 1950 (27, single, a secretary, at home with her father). The household was on Golden Street, Norwich, next to the Kozaks; she married John J. Kozak in 1955."
+    ],
+    [
+     "Birth year question (S222, S198, S224)",
+     "All three censuses fit a birthday in late September 1922, not 1924: aged 7 in April 1930, 17 in April 1940, 27 in April 1950. Our 25 Sep 1924 may have the year wrong. Her Social Security record would settle it."
+    ],
+    [
+     "Grandparents (S220)",
+     "Her father's parents were Paul (Paweł) and Adolpha Ustaszewski; her mother's parents were Michael Gill and Marcella, all named on her parents' 1913 Norwich marriage."
     ]
    ],
    "confirm": null,
@@ -409,7 +421,7 @@
     "mary-ustaszewski"
    ],
    "sameAs": null,
-   "summary": "Born 25 September 1924. She married John Kozak in November 1955, the 'Golden Street neighbor' in Norwich, and they raised their children there. Grant remembers her dying when he was about eight, and the state death index has a Helen Kozak dying in New London on 4 January 1999, which fits, so that is the likely date. A look at the family headstone in Divine Providence Cemetery, or a word from Mark, would confirm it. Her parents were most likely Frank Ustaseski, a Polish-born widower, and Mary Gill, who died in 1937: the 1940 census lists Helen as Frank's daughter on Golden Street with her sister Jane.",
+   "summary": "Born 25 September 1924. She married John Kozak in November 1955, the 'Golden Street neighbor' in Norwich, and they raised their children there. Grant remembers her dying when he was about eight, and the state death index has a Helen Kozak dying in New London on 4 January 1999, which fits, so that is the likely date. A look at the family headstone in Divine Providence Cemetery, or a word from Mark, would confirm it. Her parents were Frank Ustaseski, born in Łomża, Poland, in 1884, and Mary Gill, who died in 1937: the censuses of 1930, 1940 and 1950 all list Helen as Frank's daughter on Golden Street, Norwich, next door to the Kozaks. Her grandparents were Paul and Adolpha Ustaszewski and Michael and Marcella Gill.",
    "spouses": [
     "grant-6"
    ],
@@ -419,6 +431,12 @@
      "rule": "probable, 2026-12-09",
      "added": "2026-12-09",
      "from": "S198: 1940 census, Norwich, Golden Street district: Helen S., 17, daughter of Frank Ustaseski (widowed), with sister Jane M. and uncle William Gill. S199: Frank's wife was Mary Gill. S146/S154: M. G. Ustaszewska died in Norwich 6 Sep 1937. Held at probable: Helen's census age is two years off her recorded birth date and no record yet names her mother."
+    },
+    {
+     "parent": "frank-ustaseski + mary-ustaszewski",
+     "rule": "confirmed (three censuses), 2026-12-10",
+     "added": "2026-12-10",
+     "from": "S222 (1930: Helen, 7, daughter of Frank and Mary Ustaski), S198 (1940: Helen S., 17, daughter of widowed Frank), S224 (1950: Helen S., 27, single, daughter of Frank), all on or beside Golden Street, Norwich, where John J. Kozak's family lived (S217, S219); FamilySearch's index of John J. Kozak's obituary names his wife as Helen Ustaseski. Mary's maiden name Gill: S220 marriage + S199. The only loose end is Helen's birth YEAR (censuses point to 1922-23, our record says 1924)."
     }
    ]
   },
@@ -626,6 +644,18 @@
     [
      "Leads this opens",
      "As a non-citizen soldier he could naturalize quickly in 1918 (often at Camp Devens): look for his naturalization in the U.S. District Court, Boston, or the Norwich/New London courts. A veteran who died in 1950 may also have a VA headstone application (gives birth date and unit) and a BIRLS veteran file (VA)."
+    ],
+    [
+     "WWII draft card, 1942 (S216)",
+     "'Nicholas John Kozak', 103 Golden St., Norwich; born Sept. 22 1893 at WILNO, Poland (his own statement); 48; worked at the Ahearn Textile Print Shop, Occum; 5 ft 4, hazel eyes, brown hair, scar on left arm. This settles his birth date as 22 Sep 1893 and his birthplace as Wilno."
+    ],
+    [
+     "Father John Kozak (S218, S217)",
+     "His father John Kozak, a widower born about 1860, lived with him in Norwich in 1930 (68) and 1940 (80)."
+    ],
+    [
+     "Censuses (S218, S217)",
+     "1930: Nicholas Kozak, 36, with Annie (35) and John, Jennie, Marion. 1940: 47, same house as 1935, in the Golden Street district next to the Ustaseskis."
     ]
    ],
    "confirm": null,
@@ -656,12 +686,22 @@
      ]
     }
    ],
-   "parents": [],
+   "parents": [
+    "john-kozak-wilno"
+   ],
    "sameAs": null,
-   "summary": "Born 22 September 1893, recorded as Wilno (today's Vilnius, Lithuania). He was part of the Polish community around Divine Providence church in Norwich and died there on 8 March 1950. When and how he came to America has not been found. Drafted from 627 North Main Street, Greeneville, in 1917 as Mikolaj Kozak, he served in the U.S. Army at home until January 1919; his service record gives his birthplace as 'Dogowzy, Poland' and implies he was born in 1892. In 1920 he stood as a cousin of the bride at a Russian Orthodox wedding in Greeneville.",
+   "summary": "Born 22 September 1893, recorded as Wilno (today's Vilnius, Lithuania). He was part of the Polish community around Divine Providence church in Norwich and died there on 8 March 1950. When and how he came to America has not been found. Drafted from 627 North Main Street, Greeneville, in 1917 as Mikolaj Kozak, he served in the U.S. Army at home until January 1919; his service record gives his birthplace as 'Dogowzy, Poland' and implies he was born in 1892. In 1920 he stood as a cousin of the bride at a Russian Orthodox wedding in Greeneville. His own 1942 draft card gives his birth as 22 September 1893 at Wilno, Poland, and the censuses of 1930 and 1940 show his widowed father, John Kozak, living with the family in Norwich.",
    "altNames": [
     "Micholaj Kozak",
     "Mikolaj Kozak"
+   ],
+   "linkNotes": [
+    {
+     "parent": "john-kozak-wilno",
+     "rule": "confirmed (census), 2026-12-10",
+     "added": "2026-12-10",
+     "from": "S218 (1930) and S217 (1940): John Kozak listed as 'Father' of the head of household Nicholas Kozak, Norwich; matches the earlier index entry 'father John Kozak' and Nicholas's middle name John (S216)."
+    }
    ]
   },
   "grant-13": {
@@ -698,6 +738,14 @@
     [
      "A cluster recorded with no claim attached",
      "Four Byczkowskas — Kazimir, Jozef, Helena and Rozalia — arrived together on 21 August 1900 from Sereje, now Seirijai in southern Lithuania. That is the right region for a family connected to Wilno. Nothing links them to Anna (S187)."
+    ],
+    [
+     "1950 census (S219)",
+     "Anna J. Kozak, 55, born Poland, WIDOWED, head of household in Norwich with John J., Jennie A. and Marion B.; citizenship: NO. So she had not naturalized by 1950."
+    ],
+    [
+     "Earlier censuses (S218, S217)",
+     "1930: Annie Kozak, 35; 1940: Anna, 45, both born Poland. Her parents are named in none of them."
     ]
    ],
    "confirm": null,
@@ -6701,9 +6749,9 @@
    "kind": "prose",
    "name": "Frank Ustaseski",
    "branch": "kozak",
-   "relation": "Probable father of Helen Ustaseski Kozak (was: candidate)",
-   "note": "b. 15 Mar 1884, Poland · d. Feb 12 1956 Norwich CT · Golden Street area, Norwich, 1935-1940",
-   "prob": true,
+   "relation": "Father of Helen Ustaseski Kozak (confirmed 2026-12-10)",
+   "note": "b. 15 Mar 1884, Łomża, Poland · d. Feb 12 1956 Norwich CT · arrived 1905 · 118 Golden St. Ext., Norwich",
+   "prob": false,
    "facts": [
     [
      "Death",
@@ -6740,6 +6788,22 @@
     [
      "Death, with middle initial (S200)",
      "Frank J. Ustaseski, 12 February 1956, Norwich. A FamilySearch user tree calls him Frank Joseph and attaches the 1930 census (as Frank Ustaski) and the 1950 census (as Frank Ustasiewski); not yet opened."
+    ],
+    [
+     "Birthplace ŁOMŻA (S221)",
+     "His 1942 draft card, in his own registration: born 15 March 1884 at Łomża, Poland; living at 118 Golden St. Ext.; working for the American Woolen Co. at Thamesville; signed 'Frank Józef Ustaseski'."
+    ],
+    [
+     "Marriage, 1913 (S220)",
+     "Married Mary Gill at Norwich on 4 February 1913. His parents: Paul and Adolpha. Hers: Michael Gill and Marcella."
+    ],
+    [
+     "Arrival (S223)",
+     "The 1920 census (New London county, spelled Ustowski) gives his arrival as 1905 and Mary's as 1908."
+    ],
+    [
+     "1930 and 1950 (S222, S224)",
+     "1930: Frank Ustaski, 46, with wife Mary and daughters Jennie (12) and Helen (7). 1950: Frank Ustasiewski, 66, widowed, retired, with Helen (27, single) and Jane and her husband Chester P. Cikatz."
     ]
    ],
    "confirm": null,
@@ -6750,11 +6814,22 @@
     54,
     59
    ],
-   "parents": [],
+   "parents": [
+    "paul-ustaszewski",
+    "adolpha-ustaszewska"
+   ],
    "sameAs": null,
-   "summary": "Frank Ustaseski died in Norwich on 12 February 1956. Because the surname is so rare, he may be Helen Ustaseski Kozak's father, but nothing yet proves it. New in December 2026: born in Poland on 15 March 1884, he was a widower in 1940 living near Golden Street in Norwich with his daughters Jane and Helen, and his wife's name was Mary Gill. That makes him very probably Helen Kozak's father.",
+   "summary": "Frank Joseph Ustaseski (Ustaszewski) was born on 15 March 1884 at Łomża in north-east Poland, the son of Paul and Adolpha, and came to America about 1905. He married Mary Gill at Norwich in 1913 and they had two daughters, Jane (1917) and Helen, Grant's grandmother. Widowed in 1937, he lived on Golden Street in Norwich until his death there on 12 February 1956.",
    "spouses": [
     "mary-ustaszewski"
+   ],
+   "linkNotes": [
+    {
+     "parent": "paul-ustaszewski + adolpha-ustaszewska",
+     "rule": "confirmed (marriage index), 2026-12-10",
+     "added": "2026-12-10",
+     "from": "S220: named as the groom's parents on his Norwich marriage of 4 Feb 1913 (index of the civil register)."
+    }
    ]
   },
   "mary-ustaszewski": {
@@ -6762,11 +6837,11 @@
    "sourceTree": "ctdeath",
    "sourceKey": null,
    "kind": "prose",
-   "name": "M. G. (Mary) Ustaszewska",
+   "name": "Mary (Gill) Ustaszewska",
    "branch": "kozak",
-   "relation": "Probable mother of Helen Ustaseski Kozak; probably born Mary GILL",
-   "note": "b.Aug 15 1883 · d.Sep 6 1937 · buried Divine Providence Cemetery, Norwich CT",
-   "prob": true,
+   "relation": "Mother of Helen Ustaseski Kozak (confirmed 2026-12-10); born Mary GILL",
+   "note": "b. about 1883-1888, Poland (headstone: Aug 15 1883) · d.Sep 6 1937 Norwich · arrived 1908 · buried Divine Providence Cemetery, Norwich CT",
+   "prob": false,
    "facts": [
     [
      "Born",
@@ -6803,6 +6878,18 @@
     [
      "Widowed husband (S198)",
      "Frank Ustaseski was a widower by April 1940, which fits her death in September 1937."
+    ],
+    [
+     "Marriage, 1913 (S220)",
+     "Married Frank Ustaseszki at Norwich on 4 February 1913, aged 25; daughter of Michael Gill and Marcella."
+    ],
+    [
+     "Helen's mother (S222)",
+     "1930 census, Norwich: Mary, 46, wife of Frank Ustaski, with daughters Jennie and Helen. Frank was a widower by 1940, which fits this woman's death in September 1937."
+    ],
+    [
+     "Ages",
+     "Her ages drift: 25 at marriage (1888), 33 in 1920 (1887), 46 in 1930 (1884), headstone 1883. The headstone is the latest and least direct; her death certificate would give the informant's version and her parents again."
     ]
    ],
    "confirm": null,
@@ -6813,14 +6900,25 @@
     54,
     59
    ],
-   "parents": [],
+   "parents": [
+    "michael-gill",
+    "marcella-gill"
+   ],
    "sameAs": null,
-   "summary": "Mary Ustaszewska was born on 15 August 1883 and died in Norwich on 6 September 1937, aged 54, and is buried at Divine Providence Cemetery, the Kozak family's parish. She may be Helen Ustaseski Kozak's mother, but her gravestone names no family and nothing yet proves it. She was very probably born Mary Gill and was Frank Ustaseski's wife: Frank was a widower by 1940 and his wife is named Mary Gill on a daughter's Social Security record.",
+   "summary": "Mary Gill was born in Poland in the 1880s, the daughter of Michael Gill and Marcella, and came to America about 1908. She married Frank Ustaseski at Norwich in 1913 and was the mother of Jane and Helen (Grant's grandmother). She died in Norwich on 6 September 1937 and is buried at Divine Providence Cemetery, the Kozak family's parish.",
    "altNames": [
     "Mary Gill"
    ],
    "spouses": [
     "frank-ustaseski"
+   ],
+   "linkNotes": [
+    {
+     "parent": "michael-gill + marcella-gill",
+     "rule": "confirmed (marriage index), 2026-12-10",
+     "added": "2026-12-10",
+     "from": "S220: named as the bride's parents on her Norwich marriage of 4 Feb 1913 (index of the civil register)."
+    }
    ]
   },
   "david-skerry": {
@@ -10071,6 +10169,162 @@
      "added": "2026-12-09"
     }
    ]
+  },
+  "john-kozak-wilno": {
+   "id": "john-kozak-wilno",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Kozak",
+   "branch": "kozak",
+   "relation": "Nicholas Kozak's father; Grant's great-great-grandfather",
+   "note": "b. about 1860-1862, Poland (Wilno region) · d. after April 1940, probably Norwich CT · Norwich CT 1930-1940",
+   "prob": false,
+   "facts": [
+    [
+     "Named as Nicholas's father (S218, S217)",
+     "Listed as 'Father' of the head, Nicholas Kozak, in the Norwich censuses of 1930 (aged 68, widowed) and 1940 (aged 80, widowed, born Poland, same house in 1935)."
+    ],
+    [
+     "Earlier lead",
+     "An index entry already gave Nicholas's father as John Kozak (see Nicholas's record); the censuses now confirm it from primary records. Nicholas's own middle name was John (S216)."
+    ],
+    [
+     "Wife",
+     "Not named in any record found yet; she had died before 1930."
+    ],
+    [
+     "Still open",
+     "His arrival in the US (he came in his 50s or 60s, probably after Nicholas), his death (between 1940 and about 1950; Norwich death records or a Divine Providence/St Nicholas Orthodox burial), and his wife's name."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Kozak was Nicholas Kozak's father. Born in Poland about 1860, he was a widower living with Nicholas's family in Norwich, Connecticut, in both 1930 and 1940, and was 80 at the 1940 census. When and where he died, and his wife's name, are still to be found.",
+   "linkNotes": []
+  },
+  "paul-ustaszewski": {
+   "id": "paul-ustaszewski",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Paul (Paweł) Ustaszewski",
+   "branch": "kozak",
+   "relation": "Frank Ustaseski's father; Helen Kozak's grandfather; Grant's great-great-grandfather",
+   "note": "Poland (probably the Łomża area) · living or dead not stated in 1913",
+   "prob": false,
+   "facts": [
+    [
+     "Named as Frank's father (S220)",
+     "'Paul Ustaseszki', father of the groom, on Frank Ustaseszki's marriage to Mary Gill, Norwich, 4 Feb 1913."
+    ],
+    [
+     "Where to look (S221, S225)",
+     "Frank gave his birthplace as Łomża in 1942. Paweł is the Polish form of Paul. Geneteka has no indexed marriage of a Paweł Ustaszewski to an Adolfa; the Łomża 1884 birth register is the next record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "adolpha-ustaszewska"
+   ],
+   "summary": "Paul (in Polish, Paweł) Ustaszewski was the father of Frank Ustaseski, Helen Kozak's father. He is named on Frank's 1913 marriage record in Norwich. The family came from Łomża in north-east Poland.",
+   "linkNotes": []
+  },
+  "adolpha-ustaszewska": {
+   "id": "adolpha-ustaszewska",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adolpha (Adolfa) Ustaszewska",
+   "branch": "kozak",
+   "relation": "Frank Ustaseski's mother; Grant's great-great-grandmother",
+   "note": "Poland (probably the Łomża area) · maiden name not yet known",
+   "prob": false,
+   "facts": [
+    [
+     "Named as Frank's mother (S220)",
+     "'Adolpha', mother of the groom, on Frank Ustaseszki's marriage to Mary Gill, Norwich, 4 Feb 1913. The index gives no surname for her; the register page may."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "paul-ustaszewski"
+   ],
+   "summary": "Adolpha (Adolfa) was the mother of Frank Ustaseski, Helen Kozak's father, named on his 1913 marriage record in Norwich. Her maiden name is not yet known."
+  },
+  "michael-gill": {
+   "id": "michael-gill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael Gill",
+   "branch": "kozak",
+   "relation": "Mary Gill's father; Helen Kozak's grandfather; Grant's great-great-grandfather",
+   "note": "Poland · named 1913",
+   "prob": false,
+   "facts": [
+    [
+     "Named as Mary's father (S220)",
+     "'Michael Gill', father of the bride, on Mary Gill's marriage to Frank Ustaseszki, Norwich, 4 Feb 1913."
+    ],
+    [
+     "Family",
+     "Probably also the father of William Gill (b. about 1892, Poland), who lived with Frank as his brother-in-law in 1940 (S198). In Polish the name may have been Gil or Giel; Michał is the Polish form of Michael."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "marcella-gill"
+   ],
+   "summary": "Michael Gill was the father of Mary Gill, Helen Kozak's mother. He is named on Mary's 1913 marriage record in Norwich. Like the rest of the family he came from Poland.",
+   "linkNotes": []
+  },
+  "marcella-gill": {
+   "id": "marcella-gill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Marcella Gill",
+   "branch": "kozak",
+   "relation": "Mary Gill's mother; Grant's great-great-grandmother",
+   "note": "Poland · maiden name not yet known",
+   "prob": false,
+   "facts": [
+    [
+     "Named as Mary's mother (S220)",
+     "'Marcella', mother of the bride, on Mary Gill's marriage to Frank Ustaseszki, Norwich, 4 Feb 1913. The index gives no surname for her."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "michael-gill"
+   ],
+   "summary": "Marcella was the mother of Mary Gill, Helen Kozak's mother. She is named on Mary's 1913 marriage record in Norwich; her maiden name is not yet known."
   }
  },
  "sources": {
@@ -13980,6 +14234,184 @@
     "estelle-horton"
    ],
    "url": "https://www.findagrave.com/memorial/317093574/estelle-sykes"
+  },
+  "S216": {
+   "person": "Nicholas John Kozak: World War II draft registration card, Norwich, 27 April 1942",
+   "relatedPerson": "Nicholas Kozak (Grant's great-grandfather)",
+   "clue": "In his own registration: born 22 Sep 1893 at WILNO, Poland; middle name John; 103 Golden Street; Anna Kozak his contact",
+   "type": "Original federal record, image read (Tier 1 for residence and the facts he gave; birth facts are his own statement)",
+   "citation": "Selective Service System, Registration Cards of the Fourth Registration ('old man's draft'), Connecticut, Local Board 19, New London County (Norwich), file 'Jacobson, James Russel - Zylobis, Stanley Marcin (1 of 5)', NARA catalog naId 352656307, images 449 (front) and 450 (back), https://catalog.archives.gov/id/352656307 ; FamilySearch index 'United States, World War II Draft Registration Cards, 1942', https://www.familysearch.org/ark:/61903/1:1:X5G1-7ZL ; read 2026-12-10 (images first found by the 12-10 day run, not recorded then).",
+   "date": "1942-04-27",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "EXACT WORDS (front): 'SERIAL NUMBER U 2605 / 1. NAME Nicholas John Kozak / 2. PLACE OF RESIDENCE 103 Golden St. Norwich New London Conn. / 3. MAILING ADDRESS Same / 4. TELEPHONE None / 5. AGE IN YEARS 48 / DATE OF BIRTH Sept. 22 1893 / 6. PLACE OF BIRTH Wilno Poland / 7. ... Anna Kozak 103 Golden St. Norwich Conn. / 8. EMPLOYER'S NAME AND ADDRESS Ahearn Textile Print Shop / 9. PLACE OF EMPLOYMENT Occum New London Conn.' signed 'Nicholas John Kozak'. BACK: height 5 ft 4 in, weight 150, eyes hazel, hair brown, complexion light, 'Scar on left arm'; registrar Angela E. Pawlowski(?), Local Board 19, Norwich, 27 April 1942. WHAT IT SETTLES: the birth date 22 Sep 1893 (our date) and WILNO as the place he himself gave; the 1917 roster's 'Dogowzy' and its implied 1892 are the outliers. His middle name John is his father's name (S217). 103 Golden Street is the house where his son John and Helen Ustaseski later lived.",
+   "personRefs": [
+    "grant-12",
+    "grant-13"
+   ],
+   "url": "https://catalog.archives.gov/id/352656307",
+   "num": 216
+  },
+  "S217": {
+   "person": "Nicholas Kozak household, Norwich, 1940 census: with his father John Kozak, 80",
+   "relatedPerson": "Nicholas Kozak, Anna Kozak, and Nicholas's father John Kozak",
+   "clue": "Names Nicholas's father: John Kozak, 80, widowed, born Poland, living with the family",
+   "type": "Census (Tier 1 for household; ages approximate)",
+   "citation": "'United States, Census, 1940', FamilySearch index, Norwich City, New London County, CT, ED 6-77, sheet 9A, line 40: Nicholas Kozak https://www.familysearch.org/ark:/61903/1:1:KWMH-953 ; Anna https://www.familysearch.org/ark:/61903/1:1:KWMH-95Q ; John Kozak (father) https://www.familysearch.org/ark:/61903/1:1:KWMH-95H ; read signed out 2026-12-10.",
+   "date": "1940",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: Nicholas Kozak, head, M, 47, born Poland, married, same house 1935; Anna Kozak, wife, 45, Poland; John Kozak, son, 16, Connecticut; Jane Kozak, daughter, 14, CT; Marion Kozak, daughter, 12, CT; John Kozak, 'Father' (to the head; shown as Anna's father-in-law and the children's paternal grandfather), 80, born Poland, WIDOWED, same house 1935. Same enumeration district (6-77, bounded W by Golden St) as Frank Ustaseski's household (S198): the two families were neighbours, which fits John J. Kozak marrying 'his Golden Street neighbor' Helen Ustaseski in 1955.",
+   "personRefs": [
+    "grant-12",
+    "grant-13",
+    "john-kozak-wilno"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KWMH-953",
+   "num": 217
+  },
+  "S218": {
+   "person": "Nicholas Kozak household, Norwich, 1930 census: father John Kozak, 68",
+   "relatedPerson": "Nicholas Kozak, Annie Kozak, John Kozak (father)",
+   "clue": "The same three generations ten years earlier; John Kozak b. about 1862, already widowed",
+   "type": "Census (Tier 1)",
+   "citation": "'United States, Census, 1930', FamilySearch index, Norwich, New London County, CT, sheet 12A, lines 43-48, NARA T626 film 283: Nicholas Kozak https://www.familysearch.org/ark:/61903/1:1:XM5T-BZS ; Annie https://www.familysearch.org/ark:/61903/1:1:XM5T-BZ3 ; John Kozak (father) https://www.familysearch.org/ark:/61903/1:1:XM5T-BZ4 ; read 2026-12-10.",
+   "date": "1930",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: Nicholas Kozak, head, 36 (b. ~1894), Poland, married, father's and mother's birthplace Poland; Annie Kozak, wife, 35, Poland; John 6, Jennie 4, Marion 2, all Connecticut; John Kozak, 'Father', 68 (b. ~1862), Poland, WIDOWED. So Nicholas's mother had died before 1930 (probably in Europe: no Kozak woman of her age is in the household in 1930 or 1940).",
+   "personRefs": [
+    "grant-12",
+    "grant-13",
+    "john-kozak-wilno"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XM5T-BZS",
+   "num": 218
+  },
+  "S219": {
+   "person": "Anna J. Kozak, widow, Norwich, 1950 census",
+   "relatedPerson": "Anna (Byczkowska) Kozak",
+   "clue": "Widowed by April 1950 (fits Nicholas's death 8 Mar 1950); born about 1895 Poland; NOT a US citizen in 1950; middle initial J",
+   "type": "Census (Tier 1)",
+   "citation": "'United States, Census, 1950', FamilySearch index, Norwichtown, Norwich, New London County, CT, ED 6-109, p. 20, line 25, 11 April 1950: https://www.familysearch.org/ark:/61903/1:1:6FMN-LRZR ; read 2026-12-10.",
+   "date": "1950-04-11",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: 'Anna J Kozak, Female, 55 years, b. 1895 (est.), Poland, Widowed, Citizenship Status: no, Head'; children John J Kozak 26, Jennie A Kozak 24, Marion B Kozak 22, all Connecticut. Because she was not naturalized by 1950, there is no pre-1950 naturalization file for her; if she naturalized later (1950s-60s), that file (US District Court, Hartford or New Haven, or USCIS) would give her birth date, birthplace and arrival ship.",
+   "personRefs": [
+    "grant-13"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6FMN-LRZR",
+   "num": 219
+  },
+  "S220": {
+   "person": "Frank Ustaseszki and Mary Gill: marriage, Norwich, 4 February 1913 (with both sets of parents)",
+   "relatedPerson": "Frank Ustaseski and Mary Gill, Helen Ustaseski Kozak's parents; their parents Paul Ustaszewski + Adolpha, Michael Gill + Marcella",
+   "clue": "Names Frank's parents (Paul and Adolpha) and Mary's parents (Michael Gill and Marcella): four new great-great-grandparents of Grant",
+   "type": "Civil marriage record, index (Tier 2: index of a primary record; image not yet seen)",
+   "citation": "'Connecticut, Deaths, 1640-1955' [the collection also holds marriages], FamilySearch index, Norwich, New London County, CT, 4 Feb 1913, page 96: Frank Ustaseszki https://www.familysearch.org/ark:/61903/1:1:F7PR-Z5Q ; Mary Gill https://www.familysearch.org/ark:/61903/1:1:F7PR-Z59 ; read signed out 2026-12-10.",
+   "date": "1913-02-04",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: 'Frank Ustaseszki, Male, Age 27 years, Birth Year (Estimated) 1886, Event Type Marriage, Event Date 4 February 1913, Event Place Norwichtown, Norwich, New London, Connecticut, Page Number 96. Parents: Paul Ustaseszki (Father), Adolpha (Mother). Wife: Mary Gill, F, 25 years. Father-in-law Michael Gill, Mother-in-law Marcella.' Mary Gill's own entry: age 25 (b. ~1888), parents Michael Gill and Marcella. AGES: Frank's 27 (b. ~1886) is two years younger than his 1942 card (15 Mar 1884); Mary's 25 (b. ~1888) is younger than her headstone (15 Aug 1883) and the 1930 census (46, b. ~1884). Ages at marriage are often shaded; the 1920 census gives her 33 (b. ~1887). THE MOTHERS' MAIDEN NAMES are not in the index; the image (Norwich marriage register, 1913, p. 96) usually gives them and the birthplaces.",
+   "personRefs": [
+    "frank-ustaseski",
+    "mary-ustaszewski",
+    "paul-ustaszewski",
+    "adolpha-ustaszewska",
+    "michael-gill",
+    "marcella-gill"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:F7PR-Z5Q",
+   "num": 220
+  },
+  "S221": {
+   "person": "Frank Joseph Ustasieski: World War II draft registration card, Norwich, 1942",
+   "relatedPerson": "Frank Ustaseski (Helen Kozak's father)",
+   "clue": "Born 15 March 1884 at ŁOMŻA, Poland; 118 Golden St. Ext.; contact his daughter Jane",
+   "type": "Original federal record, image read (Tier 1 for what he stated)",
+   "citation": "Selective Service System, Registration Cards of the Fourth Registration, Connecticut, Local Board 19 (Norwich), file 'Jacobson, James Russel - Zylobis, Stanley Marcin (5 of 5)', NARA catalog naId 352660315, image 19, https://catalog.archives.gov/id/352660315 ; read 2026-12-10.",
+   "date": "1942-04-27",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "EXACT WORDS (front): 'SERIAL NUMBER U 2724 / NAME Frank Joseph Ustasieski / PLACE OF RESIDENCE 118 Golden St. Ext. Norwich New London Conn. / MAILING ADDRESS Same / TELEPHONE Norwich 3798 J / AGE IN YEARS 58 / DATE OF BIRTH March 15 1884 / PLACE OF BIRTH Łomża [written with a barred Ł and dotted ż; could be misread as Komża] Poland / PERSON WHO WILL ALWAYS KNOW YOUR ADDRESS Jane Ustasieska 118 Golden St. Norwich, Conn. / EMPLOYER American Woolen Co. / PLACE OF EMPLOYMENT Thamesville Norwich New London Conn.' Signed 'Frank Józef Ustaseski'. READING: Łomża is a town and county in north-east Poland (then Łomża governorate, Russian Poland). The Ustaszewski surname clusters in the Łomża-area parishes of Miastkowo, Nowogród, Piątnica and Łomża itself (S225). The birth date matches his Social Security record (S199) exactly.",
+   "personRefs": [
+    "frank-ustaseski"
+   ],
+   "url": "https://catalog.archives.gov/id/352660315",
+   "num": 221
+  },
+  "S222": {
+   "person": "Frank Ustaski household, Norwich, 1930 census: wife Mary, daughters Jennie and Helen",
+   "relatedPerson": "Frank Ustaseski, Mary (Gill), Jane (Jennie) and Helen Ustaseski",
+   "clue": "The only census with Helen's MOTHER present: Mary, 46, born Poland, wife of Frank; Helen, 7, daughter",
+   "type": "Census (Tier 1)",
+   "citation": "'United States, Census, 1930', FamilySearch index, Norwich, New London County, CT, sheet 13A, line 7 (NARA T626 film 283): Helen Ustaski https://www.familysearch.org/ark:/61903/1:1:XM5T-BDH ; Frank https://www.familysearch.org/ark:/61903/1:1:XM5T-BD7 ; Mary https://www.familysearch.org/ark:/61903/1:1:XM5T-BDW ; Jennie https://www.familysearch.org/ark:/61903/1:1:XM5T-BD4 ; read 2026-12-10.",
+   "date": "1930",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: Frank Ustaski, head, 46 (b. ~1884), Poland, married; Mary Ustaski, wife, 46, Poland; Jennie Ustaski, daughter, 12, Connecticut; Helen Ustaski, daughter, 7 (b. ~1923), Connecticut; parents of the children born Poland. With S198 (1940) and S224 (1950) this gives Helen three censuses in a row as Frank's daughter.",
+   "personRefs": [
+    "frank-ustaseski",
+    "mary-ustaszewski",
+    "grant-7",
+    "jane-m-ustaseski"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XM5T-BDH",
+   "num": 222
+  },
+  "S223": {
+   "person": "Frank and Mary Ustowski, New London, 1920 census: arrival years",
+   "relatedPerson": "Frank Ustaseski and Mary (Gill)",
+   "clue": "Frank arrived 1905, Mary 1908: the window for their passenger lists",
+   "type": "Census (Tier 1; arrival years are self-reported)",
+   "citation": "'United States, Census, 1920', FamilySearch index, New London [County], CT, ED 279, sheet 18A, lines 27-28, household 396 (NARA T625 film 197): Mary Ustowski https://www.familysearch.org/ark:/61903/1:1:MCN1-7Z3 ; read 2026-12-10.",
+   "date": "1920",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "INDEX WORDS: Frank Ustowski, head, 37 (b. ~1883), Poland, arrival 1905, married; Mary Ustowski, wife, 33 (b. ~1887), Poland, arrival 1908; Jennie Ustowski, daughter, 2 years 5 months, Connecticut. PROBABLE, not confirmed, only because the indexer's spelling 'Ustowski' differs; FamilySearch matches it to Mary of 1930 and the names, ages and daughter Jennie all fit. NOTE: Helen is not in this household in January 1920, which fits a birth after 1920 (all three later censuses point to about 1922-23).",
+   "personRefs": [
+    "frank-ustaseski",
+    "mary-ustaszewski"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MCN1-7Z3",
+   "num": 223
+  },
+  "S224": {
+   "person": "Frank Ustasiewski household, Norwich, 1950 census: Helen S., 27, single",
+   "relatedPerson": "Frank Ustaseski, Helen S. Ustaseski (Kozak), Jane (Ustaseski) Cikatz",
+   "clue": "Helen still single at home in 1950, a secretary; sister Jane now married to Chester P. Cikatz",
+   "type": "Census (Tier 1)",
+   "citation": "'United States, Census, 1950', FamilySearch index, Norwichtown, Norwich, CT, ED 6-109, p. 27, lines 11-12, 14 April 1950: Helen S Ustasiewski https://www.familysearch.org/ark:/61903/1:1:6FMN-61M5 ; read 2026-12-10.",
+   "date": "1950-04-14",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: Frank Ustasiewski, head, 66, Poland, widowed, retired; Helen S Ustasiewski, daughter, 27 years (b. ~1923), Connecticut, single, secretary; Jeane Marie Cikatz, daughter [listed as Helen's sister], 32, Connecticut; Chester P Cikatz, son-in-law, 36, Connecticut. Same enumeration district (6-109) as Anna J. Kozak's household (S219). HELEN'S BIRTH YEAR: 1930 (age 7), 1940 (17) and 1950 (27) all fit a September birthday in 1922, not 1924 (our recorded 25 Sep 1924); her Social Security record or the 1999 death index entry would settle it.",
+   "personRefs": [
+    "frank-ustaseski",
+    "grant-7",
+    "jane-m-ustaseski"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6FMN-61M5",
+   "num": 224
+  },
+  "S225": {
+   "person": "Franciszek Ustaszewski, son of Paweł and Adolfa: Geneteka (Polish parish index) search — NOT found; the Łomża-area Ustaszewski cluster",
+   "relatedPerson": "Frank Ustaseski and his parents Paul (Paweł) and Adolpha (Adolfa)",
+   "clue": "Points to the parishes to search when the Łomża books are indexed or read: Miastkowo (village Rybaki), Nowogród, Piątnica, Łomża",
+   "type": "Index search, negative (Tier 1 negative for the indexed years only)",
+   "citation": "Geneteka (Polish Genealogical Society index), https://geneteka.genealodzy.pl , provinces podlaskie (10pl) and mazowieckie (07mz), births, marriages and deaths, surnames Ustaszewski/Ustaszewska exact, 1850-1915, searched 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "FOUND: no birth of a Franciszek Ustaszewski 1880-1888 and no marriage of a Paweł Ustaszewski to an Adolfa in the indexed books. The indexed Ustaszewskis are concentrated in Miastkowo parish (the village of Rybaki above all), Nowogród (Grądy, Jankowo Młodzianowo, Chmielewo), Piątnica and the town of Łomża; e.g. a Paweł Ustaszewski, son of Franciszek and Rozalia, died at Łomża in 1862, and a Paweł Ustaszewski married Małgorzata Sadowska (their son Aleksander married at Nowogród in 1900). None is our Paul + Adolpha. GAP: Geneteka's coverage of these parishes in the 1880s is incomplete, so this is a negative for the index only. NEXT: the Łomża parish birth registers for 1884 on szukajwarchiwach.gov.pl or metryki.genealodzy.pl (free scans), looking for Franciszek, son of Paweł and Adolfa, born about 15 March 1884.",
+   "personRefs": [
+    "frank-ustaseski",
+    "paul-ustaszewski",
+    "adolpha-ustaszewska"
+   ],
+   "url": "https://geneteka.genealodzy.pl",
+   "num": 225
   }
  },
  "businesses": {
