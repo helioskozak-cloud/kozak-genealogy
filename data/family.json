@@ -664,6 +664,10 @@
     [
      "Censuses (S218, S217)",
      "1930: Nicholas Kozak, 36, with Annie (35) and John, Jennie, Marion. 1940: 47, same house as 1935, in the Golden Street district next to the Ustaseskis."
+    ],
+    [
+     "Parish indexes searched (S237)",
+     "No Mikołaj Kozak birth 1890-1895 in Geneteka's Lithuania or Belarus sections. Those are mostly Catholic books; his family was Orthodox in Norwich, so the negative is weak. 'Dogowzy' remains unidentified: Dziahowce (Oszmiana county) and Dokszyce (Dzisna county) are hypotheses only."
     ]
    ],
    "confirm": null,
@@ -754,6 +758,10 @@
     [
      "Earlier censuses (S218, S217)",
      "1930: Annie Kozak, 35; 1940: Anna, 45, both born Poland. Her parents are named in none of them."
+    ],
+    [
+     "Parish indexes searched (S237)",
+     "No Anna Byczkowska born 1891-1898 in Geneteka's Lithuania section. Byczkowskis cluster at Niemenczyn and Giedrojcie, just outside Wilno; an Anna born at Niemenczyn in 1890 (father Wincenty) is five years too early and is not adopted."
     ]
    ],
    "confirm": null,
@@ -8801,6 +8809,10 @@
     [
      "Maiden name KOSH on two Social Security records (S231)",
      "Both daughters, Mary and Helen, gave their mother as 'Helen Kosh'."
+    ],
+    [
+     "Naturalization record exists (S238)",
+     "FamilySearch has a Connecticut naturalization record matched to her (restricted signed out). It should name her village and ship."
     ]
    ],
    "confirm": null,
@@ -15013,6 +15025,40 @@
    ],
    "url": "https://www.familysearch.org/ark:/61903/1:1:6FMZ-HT9Y",
    "num": 236
+  },
+  "S237": {
+   "person": "Mikołaj Kozak and Anna Byczkowska: Geneteka searches of the Lithuania and Belarus sections — no matching birth",
+   "relatedPerson": "Nicholas Kozak (b. 22 Sep 1893, Wilno) and Anna (Byczkowska) Kozak (b. about 1895)",
+   "clue": "Negative for the indexed (mostly Roman Catholic) parishes; one near-miss Anna Byczkowska at Niemenczyn, 1890, recorded and NOT linked",
+   "type": "Index search, negative (Tier 1 negative for the indexed books only)",
+   "citation": "Geneteka, https://geneteka.genealodzy.pl , sections 'Litwa' (23lt) and 'Białoruś' (22br), births 1885-1900 and marriages 1885-1925, surnames Kozak, Byczkowska, Byczkowski, searched 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "FOUND: no birth of a Mikołaj Kozak 1890-1895 and no Kozak marriage of a Mikołaj in either section; no Anna Byczkowska born 1891-1898 in the Lithuania section. Byczkowskis do cluster just outside Wilno: Niemenczyn parish (an 'Anna Byczkowski', no. 100 of 1890, father Wincenty, mother Anna Kaczanowska) and Giedrojcie (village Kudry, 1890s). The 1890 Anna is five years older than every census gives our Anna (b. about 1895), so she is NOT adopted. WHY THE KOZAK NEGATIVE IS WEAK: Nicholas's family worshipped in the Russian Orthodox church in Norwich in 1920 (S213); Orthodox metrical books of the Wilno governorate are barely indexed on Geneteka. THE VILLAGE: his own 1942 card says Wilno (S216); the 1917 roster's 'Dogowzy' (S212) is still unidentified. Candidates written down only as hypotheses: the folwark Dziahowce (Oszmiana county) and the small town of Dokszyce (Dzisna county), whose handwritten form could be misread as 'Dogowzy'. Neither is adopted.",
+   "personRefs": [
+    "grant-12",
+    "grant-13"
+   ],
+   "url": "https://geneteka.genealodzy.pl",
+   "num": 237
+  },
+  "S238": {
+   "person": "Helen (Kosch) Demchak: a Connecticut naturalization record exists (restricted)",
+   "relatedPerson": "Helen (Kosch) Demchak",
+   "clue": "FamilySearch matches her to a record in 'Connecticut, Naturalization Records, 1795-1945': her naturalization papers would give her village, ship and arrival date",
+   "type": "Index pointer (Tier 3 until read)",
+   "citation": "FamilySearch 'Similar Records' panel on 'Helen Demchak', United States Census 1950, https://www.familysearch.org/ark:/61903/1:1:6JHN-3JQX : 'Helen — Connecticut, Naturalization Records, 1795-1945' (display restricted signed out); read 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "Only the pointer is visible signed out. A Declaration of Intention or Petition of the 1920s-40s normally states the exact birthplace (village and county), birth date, the ship and port of arrival, and the spouse's details. Her husband George was also a citizen by 1950 (S231), so his file should be in the same collection.",
+   "personRefs": [
+    "helen-kosch-demchak",
+    "george-demchak-sr"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6JHN-3JQX",
+   "num": 238
   }
  },
  "businesses": {
