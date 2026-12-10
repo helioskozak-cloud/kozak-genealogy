@@ -478,6 +478,10 @@
     [
      "His mother's obituary names him (S208)",
      "Mrs. Katherine Shomsky, 83, widow of William Shomsky, died in October 1962; her Bridgeport Post obituary lists her sons John of Southbury and Michael and Frank Shomsky of Bridgeport, and three daughters. Katherine is Catharina 'Kattie' Mlynarczyk, and William is Basilius Somszky of Kyjov, Slovakia. That makes them very probably Michael's parents, and Kyjov the family's village."
+    ],
+    [
+     "Brother's record supports the parents (S235)",
+     "His brother Frank's Social Security record names their parents as William Shomsky and Catherine Milymar (Mlynarczyk), the couple named in their mother's 1962 obituary. Michael's own Social Security record would give the same directly."
     ]
    ],
    "confirm": null,
@@ -2240,6 +2244,10 @@
     [
      "Middle initial (S228)",
      "'John R Relihan' on his son Edward's Social Security record; 'John J' in 1950 and 'John Joseph' on a 1942 draft-card index entry (restricted). The 1942 card itself would give his birth date and town."
+    ],
+    [
+     "Rose McBride: correction (S236)",
+     "The 1950 index places Rose McBride (b. about 1890, Connecticut, widowed) in a separate household on the same census page as the Relihans, not in theirs. She is probably a neighbour, not Ann's relative."
     ]
    ],
    "confirm": null,
@@ -8931,6 +8939,10 @@
     [
      "Obituary (S208)",
      "Bridgeport Post, October 1962: Mrs. Katherine Shomsky, 83, of 188 Ohio Avenue, widow of William Shomsky, born in Czechoslovakia, more than 50 years in Bridgeport; sons John (Southbury), Michael and Frank (Bridgeport); daughters Mrs. Mary Plavnicky, Mrs. Susan Schmilz [OCR] and Mrs. Catherine Bracket; nine grandchildren, seven great-grandchildren."
+    ],
+    [
+     "1950 and her son Frank's record (S235)",
+     "Katherine Shomsky, 72, born Austria-Hungary, widowed, a naturalized citizen, living with her son Frank in Bridgeport in 1950. Frank's Social Security record names his mother 'Catherine Milymar'."
     ]
    ],
    "confirm": null,
@@ -9590,6 +9602,10 @@
     [
      "Correction (S230)",
      "The 'Seajek' people in the 1940 household are her married sister Genevieve, Genevieve's husband Clarence and their son Richard, not half-siblings."
+    ],
+    [
+     "The Elmhurst 'Estelle Sykes' grave fits her age (S215, S230)",
+     "Estelle Orwat was 15 in April 1940 and about 5 in 1930, so born between April 1924 and April 1925. The Estelle Sykes buried at Elmhurst, Illinois, was born 9 August 1924, inside that window. Still unlinked: nothing yet ties that grave to the Orwats or the Hortons."
     ]
    ],
    "parents": [
@@ -10113,12 +10129,16 @@
    "name": "Frank Shomsky",
    "branch": "kozak",
    "relation": "Michael Shomsky's brother",
-   "note": "Bridgeport CT, 1962",
-   "prob": true,
+   "note": "b. 3 Jan 1912, Bridgeport CT · d. 8 Oct 1995 · Bridgeport CT",
+   "prob": false,
    "facts": [
     [
      "Known from (S208)",
      "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary. Spellings as read from the newspaper's OCR."
+    ],
+    [
+     "Social Security record (S235)",
+     "Born 3 January 1912 in Bridgeport; died 8 October 1995. Parents: William Shomsky and Catherine 'Milymar' (Mlynarczyk). In 1950 his widowed mother Katherine, 72, lived with him."
     ]
    ],
    "confirm": null,
@@ -10138,6 +10158,12 @@
      "rule": "probable, 2026-12-09",
      "from": "S208: named as Katherine Shomsky's child in her 1962 obituary (OCR snippets).",
      "added": "2026-12-09"
+    },
+    {
+     "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
+     "rule": "confirmed (Social Security record), 2026-12-10",
+     "added": "2026-12-10",
+     "from": "S235: Frank Shomsky's NUMIDENT: father William Shomsky, mother Catherine Milymar (Mlynarczyk)."
     }
    ]
   },
@@ -14951,6 +14977,42 @@
    ],
    "url": "https://pcad.lib.washington.edu/person/7783",
    "num": 234
+  },
+  "S235": {
+   "person": "Frank Shomsky's Social Security record: parents William Shomsky and Catherine 'Milymar'; Katherine Shomsky, widow, 1950 census",
+   "relatedPerson": "Michael Shomsky's parents William (Basilius) Shomsky and Catharina (Mlynarczyk), and his brother Frank",
+   "clue": "A government record naming Michael's brother Frank's parents as William Shomsky and Catherine Milymar (= Mlynarczyk)",
+   "type": "Social Security index (Tier 2) and census (Tier 1)",
+   "citation": "NUMIDENT, FamilySearch index, entry for Frank Shomsky: https://www.familysearch.org/ark:/61903/1:1:6KML-WG8P ; 'United States, Census, 1950', Bridgeport, CT, ED 9-175, p. 9, line 9, 5 April 1950: Katherine Shomsky https://www.familysearch.org/ark:/61903/1:1:6FMF-737B ; read 2026-12-10.",
+   "date": "1937",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "NUMIDENT WORDS: 'Frank Shomsky, born 3 January 1912, Bpt [Bridgeport], Connecticut; applied June 1937; residence Bridgeport; died 8 October 1995. Father: William Shomsky. Mother: Catherine Milymar.' 1950: Katherine Shomsky, 72 (b. ~1878), born Austria-Hungary, WIDOWED, a citizen, living with her son Frank (38), Bridgeport. ADDS: confirms the couple William Shomsky + Catherine Mlynarczyk ('Milymar' is a clerk's rendering) as Frank's parents; Michael is named as their son in Katherine's 1962 obituary (S208). Michael's own Social Security record (not yet found signed out) would close the link directly.",
+   "personRefs": [
+    "frank-shomsky",
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky",
+    "grant-10"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6KML-WG8P",
+   "num": 235
+  },
+  "S236": {
+   "person": "Rose McBride, Bridgeport, 1950 census: a neighbour, not part of the Relihan household",
+   "relatedPerson": "John Relihan Sr. and Ann (Dooley) Relihan",
+   "clue": "Corrects an earlier reading (S85/S122) that a Rose McBride lived in the Relihan household in 1950",
+   "type": "Census index (Tier 1)",
+   "citation": "'United States, Census, 1950', FamilySearch index, Bridgeport, CT, ED 9-6, page 71, line 21: Rose McBride https://www.familysearch.org/ark:/61903/1:1:6FMZ-HT9Y ; compare John J Relihan https://www.familysearch.org/ark:/61903/1:1:6FM6-NQZF (same page, lines 14-19) ; read 2026-12-10.",
+   "date": "1950-04-10",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "INDEX WORDS: 'Rose McBride, Female, 60 years, b. 1890, Connecticut, Widowed, Relationship to Head of Household: Daughter', with a Patrick Fox, 21, on the same record. FamilySearch's index puts her in a SEPARATE household on the same census page (she is the 'daughter' of that household's head), and the Relihan household lists only John J., Anna and four children. She was born in Connecticut, whereas Ann (Dooley) Relihan was born in Pennsylvania (S226), so she is not Ann's sister. CONCLUSION: probably a neighbour; the earlier idea that she was Ann's mother or sister is withdrawn unless the census image shows otherwise.",
+   "personRefs": [
+    "tpr-2",
+    "tpr-3"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6FMZ-HT9Y",
+   "num": 236
   }
  },
  "businesses": {
