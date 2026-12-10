@@ -2224,6 +2224,18 @@
     [
      "Not married in New York City (S214)",
      "Searched the whole NYC marriage index 1866-1937 on 2026-12-10: the only John Relihan is a Manhattan marriage of 1904, far too early. Their marriage was somewhere else."
+    ],
+    [
+     "1930 census (S226)",
+     "John Relihan, 39 (b. about 1891), born Connecticut to Irish-born parents, head in Bridgeport with Anna and sons John Jr. and Edward. That fits the 'John, 18' in Maurice Relihan's 1910 Derby household but does not prove it."
+    ],
+    [
+     "1950 census (S227)",
+     "John J. Relihan, 61 (b. about 1889), Connecticut, accounting-machine operator, Bridgeport."
+    ],
+    [
+     "Middle initial (S228)",
+     "'John R Relihan' on his son Edward's Social Security record; 'John J' in 1950 and 'John Joseph' on a 1942 draft-card index entry (restricted). The 1942 card itself would give his birth date and town."
     ]
    ],
    "confirm": null,
@@ -2335,6 +2347,18 @@
     [
      "Not married in New York City (S214)",
      "The NYC marriage index 1866-1937 (5.3 million entries) has no John Relihan marriage after 1904 and no Anna Dooley/Duley marriage to a Relihan. So the 'married outside Connecticut' marriage was not in New York City."
+    ],
+    [
+     "Born in PENNSYLVANIA (S226, S227)",
+     "The 1930 and 1950 censuses both give her birthplace as Pennsylvania, about 1895; in 1930 both her parents were born in Ireland. So she was a Pennsylvania-born daughter of Irish immigrants."
+    ],
+    [
+     "Maiden name DOOLEY on an official record (S228)",
+     "Her son Edward A. Relihan's Social Security record gives his mother as 'Anna Dooley' and his father as 'John R Relihan'."
+    ],
+    [
+     "Her marriage: probably in Pennsylvania (S229)",
+     "FamilySearch matches her to an 'Anna Elizabeth Dooley' in its Pennsylvania county marriage records (1775-1991). The record is restricted to signed-in accounts. Pennsylvania licences of the 1920s name both sets of parents, so this one record could name her parents and John's."
     ]
    ],
    "confirm": null,
@@ -2362,7 +2386,11 @@
    ],
    "sameAs": "grant-9",
    "parents": [],
-   "summary": "Wife of John Relihan of Bridgeport and mother of his five children. Her maiden name is spelled Duley in her daughter's obituary and Dooley elsewhere. She outlived her husband by about fifteen years and died in Waterbury on 27 February 1970. Where they married is still unknown; it was not in Connecticut."
+   "summary": "Wife of John Relihan of Bridgeport and mother of his five children. Her maiden name is spelled Duley in her daughter's obituary and Dooley elsewhere. She outlived her husband by about fifteen years and died in Waterbury on 27 February 1970. Where they married is still unknown; it was not in Connecticut.",
+   "altNames": [
+    "Anna Elizabeth Dooley",
+    "Anna Dooley"
+   ]
   },
   "tpr-4": {
    "id": "tpr-4",
@@ -9523,6 +9551,14 @@
     [
      "A candidate grave (S215, NOT linked)",
      "Find a Grave has an Estelle SYKES, born 9 Aug 1924, died 4 Jan 2025 aged 100, buried at Elm Lawn Memorial Park, Elmhurst, Illinois (interred July 2026). Right name, right year, right region, but nothing yet ties her to the Orwats or to the Horton sons. If Grant knows when Estelle died, that settles whether to look further."
+    ],
+    [
+     "1940 and 1950 (S230)",
+     "1940: Estelle Orwat, 15, born Illinois, daughter of George and Emily, Cicero. April 1950: NOT in her parents' Cicero household (aged about 25), so probably already married under her first married name."
+    ],
+    [
+     "Correction (S230)",
+     "The 'Seajek' people in the 1940 household are her married sister Genevieve, Genevieve's husband Clarence and their son Richard, not half-siblings."
     ]
    ],
    "parents": [
@@ -9687,6 +9723,10 @@
     [
      "Widow's death notice (S205)",
      "Emily Orwat's 1975 Chicago Tribune notice calls her the widow of 'the late George' and lists their children Helen, Genevieve, Raymond and Estelle."
+    ],
+    [
+     "1950 census (S230)",
+     "Still in Cicero in April 1950 with son Raymond and his wife Loretta; Estelle no longer at home."
     ]
    ],
    "parents": [],
@@ -9717,6 +9757,10 @@
     [
      "Maiden name and family (S205)",
      "Her Chicago Tribune death notice of 21 July 1975: 'ORWAT Emily Orwat, nee Bator, beloved wife of the late George: loving mother of Helen (William) Wesley, Genevieve (Clarence) Szaiek, Raymond (Loretta) and Estelle Sykes'. She was also the sister of Sophie Ksiazkiewicz (born Bator, died 1993). Funeral Mass at Our Lady of Charity, Cicero."
+    ],
+    [
+     "1950 census (S230)",
+     "Still in Cicero in April 1950 with son Raymond and his wife Loretta; Estelle no longer at home."
     ]
    ],
    "parents": [],
@@ -9928,6 +9972,10 @@
     [
      "Privacy",
      "Name only: birth and death not recorded here."
+    ],
+    [
+     "1940 census (S230)",
+     "In her parents' Cicero household as 'Genevive Seajek', daughter, with her husband Clarence Seajek and their son Richard (names only here)."
     ]
    ],
    "confirm": null,
@@ -9958,16 +10006,16 @@
    "name": "Helen (Orwat) Wesley",
    "branch": "hort",
    "relation": "Estelle (Orwat) Horton's sister",
-   "note": "Cicero, Illinois",
-   "prob": true,
+   "note": "b. 20 May 1914, Chicago · d. 12 Dec 1996 (Sun City West, Arizona) · Cicero, Illinois",
+   "prob": false,
    "facts": [
     [
      "Known from (S205)",
      "Named as 'Helen (William) Wesley' in her mother Emily's 1975 death notice: married to William Wesley. In the Cicero household in 1930 and 1940."
     ],
     [
-     "Privacy",
-     "Name only: birth and death not recorded here."
+     "Social Security record (S230)",
+     "Helen Theresa Orwat, later Wesley, born 20 May 1914 in Chicago, daughter of George Orwat and Emily Beator (Bator); died 12 December 1996, last of Sun City West, Arizona."
     ]
    ],
    "confirm": null,
@@ -14412,6 +14460,98 @@
    ],
    "url": "https://geneteka.genealodzy.pl",
    "num": 225
+  },
+  "S226": {
+   "person": "John and Anna Relihan, Bridgeport, 1930 census: Anna born PENNSYLVANIA, both sets of parents born Ireland",
+   "relatedPerson": "John Relihan Sr. and Ann (Duley/Dooley) Relihan, Grant's great-grandparents",
+   "clue": "Anna was born in Pennsylvania about 1895 to Irish-born parents; John was born in Connecticut about 1891 to Irish-born parents",
+   "type": "Census (Tier 1)",
+   "citation": "'United States, Census, 1930', FamilySearch index, Bridgeport (ward 3), Fairfield County, CT, sheet 21B, line 51, household 356 (NARA T626 film 253): Anna https://www.familysearch.org/ark:/61903/1:1:XMGY-397 ; John https://www.familysearch.org/ark:/61903/1:1:XMGY-39Q ; read signed out 2026-12-10.",
+   "date": "1930",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: John Relihan, head, 39 (b. ~1891), Connecticut, married, father's and mother's birthplace Ireland; Anna Relihan, wife, 35 (b. ~1895), PENNSYLVANIA, father's and mother's birthplace Ireland; John Relihan Jr, son, 2; Edward Relihan, son, 0 [Edward A., b. June 1929]. WHAT IT ADDS: Ann was not a Connecticut native: she was a Pennsylvania-born daughter of Irish immigrants, which explains why no Connecticut marriage exists for the couple. John's age (b. ~1891, CT, Irish parents) fits the 'John, 18' in Maurice Relihan's 1910 Derby household (b. ~1892) but does not by itself prove he is that John.",
+   "personRefs": [
+    "tpr-2",
+    "tpr-3",
+    "grant-8",
+    "grant-9"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XMGY-397",
+   "num": 226
+  },
+  "S227": {
+   "person": "John J. and Anna Relihan, Bridgeport, 1950 census",
+   "relatedPerson": "John Relihan Sr. and Ann (Dooley) Relihan",
+   "clue": "John b. about 1889 Connecticut; Anna b. about 1895 Pennsylvania; she was a training coordinator, he an accounting-machine operator",
+   "type": "Census (Tier 1)",
+   "citation": "'United States, Census, 1950', FamilySearch index, Bridgeport, Fairfield County, CT, ED 9-6, p. 71, line 15, 10 April 1950: John J Relihan https://www.familysearch.org/ark:/61903/1:1:6FM6-NQZF ; Anna https://www.familysearch.org/ark:/61903/1:1:6FM6-NQZV ; read 2026-12-10.",
+   "date": "1950-04-10",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: John J Relihan, head, 61 years (b. ~1889), Connecticut, married, Accounting Machine Operator; Anna Relihan, wife, 55 years (b. ~1895), PENNSYLVANIA, Training Coordinator; with their four younger children (names only here). FamilySearch also links a 1942 'United States, World War II Draft Registration Cards' entry 'John Joseph Relihan' to him; it is restricted to signed-in accounts. That card (NARA M1962, a Bridgeport local board) would give his exact birth date and birthplace.",
+   "personRefs": [
+    "tpr-2",
+    "tpr-3"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6FM6-NQZF",
+   "num": 227
+  },
+  "S228": {
+   "person": "Edward A. Relihan's Social Security application (NUMIDENT): parents John R. Relihan and Anna DOOLEY",
+   "relatedPerson": "Edward A. Relihan (1929-1989), son of John Relihan Sr. and Ann Duley/Dooley",
+   "clue": "A government record (from Edward's own application) giving his mother's maiden name as DOOLEY",
+   "type": "Social Security record, index (Tier 2)",
+   "citation": "'United States, Social Security Numerical Identification Files (NUMIDENT), 1936-2007', FamilySearch index, entry for Edward A Relihan: https://www.familysearch.org/ark:/61903/1:1:6KM2-1BHB ; read 2026-12-10.",
+   "date": "1968",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: 'Edward Relihan, alias Edward A Relihan, Male, born 24 June 1929, Bbt [Bridgeport], Connecticut; application September 1968; residence Newington, Hartford, CT; died 15 May 1989. Father: John R Relihan. Mother: Anna Dooley.' The father's middle initial R matches 'John R. Relihan' already in our notes (the 1950 census has 'John J'). The spelling DOOLEY here, against DULEY in Ann Lang's 2008 obituary (S32): the official record favours Dooley.",
+   "personRefs": [
+    "edward-a-relihan",
+    "tpr-2",
+    "tpr-3"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6KM2-1BHB",
+   "num": 228
+  },
+  "S229": {
+   "person": "'Anna Elizabeth Dooley', Pennsylvania county marriage record — exists, restricted (lead)",
+   "relatedPerson": "Ann (Dooley) Relihan",
+   "clue": "FamilySearch matches Anna Relihan of the 1950 census to an 'Anna Elizabeth Dooley' in 'Pennsylvania, County Marriages, 1775-1991': very probably the John Relihan + Anna Dooley marriage that is missing from Connecticut and New York City",
+   "type": "Index pointer (Tier 3 until the record is read)",
+   "citation": "FamilySearch, 'Similar Records' panel on https://www.familysearch.org/ark:/61903/1:1:6FM6-NQZV : 'Anna Elizabeth Dooley — Pennsylvania, County Marriages, 1775-1991'; the record itself shows 'We're unable to show this record. This record can only be displayed on certain accounts.' Read signed out 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "WHAT WE HAVE: only the name 'Anna Elizabeth Dooley' and the collection; FamilySearch's own matching tied it to our Anna (born Pennsylvania about 1895). NOT SEEN: date, county, groom, parents. Pennsylvania county marriage licence applications of the 1920s normally give both parties' ages, birthplaces, parents' names and residences, so this single record would very likely name Ann's parents AND John's parents (settling whether he is Maurice Relihan's son). It needs a signed-in FamilySearch account (and possibly a partner/affiliate login). Her middle name ELIZABETH is new.",
+   "personRefs": [
+    "tpr-3",
+    "grant-9"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6FM6-NQZV",
+   "num": 229
+  },
+  "S230": {
+   "person": "George and Emily Orwat household, Cicero, 1940 and 1950 censuses; Helen Theresa Orwat's Social Security record",
+   "relatedPerson": "Estelle (Orwat) Horton's parents George and Emily, and her siblings",
+   "clue": "Corrects an earlier reading: Genevieve 'Seajek' in 1940 is George and Emily's married DAUGHTER (husband Clarence Seajek = Szaiek), and Richard Seajek is her son, not a half-sibling",
+   "type": "Census and Social Security index (Tier 1-2)",
+   "citation": "'United States, Census, 1940', FamilySearch index, Cicero Town, Cook County, IL, ED 16-153, sheet 8A, line 14 (NARA T627 film 777): Emily Orwat https://www.familysearch.org/ark:/61903/1:1:KWWB-CRB ; Estelle Orwat https://www.familysearch.org/ark:/61903/1:1:KWWB-CTM ; 'United States, Census, 1950', Cicero, Cook, IL, 13 Apr 1950: George https://www.familysearch.org/ark:/61903/1:1:6X1T-3B2T , Emily https://www.familysearch.org/ark:/61903/1:1:6X1T-3B2B ; NUMIDENT entry for Helen Theresa Orwat (Wesley), mother Emily Beator: https://www.familysearch.org/ark:/61903/1:1:6K3T-6T6J ; read 2026-12-10.",
+   "date": "1940",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "1940 INDEX WORDS: George Orwat, head, 52, Poland, married, same house 1935; Emily Orwat, wife, 42, Poland; Raymond Orwat, son, 18, Illinois; Estelle Orwat, daughter, 15, Illinois; Genevive Seajek, daughter, 24, Illinois; Richard Seajek, son [of Genevieve], 4, Illinois; Clarence Seajek, 25, Illinois [Genevieve's husband]. 1950: George Orwat, b. ~1889 Poland, and Emily, b. ~1891 Poland, in Cicero with son Raymond and his wife Loretta; ESTELLE IS NOT IN THE HOUSEHOLD in April 1950 (she was about 25: probably married by then). NUMIDENT: 'Helen Theresa Orwat, alias Helen Theresa Wesley, born 20 May 1914, Chicago, Illinois; father George Orwat; mother Emily Beator; died 12 December 1996, residence Sun City West, Arizona.' Emily's maiden name is written BEATOR there and BATOR in her 1975 notice (S205).",
+   "personRefs": [
+    "george-orwat",
+    "emily-orwat",
+    "estelle-horton",
+    "helen-orwat",
+    "genevieve-orwat",
+    "raymond-orwat"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KWWB-CRB",
+   "num": 230
   }
  },
  "businesses": {
