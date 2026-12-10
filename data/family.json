@@ -8946,6 +8946,10 @@
     [
      "Source",
      "Family knowledge from Grant Kozak, 2026-12-09"
+    ],
+    [
+     "In her mother's obituary (S211)",
+     "Listed as 'Kristy Horton', daughter of Dianne Lindsey Walsh (1940-2020) of Arcadia."
     ]
    ],
    "parents": [
@@ -8955,7 +8959,15 @@
    "spouses": [
     "david-christopher-horton"
    ],
-   "summary": "Jessica Horton Kozak's mother. Living."
+   "summary": "Jessica Horton Kozak's mother. Living.",
+   "linkNotes": [
+    {
+     "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
+     "rule": "documented, 2026-12-09",
+     "from": "S211: listed as Dianne Lindsey Walsh's child in her 2020 obituary (spouse James Henry Walsh)",
+     "added": "2026-12-09"
+    }
+   ]
   },
   "tiffany-horton": {
    "id": "tiffany-horton",
@@ -9055,7 +9067,7 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Walsh (Kristy's father, first name not yet known)",
+   "name": "James Henry Walsh",
    "branch": "hort",
    "relation": "Jessica's maternal grandfather; Diane Lindsey Walsh's husband",
    "note": "living",
@@ -9064,23 +9076,35 @@
     [
      "Source",
      "Family knowledge from Grant Kozak, 2026-12-09"
+    ],
+    [
+     "Name (S211)",
+     "Named as Dianne Lindsey Walsh's spouse in her 2020 obituary. Living: name only, not researched."
     ]
    ],
    "parents": [],
    "spouses": [
     "mother-of-kristy-walsh"
    ],
-   "summary": "Jessica's grandfather on her mother's side, Diane Lindsey Walsh's husband and the father of Kristy and Kimmy. Living."
+   "summary": "Jessica's grandfather on her mother's side, James Henry Walsh, husband of Dianne Lindsey Walsh and father of Sandra, Steve, Kristy and Kim. Living.",
+   "linkNotes": [
+    {
+     "parent": "spouse: mother-of-kristy-walsh",
+     "rule": "documented, 2026-12-09",
+     "from": "S211: 'Spouse James Henry Walsh' in Dianne Lindsey Walsh's obituary",
+     "added": "2026-12-09"
+    }
+   ]
   },
   "mother-of-kristy-walsh": {
    "id": "mother-of-kristy-walsh",
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Diane (Lindsey) Walsh",
+   "name": "Dianne (Lindsey) Walsh",
    "branch": "hort",
-   "relation": "Jessica Horton Kozak's maternal grandmother; mother of Kristy (Walsh) Horton and Kimmy (Walsh) Parker",
-   "note": "d. unknown",
+   "relation": "Jessica Horton Kozak's maternal grandmother; mother of Sandra, Steve, Kristy (Walsh) Horton and Kimmy (Walsh) Parker",
+   "note": "b. May 2 1940 · d. Dec 31 2020 · Arcadia, California",
    "prob": true,
    "facts": [
     [
@@ -9092,15 +9116,22 @@
      "LINDSEY: the California Birth Index (1905-1995) gives Lindsey as the mother's maiden name on her daughters' Los Angeles birth entries. FamilySearch, searched 2026-12-09."
     ],
     [
-     "Died",
-     "Grant, 2026-12-09: she has passed. Date not yet found."
+     "Obituary (S211)",
+     "'Dianne Lindsey Walsh', of Arcadia, California, born 2 May 1940, died Thursday 31 December 2020, aged 80. Her husband James Henry Walsh; her daughters Sandra Smith, Kristy Horton and Kim Parker; her son Steve Walsh. Arrangements by Turner & Stevens Live Oak Mortuary, Monrovia."
+    ],
+    [
+     "Still unknown",
+     "Her birthplace and her parents (the Lindsey family). Her own California Birth Index entry (1940) and the 1950 census would name them."
     ]
    ],
    "parents": [],
    "spouses": [
     "walsh-father-of-kristy"
    ],
-   "summary": "Jessica's grandmother on her mother's side, the mother of Kristy and Kimmy. She was born Diane Lindsey, from the California birth index entries for her daughters in Los Angeles. She has died; her dates are still to be found."
+   "summary": "Jessica's grandmother on her mother's side. Dianne Lindsey Walsh was born on 2 May 1940 and died in Arcadia, California, on 31 December 2020, aged 80. She married James Henry Walsh, and their children were Sandra, Steve, Kristy (Jessica's mother) and Kim. Her own parents, the Lindseys, are not yet known.",
+   "altNames": [
+    "Diane Lindsey Walsh"
+   ]
   },
   "kimmy-walsh-parker": {
    "id": "kimmy-walsh-parker",
@@ -9116,6 +9147,10 @@
     [
      "Source",
      "Family knowledge from Grant Kozak, 2026-12-09"
+    ],
+    [
+     "In her mother's obituary (S211)",
+     "Listed as 'Kim Parker', daughter."
     ]
    ],
    "parents": [
@@ -9131,6 +9166,12 @@
      "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
      "rule": "owner, 2026-12-09",
      "from": "Grant's description of Jessica's family",
+     "added": "2026-12-09"
+    },
+    {
+     "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
+     "rule": "documented, 2026-12-09",
+     "from": "S211: listed as Dianne Lindsey Walsh's child in her 2020 obituary (spouse James Henry Walsh)",
      "added": "2026-12-09"
     }
    ]
@@ -9344,6 +9385,10 @@
     [
      "A candidate grave, not adopted (S206)",
      "An Estelle Sykes born 9 August 1924, died 4 January 2025 aged 100, is buried at Elm Lawn Memorial Park, Elmhurst, Illinois. The name, the year and the Chicago area fit; nothing on the memorial ties her to the Orwats or Hortons, and Grant remembers Estelle living in California. David Horton would know."
+    ],
+    [
+     "Sykes",
+     "Grant, 2026-12-09: the name Sykes 'rings a bell', heard after Emily Orwat's 1975 notice was found naming a daughter 'Estelle Sykes'. Family memory backing Sykes as one of Estelle's later married names; the Sykes marriage record is still to be found."
     ]
    ],
    "parents": [
@@ -9415,6 +9460,10 @@
     [
      "Source",
      "Family knowledge from Grant Kozak, 2026-12-09 (Desk Queue Q274 = a), after FamilySearch's California Birth Index showed the same mother's maiden name"
+    ],
+    [
+     "In his mother's obituary (S211)",
+     "Listed as 'Steve Walsh', son."
     ]
    ],
    "parents": [
@@ -9428,6 +9477,12 @@
      "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
      "rule": "owner Q274 = a, 2026-12-09",
      "from": "same mother's maiden name in the California Birth Index; Grant confirmed",
+     "added": "2026-12-09"
+    },
+    {
+     "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
+     "rule": "documented, 2026-12-09",
+     "from": "S211: listed as Dianne Lindsey Walsh's child in her 2020 obituary (spouse James Henry Walsh)",
      "added": "2026-12-09"
     }
    ]
@@ -9446,6 +9501,10 @@
     [
      "Source",
      "Family knowledge from Grant Kozak, 2026-12-09 (Desk Queue Q274 = a), after FamilySearch's California Birth Index showed the same mother's maiden name"
+    ],
+    [
+     "In her mother's obituary (S211)",
+     "Listed as 'Sandra Smith', daughter."
     ]
    ],
    "parents": [
@@ -9460,7 +9519,16 @@
      "rule": "owner Q274 = a, 2026-12-09",
      "from": "same mother's maiden name in the California Birth Index; Grant confirmed",
      "added": "2026-12-09"
+    },
+    {
+     "parent": "walsh-father-of-kristy + mother-of-kristy-walsh",
+     "rule": "documented, 2026-12-09",
+     "from": "S211: listed as Dianne Lindsey Walsh's child in her 2020 obituary (spouse James Henry Walsh)",
+     "added": "2026-12-09"
     }
+   ],
+   "altNames": [
+    "Sandra Smith"
    ]
   },
   "george-orwat": {
@@ -13785,6 +13853,28 @@
     "helen-semanchik-demchak"
    ],
    "url": null
+  },
+  "S211": {
+   "num": 211,
+   "person": "Dianne Lindsey Walsh, of Arcadia, California: obituary, 1940-2020",
+   "relatedPerson": "Dianne (Lindsey) Walsh; her husband James Henry Walsh; her children Sandra, Steve, Kristy and Kim",
+   "clue": "Gives Jessica's maternal grandmother's birth and death dates and her husband's name, and lists all four children",
+   "type": "Funeral-home obituary (Tier 2)",
+   "citation": "Dignity Memorial obituary 'Dianne Walsh', Turner & Stevens Live Oak Mortuary & Memorial Park, Monrovia, California, https://www.dignitymemorial.com/obituaries/monrovia-ca/dianne-walsh-10011277 , read 2026-12-09.",
+   "date": "2026-12-09",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "EXACT WORDS (short quotes): 'Dianne Lindsey Walsh', 'of Arcadia, California', 'passed away on Thursday, December 31, 2020', 'Dianne was born May 2, 1940.' (age 80). Family listed: Spouse James Henry Walsh; daughters Sandra Smith, Kristy Horton and Kim Parker; son Steve Walsh. WHY CONFIRMED: Grant named her as Diane Lindsey Walsh, mother of Kristy (Horton) and Kimmy (Parker), with siblings Steven and Sandra; the obituary has exactly those four children, in Arcadia, where Grant says the Walsh and Horton families lived. NOT GIVEN: her birthplace and her parents. Her husband James Henry Walsh is LIVING (Grant): recorded by name only, from this obituary, and not researched. NEXT: Dianne Lindsey's parents. Born 2 May 1940, probably in Los Angeles: her own California Birth Index entry gives her mother's maiden name, and the 1950 census should show her in the Lindsey household (both on FamilySearch).",
+   "dataQuirk": "Spelled DIANNE in her obituary; Grant wrote Diane. Records keep their own spelling.",
+   "personRefs": [
+    "mother-of-kristy-walsh",
+    "walsh-father-of-kristy",
+    "kristy-walsh-horton",
+    "kimmy-walsh-parker",
+    "sandra-walsh",
+    "steven-walsh"
+   ],
+   "url": "https://www.dignitymemorial.com/obituaries/monrovia-ca/dianne-walsh-10011277"
   }
  },
  "businesses": {
