@@ -606,6 +606,26 @@
     [
      "A tension worth knowing about",
      "Kozak is overwhelmingly a southern-Polish and Ukrainian surname; Wilno is far to the north. A Kozak family from Vilnius is unusual. One untested alternative is WILNO, ONTARIO, the oldest Polish settlement in Canada — see S186, which is a hypothesis written down to be tested and is NOT attached to this tree."
+    ],
+    [
+     "World War I (S212, S213)",
+     "Drafted at Norwich as MICHOLAJ (Mikolaj) KOZAK of 627 North Main Street, Greeneville: draft order no. 288 (7 Aug 1917). Left with the forty-eight Norwich men for Camp Devens, Mass., 20 Sep 1917. Served in Company B, 301st Machine Gun Battalion, then Company D, 1st Battalion U.S. Guards; private first class Feb-Apr 1918; honourably discharged 23 Jan 1919. No overseas service listed."
+    ],
+    [
+     "Birthplace on his service record (S212)",
+     "'Br Dogowzy, Poland. 24 11/12 yrs.' A village, not Wilno city. Possibly Dziahowce, Oszmiana county, Wilno province (unconfirmed). If so, Belarusian countryside east of Vilnius, which fits both 'Wilno' and the surname."
+    ],
+    [
+     "Birth year question (S212)",
+     "Aged 24 years 11 months on 20 Sep 1917 = born about 22 Sep 1892. Our date, 22 Sep 1893, came from an index; the day and month match, the year is one off. Open until a primary record (WWII draft card, naturalization) settles it."
+    ],
+    [
+     "A cousin's wedding, 1920 (S213)",
+     "On 12 Jul 1920 Nicholas Kozak and Nikita Shilo stood as 'two cousins of the bride' when Ekaterina Dongrown, daughter of John and Mary Dongrown, born in Poland about 1897, married Michael Bulko at the Russian Orthodox St Nicholas church, Convent Avenue, Greeneville. So in 1920 he was in the Orthodox parish, with relatives (Dongrown, possibly Shilo) in Norwich."
+    ],
+    [
+     "Leads this opens",
+     "As a non-citizen soldier he could naturalize quickly in 1918 (often at Camp Devens): look for his naturalization in the U.S. District Court, Boston, or the Norwich/New London courts. A veteran who died in 1950 may also have a VA headstone application (gives birth date and unit) and a BIRLS veteran file (VA)."
     ]
    ],
    "confirm": null,
@@ -638,7 +658,11 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Born 22 September 1893, recorded as Wilno (today's Vilnius, Lithuania). He was part of the Polish community around Divine Providence church in Norwich and died there on 8 March 1950. When and how he came to America has not been found."
+   "summary": "Born 22 September 1893, recorded as Wilno (today's Vilnius, Lithuania). He was part of the Polish community around Divine Providence church in Norwich and died there on 8 March 1950. When and how he came to America has not been found. Drafted from 627 North Main Street, Greeneville, in 1917 as Mikolaj Kozak, he served in the U.S. Army at home until January 1919; his service record gives his birthplace as 'Dogowzy, Poland' and implies he was born in 1892. In 1920 he stood as a cousin of the bride at a Russian Orthodox wedding in Greeneville.",
+   "altNames": [
+    "Micholaj Kozak",
+    "Mikolaj Kozak"
+   ]
   },
   "grant-13": {
    "id": "grant-13",
@@ -2148,6 +2172,10 @@
     [
      "1950 US Census (Part 42, S122)",
      "MyHeritage-indexed 1950 US Federal Census, Bridgeport, Fairfield County CT: John J. Relihan head of household with wife Anna Relihan and children including Thomas Relihan (b.~1931) + four siblings — matches all five known Dooley-branch children exactly. Sub-chain C (this man = Maurice Relihan's son John) upgraded from 'highly probable' to 'very strong' circumstantial. Still no single document directly names John Relihan Sr. as Maurice Relihan's son — the 1920 Census for Maurice's household, or Maurice's Aug 1921 obituary, would close the gap."
+    ],
+    [
+     "Not married in New York City (S214)",
+     "Searched the whole NYC marriage index 1866-1937 on 2026-12-10: the only John Relihan is a Manhattan marriage of 1904, far too early. Their marriage was somewhere else."
     ]
    ],
    "confirm": null,
@@ -2255,6 +2283,10 @@
     [
      "Source",
      "S32; S78; S79; S91"
+    ],
+    [
+     "Not married in New York City (S214)",
+     "The NYC marriage index 1866-1937 (5.3 million entries) has no John Relihan marriage after 1904 and no Anna Dooley/Duley marriage to a Relihan. So the 'married outside Connecticut' marriage was not in New York City."
     ]
    ],
    "confirm": null,
@@ -9389,6 +9421,10 @@
     [
      "Sykes",
      "Grant, 2026-12-09: the name Sykes 'rings a bell', heard after Emily Orwat's 1975 notice was found naming a daughter 'Estelle Sykes'. Family memory backing Sykes as one of Estelle's later married names; the Sykes marriage record is still to be found."
+    ],
+    [
+     "A candidate grave (S215, NOT linked)",
+     "Find a Grave has an Estelle SYKES, born 9 Aug 1924, died 4 Jan 2025 aged 100, buried at Elm Lawn Memorial Park, Elmhurst, Illinois (interred July 2026). Right name, right year, right region, but nothing yet ties her to the Orwats or to the Horton sons. If Grant knows when Estelle died, that settles whether to look further."
     ]
    ],
    "parents": [
@@ -13875,6 +13911,75 @@
     "steven-walsh"
    ],
    "url": "https://www.dignitymemorial.com/obituaries/monrovia-ca/dianne-walsh-10011277"
+  },
+  "S212": {
+   "num": 212,
+   "person": "Micholaj Kozak, 627 North Main Street, Norwich: World War I service record",
+   "relatedPerson": "Nicholas Kozak (Grant's great-great-grandfather)",
+   "clue": "Drafted from Norwich 20 Sep 1917; born 'Dogowzy, Poland'; age 24 11/12, which puts his 22 September birthday in 1892, not 1893",
+   "type": "Official state roster compiled from federal service records (Tier 2 derivative of the War Department record)",
+   "citation": "Service Records: Connecticut Men and Women in the Armed Forces of the United States During World War, 1917-1920, vol. 2 (Hartford: Office of the Adjutant General, 1938), Norwich section, p. 2287; read on the page image at https://archive.org/details/servicerecordsco02offi (leaf 1145), 2026-12-10.",
+   "date": "1917-09-20",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "EXACT WORDS (page image): 'KOZAK, MICHOLAJ / 1,655,392, White / 627 No Main St., / Norwich, Conn. / Ind NA Norwich, Conn. Sept 20/17. / Br Dogowzy, Poland. 24 11/12 yrs. / Co B 301 MG Bn to Apr 4/18; / Co D 1 Bn US Gds to disch. / Pvt 1cl Feb 1/18; Pvt Apr 3/18. / Hon disch Jan 23/19.' READING: inducted into the National Army at Norwich 20 Sep 1917 (army serial 1,655,392), Company B 301st Machine Gun Battalion (76th Division, Camp Devens) to 4 Apr 1918, then Company D 1st Battalion U.S. Guards (home-service guard units) until his honourable discharge on 23 Jan 1919; private first class from 1 Feb 1918, back to private 3 Apr 1918; no overseas service listed. WHY THIS IS HIM (probable): Mikolaj is the Polish form of Nicholas; 627 North Main Street is in Greeneville, the Norwich section where his son John J. Kozak was born in 1924 (S-obituary of John J. Kozak); he is the only Kozak in the Norwich roster (index 'Kozak, M., Norwich 2287'); and 24 years 11 months on 20 Sep 1917 is exactly what a man born 22 Sep 1892 would be, the same day and month as our record. THE YEAR: our record says 1893 (from an index entry); this roster implies 1892. Kept 1893 in the dates for now and flagged. THE PLACE: 'Dogowzy, Poland' is not Wilno city; it reads like a village name. A folwark DZIAHOWCE in Oszmiana county, Wilno province (radzima.net place list) is one possible match, NOT confirmed. If right, the family would be from the Belarusian countryside east of Vilnius, where Kozak is a common surname and the Orthodox church is usual: that would dissolve the old worry that Kozak is a southern surname (S186).",
+   "dataQuirk": "OCR of the archive.org text gives 'Dogowzy'; checked on the page image: it reads Dogowzy.",
+   "personRefs": [
+    "grant-12"
+   ],
+   "url": "https://archive.org/details/servicerecordsco02offi"
+  },
+  "S213": {
+   "num": 213,
+   "person": "Norwich Bulletin, 1917 and 1920: Micholaj / Nicholas Kozak in Greeneville",
+   "relatedPerson": "Nicholas Kozak; a cousin, Ekaterina Dongrown Bulko; Nikita Shilo",
+   "clue": "His draft order number and street in 1917, his entrainment for Camp Devens, and a 1920 Russian Orthodox wedding where he stood as a cousin of the bride",
+   "type": "Contemporary newspaper (Tier 2)",
+   "citation": "Norwich Bulletin (Norwich, Conn.), 7 Aug 1917 p. 7 (draft order list), 18 Sep and 21 Sep 1917 (men called; 'Forty-eight ... Young Men Entrained for Camp Devens'), and 14 Jul 1920 p. 10 (Greeneville column); Library of Congress, Chronicling America, https://www.loc.gov/resource/sn82014086/1917-08-07/ed-1/?sp=7 , .../1917-09-21/ed-1/?sp=7 , .../1920-07-14/ed-1/?sp=10 ; OCR text read 2026-12-10.",
+   "date": "1920-07-12",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "EXACT WORDS (OCR): 7 Aug 1917: '288 2365 Mikolaj Kozak, 627 North Main street.' (order number 288, registration serial 2365, Norwich local board). 21 Sep 1917: among 'the forty-eight drafted Norwich men' who left 'for Camp Devens, Ayer, Mass' on Thursday 20 Sep: '... Micholaj Kozak ...' (the same list names 'Nikito Shillo'). 14 Jul 1920, GREENEVILLE: 'Monday evening at 7 o'clock Michael Bulko and Ekotavina [Ekaterina] Dongrown were united in marriage by Rev. A. E. Bondarchuk at the Russian Orthodox St. Nicholas church on Convent avenue. ... The young couple were attended by two cousins of the bride, Nicito Shilo and Nicholas Kozak. The bride is the daughter of John and Mary Dongrown and was born in Poland 23 years ago. ... The groom is the son of Anofry and Tfekla Bulko and was born in Russia 26 years ago.' WHAT IT ADDS: (1) the same man, same street, as the service record S212; (2) by 1920 he is Nicholas, in Greeneville, in the RUSSIAN ORTHODOX parish of St Nicholas, Convent Avenue, a cousin of a Dongrown family (surname as OCR'd; could be Dongrowna or similar). His own later parish was Divine Providence PNCC. The cousin link gives a family to trace: John and Mary Dongrown of Norwich, and Nikita Shilo, who was drafted with him. Not linked in the tree: 'cousin' is the paper's word and the exact relationship is unknown.",
+   "dataQuirk": "Newspaper OCR: 'Ekotavina', 'Tfekla' and 'Dongrown' are as printed by the OCR; the page image was not checked for those spellings.",
+   "personRefs": [
+    "grant-12"
+   ],
+   "url": "https://www.loc.gov/resource/sn82014086/1920-07-14/ed-1/?sp=10"
+  },
+  "S214": {
+   "num": 214,
+   "person": "John Relihan + Ann Duley/Dooley: New York City marriage index, 1866-1937 — searched, NOT found",
+   "relatedPerson": "John Relihan Sr. and Ann (Duley) Relihan, Grant's great-grandparents",
+   "clue": "Rules out New York City (all five boroughs) as the place of their marriage",
+   "type": "Index search, negative (Tier 1 negative for NYC only)",
+   "citation": "NYC Department of Records, 'NYC Historical Vital Records: Index to Digitized Marriage Certificates' (5,301,431 entries, 1866-1937), NYC Open Data dataset j62e-7maa, https://data.cityofnewyork.us/resource/j62e-7maa.json , queried 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "SEARCHED: every surname RELIHAN (23 entries) and the variants Relehan, Relihaw, Relihun, Relihar, Releher (5 more), all years; and every Anna/Annie DULEY or DOOLEY 1915-1930 (14 entries). FOUND: the only John Relihan marriage in the city is 'John J Relihan, Manhattan, 12 Oct 1904, certificate 20218' (far too early: our John was about 12). None of the 1915-1930 Anna Dooley certificates (Manhattan 1916, 1921, 1922, 1923, 1924, 1930; Bronx 1921, 1926; Richmond 1926) shares a certificate number with any Relihan, so none is her marriage to a Relihan. No Duley at all. CONCLUSION: John and Ann did not marry in New York City. Still possible: elsewhere in New York State (state index, at the NYS Archives/Reclaim the Records), Massachusetts, Rhode Island, New Jersey, or a Catholic church marriage in CT that was never sent to the state index (unlikely). The 1930 census (age at first marriage, Ann's birthplace and her parents' birthplaces) would narrow it.",
+   "personRefs": [
+    "tpr-2",
+    "tpr-3",
+    "grant-8",
+    "grant-9"
+   ],
+   "url": "https://data.cityofnewyork.us/resource/j62e-7maa.json"
+  },
+  "S215": {
+   "num": 215,
+   "person": "Estelle Sykes, 9 Aug 1924 - 4 Jan 2025, Elm Lawn Memorial Park, Elmhurst, Illinois — a CANDIDATE, not linked",
+   "relatedPerson": "Estelle (Orwat) Horton, Jessica's paternal grandmother, whose married name in 1975 was Sykes (S205)",
+   "clue": "An Estelle SYKES born 1924, buried in the Chicago suburbs: the right name, the right birth year and the right region",
+   "type": "Cemetery memorial (Tier 3 for any identification)",
+   "citation": "Find a Grave memorial 317093574, 'Estelle Sykes', https://www.findagrave.com/memorial/317093574/estelle-sykes , read 2026-12-10.",
+   "date": "2025-01-04",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "EXACT WORDS: 'Estelle Sykes / BIRTH 9 Aug 1924 / DEATH 4 Jan 2025 (aged 100) / BURIAL Elm Lawn Memorial Park, Elmhurst, DuPage County, Illinois / PLOT Section 11/41/8 ... Date of Interment: 27 Jul 2026'. No photo, no family links, no obituary on the page. WHY IT IS INTERESTING: Estelle (Orwat) was 'Estelle Sykes' in her mother's 1975 Chicago notice (S205); her probable birth year is about 1925 in Illinois; and a Sykes widow returning to the Chicago area is plausible. WHY IT IS NOT LINKED: nothing on the page ties her to the Orwats, to Horton, or to California; Sykes is a common surname. It would also mean she was alive until January 2025 — Grant may know whether that is right. WHAT WOULD SETTLE IT: her obituary (Elmhurst-area funeral home, January-July 2025), which would name her sons David and Phillip Horton if she is ours; or her Social Security record. Searched the web for an obituary 2026-12-10: none found.",
+   "personRefs": [
+    "estelle-horton"
+   ],
+   "url": "https://www.findagrave.com/memorial/317093574/estelle-sykes"
   }
  },
  "businesses": {
