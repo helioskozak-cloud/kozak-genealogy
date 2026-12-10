@@ -668,6 +668,10 @@
     [
      "Parish indexes searched (S237)",
      "No Mikołaj Kozak birth 1890-1895 in Geneteka's Lithuania or Belarus sections. Those are mostly Catholic books; his family was Orthodox in Norwich, so the negative is weak. 'Dogowzy' remains unidentified: Dziahowce (Oszmiana county) and Dokszyce (Dzisna county) are hypotheses only."
+    ],
+    [
+     "Burial and death records searched (S240, S241)",
+     "Find a Grave has no Kozak at Divine Providence Cemetery; FamilySearch attaches the Connecticut Death Index 1949-2001 to his census entries (restricted signed out). 1930 census: both his parents born Poland, wife Annie 35 born Poland. The 1920 census, passenger list and naturalization could not be reached signed out; the 1950-census search now needs a sign-in (S241)."
     ]
    ],
    "confirm": null,
@@ -8756,6 +8760,10 @@
     [
      "Censuses and citizenship (S231)",
      "1940: George 'Damchak', 48, born Czechoslovakia, Bridgeport, same house since 1935. 1950: 58, machinist, a naturalized citizen. His naturalization papers (US District Court or Superior Court, Bridgeport) would give his village, ship and arrival date."
+    ],
+    [
+     "Arrived 1911 (S239)",
+     "The 1930 census index gives his arrival year as 1911 (born 'Russia', i.e. Rusyn, as the enumerator wrote it; 1940 says Czechoslovakia). Passenger-list search should target 1911. Ship, port and village still unknown; his naturalization file is the single record that would settle them."
     ]
    ],
    "confirm": null,
@@ -8813,6 +8821,10 @@
     [
      "Naturalization record exists (S238)",
      "FamilySearch has a Connecticut naturalization record matched to her (restricted signed out). It should name her village and ship."
+    ],
+    [
+     "1930 census (S239)",
+     "Listed as Helen, 36, born 'Russia' (the same Rusyn homeland wrote as Czechoslovakia in 1940 and 1966); no arrival year shown in the index."
     ]
    ],
    "confirm": null,
@@ -10313,6 +10325,10 @@
     [
      "Still open",
      "His arrival in the US (he came in his 50s or 60s, probably after Nicholas), his death (between 1940 and about 1950; Norwich death records or a Divine Providence/St Nicholas Orthodox burial), and his wife's name."
+    ],
+    [
+     "Death not yet found (S240)",
+     "No Find a Grave memorial for him, and Connecticut's death index starts in 1949, after he must have died (1950 census: Anna Kozak widowed, no John in her household). Single record that would settle it: Norwich town-clerk death register 1940-1948 or his funeral notice in the Norwich Bulletin."
     ]
    ],
    "confirm": null,
@@ -15059,6 +15075,57 @@
    ],
    "url": "https://www.familysearch.org/ark:/61903/1:1:6JHN-3JQX",
    "num": 238
+  },
+  "S239": {
+   "person": "George Demchak, Bridgeport, 1930 census: arrival year 1911, born 'Russia' (Carpatho-Rusyn lands)",
+   "relatedPerson": "George Michael Demchak Sr. (b. 20 Sep 1891)",
+   "clue": "The 1930 census index records his year of arrival, 1911, and his wife Helen's birthplace",
+   "type": "Census index entry (Tier 2: transcription of a primary record)",
+   "citation": "'United States, Census, 1930', FamilySearch index, Bridgeport, Fairfield County, CT, sheet 11A, line 18 (NARA T626 film 256), household 215: George Demchak, 39 years, born 'Russia', Arrival Date 1911, married, head; father's and mother's birthplace 'Russia'; wife Helen, 36, born 'Russia'; children Mary 14, Helen 11, Anne 9, Michael 5, George 2, all born Connecticut. https://www.familysearch.org/ark:/61903/1:1:XMPM-86N ; read signed out 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "'Russia' is how the 1930 enumerator wrote a Rusyn (Ruthenian) from the Carpathians; the same man is 'Czechoslovakia' in 1940 and 'Hungary' on his gravestone, so all three point to the same Carpatho-Rusyn region, not to Russia. The arrival year 1911 narrows the passenger-list search to 1911 (Ellis Island, ports Bremen/Hamburg/Rotterdam/Antwerp), and he married Helen in 1914. Helen's arrival year is not shown in the index. The ship and village are still unknown.",
+   "personRefs": [
+    "george-demchak-sr",
+    "helen-kosch-demchak"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XMPM-86N",
+   "num": 239
+  },
+  "S240": {
+   "person": "Kozak burials in Norwich CT: Find a Grave search finds no Kozak at Divine Providence Cemetery and no John or Nicholas Kozak",
+   "relatedPerson": "Nicholas Kozak (d. 8 Mar 1950) and his father John Kozak (b. about 1860)",
+   "clue": "Negative: neither man has a Find a Grave memorial that a search can find",
+   "type": "Index search, negative (Tier 1 negative for one site only)",
+   "citation": "Find a Grave, https://www.findagrave.com/cemetery/2146742/memorial-search?lastName=Kozak (Divine Providence Cemetery, Norwich): 'No matches found for Kozak'; city search of Norwich CT for surname Kozak: one memorial only, Rose Kozak 1866-1956, Maplewood Cemetery (not linked: no document ties her to this family); nationwide search 'Nicholas Kozak' died 1950 +/- 2 years: one result, Calgary, Alberta (1895-1949, not him); 'John Kozak' died 1945 +/- 5 years in Connecticut: no Norwich hit. Searched 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "Absence of a memorial is not a finding about the burial: Find a Grave is volunteer-built and Divine Providence (PNCC) and the Orthodox St Nicholas cemeteries are thinly photographed. The Connecticut Death Index 1949-2001 (which FamilySearch's Similar Records panel attaches to Nicholas's 1930 and 1940 census entries) covers Nicholas's March 1950 death but NOT John's, who died between April 1940 and 1948 on the evidence of the 1950 census, when Anna was a widow in a household without him. John's death therefore sits in the pre-1949 Connecticut death records (town clerk, Norwich Vital Records, or FamilySearch 'Connecticut Deaths and Burials, 1650-1934'/'Connecticut, Death Records' which are restricted signed out).",
+   "personRefs": [
+    "grant-12",
+    "john-kozak-wilno"
+   ],
+   "url": "https://www.findagrave.com/cemetery/2146742/",
+   "num": 240
+  },
+  "S241": {
+   "person": "Research routes tried and blocked on 2026-12-10 (access findings, not family facts)",
+   "relatedPerson": "Estelle Orwat, Maurice Relihan + Mary Dolan, Nicholas Kozak, Lomza-area Ustaszewski",
+   "clue": "Records that could not be reached without a sign-in or past a bot check",
+   "type": "Access note (no genealogical claim)",
+   "citation": "(1) irishgenealogy.ie civil-records search, https://civilrecords.irishgenealogy.ie/ : HTTP 403 'Just a moment...' Cloudflare check on a second try, not attempted further. (2) Cook County Clerk genealogy portal genealogy.cookcountyclerk.com: the domain no longer resolves; www.cookcountyclerkil.gov/vital-records lists only certified birth/death/marriage requests, no free index. (3) FamilySearch 1950 census search, https://www.familysearch.org/en/search/collection/4464515 : the search form now redirects to the sign-in page; only individual record (ark) pages and their 'Similar Records' panels open signed out. (4) FamilySearch 'Connecticut, Naturalization Records', 'Illinois, Cook County Marriages 1871-1969', 'California, County Marriages' remain restricted signed out. Checked 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Not a finding",
+   "notes": "The earlier note that the 1950-census search works signed out no longer holds. Illinois statewide marriage index at ilsos.gov covers 1763-1900 only, so it cannot hold a 1940s-50s Orwat marriage. Szukajwarchiwach scans of Lomza-area parish books are unindexed page images; reading 1884 handwritten Latin/Russian-language entries for Ustaszewski is a manual job, not attempted by an automated pass.",
+   "personRefs": [
+    "grant-12",
+    "george-demchak-sr"
+   ],
+   "url": "https://www.familysearch.org/en/search/collection/4464515",
+   "num": 241
   }
  },
  "businesses": {
