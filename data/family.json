@@ -540,6 +540,10 @@
     [
      "Four siblings",
      "Helen Karaffa (1918-1979), Anna Vayser (1921-2012), Michael George Demchak (1924-2019) and George Michael Demchak Jr. (1928-2010)"
+    ],
+    [
+     "Her own Social Security record (S231)",
+     "Mary Ann (Demchak) Shomsky, born 11 July 1915 in Bridgeport: father George Demchak, mother Helen Kosh."
     ]
    ],
    "confirm": null,
@@ -8732,6 +8736,10 @@
     [
      "A possible sister and village (S210, not linked)",
      "Anna Demchak Semanchik, who died in Bridgeport in December 1964, was born in JASTREB, Czechoslovakia, and left brothers George and Michael Demchak of Bridgeport and John Demchak in Czechoslovakia. She may be George Sr.'s sister, which would make Jastreb (Jastrabie, eastern Slovakia) the Demchak village; but George Sr.'s own sons were also George and Michael, so this is not settled."
+    ],
+    [
+     "Censuses and citizenship (S231)",
+     "1940: George 'Damchak', 48, born Czechoslovakia, Bridgeport, same house since 1935. 1950: 58, machinist, a naturalized citizen. His naturalization papers (US District Court or Superior Court, Bridgeport) would give his village, ship and arrival date."
     ]
    ],
    "confirm": null,
@@ -8781,6 +8789,10 @@
     [
      "Spelled KOTCH (S209)",
      "Her husband's 1977 obituary calls her 'the late Helen Kotch Demchak'. Kotch may be the paper's or the OCR's spelling of Kosch (Slovak Koč, Hungarian Kocs)."
+    ],
+    [
+     "Maiden name KOSH on two Social Security records (S231)",
+     "Both daughters, Mary and Helen, gave their mother as 'Helen Kosh'."
     ]
    ],
    "confirm": null,
@@ -9010,7 +9022,7 @@
    "branch": "kozak",
    "relation": "Mary Demchak Shomsky's sister — Grant's great-great-aunt",
    "note": "1918–1979 · Bridgeport CT",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Dates",
@@ -9019,6 +9031,10 @@
     [
      "Note",
      "Mother of Archpriest Stephen Karaffa (S45). Her married name appears as 'Karatla' in the 1966 obituary — a newspaper typo."
+    ],
+    [
+     "Social Security record (S231)",
+     "Helen Karaffa, alias Helen Demchak, born 7 September 1918 in Bridgeport, died April 1979; father George Demchak, mother Helen Kosh."
     ]
    ],
    "confirm": null,
@@ -9280,15 +9296,30 @@
     [
      "Still unknown",
      "Her birthplace and her parents (the Lindsey family). Her own California Birth Index entry (1940) and the 1950 census would name them."
+    ],
+    [
+     "Probable parents (S232, S233)",
+     "In April 1950 a Dianne Lindsey, 9, born California, was the eldest child of Robert M. Lindsey, an architect with the Los Angeles schools, and his wife Jeanne B. (Bernard) in Los Angeles. That fits her birth on 2 May 1940 exactly. Through them her probable grandparents are George Morrison Lindsey (a well-known Los Angeles architect) and Helen Marie Chandler, and Edgar Allen Bernard and Alma Luella Ohlsson."
     ]
    ],
-   "parents": [],
+   "parents": [
+    "robert-morrison-lindsey",
+    "jeanne-bernard-lindsey"
+   ],
    "spouses": [
     "walsh-father-of-kristy"
    ],
    "summary": "Jessica's grandmother on her mother's side. Dianne Lindsey Walsh was born on 2 May 1940 and died in Arcadia, California, on 31 December 2020, aged 80. She married James Henry Walsh, and their children were Sandra, Steve, Kristy (Jessica's mother) and Kim. Her own parents, the Lindseys, are not yet known.",
    "altNames": [
     "Diane Lindsey Walsh"
+   ],
+   "linkNotes": [
+    {
+     "parent": "robert-morrison-lindsey + jeanne-bernard-lindsey",
+     "rule": "probable, 2026-12-10",
+     "added": "2026-12-10",
+     "from": "S232: 1950 census, Los Angeles: Dianne Lindsey, 9, born California, daughter of Robert M. and Jeanne B. Lindsey; our Dianne was born 2 May 1940 (S211), Lindsey being her maiden name (CA Birth Index, her daughters). No other California-born Dianne/Diane Lindsey of that age found in Los Angeles in 1950. Parents married 1939 (S233). Held at probable until her birth index entry (mother's maiden name Bernard) or marriage record is read."
+    }
    ]
   },
   "kimmy-walsh-parker": {
@@ -10373,6 +10404,296 @@
     "michael-gill"
    ],
    "summary": "Marcella was the mother of Mary Gill, Helen Kozak's mother. She is named on Mary's 1913 marriage record in Norwich; her maiden name is not yet known."
+  },
+  "robert-morrison-lindsey": {
+   "id": "robert-morrison-lindsey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Morrison Lindsey",
+   "branch": "hort",
+   "relation": "Probable father of Dianne (Lindsey) Walsh; Jessica's probable great-grandfather",
+   "note": "b. 10 Feb 1916, Los Angeles · d. 1 Sep 1977, California · architect",
+   "prob": true,
+   "facts": [
+    [
+     "1950 census (S232)",
+     "Robert M. Lindsey, 34, born California, architect with the public school system, Los Angeles; wife Jeanne B.; daughter Dianne, 9, and three younger children."
+    ],
+    [
+     "Marriage (S233)",
+     "Married Jeanne Phyllis Bernard in Los Angeles, 1939 (index: 14 April; PCAD: 13 June). His parents: George Morrison Lindsey and Helen Marie Chandler."
+    ],
+    [
+     "Career (S234)",
+     "Architect: own practice from 1940, Los Angeles Unified School District about 1950, then Lindsey and Lindsey, Architects, with his father. Died 1 September 1977."
+    ],
+    [
+     "Why probable",
+     "The link to Dianne rests on the 1950 census (right name, age, birthplace, city). Dianne's California birth index entry or her marriage record would confirm it."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "george-morrison-lindsey",
+    "helen-marie-chandler"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jeanne-bernard-lindsey"
+   ],
+   "summary": "Robert Morrison Lindsey, born in Los Angeles in 1916, was an architect like his father, working for the Los Angeles school district and later in the family firm Lindsey and Lindsey. He married Jeanne Bernard in 1939, and in 1950 their eldest child was a daughter, Dianne, very probably Jessica's grandmother Dianne (Lindsey) Walsh. He died in 1977.",
+   "linkNotes": [
+    {
+     "parent": "george-morrison-lindsey + helen-marie-chandler",
+     "rule": "confirmed for this person (marriage index / PCAD), 2026-12-10; the whole line is probable through Dianne",
+     "added": "2026-12-10",
+     "from": "S233"
+    }
+   ]
+  },
+  "jeanne-bernard-lindsey": {
+   "id": "jeanne-bernard-lindsey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jeanne Phyllis (Bernard) Lindsey",
+   "branch": "hort",
+   "relation": "Probable mother of Dianne (Lindsey) Walsh; Jessica's probable great-grandmother",
+   "note": "b. about 1920, Minnesota · married 1939 Los Angeles",
+   "prob": true,
+   "facts": [
+    [
+     "Marriage (S233)",
+     "Jeanne Phyllis Bernard, 19, married Robert Morrison Lindsey in Los Angeles in 1939; her parents Edgar Allen Bernard and Alma Luella Ohlsson."
+    ],
+    [
+     "1950 census (S232)",
+     "Jeanne B. Lindsey, 30, born Minnesota, mother of Dianne (9) in Los Angeles."
+    ],
+    [
+     "Still open",
+     "Her death; whether she later remarried."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "edgar-allen-bernard",
+    "alma-luella-ohlsson"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "robert-morrison-lindsey"
+   ],
+   "summary": "Jeanne Phyllis Bernard was born in Minnesota about 1920, the daughter of Edgar Allen Bernard and Alma Luella Ohlsson. She married the architect Robert M. Lindsey in Los Angeles in 1939 and was very probably the mother of Dianne (Lindsey) Walsh, Jessica's grandmother.",
+   "linkNotes": [
+    {
+     "parent": "edgar-allen-bernard + alma-luella-ohlsson",
+     "rule": "confirmed for this person (marriage index / PCAD), 2026-12-10; the whole line is probable through Dianne",
+     "added": "2026-12-10",
+     "from": "S233"
+    }
+   ]
+  },
+  "george-morrison-lindsey": {
+   "id": "george-morrison-lindsey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Morrison Lindsey",
+   "branch": "hort",
+   "relation": "Robert M. Lindsey's father; Jessica's probable great-great-grandfather",
+   "note": "b. 6 Jan 1891, Denver, Colorado · d. 5 Mar 1973, Palm Springs CA · Los Angeles architect",
+   "prob": true,
+   "facts": [
+    [
+     "Named as Robert's father (S233)",
+     "On Robert Morrison Lindsey's 1939 Los Angeles marriage."
+    ],
+    [
+     "Architect (S234)",
+     "Practised in Los Angeles and Glendale 1921-1942; designed Garfield High School, John Marshall High School, the Robert Louis Stevenson Branch Library and the Glendale Main Post Office. Born Denver 1891, died Palm Springs 1973, buried Desert Memorial Park, Cathedral City."
+    ],
+    [
+     "Family (S234)",
+     "Married Helen Marie Chandler in Los Angeles in June 1913 (they parted about 1940) and later Geraldine T.; sons George Chandler Lindsey (1914-1994) and Robert M. (1916-1977). His parents: William Albert Lindsey and Anna Eliza Morrison."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-albert-lindsey",
+    "anna-eliza-morrison-lindsey"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "helen-marie-chandler"
+   ],
+   "summary": "George Morrison Lindsey (1891-1973), born in Denver, was a Los Angeles architect whose buildings include Garfield and John Marshall high schools and the Glendale post office. He was the father of the architect Robert M. Lindsey and so very probably Jessica's great-great-grandfather.",
+   "linkNotes": [
+    {
+     "parent": "william-albert-lindsey + anna-eliza-morrison-lindsey",
+     "rule": "confirmed for this person (marriage index / PCAD), 2026-12-10; the whole line is probable through Dianne",
+     "added": "2026-12-10",
+     "from": "S234 (PCAD biography; Tier 3)"
+    }
+   ]
+  },
+  "helen-marie-chandler": {
+   "id": "helen-marie-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Helen Marie (Chandler) Lindsey",
+   "branch": "hort",
+   "relation": "Robert M. Lindsey's mother; Jessica's probable great-great-grandmother",
+   "note": "b. 1894, Kansas City, Missouri · d. 1974, Los Angeles",
+   "prob": true,
+   "facts": [
+    [
+     "Named as Robert's mother (S233)",
+     "On Robert Morrison Lindsey's 1939 marriage: 'Helen Marie Chandler'."
+    ],
+    [
+     "Dates (S234)",
+     "Born 1894 in Kansas City, Missouri; died 1974 in Los Angeles (PCAD). Married George M. Lindsey June 1913."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-morrison-lindsey"
+   ],
+   "summary": "Helen Marie Chandler, born in Kansas City in 1894, married the architect George M. Lindsey in Los Angeles in 1913 and was the mother of Robert M. Lindsey. She died in Los Angeles in 1974.",
+   "linkNotes": []
+  },
+  "edgar-allen-bernard": {
+   "id": "edgar-allen-bernard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edgar Allen Bernard",
+   "branch": "hort",
+   "relation": "Jeanne Bernard's father; Jessica's probable great-great-grandfather",
+   "note": "named 1939 · probably Minnesota, then California",
+   "prob": true,
+   "facts": [
+    [
+     "Named as Jeanne's father (S233)",
+     "'Edgar Allen Bernard', father of the bride, on her 1939 Los Angeles marriage."
+    ],
+    [
+     "Still open",
+     "His dates and origins; the Bernards were probably in Minnesota about 1920, when Jeanne was born."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "alma-luella-ohlsson"
+   ],
+   "summary": "Edgar Allen Bernard was the father of Jeanne Bernard Lindsey, named on her 1939 marriage in Los Angeles.",
+   "linkNotes": []
+  },
+  "alma-luella-ohlsson": {
+   "id": "alma-luella-ohlsson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alma Luella (Ohlsson) Bernard",
+   "branch": "hort",
+   "relation": "Jeanne Bernard's mother; Jessica's probable great-great-grandmother",
+   "note": "named 1939 · maiden name Ohlsson (Swedish)",
+   "prob": true,
+   "facts": [
+    [
+     "Named as Jeanne's mother (S233)",
+     "'Alma Luella Ohlsson', mother of the bride, on her 1939 Los Angeles marriage. Ohlsson is a Swedish surname, common in Minnesota."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "edgar-allen-bernard"
+   ],
+   "summary": "Alma Luella Ohlsson was the mother of Jeanne Bernard Lindsey, named on her 1939 marriage in Los Angeles. Her Swedish surname fits a Minnesota family.",
+   "linkNotes": []
+  },
+  "william-albert-lindsey": {
+   "id": "william-albert-lindsey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Albert Lindsey",
+   "branch": "hort",
+   "relation": "George M. Lindsey's father; Jessica's probable 3rd-great-grandfather",
+   "note": "teacher (1900) and architect · Denver, then Los Angeles",
+   "prob": true,
+   "facts": [
+    [
+     "Named as George's father (S234)",
+     "PCAD: George Morrison Lindsey's parents were William Albert Lindsey, 'a teacher in 1900' who was also an architect, and Anna Eliza Morrison."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-eliza-morrison-lindsey"
+   ],
+   "summary": "William Albert Lindsey, a teacher and architect, was the father of the Los Angeles architect George M. Lindsey (born Denver, 1891).",
+   "linkNotes": []
+  },
+  "anna-eliza-morrison-lindsey": {
+   "id": "anna-eliza-morrison-lindsey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Eliza (Morrison) Lindsey",
+   "branch": "hort",
+   "relation": "George M. Lindsey's mother; Jessica's probable 3rd-great-grandmother",
+   "note": "born Canada",
+   "prob": true,
+   "facts": [
+    [
+     "Named as George's mother (S234)",
+     "PCAD: 'Anna Eliza Morrison Lindsey', Canadian-born, mother of George Morrison Lindsey. Morrison became the family's middle name."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-albert-lindsey"
+   ],
+   "summary": "Anna Eliza Morrison, born in Canada, was the mother of George Morrison Lindsey and grandmother of Robert Morrison Lindsey.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -14552,6 +14873,84 @@
    ],
    "url": "https://www.familysearch.org/ark:/61903/1:1:KWWB-CRB",
    "num": 230
+  },
+  "S231": {
+   "person": "George and Helen Demchak: 1940 and 1950 censuses; their daughters' Social Security records naming 'Helen Kosh'",
+   "relatedPerson": "George Demchak Sr. and Helen (Kosch) Demchak; daughters Mary (Demchak) Shomsky and Helen (Demchak) Karaffa",
+   "clue": "Two daughters' own Social Security applications name their parents as George Demchak and HELEN KOSH",
+   "type": "Census (Tier 1) and Social Security index (Tier 2)",
+   "citation": "NUMIDENT, FamilySearch index: Mary Ann Shomsky (Mary D Shomsky) https://www.familysearch.org/ark:/61903/1:1:6KMV-NMCF ; Helen Karaffa (Helen Demchak) https://www.familysearch.org/ark:/61903/1:1:6KMF-L11N ; 'United States, Census, 1940', Bridgeport, Voting District 9B, ED 9-111, sheet 17A, line 22: George Damchak https://www.familysearch.org/ark:/61903/1:1:KWMJ-TJ2 ; 'United States, Census, 1950', Fairfield [Bridgeport], CT, ED 9-213, line 17: George Demchak https://www.familysearch.org/ark:/61903/1:1:6JHN-3JQD ; read 2026-12-10.",
+   "date": "1950",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "NUMIDENT WORDS: 'Mary Ann Shomsky, alias Mary D Shomsky, born 11 July 1915, Bridgeport, Fairfield, Connecticut; applied January 1941; died 1 July 2003; father George Demchak; mother Helen Kosh.' 'Helen Karaffa, alias Helen Demchak, born 7 September 1918, Bpt [Bridgeport], Connecticut; applied January 1952; died April 1979; father George Demchak; mother Helen Kosh.' 1940: George Damchak, 48, Czechoslovakia, same house 1935, wife Helen 45, children Helen 21, Anne 18, Michael 15, George 12 (Mary had married Michael Shomsky). 1950: George Demchak, 58, born Czechoslovakia, parents born Czechoslovakia, machinist, CITIZEN: yes, wife Helen 55 Czechoslovakia, son George M. ADDS: Mary's parentage now rests on her own Social Security application as well as the obituaries; Helen Karaffa's parentage is confirmed the same way; and George was naturalized before 1950 (his naturalization papers, Bridgeport, would name his village and ship).",
+   "personRefs": [
+    "grant-11",
+    "george-demchak-sr",
+    "helen-kosch-demchak",
+    "helen-demchak-karaffa"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6KMV-NMCF",
+   "num": 231
+  },
+  "S232": {
+   "person": "Dianne Lindsey, 9, in the household of Robert M. and Jeanne B. Lindsey, Los Angeles, 1950 census",
+   "relatedPerson": "Dianne (Lindsey) Walsh, Jessica's maternal grandmother, and her probable parents",
+   "clue": "The only Dianne Lindsey of the right age born in California found in Los Angeles in 1950: father Robert M. Lindsey (b. ~1916 CA, architect, public school system), mother Jeanne B. (b. ~1920 Minnesota)",
+   "type": "Census (Tier 1 for the household; the identification with our Dianne is PROBABLE)",
+   "citation": "'United States, Census, 1950', FamilySearch index, Los Angeles, Los Angeles County, CA, ED 66-354, p. 1, lines 10-12, 10 April 1950: Dianne Lindsey https://www.familysearch.org/ark:/61903/1:1:6XGV-F5FN ; Robert M Lindsey https://www.familysearch.org/ark:/61903/1:1:6XGV-F5FV ; Jeanne B Lindsey https://www.familysearch.org/ark:/61903/1:1:6XGV-F5FK ; read signed out 2026-12-10.",
+   "date": "1950-04-10",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "INDEX WORDS: Robert M Lindsey, head, 34 years (b. ~1916), California, married, Architect, Public School System; Jeanne B Lindsey, wife [shown as Dianne's mother], 30 years (b. ~1920), Minnesota; Dianne Lindsey, daughter, 9 years, California, single; and three younger children (names only). WHY PROBABLE: our Dianne was born 2 May 1940 (S211): aged 9 on 10 April 1950, exactly as here; Los Angeles-born, and her daughters' Los Angeles birth entries give her maiden name as Lindsey. A FamilySearch search of the 1950 census (signed out) for Dianne/Diane Lindsey born 1939-1941 found no other California-born girl in Los Angeles County. Her parents married in April/June 1939 (S233), so a first child in May 1940 fits. NOT YET PROVEN: FamilySearch matches this Dianne to a 'California, Birth Index, 1905-1995' entry that is restricted signed out; that entry (birth date and mother's maiden name BERNARD) would confirm it. So would her 1950s marriage record to James Walsh.",
+   "personRefs": [
+    "mother-of-kristy-walsh",
+    "robert-morrison-lindsey",
+    "jeanne-bernard-lindsey"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6XGV-F5FN",
+   "num": 232
+  },
+  "S233": {
+   "person": "Robert Morrison Lindsey and Jeanne Phyllis Bernard: marriage, Los Angeles, 1939 (both sets of parents)",
+   "relatedPerson": "Robert M. Lindsey and Jeanne (Bernard) Lindsey; their parents George Morrison Lindsey + Helen Marie Chandler and Edgar Allen Bernard + Alma Luella Ohlsson",
+   "clue": "Names all four of Dianne's probable grandparents",
+   "type": "County marriage record, index (Tier 2)",
+   "citation": "'California, County Marriages, 1849-1957', FamilySearch index, Los Angeles, 14 April 1939, source 9212, page 80: https://www.familysearch.org/ark:/61903/1:1:K8VC-YKB ; read 2026-12-10.",
+   "date": "1939-04-14",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "INDEX WORDS: 'Robert Morrison Lindsey, Male, Age 23 years, Birth Year (Estimated) 1916, Marriage, 14 April 1939, Los Angeles, Los Angeles, California. Father George Morrison Lindsey; Mother Helen Marie Chandler. Wife Jeanne Phyllis Bernard, 19 years [b. ~1920]. Father-in-law Edgar Allen Bernard; Mother-in-law Alma Luella Ohlsson.' The Pacific Coast Architecture Database (S234) gives the marriage as 13 June 1939; the index date may be the licence. CONFIRMED as a record of this couple; their link to our Dianne is PROBABLE (S232).",
+   "personRefs": [
+    "robert-morrison-lindsey",
+    "jeanne-bernard-lindsey",
+    "george-morrison-lindsey",
+    "helen-marie-chandler",
+    "edgar-allen-bernard",
+    "alma-luella-ohlsson"
+   ],
+   "url": "https://www.familysearch.org/ark:/61903/1:1:K8VC-YKB",
+   "num": 233
+  },
+  "S234": {
+   "person": "Robert M. Lindsey (1916-1977) and George Morrison Lindsey (1891-1973), architects: Pacific Coast Architecture Database biographies",
+   "relatedPerson": "Dianne Lindsey's probable father and grandfather",
+   "clue": "Robert b. Los Angeles 10 Feb 1916, d. 1 Sep 1977, son of architect George M. Lindsey (b. Denver 6 Jan 1891, d. Palm Springs 5 Mar 1973) and Helen Marie Chandler (b. Kansas City 1894, d. Los Angeles 1974); George's parents William Albert Lindsey and Anna Eliza Morrison",
+   "type": "Compiled biographical database (Tier 3; cites census, draft cards and directories)",
+   "citation": "Pacific Coast Architecture Database (PCAD), University of Washington: 'Robert M. Lindsey' https://pcad.lib.washington.edu/person/7783 and 'George Morrison Lindsey' https://pcad.lib.washington.edu/person/4865 , read 2026-12-10; also AIA Historical Directory (Robert Morrison Lindsey, AIA member 1951 until death, deceased 09/01/1977, 'not verified').",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "PCAD WORDS (Robert): born 1916-02-10, 'Born in Los Angeles'; died 1977-09-01; father George M. Lindsey, architect (b. 1891 Denver, d. 1973 Palm Springs); mother Helen Marie Chandler (b. 1894 Kansas City, MO; d. 1974 Los Angeles); the parents' marriage 'appears to have dissolved in about 1940'; spouse Jeanne P. Bernard, married 13 June 1939; career: draftsman 1939, own practice 1940, architect with the Los Angeles Unified School District c. 1950 [matches the 1950 census 'Architect, Public School System'], partner in Lindsey and Lindsey, Architects, c. 1954. PCAD (George): born 6 Jan 1891 Denver (his WWI draft card says 1890); died 5 March 1973 Palm Springs, buried Desert Memorial Park, Cathedral City; parents William Albert Lindsey (a teacher in 1900, also an architect) and Anna Eliza Morrison Lindsey (born Canada); married Helen Marie Chandler June 1913, Los Angeles, and later Geraldine T.; sons George Chandler Lindsey (1914-1994) and Robert M. (1916-1977); architect of Garfield High School (1924-25), John Marshall High School (1930-31), the Robert Louis Stevenson Branch Library (1926-27) and the Glendale Main Post Office (1933-34). TIER 3: dates to be checked against the California Death Index and Find a Grave.",
+   "personRefs": [
+    "robert-morrison-lindsey",
+    "george-morrison-lindsey",
+    "helen-marie-chandler",
+    "william-albert-lindsey",
+    "anna-eliza-morrison-lindsey"
+   ],
+   "url": "https://pcad.lib.washington.edu/person/7783",
+   "num": 234
   }
  },
  "businesses": {
