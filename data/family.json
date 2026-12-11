@@ -672,6 +672,10 @@
     [
      "Burial and death records searched (S240, S241)",
      "Find a Grave has no Kozak at Divine Providence Cemetery; FamilySearch attaches the Connecticut Death Index 1949-2001 to his census entries (restricted signed out). 1930 census: both his parents born Poland, wife Annie 35 born Poland. The 1920 census, passenger list and naturalization could not be reached signed out; the 1950-census search now needs a sign-in (S241)."
+    ],
+    [
+     "'Dogowzy' gazetteer check and passenger index (S243, S245)",
+     "No village called Dogowzy/Dogowce exists in the Slownik geograficzny entries checked; ranked sound-alike guesses (Dowgiany, Dowgieliszki, Dolginow) are research notes only, nothing proven. One weak passenger-index lead: Kosak, Nicolai, 18, from 'Kutzkowa, Russia', Ellis Island 1912, ship Czar; not linked."
     ]
    ],
    "confirm": null,
@@ -6856,6 +6860,10 @@
     [
      "1930 and 1950 (S222, S224)",
      "1930: Frank Ustaski, 46, with wife Mary and daughters Jennie (12) and Helen (7). 1950: Frank Ustasiewski, 66, widowed, retired, with Helen (27, single) and Jane and her husband Chester P. Cikatz."
+    ],
+    [
+     "1884 Lomza birth register not online (S242)",
+     "The State Archives' Lomza Roman Catholic parish fonds (5/514/0) covers 1597-1835 and 1890-1939 only, so there is no 1884 volume to read on szukajwarchiwach.gov.pl. The 1884 register would be at the diocesan archive in Lomza or on a FamilySearch film. Not found in Geneteka either (see earlier notes)."
     ]
    ],
    "confirm": null,
@@ -8764,6 +8772,10 @@
     [
      "Arrived 1911 (S239)",
      "The 1930 census index gives his arrival year as 1911 (born 'Russia', i.e. Rusyn, as the enumerator wrote it; 1940 says Czechoslovakia). Passenger-list search should target 1911. Ship, port and village still unknown; his naturalization file is the single record that would settle them."
+    ],
+    [
+     "Ellis Island 1911 candidate (S244, not linked)",
+     "The one Gyorgy arriving 1911 with a village that matches a Demchak lead is 'Dembriak, Gyorgy, Fastreb, Hung.', 18, 15 June 1911, ship President Lincoln from Hamburg; the surname and age differ, so it stays a lead. Manifest image needs a sign-in."
     ]
    ],
    "confirm": null,
@@ -10329,6 +10341,10 @@
     [
      "Death not yet found (S240)",
      "No Find a Grave memorial for him, and Connecticut's death index starts in 1949, after he must have died (1950 census: Anna Kozak widowed, no John in her household). Single record that would settle it: Norwich town-clerk death register 1940-1948 or his funeral notice in the Norwich Bulletin."
+    ],
+    [
+     "Death search, second night (S245, S246)",
+     "No matching Ellis Island arrival found; Google News Archive search is gone and the Norwich obituary index blocked automated access. The Norwich town-clerk register 1940-1948 or a Norwich Bulletin notice is still the record needed."
     ]
    ],
    "confirm": null,
@@ -10359,6 +10375,10 @@
     [
      "Where to look (S221, S225)",
      "Frank gave his birthplace as Łomża in 1942. Paweł is the Polish form of Paul. Geneteka has no indexed marriage of a Paweł Ustaszewski to an Adolfa; the Łomża 1884 birth register is the next record."
+    ],
+    [
+     "Not searchable online (S242)",
+     "No 1884 Lomza parish volume exists on the State Archives' site (gap 1836-1889), so Pawel and Adolfa's son Franciszek could not be read tonight."
     ]
    ],
    "confirm": null,
@@ -15126,6 +15146,90 @@
    ],
    "url": "https://www.familysearch.org/en/search/collection/4464515",
    "num": 241
+  },
+  "S242": {
+   "person": "Lomza Roman Catholic parish registers: what the State Archives hold for 1884 (Frank Ustaszewski, b. 15 Mar 1884)",
+   "relatedPerson": "Frank Ustaseski / Ustaszewski",
+   "clue": "Whether the 1884 Lomza birth entry can be read online",
+   "type": "Archive catalogue entry (negative finding, no genealogical claim)",
+   "citation": "szukajwarchiwach.gov.pl, fonds 'Akta stanu cywilnego Parafii Rzymskokatolickiej w Lomzy', reference code 5/514/0, Archiwum Panstwowe w Bialymstoku Oddzial w Lomzy, https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/124694 : 'Border dates: 1597-1835, 1890-1939', 14,617 scans, 97 units; the unit list starts 5/514/0/-/1 'Ksiega malzenstw 1820-1821' (0 scans), then 5/514/0/-/2 'Ksiega urodzen, malzenstw i zgonow 1890-1890' (284 scans) onward. Site search for 'Ustaszewski' (records) gave 'No results'; a search for 'Lomzy 1884' returned only a girls' school. Read signed out 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Negative result",
+   "notes": "There is NO 1884 volume in this fonds: the Lomza parish run jumps from 1835 to 1890. The 1884 register is not online on szukajwarchiwach. Other holders suggested by a literature search: the Lomza diocesan archive (ul. Sadowa 3), the State Archives' own microfilms (births to 1872 were microfilmed) or a FamilySearch catalogue film (catalogue entries 199592 'Kopie ksiag metrykalnych, 1866-1899' and 437816 'Ksiegi metrykalne, 1781-1890' came up in search but need a sign-in and were not opened, so which parish they cover is unknown). Single record that would settle it: the 1884 Lomza (or a neighbouring parish) birth register, via FamilySearch film or the diocesan archive.",
+   "personRefs": [
+    "frank-ustaseski",
+    "paul-ustaszewski",
+    "adolpha-ustaszewska"
+   ],
+   "url": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/124694",
+   "num": 242
+  },
+  "S243": {
+   "person": "'Dogowzy' (Nicholas Kozak's birthplace on his 1917 draft card): gazetteer check",
+   "relatedPerson": "Nicholas Kozak",
+   "clue": "Whether 'Dogowzy' is a listed village in the Wilno region",
+   "type": "Gazetteer search (negative; ranked guesses only, nothing proven)",
+   "citation": "Slownik geograficzny Krolestwa Polskiego, vol. 2 (Wikisource transcription, https://wikisource.org/wiki/Page:PL_Slownik_geograficzny_Krolestwa_Polskiego_i_innych_krajow_slowianskich._T._2.djvu/92): the entries between 'Dofinowski liman' and 'Dohbele' are only Dogi ('ws rzad., pow. lidzki, 3 okr. adm., o 58 w. od Lidy, 9 dm., 71 mk. (1866)'), Dogiele (pow. nowoaleksandrowski), Dogirdziszki and Dogmaryna (both cross-references to Dowgierdziszki and Daugmaryna). Prefix lists on the same transcription: Dowg- gives Dowgiany, Dowgiatowszczyzna, Dowgialy, Dowgidance, Dowgie, Dowgiele, Dowgieliszki, Dowgierdziszki, Dowgielajcie, Dowginie, Dowgirdele, Dowgirdy, Dowgirdyszki, Dowgirdziszki, Dowgirdow, Dowgiwa, Dowgiwena, Dowgody; Dowh- gives Dowha, Dowhalijowka, Dowhenkie; Dziahilna is the only Dziah- entry. No 'Dogowce', 'Dogowzy' or 'Dohowce' exists. Read 2026-12-10. The transcription is incomplete, so absence is weak evidence. JewishGen/Mapster/Geneteka place lists were not reachable in a useful way tonight.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Negative result",
+   "notes": "RESEARCH NOTE, not a fact. Ranked candidates by sound and region (a clerk writing 'Dogowzy' for a Belarusian/Polish -owcy/-owce village name): (1) a Dowgi- village of the Wilno district, e.g. Dowgiany or Dowgieliszki, since the Polish clerk-ear 'Dow-gi-' becomes 'Dogo-'; (2) Dolginow (Dauhinava, Wilejka district, Vilna governorate), a town rather than a village, which fits 'Wilno' on the 1942 card but not 'Dogowzy' well; (3) an unlisted -owce village whose Belarusian name began Dah-/Dag-. Earlier hypotheses Dziahowce and Dokszyce are no better supported. Also note Nicholas's draft-card age puts his birth about Sep 1892, a year earlier than the 1893 on later cards. Single record that would settle it: his naturalization petition or a Wilno-region parish baptism entry for Mikolaj Kozak, 22 Sep 1892/1893.",
+   "personRefs": [
+    "grant-12",
+    "john-kozak-wilno"
+   ],
+   "url": null,
+   "num": 243
+  },
+  "S244": {
+   "person": "Gyorgy Dembriak, Ellis Island arrival 15 Jun 1911 (a weak candidate for George Demchak Sr.)",
+   "relatedPerson": "George Michael Demchak Sr. (b. 20 Sep 1891)",
+   "clue": "Passenger-list search for a George Demchak arriving 1911",
+   "type": "Ellis Island arrival index (Tier 2) read via the Steve Morse One-Step search",
+   "citation": "Steve Morse One-Step Gold form (https://stevemorse.org/ellis2/ellisgold.html) querying the Statue of Liberty-Ellis Island Foundation index: Dembriak, Gyorgy, residence 'Fastreb, Hung.', age 18, single, nationality 'Hungary, Slovak', born (computed) 1893, arrived 15 June 1911 at Ellis Island, ship President Lincoln from Hamburg, passenger ID JJ21-JZ5, image reference 1695-285, line 0004. https://www.statueofliberty.org/arrival-details/?id=JJ21-JZ5 . The manifest image itself shows 'No Image Available' without a sign-in. Searches for Demchak/Demcsak/Demczak (sounds-like and phonetic, 1911) returned no George or Gyorgy; the phonetic list for 1905-1914 returned many Demcsak/Demczak men from Hungary and Galicia, none matched to him.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "NOT LINKED. Why it is a candidate: the first name, the arrival year 1911, and 'Fastreb' = Jastreb (Jastrabie), which is the village S210 gives for Anna Demchak Semanchik, a possible sister. Against it: the surname is Dembriak, the age 18 gives 1893 where his gravestone/records say 20 Sep 1891, and no companion is shown. Treat as an unproven lead. Single record that would settle it: his Connecticut naturalization (village, ship, date) or the manifest image (needs a Foundation or FamilySearch sign-in).",
+   "personRefs": [
+    "george-demchak-sr"
+   ],
+   "url": "https://www.statueofliberty.org/arrival-details/?id=JJ21-JZ5",
+   "num": 244
+  },
+  "S245": {
+   "person": "Nicholas Kozak (b. 1892/93) and John Kozak (b. ~1860): Ellis Island index search, 1900-1914",
+   "relatedPerson": "Nicholas Kozak; John Kozak of Wilno",
+   "clue": "Passenger-list search for the Kozak arrivals",
+   "type": "Ellis Island arrival index (negative; weak candidates only)",
+   "citation": "Steve Morse One-Step Gold form, Kozak/Kosak/Kozack/Kasak, arrivals 1905-1914 and Wil-/Vil- towns 1900-1914, read 2026-12-10 (index pages show only the first 200 rows per query, so lists are not exhaustive). Wilno-linked Kozak rows: Kozak, Osip, Wilno, Russia, 20, 1907; Kosak, Iwan, Wilna, Russia, 23, 1907; Kosak, Michael, Wilna, 28, 1906; Kazak, Iwan, Wilna, 50, 1906. The only Nicholas of the right age: Kosak, Nicolai, 'Kutzkowa, Russia', age 18 (born 1893-94), arrived 1912, ship Czar. No Nikolai/Nicholas/Mikolaj Kozak of that age came from Wilno; no John Kozak of ~50 from the Wilno region was identified.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "NOT LINKED. Kosak, Nicolai, 18, 1912, ship Czar is the one plausible match (he was drafted at Norwich in Sep 1917, so a 1912 arrival would fit) but the origin 'Kutzkowa' is not identifiable and the surname spelling differs; it is a lead only. The earlier fifteen Galicia-origin candidates (S185) remain unmatched. Single record that would settle it: Nicholas's naturalization petition (Camp Devens 1918 or New London County court) giving ship and date.",
+   "personRefs": [
+    "grant-12",
+    "john-kozak-wilno"
+   ],
+   "url": null,
+   "num": 245
+  },
+  "S246": {
+   "person": "John Kozak (b. ~1860, Norwich CT): death search in free newspaper and index sites",
+   "relatedPerson": "John Kozak of Wilno",
+   "clue": "Death 1940-1950",
+   "type": "Newspaper-archive search (negative; access findings)",
+   "citation": "Google News Archive search address https://news.google.com/newspapers?q=... returns HTTP 404 (the search function is discontinued). fultonhistory.com loads but is an Old Fulton NY Post Cards site of mainly New York State papers, so a Norwich CT death notice is not expected there and no search was run. The Rootsweb New London County obituary index pages (freepages.rootsweb.com/~obitsindex ... obits_ct_newl_norwich_01-03) returned an empty response to an automated request. A web search for a 1940s Kozak obituary in Norwich surfaced only the 2020 obituary of his grandson John J. Kozak. Read 2026-12-10.",
+   "date": "2026-12-10",
+   "confidenceClass": "cp",
+   "confidence": "Negative result",
+   "notes": "Negative and partly blocked, so it proves nothing about his death. Connecticut's death index starts in 1949, and Anna Kozak was already widowed in the 1950 census with no John in the household, so he most likely died 1940-1948. Single record that would settle it: the Norwich town-clerk death register 1940-1948 or a Norwich Bulletin funeral notice (Chronicling America and the CT State Library were not reached tonight).",
+   "personRefs": [
+    "john-kozak-wilno"
+   ],
+   "url": null,
+   "num": 246
   }
  },
  "businesses": {
