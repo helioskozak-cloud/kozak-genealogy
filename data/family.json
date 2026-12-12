@@ -2438,6 +2438,10 @@
     [
      "Childhood in Philadelphia (S255, S256, S257)",
      "Anna grew up in the 36th Ward of Philadelphia (South Philadelphia) with her widowed Irish mother Mary and a younger sister, Rose (born about 1898). Still single and living with them in 1920, six years before her marriage."
+    ],
+    [
+     "Her father died when she was four (S260)",
+     "Her father Andrew very probably died on 14 May 1899 at 29. Her mother Mary McGivney (S258) raised her and her sister Rose (S259) alone."
     ]
    ],
    "confirm": null,
@@ -2468,7 +2472,7 @@
     "andrew-dooley",
     "may-gisley-dooley"
    ],
-   "summary": "Anna Elizabeth Dooley, born in Pennsylvania to Irish parents Andrew Dooley and May Gisley, married John Relihan in Philadelphia on 18 June 1926 and was the mother of his five children. Her daughter's obituary spells the name Duley. She outlived her husband by about fifteen years and died in Waterbury on 27 February 1970.",
+   "summary": "Anna Elizabeth Dooley was born in Philadelphia about 1894 to Irish parents, Andrew Dooley and Mary McGivney. Her father died when she was four, and she grew up with her widowed mother and her sister Rose in South Philadelphia. She married John Relihan there on 18 June 1926 and was the mother of his five children. Her daughter's obituary spells the name Duley. She outlived her husband by about fifteen years and died in Waterbury on 27 February 1970.",
    "altNames": [
     "Anna Elizabeth Dooley",
     "Anna Dooley"
@@ -8849,6 +8853,10 @@
     [
      "The 1911 manifest's relatives (S244)",
      "FamilySearch's index of the 'Gyorgy Dembriak' entry adds his father at home, indexed 'Piorej' (perhaps Peter / Petro), and the relative he was joining, a brother-in-law indexed 'Zeo Macura'. A Macura in Bridgeport would tie this arrival to George; the manifest image would give the town he was headed to."
+    ],
+    [
+     "Jastreb: a Bridgeport Demchak village (S261)",
+     "At least four Bridgeport Demchaks naturalized 1919-1939 gave Jastreb (Jastrabie, eastern Slovakia) as their birthplace, one of them a Michael born 1898. With Anna Demchak Semanchik's Jastreb birth and her brothers George and Michael (S210), this makes Jastreb very likely George's village. Still Probable: his own naturalization was not found."
     ]
    ],
    "confirm": null,
@@ -10862,7 +10870,7 @@
    "id": "andrew-dooley",
    "name": "Andrew Edward Dooley",
    "relation": "Ann (Dooley) Relihan's father; Grant's great-great-great-grandfather",
-   "note": "Pennsylvania (probably Philadelphia) · dates not yet known",
+   "note": "b. about 1870 Ireland · m. 1893 Philadelphia (S258) · d. probably 14 May 1899 Philadelphia (S260)",
    "spouses": [
     "may-gisley-dooley"
    ],
@@ -10880,15 +10888,15 @@
      "'Andrew Edward Dooley' is the father on Ann Dooley's birth record, Philadelphia, 6 Oct 1894."
     ],
     [
-     "Possible death, 1899 (S252, candidate only)",
-     "An Andrew Dooley, born about 1870 in Ireland, died in Philadelphia on 14 May 1899. If he is Ann's father, she lost him at four. Not adopted. WEAKER after S255: in June 1900 his wife Mary is still recorded as married, not widowed."
+     "Married Mary McGivney, 1893 (S258)",
+     "Andrew Dooley married Mary McGivney in Philadelphia in 1893 (index entries of 23 August and 14 September, probably licence and ceremony). She was 24. In 1900 she gave the marriage as six years old."
     ],
     [
-     "Died between 1900 and 1910 (S255, S256)",
-     "Absent from the 1900 household, where his wife is recorded as married for 6 years (so married about 1894); by 1910 she is a widow. Where he was in 1900 is not known."
+     "Died 14 May 1899, PROBABLE (S260)",
+     "The city's death return, read from the image: Andrew Dooley, 29, married, a laborer born in Ireland, of 1915 Seigel Street in the 36th Ward, died 14 May 1899 and was buried at Holy Cross Cemetery on the 16th. Same age as his wife, same ward as the family in 1900 and 1910, and the only Andrew Dooley death in the city 1899-1912. The 1900 census still called Mary 'married', but she was a widow by 1910. Kept Probable because the return does not name his wife."
     ]
    ],
-   "summary": "Andrew Dooley was the father of Ann Relihan, Thomas Relihan's mother. He is named on her 1926 marriage record in Philadelphia. His family was Irish."
+   "summary": "Andrew Dooley was the father of Ann Relihan, Thomas Relihan's mother. Born in Ireland about 1870, he married Mary McGivney in Philadelphia in 1893 and worked as a laborer. He very probably died at 29 on 14 May 1899, when Ann was four, and was buried at Holy Cross Cemetery."
   },
   "may-gisley-dooley": {
    "sourceTree": "prose",
@@ -10904,13 +10912,17 @@
    "prob": false,
    "linkNotes": [],
    "id": "may-gisley-dooley",
-   "name": "May (Gisley) Dooley",
+   "name": "Mary (McGivney) Dooley",
    "relation": "Ann (Dooley) Relihan's mother; Grant's great-great-great-grandmother",
-   "note": "Pennsylvania (probably Philadelphia) · dates not yet known",
+   "note": "b. about 1869-1870 Ireland · arrived 1889 · m. 1893 Philadelphia (S258) · widowed probably 1899",
    "spouses": [
     "andrew-dooley"
    ],
    "facts": [
+    [
+     "Maiden name McGIVNEY (S258, S259)",
+     "Her 1893 marriage is indexed as Mary McGivney, and her daughter Rose's 1925 marriage names her as Mary McGinney. The 'May Gisley' of Ann's 1926 marriage index (S247) is almost certainly a misreading of McGivney. May is the pet form of Mary."
+    ],
     [
      "Named as Anna's mother (S247)",
      "Mother of the bride, 'May Gisley', on the 1926 Philadelphia marriage. The surname is as indexed; it may be a misreading (Gilsey, Kiseley...) until the image is seen."
@@ -10924,7 +10936,48 @@
      "Born in Ireland about 1870-1876 (the census ages drift), came to America in 1889. In 1900 she was boarding in Philadelphia's 36th Ward with daughters Anna (5) and Rose (2); she had had three children, two then living. Widowed by 1910, she headed her own household there, and in 1920 lived with Anna and Rose F."
     ]
    ],
-   "summary": "May Gisley was the mother of Ann Relihan, Thomas Relihan's mother, as named on her daughter's 1926 marriage record in Philadelphia. The spelling of her maiden name is from an index and still needs checking."
+   "summary": "Mary McGivney, born in Ireland about 1869, came to America in 1889 and married Andrew Dooley in Philadelphia in 1893. Widowed young, she raised her daughters Ann and Rose in South Philadelphia's 36th Ward, where they were still living together in 1920."
+  },
+  "rose-f-dooley": {
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "branch": "rel",
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "andrew-dooley",
+    "may-gisley-dooley"
+   ],
+   "sameAs": null,
+   "prob": true,
+   "linkNotes": [
+    {
+     "parent": "andrew-dooley + may-gisley-dooley",
+     "rule": "probable (census + marriage index), 2026-12-12",
+     "added": "2026-12-12",
+     "from": "S255, S257: daughter of Mary Dooley in the 1900 and 1920 Philadelphia censuses; S259: her 1925 marriage names her parents as Andrew Dooley and Mary McGinney."
+    }
+   ],
+   "id": "rose-f-dooley",
+   "name": "Rose F. (Dooley) O'Keefe",
+   "relation": "Ann (Dooley) Relihan's younger sister; Grant's great-great-grandaunt",
+   "note": "b. about 1898 Philadelphia · m. 15 Oct 1925 Philadelphia (S259)",
+   "spouses": [],
+   "facts": [
+    [
+     "Censuses (S255, S257)",
+     "Aged 2 in her mother's 1900 household in Philadelphia's 36th Ward; in 1920 living with her widowed mother and her sister Anna."
+    ],
+    [
+     "Married David A. O'Keefe, 1925 (S259)",
+     "Married in Philadelphia on 15 October 1925, eight months before her sister Anna married John Relihan."
+    ]
+   ],
+   "summary": "Rose was Ann Relihan's younger sister, born in Philadelphia about 1898. She lost her father as a baby, grew up with her mother and sister in South Philadelphia, and married David A. O'Keefe there in 1925.",
+   "openQuestions": null
   }
  },
  "sources": {
@@ -15464,6 +15517,34 @@
    "clue": "Mary, widow, arrived 1889, with daughters Anna and Rose F.",
    "type": "Federal census index (Tier 2)",
    "citation": "'United States, Census, 1920', https://www.familysearch.org/ark:/61903/1:1:MNMG-LVW: Philadelphia, ED 1501, sheet 16A, line 7: Mary Dooley, head, 47, b. Ireland, immigrated 1889, widowed; Anna C. Dooley, daughter, 24, single, b. Pennsylvania; Rose F. Dooley, daughter. The middle initial 'C' does not match 'Elizabeth' on the 1926 marriage (S247) and should be checked on the image."
+  },
+  "S258": {
+   "person": "Andrew Dooley and Mary McGivney, marriage, Philadelphia, 1893",
+   "relatedPerson": "Ann (Dooley) Relihan",
+   "clue": "Her parents' marriage; gives her mother's maiden name as McGIVNEY (the 1926 index's 'Gisley' is a misreading)",
+   "type": "Civil marriage index (Tier 2), two entries",
+   "citation": "'Pennsylvania, Civil Marriages, 1677-1950', FamilySearch: https://www.familysearch.org/ark:/61903/1:1:Q29S-43L5 (Andrew Dooley and Mary McGivney, 23 Aug 1893, Philadelphia; bride aged 24) and https://www.familysearch.org/ark:/61903/1:1:Q29S-43P7 (same couple, 14 Sep 1893, page 62606). Probably licence and ceremony. Read 2026-12-12."
+  },
+  "S259": {
+   "person": "Rose F. Dooley and David A. O'Keefe, marriage, Philadelphia, 15 Oct 1925",
+   "relatedPerson": "Ann (Dooley) Relihan",
+   "clue": "Ann's sister Rose; her record names the same parents, 'Andrew Dooley' and 'Mary McGinney'",
+   "type": "County marriage index (Tier 2)",
+   "citation": "'Pennsylvania, County Marriages, 1775-1991', https://www.familysearch.org/ark:/61903/1:1:Q2ZM-96S9: David A. O'Keefe and Rose F. Dooley, 15 Oct 1925, Philadelphia; bride's parents Andrew Dooley and Mary McGinney. Read 2026-12-12."
+  },
+  "S260": {
+   "person": "Andrew Dooley, return of a death, Philadelphia, 14 May 1899",
+   "relatedPerson": "Andrew Dooley (Ann Relihan's father)",
+   "clue": "Married Irish laborer, 29, of Ward 36, where his widow and daughters lived in 1900 and 1910",
+   "type": "City death return (Tier 1: image read 2026-12-12) with FamilySearch index",
+   "citation": "'Pennsylvania, Philadelphia, City Death Certificates, 1803-1915', https://www.familysearch.org/ark:/61903/1:1:JKQB-HB9 (image 1334 of 1,623; second index https://www.familysearch.org/ark:/61903/1:1:J6J2-VL9, cn 26154): Andrew Dooley, white, male, 29 years, married, died May 14th 1899, cause read as chronic pneumonia; laborer; born Ireland; Ward 36, 1915 Seigel St.; buried May 16, Holy Cross Cemetery. One index misreads his age as 19. The return does not name his wife."
+  },
+  "S261": {
+   "person": "Demchak naturalizations, Bridgeport: men born in Jastreb",
+   "relatedPerson": "George Demchak Sr.",
+   "clue": "Several Bridgeport Demchaks give Jastreb (Jastrabie) as their birthplace, supporting it as the family village",
+   "type": "Naturalization indexes (Tier 2)",
+   "citation": "'Connecticut, Naturalization Records, 1795-1945' (Fairfield County Superior Court petitions), FamilySearch: Michael Demchak, b. 11 Nov 1898 Jastreb, naturalized 30 Oct 1934, wife Anna b. Jastreb (https://www.familysearch.org/ark:/61903/1:1:6R6C-SSMB); Mike Demchak, b. 6 Nov 1876 'Yestreb', naturalized 3 Dec 1919 (https://www.familysearch.org/ark:/61903/1:1:6R7W-SBSG); Joseph Demchak or Demcak, b. 15 Mar 1891 Jastreb, wife Helen; Michael Demchak or Demcak, b. 10 Feb 1905 Jastreb, wife Zuzanna. George Sr.'s own naturalization was not found under Demchak, Demcak or Dem*. Read 2026-12-12."
   }
  },
  "businesses": {
