@@ -8776,6 +8776,10 @@
     [
      "Ellis Island 1911 candidate (S244, not linked)",
      "The one Gyorgy arriving 1911 with a village that matches a Demchak lead is 'Dembriak, Gyorgy, Fastreb, Hung.', 18, 15 June 1911, ship President Lincoln from Hamburg; the surname and age differ, so it stays a lead. Manifest image needs a sign-in."
+    ],
+    [
+     "Arrival, PROBABLE (S244)",
+     "Owner's call 2026-12-11: taken as his arrival until a primary record (his naturalization papers or the manifest image) confirms it. 'Gyorgy Dembriak', 18, single, Slovak, from 'Fastreb, Hung.', landed at Ellis Island on 15 June 1911 from Hamburg on the President Lincoln. It fits the 1930 census's 1911 arrival, and 'Fastreb' reads as Jastreb, the village Anna Demchak Semanchik's obituary gives (S210). The surname spelling and the age (18, against 19 from his 1891 birth) differ."
     ]
    ],
    "confirm": null,
@@ -15186,7 +15190,7 @@
    "person": "Gyorgy Dembriak, Ellis Island arrival 15 Jun 1911 (a weak candidate for George Demchak Sr.)",
    "relatedPerson": "George Michael Demchak Sr. (b. 20 Sep 1891)",
    "clue": "Passenger-list search for a George Demchak arriving 1911",
-   "type": "Ellis Island arrival index (Tier 2) read via the Steve Morse One-Step search",
+   "type": "Ellis Island arrival index (Tier 2) read via the Steve Morse One-Step search; owner 2026-12-11: linked as PROBABLE",
    "citation": "Steve Morse One-Step Gold form (https://stevemorse.org/ellis2/ellisgold.html) querying the Statue of Liberty-Ellis Island Foundation index: Dembriak, Gyorgy, residence 'Fastreb, Hung.', age 18, single, nationality 'Hungary, Slovak', born (computed) 1893, arrived 15 June 1911 at Ellis Island, ship President Lincoln from Hamburg, passenger ID JJ21-JZ5, image reference 1695-285, line 0004. https://www.statueofliberty.org/arrival-details/?id=JJ21-JZ5 . The manifest image itself shows 'No Image Available' without a sign-in. Searches for Demchak/Demcsak/Demczak (sounds-like and phonetic, 1911) returned no George or Gyorgy; the phonetic list for 1905-1914 returned many Demcsak/Demczak men from Hungary and Galicia, none matched to him.",
    "date": "2026-12-10",
    "confidenceClass": "cp",
