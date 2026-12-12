@@ -676,6 +676,18 @@
     [
      "'Dogowzy' gazetteer check and passenger index (S243, S245)",
      "No village called Dogowzy/Dogowce exists in the Slownik geograficzny entries checked; ranked sound-alike guesses (Dowgiany, Dowgieliszki, Dolginow) are research notes only, nothing proven. One weak passenger-index lead: Kosak, Nicolai, 18, from 'Kutzkowa, Russia', Ellis Island 1912, ship Czar; not linked."
+    ],
+    [
+     "Arrival, 22 April 1914 (S248)",
+     "FOUND. 'Nikola Kozak', 21, single, landed at Ellis Island on 22 April 1914 from Bremen on the S.S. Rhein. Home village and birthplace written 'Downary' (the same place as the 1917 draft card's 'Dogowzy'); nearest relative at home 'f[ather] Jan Kozak', Wilno; going to his uncle Majk (Mike) Woroniuk in Norwich, Conn. Read from the manifest image."
+    ],
+    [
+     "Village still to identify",
+     "'Downary' (manifest) / 'Dogowzy' (1917 draft card) / 'dovkary, Oshmiany' (another researcher's tree, unsourced, S250). An Oszmiana-district village is a lead, not a finding. Uncle Mike Woroniuk's own records may name the village."
+    ],
+    [
+     "Marriage date, lead (S250)",
+     "Another researcher's tree gives the marriage to Anna as 26 November 1922, Norwich, without a source shown. Norwich's 1922 marriage register would confirm it."
     ]
    ],
    "confirm": null,
@@ -770,6 +782,10 @@
     [
      "Parish indexes searched (S237)",
      "No Anna Byczkowska born 1891-1898 in Geneteka's Lithuania section. Byczkowskis cluster at Niemenczyn and Giedrojcie, just outside Wilno; an Anna born at Niemenczyn in 1890 (father Wincenty) is five years too early and is not adopted."
+    ],
+    [
+     "Possible arrival, 1912 (S249, lead only)",
+     "A FamilySearch user attached the 3 September 1912 Ellis Island arrival of 'Aniela Buczkowska', 17, single, Polish, from Wilna, father Konstanti Buczkowski, to Anna. Her destination has not been read, so it is not adopted."
     ]
    ],
    "confirm": null,
@@ -2201,9 +2217,9 @@
    "kind": "persons",
    "name": "John Relihan Sr. (Dooley branch)",
    "branch": "rel",
-   "relation": "Thomas's father — confirmed via S32. May be Maurice's son OR a different Relihan family.",
+   "relation": "Thomas's father; son of Maurice Relihan and Mary (May) Dolan - CONFIRMED by his 1926 marriage record (S247)",
    "note": "Bridgeport CT · b.~1892 Derby CT? (S68) — SEPARATE from McNamara branch patriarch",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Confirmed",
@@ -2264,6 +2280,10 @@
     [
      "Rose McBride: correction (S236)",
      "The 1950 index places Rose McBride (b. about 1890, Connecticut, widowed) in a separate household on the same census page as the Relihans, not in theirs. She is probably a neighbour, not Ann's relative."
+    ],
+    [
+     "Marriage, 1926 (S247)",
+     "Married Anna Elizabeth Dooley in Philadelphia on 18 June 1926 (a second index entry is dated 19 June). The record names his parents as Maurice Relihan and May Dolan: the proof that the Bridgeport Relihans descend from Maurice of Derby and County Kerry."
     ]
    ],
    "confirm": null,
@@ -2285,10 +2305,10 @@
     {
      "id": "john-relihan-hypothesis",
      "title": "CRITICAL HYPOTHESIS: 'John' Relihan (~1892) = John R. Relihan Sr. (Grant's great-grandfather)",
-     "status": "open",
+     "status": "resolved",
      "priority": "1",
      "origin": "missing-links",
-     "summary": "The 1910 Census (S68) shows Maurice Relihan's Derby CT household included a son 'John,' b.~1892. If this John = John R. Relihan Sr. (Dooley/Duley branch), then ALL three CT Relihan research branches (Dooley/Duley, O'Connell, and the McGivney-Relihan marriage) are Maurice Relihan's children. Evidence is circumstantial (birth year, geography, naming pattern) — no document yet directly names John R. Relihan Sr.'s parents.",
+     "summary": "RESOLVED 2026-12-12 by S247 (1926 marriage names parents Maurice Relihan + May Dolan). The 1910 Census (S68) shows Maurice Relihan's Derby CT household included a son 'John,' b.~1892. If this John = John R. Relihan Sr. (Dooley/Duley branch), then ALL three CT Relihan research branches (Dooley/Duley, O'Connell, and the McGivney-Relihan marriage) are Maurice Relihan's children. Evidence is circumstantial (birth year, geography, naming pattern) — no document yet directly names John R. Relihan Sr.'s parents.",
      "exactSearches": [
       "'John Relihan' 1920 census Derby CT — age ~28, son of Maurice Relihan",
       "'John Relihan' 1930 census Bridgeport CT — head of household, wife Ann, CT-born ~1892",
@@ -2335,7 +2355,18 @@
     "tpr-5"
    ],
    "sameAs": "grant-8",
-   "summary": "Head of a Bridgeport family of five children, Thomas among them. In 1940 the family lived at 161 Prospect Street and by 1950 at 765 Myrtle Avenue. He died in Bridgeport in May 1955. He may be the 'John', aged 18, in Maurice Relihan's Derby household in 1910, but that is not proven yet, so the link to Maurice is shown as likely."
+   "summary": "Head of a Bridgeport family of five children, Thomas among them. He was the son of Maurice Relihan and Mary (May) Dolan of Derby: his 1926 marriage record in Philadelphia names them. He married Anna Elizabeth Dooley there on 18 June 1926. In 1940 the family lived at 161 Prospect Street and by 1950 at 765 Myrtle Avenue. He died in Bridgeport in May 1955.",
+   "linkNotes": [
+    {
+     "parent": "tpr-4 + tpr-5",
+     "rule": "confirmed (marriage index), 2026-12-12",
+     "added": "2026-12-12",
+     "from": "S247: John Joseph Relihan's 1926 Philadelphia marriage to Anna Elizabeth Dooley names his parents Maurice Relihan and May Dolan. Settles the 'John, 18, in Maurice's 1910 Derby household' hypothesis."
+    }
+   ],
+   "spouses": [
+    "tpr-3"
+   ]
   },
   "tpr-3": {
    "id": "tpr-3",
@@ -2346,7 +2377,7 @@
    "branch": "rel",
    "relation": "Thomas's mother — confirmed via S32",
    "note": "\"Duley\" spelling confirmed per S32 obit · married OUTSIDE CT (not in CT marriage index S78)",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "\"Duley\" confirmed",
@@ -2387,6 +2418,10 @@
     [
      "Her marriage: probably in Pennsylvania (S229)",
      "FamilySearch matches her to an 'Anna Elizabeth Dooley' in its Pennsylvania county marriage records (1775-1991). The record is restricted to signed-in accounts. Pennsylvania licences of the 1920s name both sets of parents, so this one record could name her parents and John's."
+    ],
+    [
+     "Marriage and parents (S247)",
+     "Anna Elizabeth Dooley married John Joseph Relihan in Philadelphia on 18 June 1926. Her parents were Andrew Dooley and May Gisley. This settles where they married (not Connecticut, not New York City) and gives her full name."
     ]
    ],
    "confirm": null,
@@ -2413,11 +2448,25 @@
     }
    ],
    "sameAs": "grant-9",
-   "parents": [],
-   "summary": "Wife of John Relihan of Bridgeport and mother of his five children. Her maiden name is spelled Duley in her daughter's obituary and Dooley elsewhere. She outlived her husband by about fifteen years and died in Waterbury on 27 February 1970. Where they married is still unknown; it was not in Connecticut.",
+   "parents": [
+    "andrew-dooley",
+    "may-gisley-dooley"
+   ],
+   "summary": "Anna Elizabeth Dooley, born in Pennsylvania to Irish parents Andrew Dooley and May Gisley, married John Relihan in Philadelphia on 18 June 1926 and was the mother of his five children. Her daughter's obituary spells the name Duley. She outlived her husband by about fifteen years and died in Waterbury on 27 February 1970.",
    "altNames": [
     "Anna Elizabeth Dooley",
     "Anna Dooley"
+   ],
+   "linkNotes": [
+    {
+     "parent": "andrew-dooley + may-gisley-dooley",
+     "rule": "confirmed (marriage index), 2026-12-12",
+     "added": "2026-12-12",
+     "from": "S247: named as the bride's parents on Anna Elizabeth Dooley's 1926 Philadelphia marriage to John Joseph Relihan."
+    }
+   ],
+   "spouses": [
+    "tpr-2"
    ]
   },
   "tpr-4": {
@@ -10772,6 +10821,66 @@
    ],
    "summary": "Anna Eliza Morrison, born in Canada, was the mother of George Morrison Lindsey and grandmother of Robert Morrison Lindsey.",
    "linkNotes": []
+  },
+  "andrew-dooley": {
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "branch": "rel",
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "prob": false,
+   "linkNotes": [],
+   "id": "andrew-dooley",
+   "name": "Andrew Dooley",
+   "relation": "Ann (Dooley) Relihan's father; Grant's great-great-great-grandfather",
+   "note": "Pennsylvania (probably Philadelphia) · dates not yet known",
+   "spouses": [
+    "may-gisley-dooley"
+   ],
+   "facts": [
+    [
+     "Named as Anna's father (S247)",
+     "Father of the bride on Anna Elizabeth Dooley's 1926 Philadelphia marriage to John Joseph Relihan."
+    ],
+    [
+     "Next records",
+     "The 1930 and 1950 censuses give Anna's parents as born in Ireland (S226, S227); Philadelphia censuses of 1900-1920 should show the Dooley household."
+    ]
+   ],
+   "summary": "Andrew Dooley was the father of Ann Relihan, Thomas Relihan's mother. He is named on her 1926 marriage record in Philadelphia. His family was Irish."
+  },
+  "may-gisley-dooley": {
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "branch": "rel",
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "prob": false,
+   "linkNotes": [],
+   "id": "may-gisley-dooley",
+   "name": "May (Gisley) Dooley",
+   "relation": "Ann (Dooley) Relihan's mother; Grant's great-great-great-grandmother",
+   "note": "Pennsylvania (probably Philadelphia) · dates not yet known",
+   "spouses": [
+    "andrew-dooley"
+   ],
+   "facts": [
+    [
+     "Named as Anna's mother (S247)",
+     "Mother of the bride, 'May Gisley', on the 1926 Philadelphia marriage. The surname is as indexed; it may be a misreading (Gilsey, Kiseley...) until the image is seen."
+    ]
+   ],
+   "summary": "May Gisley was the mother of Ann Relihan, Thomas Relihan's mother, as named on her daughter's 1926 marriage record in Philadelphia. The spelling of her maiden name is from an index and still needs checking."
   }
  },
  "sources": {
@@ -15234,6 +15343,34 @@
    ],
    "url": null,
    "num": 246
+  },
+  "S247": {
+   "person": "John Joseph Relihan and Anna Elizabeth Dooley: marriage, Philadelphia, 18 June 1926 (with both sets of parents)",
+   "relatedPerson": "John Relihan Sr. and Ann (Duley/Dooley) Relihan, Thomas Relihan's parents",
+   "clue": "Names the groom's parents as Maurice Relihan and May Dolan, and the bride's as Andrew Dooley and May Gisley",
+   "type": "County marriage record, index (Tier 2: index of a primary record; image not yet seen)",
+   "citation": "'Pennsylvania, County Marriages, 1775-1991', FamilySearch index, Philadelphia, 18 June 1926: John Joseph Relihan and Anna Elizabeth Dooley, https://www.familysearch.org/ark:/61903/1:1:Q2ZM-732Q (parents of both); second index entry dated 19 June 1926 (licence/return), https://www.familysearch.org/ark:/61903/1:1:Q2ZM-739K. Read 2026-12-12 signed in to FamilySearch."
+  },
+  "S248": {
+   "person": "Nikola Kozak, Ellis Island arrival, 22 April 1914 (S.S. Rhein from Bremen)",
+   "relatedPerson": "Nicholas Kozak (b. 22 Sep 1893)",
+   "clue": "His arrival, home village, father at home and the relative he joined in Norwich",
+   "type": "Passenger manifest (Tier 1: image read 2026-12-12) with FamilySearch index",
+   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 2301, page 90 (images 179-180 of 737), https://www.familysearch.org/ark:/61903/1:1:JJS5-L6P: Nikola Kozak, 21, single, laborer, Russia / Polish; last residence and birthplace written 'Downary' (index reads 'Downazy'); nearest relative at home 'f[ather] Jan Kozak', same place, Wilno; going to his 'uncle Majk Woroniuk', 386 ..., Norwich, Conn.; 5 ft 5 in."
+  },
+  "S249": {
+   "person": "Aniela Buczkowska, Ellis Island arrival, 3 September 1912 (S.S. Patricia from Hamburg) - a lead for Anna Byczkowska",
+   "relatedPerson": "Anna (Byczkowska) Kozak",
+   "clue": "A possible arrival for Nicholas Kozak's wife",
+   "type": "Passenger list index (Tier 2); manifest line not yet found on the image",
+   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', T715 roll 1925, page 65, https://www.familysearch.org/ark:/61903/1:1:JJRM-8J8: Aniela Buczkowska, 17, single, Russia / Polish, residence Wilna; father Konstanti Buczkowski; cousin Dominik Wojtkun. Attached to Anna by a FamilySearch tree user; not confirmed (destination not read)."
+  },
+  "S250": {
+   "person": "FamilySearch Family Tree profiles for Nicholas John Kozak (GYYF-Y9W) and Anna Byczkowska (GYYN-MT1)",
+   "relatedPerson": "Nicholas and Anna Kozak",
+   "clue": "Another researcher's compiled profiles: marriage 26 Nov 1922 Norwich; Nicholas born 'dovkary, Oshmiany, Vilna'; father Jan Kozak 1860-1941; Anna d. 14 Nov 1981",
+   "type": "User-contributed online tree (Tier 3: leads only, not evidence)",
+   "citation": "https://www.familysearch.org/tree/person/details/GYYF-Y9W and .../GYYN-MT1, built 11 Nov 2026 by another user; read-only, 2026-12-12. Their 1922 marriage date and the Oszmiana placement are unsourced on the profile."
   }
  },
  "businesses": {
