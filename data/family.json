@@ -696,6 +696,10 @@
     [
      "A village lead, unconfirmed",
      "A Maria Woroniuk naturalized at Bridgeport gave her birthplace as 'Wies Devergi, Vilna' (village of Devergi, Wilno district), born 1903. 'Devergi' may be the same place Nikola wrote as 'Downary' and the Army wrote as 'Dogowzy'. Her link to Michael is not shown (FamilySearch 1:1:6RQ9-G9DX). Not adopted."
+    ],
+    [
+     "The village, confirmed twice (S248, S262)",
+     "Nicholas wrote 'Downary' in 1914; his father Jan, emigrating in 1929, wrote 'Dewnary' as both birthplace and home. Two independent manifests 15 years apart name the same village in the Wilno region. Its modern name and location are not yet identified (another researcher's tree places it in Oszmiana district, S250, unsourced)."
     ]
    ],
    "confirm": null,
@@ -10404,12 +10408,16 @@
    "name": "John Kozak",
    "branch": "kozak",
    "relation": "Nicholas Kozak's father; Grant's great-great-grandfather",
-   "note": "b. about 1860-1862, Poland (Wilno region) · d. after April 1940, probably Norwich CT · Norwich CT 1930-1940",
+   "note": "b. about 1860-1862, Dewnary (Wilno region), Poland · arrived New York Aug 1929 (S262) · d. after April 1940, probably Norwich CT",
    "prob": false,
    "facts": [
     [
      "Named as Nicholas's father (S218, S217)",
      "Listed as 'Father' of the head, Nicholas Kozak, in the Norwich censuses of 1930 (aged 68, widowed) and 1940 (aged 80, widowed, born Poland, same house in 1935)."
+    ],
+    [
+     "Arrived August 1929, from 'Dewnary' (S262)",
+     "Read from both pages of the manifest: Jan Kozak, 67, a widowed farmer, born in and last living at 'Dewnary', Poland, sailed from Copenhagen on the Hellig Olav and landed at New York in late August 1929, on a quota visa issued at Warsaw on 2 August. His son paid the passage, and he was going to 'son Mikolaj Kozak, 103 Golden str., Norwich Conn.', the family home. The relative he left behind was 'Stanislaw Kozak, Dewnary', marked 'br.i.l.' (brother-in-law, as written; a Kozak brother-in-law is odd, so it may be a mis-abbreviation)."
     ],
     [
      "Earlier lead",
@@ -10420,16 +10428,16 @@
      "Not named in any record found yet; she had died before 1930."
     ],
     [
-     "Still open",
-     "His arrival in the US (he came in his 50s or 60s, probably after Nicholas), his death (between 1940 and about 1950; Norwich death records or a Divine Providence/St Nicholas Orthodox burial), and his wife's name."
-    ],
-    [
      "Death not yet found (S240)",
      "No Find a Grave memorial for him, and Connecticut's death index starts in 1949, after he must have died (1950 census: Anna Kozak widowed, no John in her household). Single record that would settle it: Norwich town-clerk death register 1940-1948 or his funeral notice in the Norwich Bulletin."
     ],
     [
      "Death search, second night (S245, S246)",
      "No matching Ellis Island arrival found; Google News Archive search is gone and the Norwich obituary index blocked automated access. The Norwich town-clerk register 1940-1948 or a Norwich Bulletin notice is still the record needed."
+    ],
+    [
+     "Still open",
+     "His death (between 1940 and about 1950, probably Norwich), his wife's name, and where 'Dewnary' is on today's map."
     ]
    ],
    "confirm": null,
@@ -10439,7 +10447,7 @@
    "parents": [],
    "sameAs": null,
    "spouses": [],
-   "summary": "John Kozak was Nicholas Kozak's father. Born in Poland about 1860, he was a widower living with Nicholas's family in Norwich, Connecticut, in both 1930 and 1940, and was 80 at the 1940 census. When and where he died, and his wife's name, are still to be found.",
+   "summary": "John (Jan) Kozak was Nicholas Kozak's father. Born about 1860 in the village Nicholas called Downary and he called Dewnary, in the Wilno region, he was a widowed farmer of 67 when he followed his son to America in August 1929, sailing from Copenhagen. He lived with Nicholas's family at 103 Golden Street, Norwich, and was 80 at the 1940 census. When and where he died, and his wife's name, are still to be found.",
    "linkNotes": []
   },
   "paul-ustaszewski": {
@@ -15545,6 +15553,13 @@
    "clue": "Several Bridgeport Demchaks give Jastreb (Jastrabie) as their birthplace, supporting it as the family village",
    "type": "Naturalization indexes (Tier 2)",
    "citation": "'Connecticut, Naturalization Records, 1795-1945' (Fairfield County Superior Court petitions), FamilySearch: Michael Demchak, b. 11 Nov 1898 Jastreb, naturalized 30 Oct 1934, wife Anna b. Jastreb (https://www.familysearch.org/ark:/61903/1:1:6R6C-SSMB); Mike Demchak, b. 6 Nov 1876 'Yestreb', naturalized 3 Dec 1919 (https://www.familysearch.org/ark:/61903/1:1:6R7W-SBSG); Joseph Demchak or Demcak, b. 15 Mar 1891 Jastreb, wife Helen; Michael Demchak or Demcak, b. 10 Feb 1905 Jastreb, wife Zuzanna. George Sr.'s own naturalization was not found under Demchak, Demcak or Dem*. Read 2026-12-12."
+  },
+  "S262": {
+   "person": "Jan Kozak, arrival at New York, August 1929 (S.S. Hellig Olav from Copenhagen)",
+   "relatedPerson": "John Kozak (Nicholas's father)",
+   "clue": "His arrival, his village 'Dewnary' and the son he joined at 103 Golden Street, Norwich",
+   "type": "Passenger manifest (Tier 1: both pages read 2026-12-12) with FamilySearch index",
+   "citation": "'New York, New York Passenger and Crew Lists, 1909, 1925-1958', NARA T715 roll 4566, S.S. Hellig Olav, sailing from Copenhagen, arriving New York 26-28 Aug 1929, list 11 line 7 (images 622-623 of 945), https://www.familysearch.org/ark:/61903/1:1:24XB-WFN: Kozak, Jan, 67, male, widowed, farmer, Polish, born Poland, place of birth 'Dewnary'; quota visa no. 1435, Warsaw, 2 Aug 1929; last permanent residence Dewnary, Poland. Facing page: nearest relative at home 'br.i.l. Stanislaw Kozak, Dewnary, Poland' (as written); destination Norwich, Conn.; passage paid by son; going to 'son Mikolaj Kozak, 103 Golden str., Norwich Conn.'"
   }
  },
  "businesses": {
