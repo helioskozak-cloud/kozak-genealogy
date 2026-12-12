@@ -2376,7 +2376,7 @@
    "name": "Ann Duley Relihan",
    "branch": "rel",
    "relation": "Thomas's mother — confirmed via S32",
-   "note": "\"Duley\" spelling confirmed per S32 obit · married OUTSIDE CT (not in CT marriage index S78)",
+   "note": "b. probably 6 Oct 1894 Philadelphia (S251) · m. 18 Jun 1926 Philadelphia (S247) · d. 27 Feb 1970 Waterbury CT",
    "prob": false,
    "facts": [
     [
@@ -2422,6 +2422,10 @@
     [
      "Marriage and parents (S247)",
      "Anna Elizabeth Dooley married John Joseph Relihan in Philadelphia on 18 June 1926. Her parents were Andrew Dooley and May Gisley. This settles where they married (not Connecticut, not New York City) and gives her full name."
+    ],
+    [
+     "Birth, probable (S251)",
+     "Ann Dooley, born 6 October 1894 in Philadelphia to Andrew Edward Dooley and Mary. It fits everything known: born Pennsylvania about 1895 (1930 and 1950 censuses), father Andrew, mother May (a pet form of Mary). Probable until a primary record ties them."
     ]
    ],
    "confirm": null,
@@ -10836,7 +10840,7 @@
    "prob": false,
    "linkNotes": [],
    "id": "andrew-dooley",
-   "name": "Andrew Dooley",
+   "name": "Andrew Edward Dooley",
    "relation": "Ann (Dooley) Relihan's father; Grant's great-great-great-grandfather",
    "note": "Pennsylvania (probably Philadelphia) · dates not yet known",
    "spouses": [
@@ -10850,6 +10854,14 @@
     [
      "Next records",
      "The 1930 and 1950 censuses give Anna's parents as born in Ireland (S226, S227); Philadelphia censuses of 1900-1920 should show the Dooley household."
+    ],
+    [
+     "Probable birth record of his daughter (S251)",
+     "'Andrew Edward Dooley' is the father on Ann Dooley's birth record, Philadelphia, 6 Oct 1894."
+    ],
+    [
+     "Possible death, 1899 (S252, candidate only)",
+     "An Andrew Dooley, born about 1870 in Ireland, died in Philadelphia on 14 May 1899. If he is Ann's father, she lost him at four. Not adopted."
     ]
    ],
    "summary": "Andrew Dooley was the father of Ann Relihan, Thomas Relihan's mother. He is named on her 1926 marriage record in Philadelphia. His family was Irish."
@@ -10878,6 +10890,10 @@
     [
      "Named as Anna's mother (S247)",
      "Mother of the bride, 'May Gisley', on the 1926 Philadelphia marriage. The surname is as indexed; it may be a misreading (Gilsey, Kiseley...) until the image is seen."
+    ],
+    [
+     "'Mary' on the birth record (S251)",
+     "Ann's probable 1894 birth record gives her mother only as Mary; May is the usual pet form."
     ]
    ],
    "summary": "May Gisley was the mother of Ann Relihan, Thomas Relihan's mother, as named on her daughter's 1926 marriage record in Philadelphia. The spelling of her maiden name is from an index and still needs checking."
@@ -15371,6 +15387,20 @@
    "clue": "Another researcher's compiled profiles: marriage 26 Nov 1922 Norwich; Nicholas born 'dovkary, Oshmiany, Vilna'; father Jan Kozak 1860-1941; Anna d. 14 Nov 1981",
    "type": "User-contributed online tree (Tier 3: leads only, not evidence)",
    "citation": "https://www.familysearch.org/tree/person/details/GYYF-Y9W and .../GYYN-MT1, built 11 Nov 2026 by another user; read-only, 2026-12-12. Their 1922 marriage date and the Oszmiana placement are unsourced on the profile."
+  },
+  "S251": {
+   "person": "Ann Dooley: birth, Philadelphia, 6 October 1894 (father Andrew Edward Dooley, mother Mary)",
+   "relatedPerson": "Ann (Dooley) Relihan",
+   "clue": "Her probable birth record",
+   "type": "Birth/christening index (Tier 2)",
+   "citation": "'Pennsylvania, Births and Christenings, 1709-1950', FamilySearch index, https://www.familysearch.org/ark:/61903/1:1:HFHV-2RMM: Ann Dooley, b. 6 Oct 1894, Philadelphia; father Andrew Edward Dooley, mother Mary. Read 2026-12-12."
+  },
+  "S252": {
+   "person": "Andrew Dooley: death, Philadelphia, 14 May 1899, born about 1870 in Ireland (candidate)",
+   "relatedPerson": "Andrew Dooley, Ann Relihan's father",
+   "clue": "A possible early death for her father",
+   "type": "City death certificate index (Tier 2); candidate only",
+   "citation": "'Pennsylvania, Philadelphia, City Death Certificates, 1803-1915', FamilySearch index: Andrew Dooley, d. 14 May 1899, Philadelphia, b. about 1870 Ireland, buried 16 May 1899. Not adopted: Philadelphia had several Andrew Dooleys."
   }
  },
  "businesses": {
