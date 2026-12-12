@@ -9638,10 +9638,10 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Estelle (Orwat) Horton",
+   "name": "Estelle (Orwat) Horton Sykes",
    "branch": "hort",
    "relation": "Jessica Horton Kozak's paternal grandmother; David Christopher Horton's mother",
-   "note": "b. about 1925, probably Illinois · d. unknown",
+   "note": "b. probably 9 Aug 1924, Illinois · d. probably 4 Jan 2025 (aged 100), buried Elm Lawn, Elmhurst IL (S215, S253)",
    "prob": true,
    "facts": [
     [
@@ -9699,6 +9699,10 @@
     [
      "The Elmhurst 'Estelle Sykes' grave fits her age (S215, S230)",
      "Estelle Orwat was 15 in April 1940 and about 5 in 1930, so born between April 1924 and April 1925. The Estelle Sykes buried at Elmhurst, Illinois, was born 9 August 1924, inside that window. Still unlinked: nothing yet ties that grave to the Orwats or the Hortons."
+    ],
+    [
+     "The grave is very probably hers (S253, S215)",
+     "An 'Estelle O. Sykes', born 9 August 1924 (the same birth date as the Elmhurst grave), lived in Temple City, California, in the 1990s: next door to Arcadia, where the Horton family lived, and the middle initial O fits Orwat. Taken together with her mother's 1975 notice naming 'Estelle Sykes' (S205), the Estelle Sykes born 9 Aug 1924 who died 4 Jan 2025 aged 100 and is buried at Elm Lawn, Elmhurst, Illinois, is very probably Estelle. Probable until a death record or obituary names her family."
     ]
    ],
    "parents": [
@@ -15401,6 +15405,13 @@
    "clue": "A possible early death for her father",
    "type": "City death certificate index (Tier 2); candidate only",
    "citation": "'Pennsylvania, Philadelphia, City Death Certificates, 1803-1915', FamilySearch index: Andrew Dooley, d. 14 May 1899, Philadelphia, b. about 1870 Ireland, buried 16 May 1899. Not adopted: Philadelphia had several Andrew Dooleys."
+  },
+  "S253": {
+   "person": "Estelle O. Sykes, born 9 August 1924: residence Temple City, Los Angeles County, California, 1993-2000",
+   "relatedPerson": "Estelle (Orwat) Horton Sykes",
+   "clue": "Ties the Elmhurst 'Estelle Sykes' grave (same birth date) to the San Gabriel Valley, next to Arcadia, with middle initial O",
+   "type": "Public-records index (Tier 3: compiled address index)",
+   "citation": "'United States, Public Records, 1970-2009', FamilySearch index: Estelle O Sykes, born 9 Aug 1924, residence Temple City, Los Angeles, California, 1 Dec 1993 to 13 Nov 2000. Read 2026-12-12."
   }
  },
  "businesses": {
