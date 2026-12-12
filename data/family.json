@@ -8925,7 +8925,7 @@
     ],
     [
      "Arrival, August 1912 (S265, S266)",
-     "Her husband's declaration says she entered at New York on 27 August 1912. The Ellis Island index has 'Ilona Kosc' (Ilona is Hungarian for Helen), 18, single, Slovak, of Jastreb, landing on 21 August 1912 from Hamburg on the President Lincoln, the ship George had taken the year before. She named her father, MIHAL KOSC, at home and was going to a brother-in-law, John Pawlik. PROBABLE (the dates differ by six days) until the manifest image is read."
+     "Her husband's declaration says she entered at New York on 27 August 1912. The manifest of the President Lincoln (sailed Hamburg 9 Aug, landed 21 Aug 1912), viewed on the image, has on line 20 'Kosc, Ilona' (Ilona is Hungarian for Helen), 18, single, Slovak, of Jastreb, with her father MIHAL KOSC at home in Jastreb, bound for Bridgeport, Connecticut. Same village, age and destination: this is her arrival (the six-day difference is the declaration's)."
     ]
    ],
    "confirm": null,
@@ -8936,7 +8936,7 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Born Helen (Ilona) Kosch in Jastreb, a Slovak village of the Kingdom of Hungary, on 12 May 1894, probably the daughter of Mihal Kosc. She came to America at 18 in August 1912 and married George Demchak, from the same village, at Bridgeport on 31 May 1914. She died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71.",
+   "summary": "Born Helen (Ilona) Kosch in Jastreb, a Slovak village of the Kingdom of Hungary, on 12 May 1894, the daughter of Mihal Kosc. She came to America at 18 in August 1912 and married George Demchak, from the same village, at Bridgeport on 31 May 1914. She died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71.",
    "spouses": [
     "george-demchak-sr"
    ],
@@ -15594,8 +15594,8 @@
    "person": "Ilona Kosc, Ellis Island arrival, 21 Aug 1912 (S.S. President Lincoln from Hamburg)",
    "relatedPerson": "Helen (Kosch) Demchak",
    "clue": "Her probable arrival: 18, of Jastreb, father Mihal Kosc, joining brother-in-law John Pawlik",
-   "type": "Ellis Island arrival index (Tier 2)",
-   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 1918, page 118, https://www.familysearch.org/ark:/61903/1:1:JJ1F-GTP: Ilona Kosc, 18, female, single, Hungary/Slovak, residence Jastreb, Hungary; father Mihal Kosc; brother-in-law John Pawlik; ship President Lincoln from Hamburg; arrived 21 Aug 1912. Her husband's 1932 declaration (S265) gives her entry as 27 Aug 1912. Read 2026-12-12."
+   "type": "Ellis Island passenger manifest (Tier 1: image viewed 2026-12-12, line 20) with FamilySearch index",
+   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 1918, page 118, https://www.familysearch.org/ark:/61903/1:1:JJ1F-GTP: Ilona Kosc, 18, female, single, Hungary/Slovak, residence Jastreb, Hungary; father Mihal Kosc; brother-in-law John Pawlik; ship President Lincoln from Hamburg; arrived 21 Aug 1912. Her husband's 1932 declaration (S265) gives her entry as 27 Aug 1912. Read 2026-12-12. Image (manifest of the President Lincoln sailing from Hamburg 9 Aug 1912, image 920 of 1,052), line 20: 'Kosc, Ilona', 18, female, single, Hungary, Slovak, Jastreb; father Mihal Kosc, Jastreb; destination Conn., Bridgeport."
   }
  },
  "businesses": {
