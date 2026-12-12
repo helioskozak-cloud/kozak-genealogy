@@ -700,6 +700,10 @@
     [
      "The village, confirmed twice (S248, S262)",
      "Nicholas wrote 'Downary' in 1914; his father Jan, emigrating in 1929, wrote 'Dewnary' as both birthplace and home. Two independent manifests 15 years apart name the same village in the Wilno region. Its modern name and location are not yet identified (another researcher's tree places it in Oszmiana district, S250, unsourced)."
+    ],
+    [
+     "Where Downary is, PROBABLE (S263, S264)",
+     "Nicholas's 'Downary' (1914) and his father's 'Dewnary' (1929) are very probably DOWNARY, a village now in the Bakshty village council of Ivye district, Grodno region, Belarus. Before 1918 it lay in Bakszty volost, Oszmiana district, Vilna province, which explains why every record says 'Wilno' and why another researcher's tree says 'Oshmiany, Vilna' (S263). A Connecticut Woroniuk, Alexander (b. 1882), was born in Bakszty itself (S264), so the uncle's family came from the same district. Probable: no record yet names Downary together with Bakszty or Oszmiana."
     ]
    ],
    "confirm": null,
@@ -10438,6 +10442,10 @@
     [
      "Still open",
      "His death (between 1940 and about 1950, probably Norwich), his wife's name, and where 'Dewnary' is on today's map."
+    ],
+    [
+     "Where Dewnary is, PROBABLE (S263)",
+     "Nicholas's 'Downary' (1914) and his father's 'Dewnary' (1929) are very probably DOWNARY, a village now in the Bakshty village council of Ivye district, Grodno region, Belarus. Before 1918 it lay in Bakszty volost, Oszmiana district, Vilna province, which explains why every record says 'Wilno' and why another researcher's tree says 'Oshmiany, Vilna' (S263). A Connecticut Woroniuk, Alexander (b. 1882), was born in Bakszty itself (S264), so the uncle's family came from the same district. Probable: no record yet names Downary together with Bakszty or Oszmiana."
     ]
    ],
    "confirm": null,
@@ -15560,6 +15568,20 @@
    "clue": "His arrival, his village 'Dewnary' and the son he joined at 103 Golden Street, Norwich",
    "type": "Passenger manifest (Tier 1: both pages read 2026-12-12) with FamilySearch index",
    "citation": "'New York, New York Passenger and Crew Lists, 1909, 1925-1958', NARA T715 roll 4566, S.S. Hellig Olav, sailing from Copenhagen, arriving New York 26-28 Aug 1929, list 11 line 7 (images 622-623 of 945), https://www.familysearch.org/ark:/61903/1:1:24XB-WFN: Kozak, Jan, 67, male, widowed, farmer, Polish, born Poland, place of birth 'Dewnary'; quota visa no. 1435, Warsaw, 2 Aug 1929; last permanent residence Dewnary, Poland. Facing page: nearest relative at home 'br.i.l. Stanislaw Kozak, Dewnary, Poland' (as written); destination Norwich, Conn.; passage paid by son; going to 'son Mikolaj Kozak, 103 Golden str., Norwich Conn.'"
+  },
+  "S263": {
+   "person": "Downary, village in Bakszty (Bakshty) village council, Ivye district, Grodno region, Belarus",
+   "relatedPerson": "Nicholas Kozak; John (Jan) Kozak",
+   "clue": "A village named Downary in the old Bakszty volost of Oszmiana district, Vilna province: the probable 'Downary'/'Dewnary' of the 1914 and 1929 manifests",
+   "type": "Gazetteers (Tier 3: place identification, not a record of the family)",
+   "citation": "radzima.net, 'wieś Downary (rejon iwiejski, obwód grodzieński)', https://www.radzima.net/pl/miejsce/downary_1.html (Bakshty village council; Russian Empire to 1910s, Second Polish Republic 1920-1939); JewishGen KehilaLinks, 'Bakshty', https://kehilalinks.jewishgen.org/lida-District/bakshty.htm (Bakshty a volost centre in Oshmyany district, Vilna province, from 1795; gmina of 52 villages in Oszmiana district per the Slownik geograficzny). Other places named Downary (Stolbtsy district, Minsk; Goniadz, Bialystok) were not in Vilna province. Read 2026-12-12."
+  },
+  "S264": {
+   "person": "Alexander Woroniuk, naturalization, Meriden CT, 18 April 1938",
+   "relatedPerson": "Michael Woroniuk (Nicholas Kozak's uncle)",
+   "clue": "A Connecticut Woroniuk born in Bakszty, the volost containing Downary; ties the uncle's surname to the same district (link to Michael not shown)",
+   "type": "Naturalization index (Tier 2)",
+   "citation": "'Connecticut, Naturalization Records, 1795-1945', https://www.familysearch.org/ark:/61903/1:1:6K1D-ZBJS (also 1:1:6K1H-F8PM): Alexander Woroniuk, b. 10 Jan 1882, 'Bakszty (Russia) Poland', naturalized Meriden 18 Apr 1938. Read 2026-12-12."
   }
  },
  "businesses": {
