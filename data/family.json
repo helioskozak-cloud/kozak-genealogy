@@ -688,6 +688,14 @@
     [
      "Marriage date, lead (S250)",
      "Another researcher's tree gives the marriage to Anna as 26 November 1922, Norwich, without a source shown. Norwich's 1922 marriage register would confirm it."
+    ],
+    [
+     "The uncle in Norwich found (S254)",
+     "Nikola's 1914 manifest sends him to his 'uncle Majk Woroniuk, 386 ..., Norwich'. In February 1917 Michael Woroniuk, 36, lived at 386 North Main Street, Norwich: married, three dependents, a Russian subject who had served a year in the Russian infantry, working in the shipping room of a firearms factory. Same name, same street number: this is the uncle. His own arrival and village are not yet found."
+    ],
+    [
+     "A village lead, unconfirmed",
+     "A Maria Woroniuk naturalized at Bridgeport gave her birthplace as 'Wies Devergi, Vilna' (village of Devergi, Wilno district), born 1903. 'Devergi' may be the same place Nikola wrote as 'Downary' and the Army wrote as 'Dogowzy'. Her link to Michael is not shown (FamilySearch 1:1:6RQ9-G9DX). Not adopted."
     ]
    ],
    "confirm": null,
@@ -2426,6 +2434,10 @@
     [
      "Birth, probable (S251)",
      "Ann Dooley, born 6 October 1894 in Philadelphia to Andrew Edward Dooley and Mary. It fits everything known: born Pennsylvania about 1895 (1930 and 1950 censuses), father Andrew, mother May (a pet form of Mary). Probable until a primary record ties them."
+    ],
+    [
+     "Childhood in Philadelphia (S255, S256, S257)",
+     "Anna grew up in the 36th Ward of Philadelphia (South Philadelphia) with her widowed Irish mother Mary and a younger sister, Rose (born about 1898). Still single and living with them in 1920, six years before her marriage."
     ]
    ],
    "confirm": null,
@@ -10869,7 +10881,11 @@
     ],
     [
      "Possible death, 1899 (S252, candidate only)",
-     "An Andrew Dooley, born about 1870 in Ireland, died in Philadelphia on 14 May 1899. If he is Ann's father, she lost him at four. Not adopted."
+     "An Andrew Dooley, born about 1870 in Ireland, died in Philadelphia on 14 May 1899. If he is Ann's father, she lost him at four. Not adopted. WEAKER after S255: in June 1900 his wife Mary is still recorded as married, not widowed."
+    ],
+    [
+     "Died between 1900 and 1910 (S255, S256)",
+     "Absent from the 1900 household, where his wife is recorded as married for 6 years (so married about 1894); by 1910 she is a widow. Where he was in 1900 is not known."
     ]
    ],
    "summary": "Andrew Dooley was the father of Ann Relihan, Thomas Relihan's mother. He is named on her 1926 marriage record in Philadelphia. His family was Irish."
@@ -10902,6 +10918,10 @@
     [
      "'Mary' on the birth record (S251)",
      "Ann's probable 1894 birth record gives her mother only as Mary; May is the usual pet form."
+    ],
+    [
+     "Censuses 1900-1920 (S255, S256, S257)",
+     "Born in Ireland about 1870-1876 (the census ages drift), came to America in 1889. In 1900 she was boarding in Philadelphia's 36th Ward with daughters Anna (5) and Rose (2); she had had three children, two then living. Widowed by 1910, she headed her own household there, and in 1920 lived with Anna and Rose F."
     ]
    ],
    "summary": "May Gisley was the mother of Ann Relihan, Thomas Relihan's mother, as named on her daughter's 1926 marriage record in Philadelphia. The spelling of her maiden name is from an index and still needs checking."
@@ -15416,6 +15436,34 @@
    "clue": "Ties the Elmhurst 'Estelle Sykes' grave (same birth date) to the San Gabriel Valley, next to Arcadia, with middle initial O",
    "type": "Public-records index (Tier 3: compiled address index)",
    "citation": "'United States, Public Records, 1970-2009', FamilySearch index: Estelle O Sykes, born 9 Aug 1924, residence Temple City, Los Angeles, California, 1 Dec 1993 to 13 Nov 2000. Read 2026-12-12."
+  },
+  "S254": {
+   "person": "Michael Woroniuk, Connecticut Military Census, Norwich, 20 Feb 1917",
+   "relatedPerson": "Nicholas Kozak (b. 22 Sep 1893)",
+   "clue": "Identifies the 'uncle Majk Woroniuk' of Nikola's 1914 manifest: same street number, 386",
+   "type": "State military census questionnaire (Tier 1: image read 2026-12-12) with FamilySearch index",
+   "citation": "'Connecticut, Military Census Questionnaires, 1917', https://www.familysearch.org/ark:/61903/1:1:ZKVK-SDW2 (image 751 of 1,874): Woroniuk, Michael, 386 No. Main St, Norwich, 20 Feb 1917; age 36; shipping-room, fire-arms factory, formerly mill-hand; 6 ft, 195 lb; married, three dependents; not a citizen, Russian; one year in the Russian army, infantry, private."
+  },
+  "S255": {
+   "person": "Mary Dooley household, 1900 census, Philadelphia Ward 36",
+   "relatedPerson": "Ann (Dooley) Relihan",
+   "clue": "Anna aged 5 with her mother Mary and sister Rose; no husband in the household",
+   "type": "Federal census index (Tier 2; image viewed, top lines not legible on screen)",
+   "citation": "'United States, Census, 1900', https://www.familysearch.org/ark:/61903/1:1:M3WG-5K6: Philadelphia Ward 36, ED 927, sheet 9A, boarders in the household of Mary Duffy: Mary Dooley, b. Mar 1870 Ireland, married, 6 years married, 3 children born / 2 living; Anna Dooley, b. Feb 1895 Pennsylvania, parents born Ireland; Rose Dooley, 2, Pennsylvania."
+  },
+  "S256": {
+   "person": "Mary Dooley household, 1910 census, Philadelphia Ward 36",
+   "relatedPerson": "Ann (Dooley) Relihan",
+   "clue": "Mary is now a WIDOW and head of household, with Anna, 14",
+   "type": "Federal census index (Tier 2)",
+   "citation": "'United States, Census, 1910', https://www.familysearch.org/ark:/61903/1:1:MGZG-NXF: Philadelphia Ward 36, ED 879, sheet 8A: Mary Dooley, head, 34, b. Ireland, widowed; Anna Dooley, daughter, 14, b. Pennsylvania, parents born Ireland."
+  },
+  "S257": {
+   "person": "Mary Dooley household, 1920 census, Philadelphia",
+   "relatedPerson": "Ann (Dooley) Relihan",
+   "clue": "Mary, widow, arrived 1889, with daughters Anna and Rose F.",
+   "type": "Federal census index (Tier 2)",
+   "citation": "'United States, Census, 1920', https://www.familysearch.org/ark:/61903/1:1:MNMG-LVW: Philadelphia, ED 1501, sheet 16A, line 7: Mary Dooley, head, 47, b. Ireland, immigrated 1889, widowed; Anna C. Dooley, daughter, 24, single, b. Pennsylvania; Rose F. Dooley, daughter. The middle initial 'C' does not match 'Elizabeth' on the 1926 marriage (S247) and should be checked on the image."
   }
  },
  "businesses": {
