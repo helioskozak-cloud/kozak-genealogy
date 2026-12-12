@@ -8803,12 +8803,20 @@
    "name": "George Michael Demchak Sr.",
    "branch": "kozak",
    "relation": "Grant's great-great-grandfather — Mary Demchak Shomsky's father",
-   "note": "b.Sep 20 1891 Hungary · d.Jan 24 1977 Bridgeport CT",
+   "note": "b. Sep 20 1891 Jastreb, Hungary · arr. New York Jun 15 1911 · m. May 31 1914 Bridgeport · d. Jan 24 1977 Bridgeport CT",
    "prob": false,
    "facts": [
     [
      "Born",
-     "20 September 1891, HUNGARY — i.e. the Kingdom of Hungary within Austria-Hungary, the Carpatho-Rusyn lands (S191)"
+     "20 September 1891, JASTREB, Kingdom of Hungary (Jastrabie, eastern Slovakia), per his own naturalization declaration (S265); his gravestone says Hungary (S191)"
+    ],
+    [
+     "Naturalization declaration, 1932 (S265)",
+     "Read from the original, with his photograph: 'George Demchak (Gyorgy Dembciak, Georgy Demcsak)', 610 Hallett Street, Bridgeport, laborer, 40; fair, blue-eyed, light brown hair, 5 ft 4 in, a scar on the right side of his forehead; Slovak. Born at Jastreb, Hungary, 20 September 1891. Married Helen on 31 May 1914 at Bridgeport. Last home abroad: Jastreb."
+    ],
+    [
+     "Arrival CONFIRMED: 15 June 1911, President Lincoln (S265, S244)",
+     "His own declaration says he emigrated from Hamburg and entered at New York on 15 June 1911 'under the name of Gyorgy Dembciak' on the President Lincoln. That is the 'Gyorgy Dembriak, 18, of Fastreb' of the Ellis Island index (S244), so the arrival is no longer only probable. The manifest's 'Fastreb' is Jastreb misread; it names his father at home ('Piorej') and a brother-in-law, 'Zeo Macura'."
     ],
     [
      "Died",
@@ -8816,7 +8824,7 @@
     ],
     [
      "Married",
-     "Helen Kosch, 1914 (S191, S192)"
+     "Helen Kosch, 31 May 1914, at Bridgeport (S265)"
     ],
     [
      "Address",
@@ -8851,20 +8859,8 @@
      "The 1930 census index gives his arrival year as 1911 (born 'Russia', i.e. Rusyn, as the enumerator wrote it; 1940 says Czechoslovakia). Passenger-list search should target 1911. Ship, port and village still unknown; his naturalization file is the single record that would settle them."
     ],
     [
-     "Ellis Island 1911 candidate (S244, not linked)",
-     "The one Gyorgy arriving 1911 with a village that matches a Demchak lead is 'Dembriak, Gyorgy, Fastreb, Hung.', 18, 15 June 1911, ship President Lincoln from Hamburg; the surname and age differ, so it stays a lead. Manifest image needs a sign-in."
-    ],
-    [
-     "Arrival, PROBABLE (S244)",
-     "Owner's call 2026-12-11: taken as his arrival until a primary record (his naturalization papers or the manifest image) confirms it. 'Gyorgy Dembriak', 18, single, Slovak, from 'Fastreb, Hung.', landed at Ellis Island on 15 June 1911 from Hamburg on the President Lincoln. It fits the 1930 census's 1911 arrival, and 'Fastreb' reads as Jastreb, the village Anna Demchak Semanchik's obituary gives (S210). The surname spelling and the age (18, against 19 from his 1891 birth) differ."
-    ],
-    [
      "The 1911 manifest's relatives (S244)",
      "FamilySearch's index of the 'Gyorgy Dembriak' entry adds his father at home, indexed 'Piorej' (perhaps Peter / Petro), and the relative he was joining, a brother-in-law indexed 'Zeo Macura'. A Macura in Bridgeport would tie this arrival to George; the manifest image would give the town he was headed to."
-    ],
-    [
-     "Jastreb: a Bridgeport Demchak village (S261)",
-     "At least four Bridgeport Demchaks naturalized 1919-1939 gave Jastreb (Jastrabie, eastern Slovakia) as their birthplace, one of them a Michael born 1898. With Anna Demchak Semanchik's Jastreb birth and her brothers George and Michael (S210), this makes Jastreb very likely George's village. Still Probable: his own naturalization was not found."
     ]
    ],
    "confirm": null,
@@ -8875,7 +8871,7 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Born 20 September 1891 in the Kingdom of Hungary, in the Carpatho-Rusyn lands. He married Helen Kosch in 1914 and raised five children in Bridgeport, where the family's church for four generations was St. John the Baptist Carpatho-Russian Greek Catholic. He died in Bridgeport on 24 January 1977, aged 85.",
+   "summary": "Born 20 September 1891 in Jastreb, a Slovak village of the Kingdom of Hungary. He sailed from Hamburg on the President Lincoln and landed at New York on 15 June 1911 as Gyorgy Dembciak. He married Helen Kosch, from the same village, at Bridgeport on 31 May 1914 and raised five children there, at St. John the Baptist Carpatho-Russian Greek Catholic church. He became a citizen in the 1930s and died in Bridgeport on 24 January 1977, aged 85.",
    "spouses": [
     "helen-kosch-demchak"
    ]
@@ -8888,12 +8884,12 @@
    "name": "Helen (Kosch) Demchak",
    "branch": "kozak",
    "relation": "Grant's great-great-grandmother — Mary Demchak Shomsky's mother",
-   "note": "b.May 12 1894 Hungary/Czechoslovakia · d.Jan 23 1966 Bridgeport CT",
+   "note": "b. May 12 1894 Jastreb, Hungary · arr. New York Aug 1912 · m. May 31 1914 Bridgeport · d. Jan 23 1966 Bridgeport CT",
    "prob": false,
    "facts": [
     [
      "Born",
-     "12 May 1894. Find a Grave records HUNGARY; her own 1966 obituary says CZECHOSLOVAKIA. Both are right — the Carpatho-Rusyn region she came from was in the Kingdom of Hungary before 1918 and in Czechoslovakia after it. Same ground, two states (S192)."
+     "12 May 1894, JASTREB, Kingdom of Hungary (Jastrabie, eastern Slovakia), per her husband's naturalization declaration (S265). Her grave says Hungary and her obituary Czechoslovakia: the same place before and after 1918 (S192)."
     ],
     [
      "Died",
@@ -8901,7 +8897,7 @@
     ],
     [
      "Married",
-     "George Michael Demchak Sr., 1914"
+     "George Demchak, 31 May 1914, at Bridgeport (S265)"
     ],
     [
      "Her obituary survives in full",
@@ -8926,6 +8922,10 @@
     [
      "1930 census (S239)",
      "Listed as Helen, 36, born 'Russia' (the same Rusyn homeland wrote as Czechoslovakia in 1940 and 1966); no arrival year shown in the index."
+    ],
+    [
+     "Arrival, August 1912 (S265, S266)",
+     "Her husband's declaration says she entered at New York on 27 August 1912. The Ellis Island index has 'Ilona Kosc' (Ilona is Hungarian for Helen), 18, single, Slovak, of Jastreb, landing on 21 August 1912 from Hamburg on the President Lincoln, the ship George had taken the year before. She named her father, MIHAL KOSC, at home and was going to a brother-in-law, John Pawlik. PROBABLE (the dates differ by six days) until the manifest image is read."
     ]
    ],
    "confirm": null,
@@ -8936,7 +8936,7 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Born 12 May 1894 in the Carpatho-Rusyn region, recorded as Hungary on her grave and Czechoslovakia in her obituary (it was one before 1918 and the other after). She married George Demchak in 1914 and died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71.",
+   "summary": "Born Helen (Ilona) Kosch in Jastreb, a Slovak village of the Kingdom of Hungary, on 12 May 1894, probably the daughter of Mihal Kosc. She came to America at 18 in August 1912 and married George Demchak, from the same village, at Bridgeport on 31 May 1914. She died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71.",
    "spouses": [
     "george-demchak-sr"
    ],
@@ -15582,6 +15582,20 @@
    "clue": "A Connecticut Woroniuk born in Bakszty, the volost containing Downary; ties the uncle's surname to the same district (link to Michael not shown)",
    "type": "Naturalization index (Tier 2)",
    "citation": "'Connecticut, Naturalization Records, 1795-1945', https://www.familysearch.org/ark:/61903/1:1:6K1D-ZBJS (also 1:1:6K1H-F8PM): Alexander Woroniuk, b. 10 Jan 1882, 'Bakszty (Russia) Poland', naturalized Meriden 18 Apr 1938. Read 2026-12-12."
+  },
+  "S265": {
+   "person": "George Demchak (Gyorgy Dembciak), Declaration of Intention, Bridgeport, 16 Aug 1932",
+   "relatedPerson": "George Demchak Sr.; Helen (Kosch) Demchak",
+   "clue": "His village, birth date, arrival ship and date, marriage date, and his wife's birthplace, birth date and arrival",
+   "type": "Naturalization declaration with photograph (Tier 1: image read 2026-12-12) with FamilySearch index",
+   "citation": "'Connecticut, Naturalization Records, 1795-1945', Fairfield County Superior Court, Bridgeport; FamilySearch film 007766125 item 2, image 31 of 1,017; index https://www.familysearch.org/ark:/61903/1:1:6R6H-Y9KR (declaration, cert. 31928, 16 Aug 1932) and https://www.familysearch.org/ark:/61903/1:1:6R6C-9HRM (cert. 18380, 5 Nov 1934). Text: George Demchak (Gyorgy Dembciak, Georgy Demcsak), 610 Hallett Street, Bridgeport, laborer, 40; fair, blue eyes, light brown hair, 5 ft 4 in, 170 lb, scar on right side of forehead; race Slovak, nationality Czechoslovak; born Jastreb, Hungary, 20 Sep 1891; married Helen 31 May 1914 at Bridgeport; she born Jastreb, Hungary, 12 May 1894, entered at New York 27 Aug 1912; children Mary 11 Jul 1915, Helen 7 Sep 1918, Anna 21 Aug 1921, Michael 12 Oct 1924, George 3 Apr 1928, all of Bridgeport; last foreign residence Jastreb, Hungary; emigrated from Hamburg; lawful entry at New York 15 Jun 1911 under the name Gyorgy Dembciak on the vessel President Lincoln. Signed 'George Demchak', with photograph."
+  },
+  "S266": {
+   "person": "Ilona Kosc, Ellis Island arrival, 21 Aug 1912 (S.S. President Lincoln from Hamburg)",
+   "relatedPerson": "Helen (Kosch) Demchak",
+   "clue": "Her probable arrival: 18, of Jastreb, father Mihal Kosc, joining brother-in-law John Pawlik",
+   "type": "Ellis Island arrival index (Tier 2)",
+   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 1918, page 118, https://www.familysearch.org/ark:/61903/1:1:JJ1F-GTP: Ilona Kosc, 18, female, single, Hungary/Slovak, residence Jastreb, Hungary; father Mihal Kosc; brother-in-law John Pawlik; ship President Lincoln from Hamburg; arrived 21 Aug 1912. Her husband's 1932 declaration (S265) gives her entry as 27 Aug 1912. Read 2026-12-12."
   }
  },
  "businesses": {
