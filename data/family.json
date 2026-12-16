@@ -8811,6 +8811,10 @@
      "20 September 1891, JASTREB, Kingdom of Hungary (Jastrabie, eastern Slovakia), per his own naturalization declaration (S265); his gravestone says Hungary (S191)"
     ],
     [
+     "Village identified, PROBABLE: Šarišské Jastrabie (S267)",
+     "'Jastreb' is most likely Šarišské Jastrabie, Hungarian Jesztreb, a Greek Catholic Rusyn village in Sáros county (now Stará Ľubovňa district, Slovakia). A Demcsák family was baptized there in the 1840s, a Janos Demcsak of Jesztreb landed at Ellis Island in 1906, and the family's Bridgeport parish was Carpatho-Russian Greek Catholic. Other villages named Jastrabie exist, so this stays probable until the 1891 baptism is read. That register (baptisms 1885-1952) is filmed but can be viewed only at a FamilySearch Center or in the State Archive at Levoča."
+    ],
+    [
      "Naturalization declaration, 1932 (S265)",
      "Read from the original, with his photograph: 'George Demchak (Gyorgy Dembciak, Georgy Demcsak)', 610 Hallett Street, Bridgeport, laborer, 40; fair, blue-eyed, light brown hair, 5 ft 4 in, a scar on the right side of his forehead; Slovak. Born at Jastreb, Hungary, 20 September 1891. Married Helen on 31 May 1914 at Bridgeport. Last home abroad: Jastreb."
     ],
@@ -8890,6 +8894,10 @@
     [
      "Born",
      "12 May 1894, JASTREB, Kingdom of Hungary (Jastrabie, eastern Slovakia), per her husband's naturalization declaration (S265). Her grave says Hungary and her obituary Czechoslovakia: the same place before and after 1918 (S192)."
+    ],
+    [
+     "Village identified, PROBABLE: Šarišské Jastrabie (S267)",
+     "'Jastreb' is most likely Šarišské Jastrabie, Hungarian Jesztreb, a Greek Catholic Rusyn village in Sáros county (now Stará Ľubovňa district, Slovakia). A Demcsák family was baptized there in the 1840s, a Janos Demcsak of Jesztreb landed at Ellis Island in 1906, and the family's Bridgeport parish was Carpatho-Russian Greek Catholic. Other villages named Jastrabie exist, so this stays probable until the 1894 baptism is read. That register (baptisms 1885-1952) is filmed but can be viewed only at a FamilySearch Center or in the State Archive at Levoča."
     ],
     [
      "Died",
@@ -15596,6 +15604,13 @@
    "clue": "Her probable arrival: 18, of Jastreb, father Mihal Kosc, joining brother-in-law John Pawlik",
    "type": "Ellis Island passenger manifest (Tier 1: image viewed 2026-12-12, line 20) with FamilySearch index",
    "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 1918, page 118, https://www.familysearch.org/ark:/61903/1:1:JJ1F-GTP: Ilona Kosc, 18, female, single, Hungary/Slovak, residence Jastreb, Hungary; father Mihal Kosc; brother-in-law John Pawlik; ship President Lincoln from Hamburg; arrived 21 Aug 1912. Her husband's 1932 declaration (S265) gives her entry as 27 Aug 1912. Read 2026-12-12. Image (manifest of the President Lincoln sailing from Hamburg 9 Aug 1912, image 920 of 1,052), line 20: 'Kosc, Ilona', 18, female, single, Hungary, Slovak, Jastreb; father Mihal Kosc, Jastreb; destination Conn., Bridgeport."
+  },
+  "S267": {
+   "person": "Šarišské Jastrabie (Hungarian Jesztreb), Sáros county: the Demcsák village",
+   "relatedPerson": "George Demchak Sr.; Helen (Kosch) Demchak",
+   "clue": "Identifies 'Jastreb' as the Greek Catholic (Rusyn) village of Šarišské Jastrabie, formerly Jesztreb, Sáros county, now Stará Ľubovňa district, Slovakia",
+   "type": "FamilySearch catalog entry and indexes (Tier 2: indexes and catalog read 2026-12-16; register images not viewable online)",
+   "citation": "FamilySearch catalog https://www.familysearch.org/en/search/catalog/koha:705983 , Greek Catholic parish registers of Šarišské Jastrabie, 'formerly Jesztreb (also called Felsőkánya), Sáros, Hungary', 1827-1952, originals in the State Archive at Levoča; baptisms 1885-1952 on film 1794093 item 4 (DGS 4406897), images restricted online (FamilySearch Center only, checked 2026-12-16). 'Slovakia, Church and Synagogue Books, 1592-1935' index, Demcsák baptisms at Šarišské Jastrabie: Anna 1846 (parents János Demcsák and Anna), https://www.familysearch.org/ark:/61903/1:1:V186-RCJ ; Mihály 1849 (János Demcsák, Anna Molnár), 1:1:V17P-GSC ; Éva 1849 (János Demcsák, Éva Szavosák), 1:1:V17P-5DQ ; Joannes 1850 (Michael Demcsák, Maria Urda), 1:1:V175-99M . Ellis Island index: Janos Demcsak, 16, single, residence Jesztreb, Hungary, arrived 3 Dec 1906 from Bremen, https://www.familysearch.org/ark:/61903/1:1:JF64-CYS . Neither George's 1891 nor Helen's 1894 baptism is indexed; no Kosc baptism at Šarišské Jastrabie is indexed."
   }
  },
  "businesses": {
