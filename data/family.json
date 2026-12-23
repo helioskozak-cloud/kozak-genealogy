@@ -2615,6 +2615,10 @@
     [
      "Kerry baptism: not found (S282)",
      "No baptism of a Maurice son of James Relihan and Mary Connor in the Kerry transcripts 1845-1862; a probable elder brother, Patrick, was baptized at Duagh in 1849."
+    ],
+    [
+     "Kerry baptisms read in full (S282)",
+     "All transcribed Relihan baptisms in Kerry 1830-1866 were read: James Relihan and Mary Connor had Mary (1837) and Patrick (1849) baptized at Duagh; Maurice himself is not there under that spelling."
     ]
    ],
    "confirm": null,
@@ -16503,7 +16507,7 @@
   "S282": {
    "person": "Kerry Catholic baptism transcripts: Relihan, Duagh parish, 1845-1862 (irishgenealogy.ie church records)",
    "relatedPerson": "James Relihan and Mary O'Connor, Maurice Relihan's parents; Patrick Relihan, a probable brother",
-   "clue": "Of 114 Relihan baptisms transcribed for Kerry 1845-1862, read one by one on 2026-12-23, exactly one has the parents Maurice's death record gives: PATRICK RELIHAN, baptized at DUAGH on 10 February 1849, son of James Relihan and Mary Connor. No Maurice of these parents appears (the only Duagh Maurice, 7 Nov 1852, was the son of John Relihan and Margaret Collins), so Maurice's own baptism is either outside these years, in a gap in the register, or under another spelling. Duagh, in north Kerry near Listowel, is the probable home parish. A second probable sibling from the 1830-1844 transcripts: MARY RELIHAN, baptized at Duagh on 3 September 1837, daughter of James Relihan and Mary Connor. Caution: Duagh also had a Maurice Relihan married to a Mary Connor in the 1830s (children Michael 1835, Honora 1839), so the names repeat in the parish.",
+   "clue": "Of 114 Relihan baptisms transcribed for Kerry 1845-1862, read one by one on 2026-12-23, exactly one has the parents Maurice's death record gives: PATRICK RELIHAN, baptized at DUAGH on 10 February 1849, son of James Relihan and Mary Connor. No Maurice of these parents appears (the only Duagh Maurice, 7 Nov 1852, was the son of John Relihan and Margaret Collins), so Maurice's own baptism is either outside these years, in a gap in the register, or under another spelling. Duagh, in north Kerry near Listowel, is the probable home parish. A second probable sibling from the 1830-1844 transcripts: MARY RELIHAN, baptized at Duagh on 3 September 1837, daughter of James Relihan and Mary Connor. Caution: Duagh also had a Maurice Relihan married to a Mary Connor in the 1830s (children Michael 1835, Honora 1839), so the names repeat in the parish. FULL PASS (2026-12-23): every transcribed Kerry Relihan baptism 1830-1866 (about 360 records, each opened) was read; the only children of a James Relihan and a Mary Connor are Mary (Duagh, 1837) and Patrick (Duagh, 1849). Maurice is not among them under 'Relihan', so his baptism is in a register gap or under another spelling. If he was born about 1851-1856, his mother was then in her forties or older.",
    "type": "Church register transcripts (Tier 2: Diocese of Kerry transcripts on irishgenealogy.ie), read 2026-12-23",
    "citation": "irishgenealogy.ie church records, Kerry (RC), Duagh: baptism of Patrick Relihan, 10 Feb 1849, father James Relihan, mother Mary Connor. Search: church records, surname Relihan, baptisms 1845-1862 (114 results, all opened). Non-matching Duagh Maurice: baptism 7 Nov 1852, father John Relihan, mother Mgt. Collins, https://www.irishgenealogy.ie/view/?record_id=71002881c1-22163 ."
   }
