@@ -12,7 +12,7 @@
 :root{
   --paper:#f6f1e7; --paper2:#efe7d8; --ink:#2a2420; --muted:#7a6d62; --line:#cdbfa9;
   --card:#fffdf8; --accent:#8a3b12;
-  --kozak:#2f6b3f; --rel:#6b3d8a; --shom:#1f5f8b; --mcg:#a0522d; --other:#8a6d1f; --hort:#b0476b; --none:#7a6d62;
+  --kozak:#2f6b3f; --rel:#6b3d8a; --shom:#1f5f8b; --mcg:#a0522d; --other:#8a6d1f; --hort:#b0476b; --ust:#3f7f7a; --dool:#5a6b2a; --lang:#7b5a3a; --buck:#55607a; --none:#7a6d62;
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
@@ -146,6 +146,10 @@ const LINES = {
   mcg:   {label: "McGivney", color: "var(--mcg)"},
   other: {label: "Skerry · Cook · Appel", color: "var(--other)"},
   hort:  {label: "Horton · Walsh (Jessica)", color: "var(--hort)"},
+  ust:   {label: "Ustaseski · Gill · Cikatz", color: "var(--ust)"},
+  dool:  {label: "Dooley (Philadelphia)", color: "var(--dool)"},
+  lang:  {label: "Lang", color: "var(--lang)"},
+  buck:  {label: "Buckley", color: "var(--buck)"},
 };
 const NODE_W = 196, NODE_H = 58;
 let P = {}, SRC = {}, people = [], byId = {}, placed = new Set(), unplaced = [], islands = [];
@@ -322,7 +326,9 @@ function showFocus(id) {
    parents are in every line, so each line hangs off him; the people linking a
    line to him are added too. */
 const LINE_SEEDS = {kozak: ["grant-6", "grant-7"], rel: ["grant-4"], shom: ["grant-5"],
-                    other: ["elizabeth-anna-appel"], hort: ["jessica-horton-kozak"]};
+                    other: ["elizabeth-anna-appel"], hort: ["jessica-horton-kozak"],
+                    // Added 2026-12-23 (owner: "add buttons for new branches as needed at the top").
+                    ust: ["grant-7"], dool: ["tpr-3"], lang: ["frank-oliver-lang"], buck: ["tom-buckley"]};
 const lineCache = {};
 function lineMembers(line) {
   if (lineCache[line]) return lineCache[line];
