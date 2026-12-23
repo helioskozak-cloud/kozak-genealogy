@@ -2611,6 +2611,10 @@
     [
      "1920 census (S274)",
      "Morris Relihan, 69, widowed, born 1851, arrival given as 1864, with Mary, Helen and James at home. His arrival year is 1859 in 1900 and 1864 in 1920, and his birth year 1851 to 1856 across the records: he came young, in his first decade or so."
+    ],
+    [
+     "Kerry baptism: not found (S282)",
+     "No baptism of a Maurice son of James Relihan and Mary Connor in the Kerry transcripts 1845-1862; a probable elder brother, Patrick, was baptized at Duagh in 1849."
     ]
    ],
    "confirm": null,
@@ -2765,6 +2769,10 @@
     [
      "Source",
      "S53"
+    ],
+    [
+     "Probably of Duagh parish, north Kerry (S282)",
+     "A son Patrick, of James Relihan and Mary Connor, was baptized at Duagh on 10 February 1849."
     ]
    ],
    "confirm": null,
@@ -2804,6 +2812,10 @@
     [
      "Source",
      "S53"
+    ],
+    [
+     "Probably of Duagh parish, north Kerry (S282)",
+     "A son Patrick, of James Relihan and Mary Connor, was baptized at Duagh on 10 February 1849."
     ]
    ],
    "confirm": null,
@@ -11710,6 +11722,39 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Frank Lang's elder sister, born in 1928."
+  },
+  "patrick-relihan-1849": {
+   "id": "patrick-relihan-1849",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Patrick Relihan",
+   "branch": "rel",
+   "relation": "Probable brother of Maurice Relihan",
+   "note": "bapt. 10 Feb 1849, Duagh, Co. Kerry (S282)",
+   "prob": true,
+   "facts": [
+    [
+     "Baptized",
+     "10 February 1849, Duagh parish, County Kerry; father James Relihan, mother Mary Connor (S282)"
+    ],
+    [
+     "Why a probable brother",
+     "The same parents' names as Maurice's (S53), in the north Kerry parish of Duagh. Common names, so it stays probable until a record ties the families together (for instance, Patrick in Connecticut, or a sponsor link)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    67
+   ],
+   "parents": [
+    "tpr-6",
+    "tpr-7"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Baptized at Duagh, County Kerry, on 10 February 1849, the son of James Relihan and Mary Connor, the same names as Maurice Relihan's parents. Probably Maurice's elder brother."
   }
  },
  "sources": {
@@ -16417,6 +16462,13 @@
    "clue": "Frank Oliver Lang Jr.'s parents were Frank Oliver Lang Sr., born 13 May 1906 in New York City, and Cecelia Helen Eagan, born 27 Oct 1906 in Bridgeport; they married at Stamford on 12 Jul 1927. Frank Sr. died in 1958; Cecelia married Thomas Joseph Gallagher (1905-1966) in 1963 and died at Bridgeport on 17 Jun 1991. The family is in Bridgeport in 1930, 1940 and 1950 with Jean (1928-1996, later Ruby) and Frank Jr. A lead only: a Frank Oliver Lang born 24 Apr 1881, buried at Green-Wood, Brooklyn, wife Agnes, may be Frank Sr.'s father.",
    "type": "Find a Grave memorials, WWII draft index and censuses (FamilySearch), read 2026-12-23",
    "citation": "Find a Grave: Cecelia Helen Eagan Lang Gallagher https://www.findagrave.com/memorial/162448281 (bio: married Frank Oliver Lang 12 Jul 1927 at Stamford; he died 1958); Jean Audrey Lang Ruby https://www.findagrave.com/memorial/162448351 ; Thomas Joseph Gallagher https://www.findagrave.com/memorial/162448241 . FamilySearch: Frank Oliver Lang, b. 13 May 1906 New York City, WWII draft, Bridgeport, contact Cecelia Helen Lang, https://www.familysearch.org/ark:/61903/1:1:Q2CR-N2J8 ; 1940 census Bridgeport https://www.familysearch.org/ark:/61903/1:1:KWM6-FPR ; 1930 census https://www.familysearch.org/ark:/61903/1:1:XMGT-KBF ."
+  },
+  "S282": {
+   "person": "Kerry Catholic baptism transcripts: Relihan, Duagh parish, 1845-1862 (irishgenealogy.ie church records)",
+   "relatedPerson": "James Relihan and Mary O'Connor, Maurice Relihan's parents; Patrick Relihan, a probable brother",
+   "clue": "Of 114 Relihan baptisms transcribed for Kerry 1845-1862, read one by one on 2026-12-23, exactly one has the parents Maurice's death record gives: PATRICK RELIHAN, baptized at DUAGH on 10 February 1849, son of James Relihan and Mary Connor. No Maurice of these parents appears (the only Duagh Maurice, 7 Nov 1852, was the son of John Relihan and Margaret Collins), so Maurice's own baptism is either outside these years, in a gap in the register, or under another spelling. Duagh, in north Kerry near Listowel, is the probable home parish.",
+   "type": "Church register transcripts (Tier 2: Diocese of Kerry transcripts on irishgenealogy.ie), read 2026-12-23",
+   "citation": "irishgenealogy.ie church records, Kerry (RC), Duagh: baptism of Patrick Relihan, 10 Feb 1849, father James Relihan, mother Mary Connor. Search: church records, surname Relihan, baptisms 1845-1862 (114 results, all opened). Non-matching Duagh Maurice: baptism 7 Nov 1852, father John Relihan, mother Mgt. Collins, https://www.irishgenealogy.ie/view/?record_id=71002881c1-22163 ."
   }
  },
  "businesses": {
@@ -17712,6 +17764,21 @@
     "ann-relihan-lang"
    ],
    "summary": "Ann Relihan married into a Bridgeport family: her husband Frank Oliver Lang (1933-2018) was the son of Frank Oliver Lang Sr., born in New York City in 1906, and Cecelia Helen Eagan, born in Bridgeport in 1906, who married at Stamford in 1927. Frank Sr. died in 1958; Cecelia remarried and died in 1991. Frank's sister was Jean Audrey Lang Ruby (1928-1996) (S281)."
+  },
+  "67": {
+   "number": 67,
+   "date": "2026-12-23",
+   "title": "Kerry: a probable brother for Maurice Relihan, baptized at Duagh in 1849",
+   "sourceRefs": [
+    "S282"
+   ],
+   "personRefs": [
+    "tpr-4",
+    "tpr-6",
+    "tpr-7",
+    "patrick-relihan-1849"
+   ],
+   "summary": "The Diocese of Kerry baptism transcripts were read record by record for every Relihan baptized 1845-1862. One child has Maurice's parents: Patrick Relihan, baptized at Duagh on 10 February 1849, son of James Relihan and Mary Connor. Maurice himself is not there under that spelling. Duagh, near Listowel in north Kerry, is the probable family parish (S282)."
   }
  }
 }
