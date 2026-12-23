@@ -971,7 +971,16 @@
    "relation": null,
    "note": "living",
    "prob": false,
-   "facts": [],
+   "facts": [
+    [
+     "Husband",
+     "Tom Buckley (family knowledge, 2026-12-23)"
+    ],
+    [
+     "Children",
+     "None"
+    ]
+   ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": {
@@ -986,7 +995,10 @@
     "grant-7"
    ],
    "sameAs": null,
-   "summary": "Grant's aunt, Mark's sister."
+   "summary": "Grant's aunt, Mark's sister. She is married to Tom Buckley; they have no children.",
+   "spouses": [
+    "tom-buckley"
+   ]
   },
   "grant-cg1-2": {
    "id": "grant-cg1-2",
@@ -10074,8 +10086,8 @@
      "By 1950 the couple lived with her father and her sister Helen on Golden Street. Chester died in 1971."
     ],
     [
-     "Son",
-     "Bob Cikatz (family knowledge, 2026-12-23)"
+     "Sons",
+     "Bob, Thomas and Kenneth Cikatz (family knowledge, 2026-12-23)"
     ]
    ],
    "confirm": null,
@@ -11488,6 +11500,92 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Child of Bob and Mary Cikatz. Living."
+  },
+  "thomas-cikatz": {
+   "id": "thomas-cikatz",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Thomas Cikatz",
+   "branch": "kozak",
+   "relation": "Son of Chester and Jane (Ustaseski) Cikatz; brother of Bob",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-23"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    65
+   ],
+   "parents": [
+    "chester-p-cikatz",
+    "jane-m-ustaseski"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Son of Chester and Jane (Ustaseski) Cikatz; brother of Bob. Living."
+  },
+  "kenneth-cikatz": {
+   "id": "kenneth-cikatz",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Kenneth Cikatz",
+   "branch": "kozak",
+   "relation": "Son of Chester and Jane (Ustaseski) Cikatz; brother of Bob",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-23"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    65
+   ],
+   "parents": [
+    "chester-p-cikatz",
+    "jane-m-ustaseski"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Son of Chester and Jane (Ustaseski) Cikatz; brother of Bob. Living."
+  },
+  "tom-buckley": {
+   "id": "tom-buckley",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Tom Buckley",
+   "branch": "kozak",
+   "relation": "Husband of Cindy Kozak Buckley, Grant's aunt",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-23"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    65
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "grant-cg1-1"
+   ],
+   "summary": "Husband of Cindy Kozak Buckley, Grant's aunt. Living."
   }
  },
  "sources": {
@@ -17452,9 +17550,13 @@
     "david-cikatz",
     "katie-cikatz",
     "jane-m-ustaseski",
-    "chester-p-cikatz"
+    "chester-p-cikatz",
+    "thomas-cikatz",
+    "kenneth-cikatz",
+    "tom-buckley",
+    "grant-cg1-1"
    ],
-   "summary": "ANNA'S FAMILY. Amelia Byczkowska, daughter of Konstanty Byczkowski and Michalina Siedziel, married Joseph Bartusiewicz at Griswold, eight miles from Norwich, on 1 February 1915 (S278). Together with a 1912 arrival of 'Aniela Buczkowska, 17, of Wilno, father Konstanty' (S249), she is a strong candidate for Anna's sister, and Konstanty for Anna's father. Not yet proven.\n\nTHE CHICAGO LEAD is closed: that Nicholas Kozak was born in Ukraine in 1891 and died near Chicago in 1957. A Bridgeport Bychkowski family (Frank, 1891-1967) is a new, untested lead (S279).\n\nTHE CIKATZ FAMILY TODAY, from Grant: Jane and Chester's son Bob Cikatz and his wife Mary, and their children Greg, David and Katie (living; names only)."
+   "summary": "ANNA'S FAMILY. Amelia Byczkowska, daughter of Konstanty Byczkowski and Michalina Siedziel, married Joseph Bartusiewicz at Griswold, eight miles from Norwich, on 1 February 1915 (S278). Together with a 1912 arrival of 'Aniela Buczkowska, 17, of Wilno, father Konstanty' (S249), she is a strong candidate for Anna's sister, and Konstanty for Anna's father. Not yet proven.\n\nTHE CHICAGO LEAD is closed: that Nicholas Kozak was born in Ukraine in 1891 and died near Chicago in 1957. A Bridgeport Bychkowski family (Frank, 1891-1967) is a new, untested lead (S279).\n\nTHE CIKATZ FAMILY TODAY, from Grant: Jane and Chester's son Bob Cikatz and his wife Mary, and their children Greg, David and Katie (living; names only).\n\nFrom Grant (Q294, Q295): Bob's brothers Thomas and Kenneth Cikatz; Aunt Cindy is married to Tom Buckley and they have no children."
   }
  }
 }
