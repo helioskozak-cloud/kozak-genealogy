@@ -2312,6 +2312,10 @@
     [
      "1917 draft card (S273)",
      "John Joseph Relihan, 20 Hawthorne Ave, Derby: final assembler at the Underwood Computing Machine Co., Hartford; single; his father dependent on him. Registered next to his brother James Thomas from the same address, which places him in Maurice Relihan's family by a primary record. In 1950 he was an accounting-machine operator (S227), the same trade 33 years on."
+    ],
+    [
+     "1920, probable (S274)",
+     "A John J. Relihan, 29, single, born Connecticut to Irish parents, was lodging in Hartford in 1920, the city of his 1917 employer. He is the one child missing from his father's 1920 household."
     ]
    ],
    "confirm": null,
@@ -2567,6 +2571,10 @@
     [
      "His sons supported him, 1917 (S273)",
      "In June 1917 his sons John Joseph and James Thomas, both living at 20 Hawthorne Avenue, Derby, each named their father as dependent on them."
+    ],
+    [
+     "1920 census (S274)",
+     "Morris Relihan, 69, widowed, born 1851, arrival given as 1864, with Mary, Helen and James at home. His arrival year is 1859 in 1900 and 1864 in 1920, and his birth year 1851 to 1856 across the records: he came young, in his first decade or so."
     ]
    ],
    "confirm": null,
@@ -2799,6 +2807,10 @@
     [
      "Born 19 May 1887, Meriden (S272)",
      "Birth record names her parents Morris Relihan and Mary Dolan. 'Mary A.', 13, in the 1900 household (S271)."
+    ],
+    [
+     "1920 census (S274)",
+     "Mary, 29, single, at home with her widowed father. She died unmarried in Derby in 1948 (S79)."
     ]
    ],
    "confirm": null,
@@ -6854,6 +6866,10 @@
     [
      "1917 draft card (S273)",
      "John Joseph Relihan, 20 Hawthorne Ave, Derby: final assembler at the Underwood Computing Machine Co., Hartford; single; his father dependent on him. Registered next to his brother James Thomas from the same address, which places him in Maurice Relihan's family by a primary record. In 1950 he was an accounting-machine operator (S227), the same trade 33 years on."
+    ],
+    [
+     "1920, probable (S274)",
+     "A John J. Relihan, 29, single, born Connecticut to Irish parents, was lodging in Hartford in 1920, the city of his 1917 employer. He is the one child missing from his father's 1920 household."
     ]
    ],
    "confirm": null,
@@ -11065,6 +11081,10 @@
     [
      "Censuses 1900-1920 (S255, S256, S257)",
      "Born in Ireland about 1870-1876 (the census ages drift), came to America in 1889. In 1900 she was boarding in Philadelphia's 36th Ward with daughters Anna (5) and Rose (2); she had had three children, two then living. Widowed by 1910, she headed her own household there, and in 1920 lived with Anna and Rose F."
+    ],
+    [
+     "Searched 2026-12-23, not found",
+     "No death of a Mary Dooley born in Ireland about 1865-1877 turns up in the Philadelphia death indexes searched for 1920-1960, and no matching widow in the 1930 or 1940 censuses. She may have remarried (a new surname) or died outside the indexed years."
     ]
    ],
    "summary": "Mary McGivney, born in Ireland about 1869, came to America in 1889 and married Andrew Dooley in Philadelphia in 1893. Widowed young, she raised her daughters Ann and Rose in South Philadelphia's 36th Ward, where they were still living together in 1920."
@@ -11105,6 +11125,10 @@
     [
      "Married David A. O'Keefe, 1925 (S259)",
      "Married in Philadelphia on 15 October 1925, eight months before her sister Anna married John Relihan."
+    ],
+    [
+     "Searched 2026-12-23, not found",
+     "No household of David and Rose O'Keefe turns up in the FamilySearch indexes of Philadelphia for 1930, 1940 or 1950. Several Rose O'Keefes of her age exist (one in 1930 with a Frank, others in Pittsburgh); none is shown to be her. Not a finding: the next step is the 1925 marriage image for David's age and address."
     ]
    ],
    "summary": "Rose was Ann Relihan's younger sister, born in Philadelphia about 1898. She lost her father as a baby, grew up with her mother and sister in South Philadelphia, and married David A. O'Keefe there in 1925.",
@@ -15956,6 +15980,13 @@
    "clue": "The two brothers registered one after the other from the same house, 20 Hawthorne Avenue, Derby, and each named his FATHER as dependent on him (their mother had died in 1911). John Joseph: 26, born 8 Feb 1891 [sic; his birth record says 1889] at Meriden, final assembler at the Underwood Computing Machine Co., Hartford, single. James Thomas: 21, born 16 Jun 1895 at Derby, clerk at S. Blumenthal & Co., Shelton, single. This puts John Joseph Relihan inside Maurice Relihan's household by a primary record.",
    "type": "WWI draft registration cards (Tier 1: images read 2026-12-23)",
    "citation": "'United States, World War I Draft Registration Cards, 1917-1918', FamilySearch: John Joseph Relihan, https://www.familysearch.org/ark:/61903/1:1:4JTP-6YZM (image 4917 of 5836); James Thomas Relihan, https://www.familysearch.org/ark:/61903/1:1:4JTP-6YW2 (image 4916)."
+  },
+  "S274": {
+   "person": "1920 US census: Morris Relihan household (New Haven County, Derby) and John J. Relihan, lodger, Hartford",
+   "relatedPerson": "Maurice Relihan; Mary A., Helen and James Relihan; John Relihan Sr.",
+   "clue": "Morris Relihan, 69, WIDOWED, born 1851 in Ireland, arrival given as 1864, with his unmarried children Mary (29), Helen (25) and James (24). John, the one child not at home, is very probably the John J. Relihan, 29, single, born Connecticut to Irish parents, lodging in Hartford in 1920, where his 1917 draft card has him working for the Underwood Computing Machine Co.",
+   "type": "Census (Tier 1: FamilySearch index, read 2026-12-23)",
+   "citation": "'United States, Census, 1920', FamilySearch: Morris Relihan, New Haven County CT, https://www.familysearch.org/ark:/61903/1:1:MCNH-RDD ; John J Relihan, lodger, Hartford CT, https://www.familysearch.org/ark:/61903/1:1:MCFY-9PG ."
   }
  },
  "businesses": {
@@ -17180,7 +17211,8 @@
    "sourceRefs": [
     "S271",
     "S272",
-    "S273"
+    "S273",
+    "S274"
    ],
    "personRefs": [
     "tpr-4",
@@ -17190,7 +17222,7 @@
     "tpr-cg0-2",
     "tpr-cg0-3"
    ],
-   "summary": "With FamilySearch signed in again, Maurice Relihan's family filled in.\n\n1900 CENSUS, DERBY (S271). Morris Relihan, 45, came from Ireland in 1859 as a small child; his wife Mary, 40, came in 1878; married 14 years; four children, all living: Mary A. (1887), John T. (1889), Nellie (1892) and James (1894).\n\nMARRIAGE AND BIRTHS (S272). Maurice, 35, married Mary Dolan, 27, in the Waterbury records about 1886. Mary was born at Meriden on 19 May 1887 and John at Meriden on 8 February 1889; an Ellen born at Meriden in January 1891 is very probably Nellie, later Helen.\n\nTWO DRAFT CARDS, ONE HOUSE (S273). On 5 June 1917 John Joseph Relihan and James Thomas Relihan registered one after the other from 20 Hawthorne Avenue, Derby, each supporting their father. That is the primary-record link between Grant's great-grandfather John and Maurice's family, alongside John's 1926 marriage naming Maurice and May Dolan as his parents.\n\nNext: Maurice came as a child in 1859, so his parents James Relihan and Mary O'Connor, and any brothers and sisters, should be in Connecticut censuses of 1860-1880."
+   "summary": "With FamilySearch signed in again, Maurice Relihan's family filled in.\n\n1900 CENSUS, DERBY (S271). Morris Relihan, 45, came from Ireland in 1859 as a small child; his wife Mary, 40, came in 1878; married 14 years; four children, all living: Mary A. (1887), John T. (1889), Nellie (1892) and James (1894).\n\nMARRIAGE AND BIRTHS (S272). Maurice, 35, married Mary Dolan, 27, in the Waterbury records about 1886. Mary was born at Meriden on 19 May 1887 and John at Meriden on 8 February 1889; an Ellen born at Meriden in January 1891 is very probably Nellie, later Helen.\n\nTWO DRAFT CARDS, ONE HOUSE (S273). On 5 June 1917 John Joseph Relihan and James Thomas Relihan registered one after the other from 20 Hawthorne Avenue, Derby, each supporting their father. That is the primary-record link between Grant's great-grandfather John and Maurice's family, alongside John's 1926 marriage naming Maurice and May Dolan as his parents.\n\nNext: Maurice came as a child in 1859, so his parents James Relihan and Mary O'Connor, and any brothers and sisters, should be in Connecticut censuses of 1860-1880.\n\n1920 (S274): Maurice, 69 and widowed, at home with Mary, Helen and James; John, 29, very probably the lodger of that name in Hartford. Rose (Dooley) O'Keefe's family and Mary (McGivney) Dooley's death were searched and NOT found in the Philadelphia indexes; recorded as open."
   }
  }
 }
