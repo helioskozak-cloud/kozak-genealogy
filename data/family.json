@@ -4298,16 +4298,20 @@
      "Edward died in Waterbury. His mother did NOT: she died in Ohio in 1961 (S268), so the old 'whole family moved to Waterbury' reading no longer holds; Edward's own move is still unexplained."
     ],
     [
-     "Spouse, children — UNKNOWN",
-     "No obituary text retrieved (Hartford Courant/Waterbury Republican-American pre-1991 is not digitized; requires CT State Library microfilm or Newington/Waterbury Town Clerk request). His spouse or children could reveal a marriage into Walshe, Finn, Lawlor, Dwyer, Burns, Phillips, O'Connell, Lynch, or Ransom — flagged as the highest-value unknown Dooley-branch lead."
-    ],
-    [
-     "Probable son — Sean Relihan (UNCONFIRMED)",
-     "Sean Relihan (b.1966 Waterbury CT) shares Edward's Waterbury CT geography; see sean-relihan record. Not yet confirmed via Edward's 1989 obituary."
-    ],
-    [
      "Source",
      "S79, S91, S32, S87"
+    ],
+    [
+     "Born 24 June 1929, Bridgeport (S275)",
+     "Social Security index, which names his parents as John R. Relihan and Anna Dooley. The Connecticut death index says 1930."
+    ],
+    [
+     "Southbury, 1950 to 1989 (S275)",
+     "Counted at Southbury in 1950, aged 20, and still living in Southbury when he died at Waterbury on 21 May 1989. No marriage of his appears in the Connecticut index."
+    ],
+    [
+     "Sean Relihan: now doubtful",
+     "Nothing found suggests Edward married or had children, so the old idea that Sean Relihan was his son is set aside unless a record says otherwise."
     ]
    ],
    "confirm": null,
@@ -4377,7 +4381,7 @@
      "added": "2026-12-08"
     }
    ],
-   "summary": "Thomas Relihan's brother, born 24 June 1929. He died in Waterbury on 21 May 1989, the city where his mother had died in 1970. His wife and children are not yet known."
+   "summary": "Thomas Relihan's brother, born in Bridgeport on 24 June 1929. He lived in Southbury from at least 1950 and died at Waterbury on 21 May 1989. No marriage or children are known."
   },
   "ann-relihan-lang": {
    "id": "ann-relihan-lang",
@@ -4599,29 +4603,13 @@
    "kind": "prose",
    "name": "Sean Relihan",
    "branch": "rel",
-   "relation": "Probable son of Edward A. Relihan (Dooley branch) — UNCONFIRMED",
-   "note": "b.1966 Waterbury CT",
+   "relation": "Connecticut Relihan, parentage unknown",
+   "note": "living: name only",
    "prob": true,
    "facts": [
     [
-     "Marriage",
-     "Sean Relihan + Kim Lisa Fiondella, married Sep 2 1988 Southington CT (CT Marriage Index, S78)."
-    ],
-    [
-     "Residence",
-     "OfficialUSA public records: 130 Piping Rock Drive, Waterbury CT; also 1404 Meriden Ave, Southington CT."
-    ],
-    [
-     "Children",
-     "Kyle Patrick Relihan and Kegan Louis Relihan (confirmed via June Bell Fiondella's — Kim's mother's — obituary, S87)."
-    ],
-    [
-     "Hypothesis",
-     "Sean's Waterbury CT residence matches Edward A. Relihan's 1989 Waterbury death city, and his birth year (1966) is consistent with Edward (b.1929) as father (~age 37). NOT confirmed — requires Edward A. Relihan's 1989 Waterbury Republican-American obituary (GenealogyBank paywall, not yet retrieved)."
-    ],
-    [
-     "Source",
-     "S78, S87"
+     "Hypothesis set aside (S275)",
+     "He was once proposed as a son of Edward A. Relihan. Edward lived in Southbury from 1950 to his death and no marriage of his is recorded, so that link is now doubtful. His parentage is open."
     ]
    ],
    "confirm": null,
@@ -4633,20 +4621,19 @@
    "openQuestions": [
     {
      "id": "sq-dooley-next-gen",
-     "title": "Search Queue: Dooley-Branch Next Generation — Edward + Senator Relihan descendants",
+     "title": "Dooley-branch next generation: the Senator's descendants, if any",
      "status": "open",
      "priority": null,
      "origin": "search-queue",
-     "summary": "Found lead: Sean Relihan (b.1966) is a probable son of Edward A. Relihan based on shared Waterbury CT geography and plausible age gap (S78, S87) — NOT confirmed; requires Edward's 1989 Waterbury obituary. Sean's sons Kyle Patrick and Kegan Louis Relihan confirmed via June Bell Fiondella's obituary (S87). Also considered and set aside: could Sean instead be the Senator's son (he died Dec 1966, before Sean's 1966 birth is plausible but Sean's Waterbury address better matches Edward's branch).",
+     "summary": "Edward A. Relihan lived in Southbury from 1950 to 1989 and no marriage is known (S275), so the Sean-as-Edward's-son idea is set aside. Still open: whether Senator John J. Relihan Jr. (d. 15 Dec 1966) married or had children.",
      "sourceRefs": [
-      "S78",
-      "S87"
+      "S275"
      ]
     }
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Possibly a son of Edward A. Relihan, but that is not confirmed. He is married with two sons, Kyle and Kegan."
+   "summary": "A Connecticut Relihan of Grant's parents' generation whose parentage is unknown."
   },
   "james-m-relihan": {
    "id": "james-m-relihan",
@@ -15987,6 +15974,13 @@
    "clue": "Morris Relihan, 69, WIDOWED, born 1851 in Ireland, arrival given as 1864, with his unmarried children Mary (29), Helen (25) and James (24). John, the one child not at home, is very probably the John J. Relihan, 29, single, born Connecticut to Irish parents, lodging in Hartford in 1920, where his 1917 draft card has him working for the Underwood Computing Machine Co.",
    "type": "Census (Tier 1: FamilySearch index, read 2026-12-23)",
    "citation": "'United States, Census, 1920', FamilySearch: Morris Relihan, New Haven County CT, https://www.familysearch.org/ark:/61903/1:1:MCNH-RDD ; John J Relihan, lodger, Hartford CT, https://www.familysearch.org/ark:/61903/1:1:MCFY-9PG ."
+  },
+  "S275": {
+   "person": "Edward A. Relihan (1929-1989): Social Security claims index, Connecticut death index, 1950 census",
+   "relatedPerson": "Edward A. Relihan; his parents John R. Relihan and Anna Dooley",
+   "clue": "Social Security names his parents John R. Relihan and Anna Dooley and gives his birth as 24 June 1929 at Bridgeport. He lived in Southbury in 1950 (aged 20) and Southbury was still his residence when he died at Waterbury on 21 May 1989. No marriage of his is in the Connecticut index (S78, S91).",
+   "type": "Indexes (Tier 2) and census (Tier 1 index), read 2026-12-23",
+   "citation": "FamilySearch: 'United States, Social Security Numerical Identification Files', Edward Relihan, https://www.familysearch.org/ark:/61903/1:1:6KM2-1BHT ; 'Connecticut, Death Index, 1949-2012', Edward Relihan, https://www.familysearch.org/ark:/61903/1:1:VZGJ-29P ; 'United States, Census, 1950', Edward Relihan, Southbury, New Haven County, https://www.familysearch.org/ark:/61903/1:1:6FMD-N65S ."
   }
  },
  "businesses": {
