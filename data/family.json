@@ -818,6 +818,10 @@
     [
      "Other Byczkowskis (S279)",
      "A Bychkowski family lived in Bridgeport from 1912 (Frank, 1891-1967). Kinship untested. The Chicago Nicholas Kozak with a Bychkowski housemate was a different man."
+    ],
+    [
+     "Amelia traced (S280)",
+     "The possible sister Amelia Byczkowska was born at WILNO about 1893-1895 and came to America in 1912; married at Griswold in 1915 to Joseph Bartoszewicz, she had Joseph (1915), Helen (1917) and Anna (1919), and the family later lived in Rhode Island. Same region and nearly the same year as Anna. Sisters is likely; Anna's 1922 marriage record would prove or disprove it."
     ]
    ],
    "confirm": null,
@@ -11215,8 +11219,8 @@
      "Northwest Cemetery, Woodbridge CT, with Ann (S268)"
     ],
     [
-     "Mother",
-     "Cecelia Helen (Eagan) Lang Gallagher, 1906-1991 (S268)"
+     "Parents (S281)",
+     "Frank Oliver Lang Sr. (1906-1958) and Cecelia Helen Eagan (1906-1991), of Bridgeport; sister Jean (1928-1996)"
     ]
    ],
    "confirm": null,
@@ -11225,7 +11229,10 @@
    "partRefs": [
     62
    ],
-   "parents": [],
+   "parents": [
+    "frank-oliver-lang-sr",
+    "cecelia-eagan-lang"
+   ],
    "sameAs": null,
    "spouses": [
     "ann-relihan-lang"
@@ -11586,6 +11593,115 @@
     "grant-cg1-1"
    ],
    "summary": "Husband of Cindy Kozak Buckley, Grant's aunt. Living."
+  },
+  "frank-oliver-lang-sr": {
+   "id": "frank-oliver-lang-sr",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Frank Oliver Lang Sr.",
+   "branch": "rel",
+   "relation": "Father of Frank Oliver Lang (Ann Relihan's husband)",
+   "note": "1906-1958 (S281)",
+   "prob": false,
+   "facts": [
+    [
+     "Born",
+     "13 May 1906, New York City (WWII draft, S281)"
+    ],
+    [
+     "Married",
+     "Cecelia Helen Eagan, 12 Jul 1927, Stamford CT (S281)"
+    ],
+    [
+     "Bridgeport",
+     "Counted there with his family in 1930, 1940 and 1950 (S281)"
+    ],
+    [
+     "Died",
+     "1958 (S281)"
+    ],
+    [
+     "Father, a lead",
+     "Possibly Frank Oliver Lang (b. 24 Apr 1881, buried Green-Wood, Brooklyn), wife Agnes. Not shown."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    66
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "cecelia-eagan-lang"
+   ],
+   "summary": "Born in New York City in 1906, he married Cecelia Eagan at Stamford in 1927 and raised Jean and Frank Jr. in Bridgeport. He died in 1958."
+  },
+  "cecelia-eagan-lang": {
+   "id": "cecelia-eagan-lang",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Cecelia Helen (Eagan) Lang Gallagher",
+   "branch": "rel",
+   "relation": "Mother of Frank Oliver Lang (Ann Relihan's husband)",
+   "note": "1906-1991 (S281)",
+   "prob": false,
+   "facts": [
+    [
+     "Born",
+     "27 October 1906, Bridgeport (S281)"
+    ],
+    [
+     "Married",
+     "(1) Frank Oliver Lang Sr., 1927; (2) Thomas Joseph Gallagher (1905-1966), 1963 (S281)"
+    ],
+    [
+     "Died",
+     "17 June 1991, Bridgeport; buried Lawncroft Cemetery, Fairfield (S281)"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    66
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "frank-oliver-lang-sr"
+   ],
+   "summary": "Born in Bridgeport in 1906, she married Frank Oliver Lang in 1927 and, widowed in 1958, married Thomas Gallagher in 1963. She died in Bridgeport in 1991."
+  },
+  "jean-lang-ruby": {
+   "id": "jean-lang-ruby",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Jean Audrey (Lang) Ruby",
+   "branch": "rel",
+   "relation": "Sister of Frank Oliver Lang (Ann Relihan's husband)",
+   "note": "1928-1996 (S281)",
+   "prob": false,
+   "facts": [
+    [
+     "Dates",
+     "1928-1996 (Find a Grave, S281)"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    66
+   ],
+   "parents": [
+    "frank-oliver-lang-sr",
+    "cecelia-eagan-lang"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Frank Lang's elder sister, born in 1928."
   }
  },
  "sources": {
@@ -16279,6 +16395,20 @@
    "clue": "(1) CLOSED: the Chicago Nicholas Kozak who shared a house with Michael Bychkowski in 1940 was a different man, born 6 May 1891 in Ukraine, buried 30 Dec 1957 at Leyden, Illinois. (2) OPEN: a Bychkowski family lived in Bridgeport: Frank Bychkowski, born 14 Jul 1891, came 1912, died 27 Dec 1967, wife Olga (Buiak), sons Nicholas and Michael. So the Byczkowski name WAS in Connecticut under that spelling (the earlier 'no Byczkowski ever died in Connecticut', S188, searched other spellings). Whether Frank was kin to Anna is untested.",
    "type": "Census, draft and death indexes (FamilySearch), read 2026-12-23",
    "citation": "FamilySearch: 1940 census Chicago https://www.familysearch.org/ark:/61903/1:1:KW1S-3H9 ; Nicholas Kozak b. 6 May 1891 burial index (Leyden IL); 1940 census Bridgeport https://www.familysearch.org/ark:/61903/1:1:KWMK-CGS ; Frank Bychkowski WWII draft https://www.familysearch.org/ark:/61903/1:1:X5LY-B65 ; CT death index https://www.familysearch.org/ark:/61903/1:1:VZGM-KN5 ."
+  },
+  "S280": {
+   "person": "Amelia (Byczkowska) Bartoszewicz: 1920 census (New London County) and her husband's 1943 naturalization",
+   "relatedPerson": "Amelia Byczkowska, possible sister of Anna (Byczkowska) Kozak; Joseph Bartoszewicz",
+   "clue": "The Griswold bride of 1915 traced forward. 1920: Joseph Bartoszewicz, 29, born Lithuania, came 1912, with wife Amelia, 25, born Lithuania [i.e. the Wilno region], came 1912, and children Joseph (born 1915), Helen (1917) and Anna (1919), in New London County. 1943: Joseph 'Juosapas' Bartasewicz, born 19 Mar 1891 at Gielazy, Kowno, naturalized at Providence, RI; wife Amelia, born 1893 at WILNO. So Amelia was a Wilno-born woman who came in 1912, the same as the 1912 'Aniela Buczkowska, of Wilno, father Konstanty' (S249). Anna Kozak was also from the Wilno region and came in 1913. Sisters is now likely; proof needs a record naming Anna's father (her 1922 Norwich marriage, her 1913 passenger list, or her Social Security application).",
+   "type": "Census (Tier 1 index) and naturalization index (Tier 2), read 2026-12-23",
+   "citation": "FamilySearch: 'United States, Census, 1920', Joseph Bartoszewicz, New London County CT, https://www.familysearch.org/ark:/61903/1:1:MCNR-JTT ; 'Rhode Island, U.S. District Court Naturalization Indexes', Joseph or Juosapas Bart or Bartasewicz, 9 Jul 1943, https://www.familysearch.org/ark:/61903/1:1:6PGP-PN56 ."
+  },
+  "S281": {
+   "person": "The Lang family of Bridgeport: Frank Oliver Lang Sr. and Cecelia Helen Eagan",
+   "relatedPerson": "Frank Oliver Lang (1933-2018), husband of Ann Relihan Lang; his parents and sister",
+   "clue": "Frank Oliver Lang Jr.'s parents were Frank Oliver Lang Sr., born 13 May 1906 in New York City, and Cecelia Helen Eagan, born 27 Oct 1906 in Bridgeport; they married at Stamford on 12 Jul 1927. Frank Sr. died in 1958; Cecelia married Thomas Joseph Gallagher (1905-1966) in 1963 and died at Bridgeport on 17 Jun 1991. The family is in Bridgeport in 1930, 1940 and 1950 with Jean (1928-1996, later Ruby) and Frank Jr. A lead only: a Frank Oliver Lang born 24 Apr 1881, buried at Green-Wood, Brooklyn, wife Agnes, may be Frank Sr.'s father.",
+   "type": "Find a Grave memorials, WWII draft index and censuses (FamilySearch), read 2026-12-23",
+   "citation": "Find a Grave: Cecelia Helen Eagan Lang Gallagher https://www.findagrave.com/memorial/162448281 (bio: married Frank Oliver Lang 12 Jul 1927 at Stamford; he died 1958); Jean Audrey Lang Ruby https://www.findagrave.com/memorial/162448351 ; Thomas Joseph Gallagher https://www.findagrave.com/memorial/162448241 . FamilySearch: Frank Oliver Lang, b. 13 May 1906 New York City, WWII draft, Bridgeport, contact Cecelia Helen Lang, https://www.familysearch.org/ark:/61903/1:1:Q2CR-N2J8 ; 1940 census Bridgeport https://www.familysearch.org/ark:/61903/1:1:KWM6-FPR ; 1930 census https://www.familysearch.org/ark:/61903/1:1:XMGT-KBF ."
   }
  },
  "businesses": {
@@ -17540,7 +17670,8 @@
    "title": "A possible sister for Anna Byczkowska in Griswold, the Chicago lead closed, and the Cikatz family today",
    "sourceRefs": [
     "S278",
-    "S279"
+    "S279",
+    "S280"
    ],
    "personRefs": [
     "grant-13",
@@ -17556,7 +17687,23 @@
     "tom-buckley",
     "grant-cg1-1"
    ],
-   "summary": "ANNA'S FAMILY. Amelia Byczkowska, daughter of Konstanty Byczkowski and Michalina Siedziel, married Joseph Bartusiewicz at Griswold, eight miles from Norwich, on 1 February 1915 (S278). Together with a 1912 arrival of 'Aniela Buczkowska, 17, of Wilno, father Konstanty' (S249), she is a strong candidate for Anna's sister, and Konstanty for Anna's father. Not yet proven.\n\nTHE CHICAGO LEAD is closed: that Nicholas Kozak was born in Ukraine in 1891 and died near Chicago in 1957. A Bridgeport Bychkowski family (Frank, 1891-1967) is a new, untested lead (S279).\n\nTHE CIKATZ FAMILY TODAY, from Grant: Jane and Chester's son Bob Cikatz and his wife Mary, and their children Greg, David and Katie (living; names only).\n\nFrom Grant (Q294, Q295): Bob's brothers Thomas and Kenneth Cikatz; Aunt Cindy is married to Tom Buckley and they have no children."
+   "summary": "ANNA'S FAMILY. Amelia Byczkowska, daughter of Konstanty Byczkowski and Michalina Siedziel, married Joseph Bartusiewicz at Griswold, eight miles from Norwich, on 1 February 1915 (S278). Together with a 1912 arrival of 'Aniela Buczkowska, 17, of Wilno, father Konstanty' (S249), she is a strong candidate for Anna's sister, and Konstanty for Anna's father. Not yet proven.\n\nTHE CHICAGO LEAD is closed: that Nicholas Kozak was born in Ukraine in 1891 and died near Chicago in 1957. A Bridgeport Bychkowski family (Frank, 1891-1967) is a new, untested lead (S279).\n\nTHE CIKATZ FAMILY TODAY, from Grant: Jane and Chester's son Bob Cikatz and his wife Mary, and their children Greg, David and Katie (living; names only).\n\nFrom Grant (Q294, Q295): Bob's brothers Thomas and Kenneth Cikatz; Aunt Cindy is married to Tom Buckley and they have no children.\n\nAmelia traced (S280): born at Wilno about 1893-95, came 1912, three children by 1920, later in Rhode Island. Likely Anna's sister; the proof is Anna's 1922 Norwich marriage record, not yet found."
+  },
+  "66": {
+   "number": 66,
+   "date": "2026-12-23",
+   "title": "The Lang family of Bridgeport, Ann Relihan Lang's in-laws",
+   "sourceRefs": [
+    "S281"
+   ],
+   "personRefs": [
+    "frank-oliver-lang",
+    "frank-oliver-lang-sr",
+    "cecelia-eagan-lang",
+    "jean-lang-ruby",
+    "ann-relihan-lang"
+   ],
+   "summary": "Ann Relihan married into a Bridgeport family: her husband Frank Oliver Lang (1933-2018) was the son of Frank Oliver Lang Sr., born in New York City in 1906, and Cecelia Helen Eagan, born in Bridgeport in 1906, who married at Stamford in 1927. Frank Sr. died in 1958; Cecelia remarried and died in 1991. Frank's sister was Jean Audrey Lang Ruby (1928-1996) (S281)."
   }
  }
 }
