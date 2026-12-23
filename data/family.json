@@ -353,7 +353,7 @@
    "name": "Helen Ustaseski Kozak",
    "branch": "kozak",
    "relation": "Mark's mother",
-   "note": "b.Sep 25 1924 · d. probably Jan 4 1999, New London CT (family memory + death index; not yet confirmed) · 103 Golden St., Norwich",
+   "note": "b. 13 Apr 1924 (death index) · d. 4 Jan 1999, New London CT (S276) · Norwich",
    "prob": true,
    "facts": [
     [
@@ -369,20 +369,8 @@
      "John J. Kozak, November 1955 — 'his Golden Street neighbor' (S152)"
     ],
     [
-     "DEATH DATE STILL UNKNOWN",
-     "Batch D narrowed it but did not settle it. She died before September 2020 (John's death) and, on the evidence of Jennie Kozak's February 2009 obituary, before February 2009 — that obituary names every other spouse and lists John alone (S180)."
-    ],
-    [
-     "The one live candidate",
-     "HELEN KOZAK, NEW LONDON, 4 JANUARY 1999 in the CT death index (S178). New London County, fourteen miles from Norwich, and she would have been 74. It is NOT adopted: the index carries no age, no parents and no spouse, and this is precisely the shape of the S34 error. Of the other two candidates, Southington 1996 is ruled out (S179) and Waterbury 1984 is neither supported nor excluded."
-    ],
-    [
      "Not on Find a Grave",
      "All 49 Helen Kozaks born within five years of 1924 were checked worldwide; only one is in Connecticut and she is the Southington woman (S181). Helen is almost certainly in the Kozak plot at Divine Providence, which is untranscribed."
-    ],
-    [
-     "THE FASTEST WAY TO SETTLE THIS IS NOT RESEARCH",
-     "This is Grant's own grandmother. His father Mark Kozak is living and will know his mother's death date, and a photograph of the Divine Providence headstone would settle it outright. Every free documentary route has now been tried and has failed."
     ],
     [
      "Parents",
@@ -407,6 +395,14 @@
     [
      "Grandparents (S220)",
      "Her father's parents were Paul (Paweł) and Adolpha Ustaszewski; her mother's parents were Michael Gill and Marcella, all named on her parents' 1913 Norwich marriage."
+    ],
+    [
+     "DIED 4 JANUARY 1999 (S276)",
+     "The Connecticut death index entry for Helen S. Kozak of Norwich, died 4 January 1999 at New London, names her father's surname as USTASESKI and her husband as John. That ties the 1999 death to her, and it matches Grant's memory of her dying when he was about eight."
+    ],
+    [
+     "Birth date question (S276)",
+     "The death index gives 13 April 1924. Our earlier date was 25 September 1924, and the 1930-1950 censuses fit a birth in 1922-1923. The index date is now the best-supported; her Social Security application would settle it."
     ]
    ],
    "confirm": null,
@@ -421,7 +417,7 @@
     "mary-ustaszewski"
    ],
    "sameAs": null,
-   "summary": "Born 25 September 1924. She married John Kozak in November 1955, the 'Golden Street neighbor' in Norwich, and they raised their children there. Grant remembers her dying when he was about eight, and the state death index has a Helen Kozak dying in New London on 4 January 1999, which fits, so that is the likely date. A look at the family headstone in Divine Providence Cemetery, or a word from Mark, would confirm it. Her parents were Frank Ustaseski, born in Łomża, Poland, in 1884, and Mary Gill, who died in 1937: the censuses of 1930, 1940 and 1950 all list Helen as Frank's daughter on Golden Street, Norwich, next door to the Kozaks. Her grandparents were Paul and Adolpha Ustaszewski and Michael and Marcella Gill.",
+   "summary": "Helen Ustaseski grew up on Golden Street in Norwich, the daughter of Frank Ustaseski and Mary Gill. She married her neighbour John J. Kozak in 1955 and died on 4 January 1999, when Grant was about eight; the state death index names her father and her husband.",
    "spouses": [
     "grant-6"
    ],
@@ -704,6 +700,10 @@
     [
      "Where Downary is, PROBABLE (S263, S264)",
      "Nicholas's 'Downary' (1914) and his father's 'Dewnary' (1929) are very probably DOWNARY, a village now in the Bakshty village council of Ivye district, Grodno region, Belarus. Before 1918 it lay in Bakszty volost, Oszmiana district, Vilna province, which explains why every record says 'Wilno' and why another researcher's tree says 'Oshmiany, Vilna' (S263). A Connecticut Woroniuk, Alexander (b. 1882), was born in Bakszty itself (S264), so the uncle's family came from the same district. Probable: no record yet names Downary together with Bakszty or Oszmiana."
+    ],
+    [
+     "1930 census (S277)",
+     "Arrival given as 1914 (his manifest is 22 April 1914, S248); Annie's as 1913."
     ]
    ],
    "confirm": null,
@@ -760,7 +760,7 @@
    "name": "Anna (Byczkowska) Kozak",
    "branch": "kozak",
    "relation": "John J. Kozak's mother",
-   "note": "Polish immigrant · Norwich CT",
+   "note": "b. 17 Dec 1894 · d. 14 Nov 1981 Norwich (S276)",
    "prob": true,
    "facts": [
     [
@@ -770,10 +770,6 @@
     [
      "Open q.",
      "Exact birth/death dates and parents unknown; maiden name spelling to confirm"
-    ],
-    [
-     "Death — PROBABLE",
-     "ANNA KOZAK, 14 November 1981, NORWICH CT (S145). Her dates were previously unknown. She would appear in a death index under her MARRIED name, which is why a Byczkowska search returns nothing."
     ],
     [
      "Arrival: NOT FOUND",
@@ -802,6 +798,18 @@
     [
      "Possible arrival, 1912 (S249, lead only)",
      "A FamilySearch user attached the 3 September 1912 Ellis Island arrival of 'Aniela Buczkowska', 17, single, Polish, from Wilna, father Konstanti Buczkowski, to Anna. Her destination has not been read, so it is not adopted."
+    ],
+    [
+     "Died 14 November 1981, Norwich (S276)",
+     "Confirmed: the death index entry for Anna Kozak, 87, names her husband as Nicho[las] and her father's surname as BITZKOWSKI, an English spelling of Byczkowski."
+    ],
+    [
+     "Born 17 December 1894 (S276)",
+     "From the death index. Social Security has 19 December 1893."
+    ],
+    [
+     "Arrived 1913 (S277)",
+     "The 1930 census gives her arrival as 1913, a year before Nicholas."
     ]
    ],
    "confirm": null,
@@ -813,7 +821,7 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "A Polish immigrant who settled in Norwich and married Nicholas Kozak. She probably died in Norwich on 14 November 1981. Her own family were not Norwich people: no Byczkowski has ever died in Connecticut, so she came there from somewhere else."
+   "summary": "Anna Byczkowska was born on 17 December 1894 in the old Polish lands and came to America in 1913. She married Nicholas Kozak and kept the house at 103 Golden Street, Norwich, for thirty years after his death, dying there on 14 November 1981. Her father's surname, Byczkowski, is on her death record."
   },
   "grant-cg0-1": {
    "id": "grant-cg0-1",
@@ -1080,12 +1088,20 @@
    "name": "Marion Kozak Little",
    "branch": "kozak",
    "relation": null,
-   "note": "d.1982 · children in MA",
+   "note": "b. 4 Nov 1928 · d. 22 Jul 1982 Norwich (S276)",
    "prob": false,
    "facts": [
     [
      "Children",
      "Lee Courtemanche (MA) · Michael Little (MA)"
+    ],
+    [
+     "Born 4 November 1928; died 22 July 1982, Norwich (S276)",
+     "Marion B. Little in the death index, father KOZAK, husband ALFRE[D]. Marion B. Kozak, 21, at home with her widowed mother in 1950 (S219)."
+    ],
+    [
+     "Husband",
+     "Alfred Little (S276)."
     ]
    ],
    "confirm": null,
@@ -1102,7 +1118,7 @@
     "grant-13"
    ],
    "sameAs": null,
-   "summary": "Grant's great-aunt, a daughter of Nicholas and Anna Kozak and a sister of John J. Kozak and Jennie Kozak. She died in 1982. She had two children, Lee and Michael.",
+   "summary": "Grant's great-aunt, a daughter of Nicholas and Anna Kozak, born on 4 November 1928. She married Alfred Little and died in Norwich on 22 July 1982. She had two children, Lee and Michael.",
    "linkNotes": [
     {
      "parent": "grant-12",
@@ -6903,7 +6919,7 @@
    "name": "Marion Kozak Little",
    "branch": "kozak",
    "relation": null,
-   "note": "d.1982 · children in MA",
+   "note": "b. 4 Nov 1928 · d. 22 Jul 1982 Norwich (S276)",
    "prob": false,
    "facts": [
     [
@@ -10027,10 +10043,10 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Jane Marie Ustaseski",
+   "name": "Jane Marie (Ustaseski) Cikatz",
    "branch": "kozak",
    "relation": "Helen Ustaseski Kozak's elder sister (probable)",
-   "note": "b. about 1918, Connecticut · d. unknown · Norwich CT, 1940",
+   "note": "b. 21 Aug 1917 Norwich · d. 23 Oct 1994 (S276)",
    "prob": true,
    "facts": [
     [
@@ -10042,8 +10058,12 @@
      "Her Social Security application index names her parents as Frank Ustaseski and Mary Gill."
     ],
     [
-     "Still unknown",
-     "Her married name, her death, and where she lived after 1940. Jennie and Helen's generation: her obituary would name Helen (Mrs. John Kozak) as a sister."
+     "Born 21 August 1917, Norwich; died 23 October 1994 (S276)",
+     "Social Security names her parents Frank Ustaseski and Mary Gill; the death index (Jane M. Cikatz, of Norwich, died at New London) names her father's surname USTASESKI and her husband Chester."
+    ],
+    [
+     "Married Chester P. Cikatz (S276, S224)",
+     "By 1950 the couple lived with her father and her sister Helen on Golden Street. Chester died in 1971."
     ]
    ],
    "confirm": null,
@@ -10055,8 +10075,10 @@
     "mary-ustaszewski"
    ],
    "sameAs": null,
-   "spouses": [],
-   "summary": "Helen Kozak's older sister, born about 1918 in Connecticut. In 1940 she lived with her father Frank and her sister Helen in Norwich. Her Social Security record names her parents as Frank Ustaseski and Mary Gill. Who she married and when she died are not yet known.",
+   "spouses": [
+    "chester-p-cikatz"
+   ],
+   "summary": "Helen Kozak's elder sister, born in Norwich on 21 August 1917 to Frank Ustaseski and Mary Gill. She married Chester P. Cikatz and died on 23 October 1994.",
    "linkNotes": [
     {
      "parent": "frank-ustaseski + mary-ustaszewski",
@@ -11272,6 +11294,42 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Daughter of Ann Relihan Lang and Frank Oliver Lang."
+  },
+  "chester-p-cikatz": {
+   "id": "chester-p-cikatz",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Chester P. Cikatz",
+   "branch": "kozak",
+   "relation": "Husband of Jane Ustaseski, Helen Kozak's sister",
+   "note": "1913-1971 (S276)",
+   "prob": false,
+   "facts": [
+    [
+     "Born",
+     "10 November 1913 (Social Security, S276)"
+    ],
+    [
+     "Died",
+     "6 December 1971, Norwich (S276)"
+    ],
+    [
+     "1950",
+     "Living with his wife Jane in her father Frank Ustaseski's household, Norwich (S224)"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    64
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-m-ustaseski"
+   ],
+   "summary": "Jane Ustaseski's husband, born in 1913. In 1950 they lived with her father on Golden Street; he died in Norwich in 1971."
   }
  },
  "sources": {
@@ -15937,6 +15995,20 @@
    "clue": "Social Security names his parents John R. Relihan and Anna Dooley and gives his birth as 24 June 1929 at Bridgeport. He lived in Southbury in 1950 (aged 20) and Southbury was still his residence when he died at Waterbury on 21 May 1989. No marriage of his is in the Connecticut index (S78, S91).",
    "type": "Indexes (Tier 2) and census (Tier 1 index), read 2026-12-23",
    "citation": "FamilySearch: 'United States, Social Security Numerical Identification Files', Edward Relihan, https://www.familysearch.org/ark:/61903/1:1:6KM2-1BHT ; 'Connecticut, Death Index, 1949-2012', Edward Relihan, https://www.familysearch.org/ark:/61903/1:1:VZGJ-29P ; 'United States, Census, 1950', Edward Relihan, Southbury, New Haven County, https://www.familysearch.org/ark:/61903/1:1:6FMD-N65S ."
+  },
+  "S276": {
+   "person": "Connecticut Death Index, 1949-2012: Kozak, Little, Cikatz entries naming father's surname and spouse",
+   "relatedPerson": "Helen (Ustaseski) Kozak; Anna (Byczkowska) Kozak; Marion B. (Kozak) Little; Jane M. (Ustaseski) Cikatz; Chester P. Cikatz",
+   "clue": "The index gives each person's father's surname and spouse's first name, which ties each death to the right woman: HELEN S. KOZAK, born 13 Apr 1924, of Norwich, died 4 Jan 1999 at New London, father USTASESKI, spouse JOHN. ANNA KOZAK, born 17 Dec 1894 abroad, died 14 Nov 1981 at Norwich, aged 87, father BITZKOWSKI, spouse NICHO[LAS]. MARION B. LITTLE, born 4 Nov 1928 Connecticut, died 22 Jul 1982 at Norwich, father KOZAK, spouse ALFRE[D]. JANE M. CIKATZ, born 21 Aug 1917, of Norwich, died 23 Oct 1994 at New London, father USTASESKI, spouse CHEST[ER]. CHESTER P. CIKATZ, born 1913, died 6 Dec 1971 at Norwich, spouse JANE.",
+   "type": "State death index (Tier 2), read 2026-12-23",
+   "citation": "FamilySearch 'Connecticut, Death Index, 1949-2012': Helen S Kozak https://www.familysearch.org/ark:/61903/1:1:VZP9-D7C ; Anna Kozak https://www.familysearch.org/ark:/61903/1:1:VZGX-1KF ; Marion B Little https://www.familysearch.org/ark:/61903/1:1:VZG7-4ZR ; Jane M Cikatz https://www.familysearch.org/ark:/61903/1:1:VZP8-CN2 ; Chester P Cikatz https://www.familysearch.org/ark:/61903/1:1:VZPZ-775 . Also 'United States, Social Security Numerical Identification Files': Jane Ustaseski Cikatz, born 21 Aug 1917 Norwich, parents Frank Ustaseski and Mary Gill, https://www.familysearch.org/ark:/61903/1:1:6KMV-4PHT ; Chester Cikatz, born 10 Nov 1913, https://www.familysearch.org/ark:/61903/1:1:6KMX-K3GW ."
+  },
+  "S277": {
+   "person": "Nicholas Kozak household, 1930 US census, Norwich, and a Chicago lead (1940)",
+   "relatedPerson": "Nicholas and Annie Kozak; children John, Jennie, Marion; his father John",
+   "clue": "1930: Nicholas, 36, came to America in 1914 (matching his 22 Apr 1914 manifest, S248); Annie, 35, came in 1913. A LEAD ONLY: in 1940 a different Nicholas Kozak (born 1891, Poland) lived in Chicago with a Michael Bychkowski in the house. A Kozak and a Byczkowski under one roof is a coincidence worth checking for kin of Anna's; nothing links them yet.",
+   "type": "Census (Tier 1: FamilySearch index), read 2026-12-23",
+   "citation": "'United States, Census, 1930', Nicholas Kozak, Norwich, https://www.familysearch.org/ark:/61903/1:1:XM5T-BZS ; Annie Kozak https://www.familysearch.org/ark:/61903/1:1:XM5T-BZ3 . 'United States, Census, 1940', Nicholas Kozak, Chicago, Cook, Illinois, https://www.familysearch.org/ark:/61903/1:1:KW1S-3H9 (lead only)."
   }
  },
  "businesses": {
@@ -17173,6 +17245,24 @@
     "tpr-cg0-3"
    ],
    "summary": "With FamilySearch signed in again, Maurice Relihan's family filled in.\n\n1900 CENSUS, DERBY (S271). Morris Relihan, 45, came from Ireland in 1859 as a small child; his wife Mary, 40, came in 1878; married 14 years; four children, all living: Mary A. (1887), John T. (1889), Nellie (1892) and James (1894).\n\nMARRIAGE AND BIRTHS (S272). Maurice, 35, married Mary Dolan, 27, in the Waterbury records about 1886. Mary was born at Meriden on 19 May 1887 and John at Meriden on 8 February 1889; an Ellen born at Meriden in January 1891 is very probably Nellie, later Helen.\n\nTWO DRAFT CARDS, ONE HOUSE (S273). On 5 June 1917 John Joseph Relihan and James Thomas Relihan registered one after the other from 20 Hawthorne Avenue, Derby, each supporting their father. That is the primary-record link between Grant's great-grandfather John and Maurice's family, alongside John's 1926 marriage naming Maurice and May Dolan as his parents.\n\nNext: Maurice came as a child in 1859, so his parents James Relihan and Mary O'Connor, and any brothers and sisters, should be in Connecticut censuses of 1860-1880.\n\n1920 (S274): Maurice, 69 and widowed, at home with Mary, Helen and James; John, 29, very probably the lodger of that name in Hartford. Rose (Dooley) O'Keefe's family and Mary (McGivney) Dooley's death were searched and NOT found in the Philadelphia indexes; recorded as open."
+  },
+  "64": {
+   "number": 64,
+   "date": "2026-12-23",
+   "title": "Kozak side: the death index settles Helen Kozak (1999) and Anna Kozak (1981), and finds Marion Little's husband and Jane Ustaseski's family",
+   "sourceRefs": [
+    "S276",
+    "S277"
+   ],
+   "personRefs": [
+    "grant-7",
+    "grant-13",
+    "grant-cg1-4",
+    "jane-m-ustaseski",
+    "chester-p-cikatz",
+    "grant-12"
+   ],
+   "summary": "Connecticut's death index on FamilySearch carries each person's father's surname and spouse, which settles who is who.\n\nHELEN (USTASESKI) KOZAK died on 4 January 1999: the entry names her father Ustaseski and her husband John. The 'live candidate' of the last pass is now her death (S276).\n\nANNA (BYCZKOWSKA) KOZAK was born on 17 December 1894 and died in Norwich on 14 November 1981; her entry names her husband Nicholas and her father's surname, written Bitzkowski (S276). She came to America in 1913 (S277).\n\nMARION B. (KOZAK) LITTLE, born 4 November 1928, died in Norwich on 22 July 1982; her husband was Alfred Little (S276).\n\nJANE MARIE (USTASESKI) CIKATZ, Helen's sister, born in Norwich on 21 August 1917, died on 23 October 1994; Social Security names her parents Frank Ustaseski and Mary Gill. Her husband Chester P. Cikatz lived 1913-1971 (S276).\n\nA lead only: a different Nicholas Kozak in Chicago in 1940 had a Michael Bychkowski in his house (S277)."
   }
  }
 }
