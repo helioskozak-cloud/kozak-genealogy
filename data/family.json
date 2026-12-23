@@ -132,16 +132,16 @@
    "name": "Grant Kozak",
    "branch": "kozak",
    "relation": "Research subject",
-   "note": null,
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Spouse",
-     "Jessica Horton Kozak (m. May 2021)"
+     "Jessica Horton Kozak"
     ],
     [
      "Sister",
-     "Hilary Kozak Willis (m. Malcolm Willis, Jan 8 2022)"
+     "Hilary Kozak Willis (m. Malcolm Willis)"
     ]
    ],
    "confirm": null,
@@ -166,7 +166,7 @@
    "name": "Nancy Relihan Kozak",
    "branch": "rel",
    "relation": "Grant's mother",
-   "note": null,
+   "note": "living",
    "prob": false,
    "facts": [
     [
@@ -175,7 +175,7 @@
     ],
     [
      "Siblings",
-     "Tommy Jr. (m.1 Carla Guarino Oct 1976; m.2 Winifred O'Connor Dec 1989 · S78; no children known); Robert (+ Cynthia Bixler [2nd wife], Lindsay from 1st marriage); Betsy Gross (+ Jay Gross, California)"
+     "Tommy Jr. (m. 1 Carla Guarino, m. 2 Winifred O'Connor; no children known); Robert (m. Cynthia Bixler; daughter Lindsay from his first marriage); Betsy Gross (m. Jay Gross)"
     ]
    ],
    "confirm": null,
@@ -189,7 +189,7 @@
     "grant-5"
    ],
    "sameAs": null,
-   "summary": "Grant's mother, one of Thomas and Dorothy Relihan's four children. Her brothers are Tommy Jr. and Robert, and her sister is Betsy Gross in California."
+   "summary": "Grant's mother, one of Thomas and Dorothy Relihan's four children. Her brothers are Tommy Jr. and Robert, and her sister is Betsy Gross."
   },
   "grant-3": {
    "id": "grant-3",
@@ -199,7 +199,7 @@
    "name": "Mark Kozak",
    "branch": "kozak",
    "relation": "Grant's father",
-   "note": null,
+   "note": "living",
    "prob": false,
    "facts": [
     [
@@ -208,7 +208,7 @@
     ],
     [
      "Siblings",
-     "Cindy Buckley (Avon CT); David Kozak + Elizabeth Appel (West Hartford CT). Corrected 2026-12-09: Jennie Kozak (b.May 8 1925, d.Feb 18 2009) and Marion Kozak Little (d.1982), once listed here, were his father's sisters: John J. Kozak's 2020 obituary names them as his sisters (S152, S18)."
+     "Cindy Buckley; David Kozak (m. Elizabeth Appel). Jennie Kozak and Marion Kozak Little, once listed here, were his father's sisters (S152, S18)."
     ]
    ],
    "confirm": null,
@@ -328,7 +328,7 @@
     ],
     [
      "Other children",
-     "Cindy Buckley (Avon CT); David Kozak + Elizabeth Appel (children: John William b.Feb 22 2000 d.Aug 24 2024, Collin b.2002); Jennie A. Kozak (d.Feb 18 2009); Marion Kozak Little (d.1982, children: Lee Courtemanche MA, Michael Little MA)"
+     "Cindy Buckley; David Kozak + Elizabeth Appel (children: John William, b. 22 Feb 2000, d. 24 Aug 2024; Collin); Jennie A. Kozak (d. 18 Feb 2009); Marion Kozak Little (d. 1982; children Lee Courtemanche, Michael Little)"
     ]
    ],
    "confirm": null,
@@ -823,16 +823,12 @@
    "name": "Thomas Relihan Jr.",
    "branch": "rel",
    "relation": null,
-   "note": "924 Baldwin Rd Woodbridge CT",
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Marriages",
-     "m.(1) Carla Guarino Oct 23 1976 Woodbridge CT; m.(2) Winifred O'Connor Dec 29 1989 Woodbridge CT (S78)"
-    ],
-    [
-     "Business",
-     "Relihan Landscape, inc. Dec 7 1988"
+     "m. (1) Carla Guarino; m. (2) Winifred O'Connor (S78)"
     ],
     [
      "Note",
@@ -881,16 +877,16 @@
    "name": "Robert Relihan",
    "branch": "rel",
    "relation": null,
-   "note": "m.(2) Dr. Cynthia Bixler Relihan",
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Second wife",
-     "Dr. Cynthia Bixler Relihan (Emergency/Primary Care MD, Chestnut Hill MA · b.~1960 · S81)"
+     "Cynthia Bixler Relihan (S81)"
     ],
     [
      "Daughter (1st marriage)",
-     "Lindsay E. Relihan (PhD Economics Wharton 2018 · Asst Prof Purdue · S81)"
+     "Lindsay E. Relihan (S81)"
     ]
    ],
    "confirm": null,
@@ -919,16 +915,16 @@
    "name": "Betsy Relihan Gross",
    "branch": "rel",
    "relation": null,
-   "note": "née Relihan · m. Jay Gross · California",
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Spouse",
-     "Jay Gross · California"
+     "Jay Gross"
     ],
     [
      "Note",
-     "Provided Ancestry census images S49–S55, S68"
+     "Provided Ancestry census images S49-S55, S68"
     ]
    ],
    "confirm": null,
@@ -957,7 +953,7 @@
    "name": "Cindy Kozak Buckley",
    "branch": "kozak",
    "relation": null,
-   "note": "Avon CT",
+   "note": "living",
    "prob": false,
    "facts": [],
    "confirm": null,
@@ -984,7 +980,7 @@
    "name": "David Kozak",
    "branch": "kozak",
    "relation": null,
-   "note": "m. Elizabeth Appel · West Hartford CT",
+   "note": "living",
    "prob": false,
    "facts": [
     [
@@ -993,7 +989,7 @@
     ],
     [
      "Children",
-     "John William (b.Feb 22 2000, d.Aug 24 2024) · Collin (b.2002)"
+     "John William (2000-2024) · Collin"
     ]
    ],
    "confirm": null,
@@ -4819,13 +4815,9 @@
    "name": "John W.L. Walshe",
    "branch": null,
    "relation": "McGivney great-grandnephew via Rose McGivney Finn line",
-   "note": "Bridgeport CT attorney (S07)",
+   "note": "living",
    "prob": false,
    "facts": [
-    [
-     "Membership",
-     "KofC Park City Council 16, joined 1965; Bridgeport attorney (S07)"
-    ],
     [
      "Wife",
      "Kathleen McCaffrey Walshe"
@@ -4841,7 +4833,7 @@
    "partRefs": [],
    "parents": [],
    "sameAs": null,
-   "summary": "A relative of Blessed Michael McGivney through the Finn family; exactly which of Rosanna Finn's children he descends from is not yet known. He is an attorney and joined the Knights of Columbus in 1965. He is married to Kathleen McCaffrey Walshe and has two sons, Hugh and Jake."
+   "summary": "A relative of Blessed Michael McGivney through the Finn family; exactly which of Rosanna Finn's children he descends from is not yet known. He is married to Kathleen McCaffrey Walshe."
   },
   "g-thomas-burns": {
    "id": "g-thomas-burns",
@@ -4930,13 +4922,9 @@
    "name": "Patrick Relihan (AZ)",
    "branch": null,
    "relation": "Son of John J. Relihan Jr. (AZ, McNamara branch)",
-   "note": "Practicing attorney, Solomon & Relihan, Phoenix AZ as of Feb 2026 (S13)",
+   "note": "living",
    "prob": false,
    "facts": [
-    [
-     "Firm",
-     "Solomon & Relihan, Phoenix AZ, active as of Feb 2026 (S13)"
-    ],
     [
      "Parent",
      "John J. Relihan Jr. (AZ) (S82)"
@@ -4958,7 +4946,7 @@
      "from": "His record: 'Son of John J. Relihan Jr. (AZ, McNamara branch)'; 'Parent: John J. Relihan Jr. (AZ)' (S82), whose record lists 'Patrick Relihan' among his children."
     }
    ],
-   "summary": "A son of John J. Relihan Jr., of the McNamara Relihan family. He is a practising attorney."
+   "summary": "A son of John J. Relihan Jr., of the McNamara Relihan family."
   },
   "denise-mellott-barnes": {
    "id": "denise-mellott-barnes",
@@ -5237,20 +5225,12 @@
    "name": "Jessica Horton Kozak",
    "branch": "hort",
    "relation": "Grant Kozak's wife",
-   "note": "PhD Applied Behavior Analysis, Teachers College Columbia University (S36)",
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Married",
-     "Grant Kozak (proposed Jul 27 2020; wedding planned May 8 2021) (S36)"
-    ],
-    [
-     "Education",
-     "PhD Applied Behavior Analysis, Teachers College Columbia University (S36)"
-    ],
-    [
-     "Career",
-     "Teacher Mentor, Rockland BOCES (S36)"
+     "Grant Kozak (S36)"
     ]
    ],
    "confirm": null,
@@ -5265,7 +5245,7 @@
    "spouses": [
     "grant-1"
    ],
-   "summary": "Grant's wife; they married in May 2021.",
+   "summary": "Grant's wife.",
    "linkNotes": [
     {
      "parent": "david-christopher-horton + kristy-walsh-horton",
@@ -5282,16 +5262,12 @@
    "name": "Hilary Kozak Willis",
    "branch": null,
    "relation": "Grant's sister",
-   "note": "COO LivSmooth, NYC area (S37)",
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Married",
-     "Malcolm Willis, Jan 8 2022 (S37)"
-    ],
-    [
-     "Career",
-     "COO LivSmooth (S37)"
+     "Malcolm Willis (S37)"
     ]
    ],
    "confirm": null,
@@ -5314,7 +5290,7 @@
    "spouses": [
     "malcolm-willis"
    ],
-   "summary": "Grant's sister, the daughter of Mark and Nancy Kozak. She married Malcolm Willis on 8 January 2022."
+   "summary": "Grant's sister, the daughter of Mark and Nancy Kozak. She is married to Malcolm Willis."
   },
   "malcolm-willis": {
    "id": "malcolm-willis",
@@ -5323,20 +5299,12 @@
    "name": "Malcolm Willis",
    "branch": null,
    "relation": "Husband of Hilary Kozak Willis",
-   "note": "Son of Gregory T. Willis + Lois Cross Willis (S37)",
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Parents",
-     "Gregory T. Willis + Lois Cross Willis, Darien CT (S47; S48)"
-    ],
-    [
-     "Grandfather",
-     "William H. Willis Jr., Greenwich CT (S47)"
-    ],
-    [
-     "Education",
-     "Bucknell BA; NYU Schack MS Real Estate 2020 (S37)"
+     "Gregory T. Willis + Lois Cross Willis (S47; S48)"
     ]
    ],
    "confirm": null,
@@ -5365,7 +5333,7 @@
    "spouses": [
     "hilary-kozak-willis"
    ],
-   "summary": "Hilary's husband; they married on 8 January 2022. He is the son of Gregory and Lois Willis of Darien, Connecticut."
+   "summary": "Hilary's husband, the son of Gregory and Lois Willis."
   },
   "lee-kozak-courtemanche": {
    "id": "lee-kozak-courtemanche",
@@ -5374,12 +5342,12 @@
    "name": "Lee Courtemanche",
    "branch": null,
    "relation": "Daughter of Marion Kozak Little",
-   "note": "As of 2009: husband David, Concord MA (S38)",
+   "note": "living",
    "prob": false,
    "facts": [
     [
-     "As of 2009",
-     "Married surname Courtemanche; husband David; Concord MA (S38)"
+     "Husband",
+     "David Courtemanche (S38)"
     ]
    ],
    "confirm": null,
@@ -5407,12 +5375,12 @@
    "name": "Michael Little",
    "branch": null,
    "relation": "Son of Marion Kozak Little",
-   "note": "As of 2009: wife Carol, Shrewsbury MA (S38)",
+   "note": "living",
    "prob": false,
    "facts": [
     [
-     "As of 2009",
-     "Wife Carol; Shrewsbury MA (S38)"
+     "Wife",
+     "Carol (S38)"
     ]
    ],
    "confirm": null,
@@ -5520,17 +5488,9 @@
    "name": "Dr. Alfred J. Finn Jr.",
    "branch": null,
    "relation": "Son of Alfred Joseph Finn MD; McGivney great-grandnephew",
-   "note": "Family medicine, Torrington CT, living as of 2026 (S41)",
+   "note": "living",
    "prob": false,
    "facts": [
-    [
-     "Practice",
-     "Family Medicine, 469 Migeon Ave, Torrington CT (S41)"
-    ],
-    [
-     "Education",
-     "Graduated Thomas Jefferson University 1960; residency Charlotte Hungerford Hospital 1961 (S41)"
-    ],
     [
      "Parents",
      "Alfred Joseph Finn MD + Elizabeth (Meuten) Finn (S41)"
@@ -5552,7 +5512,7 @@
      "added": "2026-12-08"
     }
    ],
-   "summary": "A son of Dr. Alfred J. Finn and Elizabeth Meuten Finn, and so a great-grandnephew of Blessed Michael McGivney. He became a family doctor."
+   "summary": "A son of Dr. Alfred J. Finn and Elizabeth Meuten Finn, and so a great-grandnephew of Blessed Michael McGivney."
   },
   "michael-g-demchak": {
    "id": "michael-g-demchak",
@@ -6102,16 +6062,12 @@
    "name": "Carla Guarino Relihan",
    "branch": null,
    "relation": "Wife of Thomas P. Relihan Jr.",
-   "note": "m.Oct 23 1976 Woodbridge CT (S78); Secretary/Director, Relihan Landscape Construction Co. (S11)",
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Married",
-     "Thomas P. Relihan Jr., Oct 23 1976, Woodbridge CT (S78)"
-    ],
-    [
-     "Role",
-     "Secretary/Director, Relihan Landscape Construction Co., Inc. (S11)"
+     "Thomas P. Relihan Jr. (S78)"
     ]
    ],
    "confirm": null,
@@ -6123,7 +6079,7 @@
    "spouses": [
     "grant-cg0-1"
    ],
-   "summary": "The first wife of Thomas Relihan Jr., Grant's uncle. She worked as secretary and director of the Relihan landscape company."
+   "summary": "The first wife of Thomas Relihan Jr., Grant's uncle."
   },
   "elizabeth-anna-appel": {
    "id": "elizabeth-anna-appel",
@@ -6179,7 +6135,7 @@
    "name": "David John Kozak",
    "branch": "kozak",
    "relation": "Grant Kozak's uncle; brother of Mark and Cindy",
-   "note": "Living — leads only. West Hartford CT",
+   "note": "living",
    "prob": false,
    "facts": [
     [
@@ -6218,7 +6174,7 @@
    "name": "Collin Appel Kozak",
    "branch": "kozak",
    "relation": "Grant Kozak's first cousin",
-   "note": "b.~2002 West Hartford CT · living — leads only",
+   "note": "living",
    "prob": false,
    "facts": [
     [
@@ -6920,16 +6876,16 @@
    "name": "Betsy Relihan Gross",
    "branch": "rel",
    "relation": null,
-   "note": "née Relihan · m. Jay Gross · California",
+   "note": "living",
    "prob": false,
    "facts": [
     [
      "Spouse",
-     "Jay Gross · California"
+     "Jay Gross"
     ],
     [
      "Note",
-     "Provided Ancestry census images S49–S55, S68"
+     "Provided Ancestry census images S49-S55, S68"
     ]
    ],
    "confirm": null,
@@ -13355,15 +13311,15 @@
   },
   "S87": {
    "num": 87,
-   "person": "June Bell Fiondella obituary (Southington CT) + Sean Relihan OfficialUSA records",
-   "relatedPerson": "Kim Lisa Fiondella Relihan (wife of Sean Relihan) confirmed as daughter of June Bell Fiondella; Sean Relihan b.1966 Waterbury CT area; children Kyle Patrick + Kegan Louis Relihan",
-   "clue": "June Bell Fiondella obit confirms Kim Lisa Fiondella married Sean Relihan; grandchildren Kyle Patrick Relihan + Kegan Louis Relihan. OfficialUSA records confirm Sean Relihan b.1966; addresses include 130 Piping Rock Drive Waterbury CT 06706 and 1404 Meriden Ave Southington CT. Waterbury CT address aligns with Edward A. Relihan (b.Jun 24 1929, d.May 21 1989 WATERBURY CT) as probable father of Sean — hypothesis not yet confirmed. CT Marriage Index (S78): SEAN RELIHAN + KIM FIONDELLA Sep 2 1988 SOUTHINGTON CT.",
-   "type": "Obituary + public records",
-   "citation": "DignityMemorial (Southington CT) June Bell Fiondella obit (dignitymemorial.com/obituaries/southington-ct/june-bell-fiondella-9285527); OfficialUSA.com Sean Relihan records; retrieved Jul 2 2026",
-   "date": "Retrieved Jul 2 2026",
+   "person": "Sean Relihan: earlier notes (living people; details removed)",
+   "relatedPerson": "Sean Relihan",
+   "clue": "Earlier research (Jul 2026) proposed Sean Relihan as a son of Edward A. Relihan. Set aside 2026-12-23 (S275). Details about living people, and a people-finder citation, were removed under the site's rule that living people appear by name only.",
+   "type": "Removed 2026-12-23",
+   "citation": "Removed 2026-12-23 (living people).",
+   "date": "Jul 2 2026; cleaned 2026-12-23",
    "confidenceClass": "cp",
-   "confidence": "Probable",
-   "notes": "Sean Relihan (b.1966) married Kim Lisa Fiondella Sep 2 1988 Southington CT. Kim's mother: June Bell Fiondella (husband Louis A. \"Butch\" Fiondella, d.Jan 6 1998). Kim's sister: Tracy Lea Fiondella Dlugos. Sean + Kim children: Kyle Patrick Relihan + Kegan Louis Relihan (confirmed via June's obit). Sean also related to Kyle Relihan + Kim Relihan per public records. Waterbury CT connection to Edward A. Relihan (Dooley branch, d.1989 Waterbury) is the primary hypothesis for Sean's parentage — NOT YET CONFIRMED. If Sean = Edward's son, then Kyle Patrick + Kegan Louis are great-grandsons of John + Ann Duley Relihan.",
+   "confidence": "Withdrawn",
+   "notes": "",
    "dataQuirk": null,
    "personRefs": [
     "sean-relihan"
