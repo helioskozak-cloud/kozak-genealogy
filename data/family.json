@@ -810,6 +810,14 @@
     [
      "Arrived 1913 (S277)",
      "The 1930 census gives her arrival as 1913, a year before Nicholas."
+    ],
+    [
+     "Possible sister in Griswold, 1915 (S278)",
+     "Amelia Byczkowska, born about 1893, daughter of Konstanty Byczkowski and Michalina Siedziel, married at Griswold, eight miles from Norwich, in February 1915. With the 1912 'Aniela Buczkowska of Wilno, father Konstanty' (S249), this makes Konstanty a strong candidate for Anna's father. A lead, not a finding."
+    ],
+    [
+     "Other Byczkowskis (S279)",
+     "A Bychkowski family lived in Bridgeport from 1912 (Frank, 1891-1967). Kinship untested. The Chicago Nicholas Kozak with a Bychkowski housemate was a different man."
     ]
    ],
    "confirm": null,
@@ -10064,6 +10072,10 @@
     [
      "Married Chester P. Cikatz (S276, S224)",
      "By 1950 the couple lived with her father and her sister Helen on Golden Street. Chester died in 1971."
+    ],
+    [
+     "Son",
+     "Bob Cikatz (family knowledge, 2026-12-23)"
     ]
    ],
    "confirm": null,
@@ -11330,6 +11342,152 @@
     "jane-m-ustaseski"
    ],
    "summary": "Jane Ustaseski's husband, born in 1913. In 1950 they lived with her father on Golden Street; he died in Norwich in 1971."
+  },
+  "bob-cikatz": {
+   "id": "bob-cikatz",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Bob Cikatz",
+   "branch": "kozak",
+   "relation": "Son of Chester and Jane (Ustaseski) Cikatz; first cousin of Grant's father Mark",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-23"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    65
+   ],
+   "parents": [
+    "chester-p-cikatz",
+    "jane-m-ustaseski"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-cikatz"
+   ],
+   "summary": "Son of Chester and Jane (Ustaseski) Cikatz; first cousin of Grant's father Mark. Living."
+  },
+  "mary-cikatz": {
+   "id": "mary-cikatz",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Mary Cikatz",
+   "branch": "kozak",
+   "relation": "Wife of Bob Cikatz",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-23"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    65
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "bob-cikatz"
+   ],
+   "summary": "Wife of Bob Cikatz. Living."
+  },
+  "greg-cikatz": {
+   "id": "greg-cikatz",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Greg Cikatz",
+   "branch": "kozak",
+   "relation": "Child of Bob and Mary Cikatz",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-23"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    65
+   ],
+   "parents": [
+    "bob-cikatz",
+    "mary-cikatz"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Child of Bob and Mary Cikatz. Living."
+  },
+  "david-cikatz": {
+   "id": "david-cikatz",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "David Cikatz",
+   "branch": "kozak",
+   "relation": "Child of Bob and Mary Cikatz",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-23"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    65
+   ],
+   "parents": [
+    "bob-cikatz",
+    "mary-cikatz"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Child of Bob and Mary Cikatz. Living."
+  },
+  "katie-cikatz": {
+   "id": "katie-cikatz",
+   "sourceTree": "prose",
+   "kind": "prose",
+   "name": "Katie Cikatz",
+   "branch": "kozak",
+   "relation": "Child of Bob and Mary Cikatz",
+   "note": "living",
+   "prob": false,
+   "facts": [
+    [
+     "Source",
+     "Family knowledge from Grant Kozak, 2026-12-23"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    65
+   ],
+   "parents": [
+    "bob-cikatz",
+    "mary-cikatz"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Child of Bob and Mary Cikatz. Living."
   }
  },
  "sources": {
@@ -16009,6 +16167,20 @@
    "clue": "1930: Nicholas, 36, came to America in 1914 (matching his 22 Apr 1914 manifest, S248); Annie, 35, came in 1913. A LEAD ONLY: in 1940 a different Nicholas Kozak (born 1891, Poland) lived in Chicago with a Michael Bychkowski in the house. A Kozak and a Byczkowski under one roof is a coincidence worth checking for kin of Anna's; nothing links them yet.",
    "type": "Census (Tier 1: FamilySearch index), read 2026-12-23",
    "citation": "'United States, Census, 1930', Nicholas Kozak, Norwich, https://www.familysearch.org/ark:/61903/1:1:XM5T-BZS ; Annie Kozak https://www.familysearch.org/ark:/61903/1:1:XM5T-BZ3 . 'United States, Census, 1940', Nicholas Kozak, Chicago, Cook, Illinois, https://www.familysearch.org/ark:/61903/1:1:KW1S-3H9 (lead only)."
+  },
+  "S278": {
+   "person": "Amelia Byczkowska and Joseph Bartusiewicz, marriage, Griswold CT, 1 February 1915",
+   "relatedPerson": "Possible sister of Anna (Byczkowska) Kozak",
+   "clue": "Amelia Byczkowska, 22 (born about 1893), married Joseph Bartusiewicz, 23, at Griswold (Jewett City), eight miles from Norwich, on 1 February 1915. Her parents: Konstanty Byczkowski and Michalina Siedziel (indexed 'Michael Siedzielouna', i.e. Siedzielówna). His: Konstanty Bartusiewicz and Anna Ruszczówna. A Byczkowska bride in New London County two years after Anna's 1913 arrival, with a father named Konstanty, fits the earlier lead of an 'Aniela Buczkowska', 17, of Wilno, father Konstanty, landing in 1912 (S249). Amelia and Aniela may be one woman and Anna's sister. NOT a finding until a record names Anna's father's first name.",
+   "type": "Town marriage register, FamilySearch index (Tier 1 index; image seen but not legible at screen size), read 2026-12-23",
+   "citation": "FamilySearch 'Connecticut, Marriages, 1640-1939', Amelia Byczkowska, Griswold, 1 Feb 1915, https://www.familysearch.org/ark:/61903/1:1:QLM7-83WW (Griswold marriage registers 1910-1917, film 1311197)."
+  },
+  "S279": {
+   "person": "Two other Byczkowski / Kozak leads, checked 2026-12-23",
+   "relatedPerson": "Anna (Byczkowska) Kozak; Nicholas Kozak",
+   "clue": "(1) CLOSED: the Chicago Nicholas Kozak who shared a house with Michael Bychkowski in 1940 was a different man, born 6 May 1891 in Ukraine, buried 30 Dec 1957 at Leyden, Illinois. (2) OPEN: a Bychkowski family lived in Bridgeport: Frank Bychkowski, born 14 Jul 1891, came 1912, died 27 Dec 1967, wife Olga (Buiak), sons Nicholas and Michael. So the Byczkowski name WAS in Connecticut under that spelling (the earlier 'no Byczkowski ever died in Connecticut', S188, searched other spellings). Whether Frank was kin to Anna is untested.",
+   "type": "Census, draft and death indexes (FamilySearch), read 2026-12-23",
+   "citation": "FamilySearch: 1940 census Chicago https://www.familysearch.org/ark:/61903/1:1:KW1S-3H9 ; Nicholas Kozak b. 6 May 1891 burial index (Leyden IL); 1940 census Bridgeport https://www.familysearch.org/ark:/61903/1:1:KWMK-CGS ; Frank Bychkowski WWII draft https://www.familysearch.org/ark:/61903/1:1:X5LY-B65 ; CT death index https://www.familysearch.org/ark:/61903/1:1:VZGM-KN5 ."
   }
  },
  "businesses": {
@@ -17263,6 +17435,26 @@
     "grant-12"
    ],
    "summary": "Connecticut's death index on FamilySearch carries each person's father's surname and spouse, which settles who is who.\n\nHELEN (USTASESKI) KOZAK died on 4 January 1999: the entry names her father Ustaseski and her husband John. The 'live candidate' of the last pass is now her death (S276).\n\nANNA (BYCZKOWSKA) KOZAK was born on 17 December 1894 and died in Norwich on 14 November 1981; her entry names her husband Nicholas and her father's surname, written Bitzkowski (S276). She came to America in 1913 (S277).\n\nMARION B. (KOZAK) LITTLE, born 4 November 1928, died in Norwich on 22 July 1982; her husband was Alfred Little (S276).\n\nJANE MARIE (USTASESKI) CIKATZ, Helen's sister, born in Norwich on 21 August 1917, died on 23 October 1994; Social Security names her parents Frank Ustaseski and Mary Gill. Her husband Chester P. Cikatz lived 1913-1971 (S276).\n\nA lead only: a different Nicholas Kozak in Chicago in 1940 had a Michael Bychkowski in his house (S277)."
+  },
+  "65": {
+   "number": 65,
+   "date": "2026-12-23",
+   "title": "A possible sister for Anna Byczkowska in Griswold, the Chicago lead closed, and the Cikatz family today",
+   "sourceRefs": [
+    "S278",
+    "S279"
+   ],
+   "personRefs": [
+    "grant-13",
+    "bob-cikatz",
+    "mary-cikatz",
+    "greg-cikatz",
+    "david-cikatz",
+    "katie-cikatz",
+    "jane-m-ustaseski",
+    "chester-p-cikatz"
+   ],
+   "summary": "ANNA'S FAMILY. Amelia Byczkowska, daughter of Konstanty Byczkowski and Michalina Siedziel, married Joseph Bartusiewicz at Griswold, eight miles from Norwich, on 1 February 1915 (S278). Together with a 1912 arrival of 'Aniela Buczkowska, 17, of Wilno, father Konstanty' (S249), she is a strong candidate for Anna's sister, and Konstanty for Anna's father. Not yet proven.\n\nTHE CHICAGO LEAD is closed: that Nicholas Kozak was born in Ukraine in 1891 and died near Chicago in 1957. A Bridgeport Bychkowski family (Frank, 1891-1967) is a new, untested lead (S279).\n\nTHE CIKATZ FAMILY TODAY, from Grant: Jane and Chester's son Bob Cikatz and his wife Mary, and their children Greg, David and Katie (living; names only)."
   }
  }
 }
