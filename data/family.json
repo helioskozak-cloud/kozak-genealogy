@@ -2723,8 +2723,12 @@
      "Mary Relihan, 40, born 1860 in Ireland, came to America in 1878; mother of 4 children, all living. Her marriage record gives her as 27 about 1886 (S272). Both put her birth about 1859-1860, not 1866."
     ],
     [
-     "Roscommon baptism: not found (2026-12-23)",
-     "No Mary Dolan with father Thomas and mother Towey/Towie turns up in the FamilySearch indexes. Roscommon's Catholic registers are not on irishgenealogy.ie; her 1866 civil birth record is on the Irish civil records site, which needs an application made in the owner's name before searching."
+     "Irish civil birth 1866: searched, not found (S283)",
+     "Every Mary Dolan (and Doolan) registered in 1866 in Roscommon and the districts around it was opened. None has parents Thomas Dolan and Mary Towie. That fits the 1900 census and her marriage record, which put her birth about 1859-60, before Irish civil registration began in 1864. If so, only a Catholic baptism would name her parents, and Roscommon's parish registers are not indexed online."
+    ],
+    [
+     "Next step",
+     "Her Catholic baptism about 1859-60 in the Roscommon parish registers (National Library of Ireland microfilm images, unindexed), searched by parish once her parish is known; her 1911 Derby death certificate or an obituary may name the parish."
     ]
    ],
    "confirm": null,
@@ -10193,8 +10197,8 @@
      "An Ancestry member tree, photographed by Betsy Relihan Gross, names Mary Dolan's parents as Thomas Dolan and Mary Towie, both of County Roscommon."
     ],
     [
-     "What would prove it",
-     "Mary Dolan's civil birth entry, Roscommon, April 1866 (irishgenealogy.ie, free), which names both parents."
+     "Irish civil records searched (S283)",
+     "No 1866 Roscommon birth of a Mary to Thomas Dolan and Mary Towie. Mary was probably born about 1859-60, before civil registration; her Catholic baptism is the record that would name both parents."
     ]
    ],
    "confirm": null,
@@ -10226,6 +10230,10 @@
     [
      "Spelling",
      "Towie is probably Towey, a common Roscommon surname; records keep their own spelling."
+    ],
+    [
+     "Irish civil records searched (S283)",
+     "No 1866 Roscommon birth of a Mary to Thomas Dolan and Mary Towie. Mary was probably born about 1859-60, before civil registration; her Catholic baptism is the record that would name both parents."
     ]
    ],
    "confirm": null,
@@ -16510,6 +16518,13 @@
    "clue": "Of 114 Relihan baptisms transcribed for Kerry 1845-1862, read one by one on 2026-12-23, exactly one has the parents Maurice's death record gives: PATRICK RELIHAN, baptized at DUAGH on 10 February 1849, son of James Relihan and Mary Connor. No Maurice of these parents appears (the only Duagh Maurice, 7 Nov 1852, was the son of John Relihan and Margaret Collins), so Maurice's own baptism is either outside these years, in a gap in the register, or under another spelling. Duagh, in north Kerry near Listowel, is the probable home parish. A second probable sibling from the 1830-1844 transcripts: MARY RELIHAN, baptized at Duagh on 3 September 1837, daughter of James Relihan and Mary Connor. Caution: Duagh also had a Maurice Relihan married to a Mary Connor in the 1830s (children Michael 1835, Honora 1839), so the names repeat in the parish. FULL PASS (2026-12-23): every transcribed Kerry Relihan baptism 1830-1866 (about 360 records, each opened) was read; the only children of a James Relihan and a Mary Connor are Mary (Duagh, 1837) and Patrick (Duagh, 1849). Maurice is not among them under 'Relihan', so his baptism is in a register gap or under another spelling. If he was born about 1851-1856, his mother was then in her forties or older.",
    "type": "Church register transcripts (Tier 2: Diocese of Kerry transcripts on irishgenealogy.ie), read 2026-12-23",
    "citation": "irishgenealogy.ie church records, Kerry (RC), Duagh: baptism of Patrick Relihan, 10 Feb 1849, father James Relihan, mother Mary Connor. Search: church records, surname Relihan, baptisms 1845-1862 (114 results, all opened). Non-matching Duagh Maurice: baptism 7 Nov 1852, father John Relihan, mother Mgt. Collins, https://www.irishgenealogy.ie/view/?record_id=71002881c1-22163 ."
+  },
+  "S283": {
+   "person": "Irish civil birth registers 1866: every Mary Dolan registered in Roscommon and its border districts",
+   "relatedPerson": "Mary (Dolan) Relihan; her parents Thomas Dolan and Mary Towie",
+   "clue": "Searched 2026-12-23 on irishgenealogy.ie (owner's OK, Q297 = a). Pre-1900 indexes do not give the mother's maiden name, so each register page was opened. None is a Mary born to Thomas Dolan and Mary Towie/Towey: Strokestown, 17 Jun 1866, Mary, father Thomas Dolan of Doghill, mother Jane McDermott (cibi-7773885). Boyle (Ballyfarnon), 12 Sep 1866, Mary, father Thomas Dolan of Tulanure, mother Catherine Loughlin (cibi-7780871, late registration 1867). Glenamaddy workhouse, 12 May 1866, Mary, father Thomas Dolan of Bridewell, mother Catherine Shine (cibi-7773917). Athlone (Bridewell), 19 May 1866, Maria, father Patrick Dolan, mother Catherine Cryan (cibi-7773975). Strokestown (Elphin), 8 Jul 1866, Marie, father James Doolan, mother Jane McDonnell (cibi-7737750). Two index entries were misreadings: Strokestown cibi-7940897 is Mary Bolan, and Ballinasloe cibi-7563443 has no Dolan on the page. Three Thomas Dolans with daughters named Mary in Roscommon in 1866 show how common the name is; none married a Towey.",
+   "type": "Civil birth registers, images read (Tier 1), 2026-12-23",
+   "citation": "irishgenealogy.ie civil births 1866: https://www.irishgenealogy.ie/view/?record_id=cibi-7773885, https://www.irishgenealogy.ie/view/?record_id=cibi-7780871, https://www.irishgenealogy.ie/view/?record_id=cibi-7773917, https://www.irishgenealogy.ie/view/?record_id=cibi-7773975, https://www.irishgenealogy.ie/view/?record_id=cibi-7737750, https://www.irishgenealogy.ie/view/?record_id=cibi-7940897, https://www.irishgenealogy.ie/view/?record_id=cibi-7563443."
   }
  },
  "businesses": {
@@ -17822,6 +17837,20 @@
     "tpr-5"
    ],
    "summary": "The Diocese of Kerry baptism transcripts were read record by record for every Relihan baptized 1845-1862. One child has Maurice's parents: Patrick Relihan, baptized at Duagh on 10 February 1849, son of James Relihan and Mary Connor. Maurice himself is not there under that spelling. Duagh, near Listowel in north Kerry, is the probable family parish (S282). A second probable sibling: Mary Relihan, baptized at Duagh on 3 September 1837, of the same parents."
+  },
+  "68": {
+   "number": 68,
+   "date": "2026-12-23",
+   "title": "Mary Dolan's Irish birth: the 1866 civil registers searched",
+   "sourceRefs": [
+    "S283"
+   ],
+   "personRefs": [
+    "tpr-5",
+    "thomas-dolan-roscommon",
+    "mary-towie-dolan"
+   ],
+   "summary": "With Grant's OK, the Irish state civil birth registers were searched for Mary Dolan, Maurice Relihan's wife, said to be born in Roscommon on 5 April 1866 to Thomas Dolan and Mary Towie.\n\nEvery Mary Dolan registered in 1866 in Roscommon and its neighbouring districts was opened. Three were daughters of men named Thomas Dolan, but their mothers were Jane McDermott, Catherine Loughlin and Catherine Shine, not a Towey. None matches (S283).\n\nThe 1900 census and her marriage record put her birth about 1859-60, before Ireland began civil registration in 1864, so the 1866 date is probably wrong and no civil birth record exists. Her Catholic baptism is the record to find next."
   }
  }
 }
