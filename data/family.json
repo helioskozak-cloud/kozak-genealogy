@@ -687,7 +687,7 @@
     ],
     [
      "The uncle in Norwich found (S254)",
-     "Nikola's 1914 manifest sends him to his 'uncle Majk Woroniuk, 386 ..., Norwich'. In February 1917 Michael Woroniuk, 36, lived at 386 North Main Street, Norwich: married, three dependents, a Russian subject who had served a year in the Russian infantry, working in the shipping room of a firearms factory. Same name, same street number: this is the uncle. His own arrival and village are not yet found."
+     "Nikola's 1914 manifest sends him to his 'uncle Majk Woroniuk, 386 ..., Norwich'. In February 1917 Michael Woroniuk, 36, lived at 386 North Main Street, Norwich: married, three dependents, a Russian subject who had served a year in the Russian infantry, working in the shipping room of a firearms factory. Same name, same street number: this is the uncle. His own arrival and village are not yet found. His own record is now separate: Michael (Majk) Woroniuk; a Norwich cluster of Woroniuk-like names is listed there, unproven as kin (S290)."
     ],
     [
      "A village lead, unconfirmed",
@@ -11921,6 +11921,45 @@
     "peter-cikatz"
    ],
    "summary": "Chester Cikatz's mother, born in Russian Poland in 1892, probably née Ostroski. She lived in Southington, Connecticut, and died in 1948."
+  },
+  "michael-woroniuk": {
+   "id": "michael-woroniuk",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael (Majk) Woroniuk",
+   "branch": "kozak",
+   "relation": "Nicholas Kozak's uncle, named on Nicholas's 1914 manifest",
+   "note": "b. about 1880-1881, Russian Poland · Norwich CT 1914-1917 (S248, S254) · wife and death not found (S290)",
+   "prob": false,
+   "facts": [
+    [
+     "Named as the uncle (S248)",
+     "'Uncle Majk Woroniuk, 386 ..., Norwich, Conn.' on Nikola Kozak's Ellis Island manifest of 22 April 1914. The manifest does not say how he was an uncle. His surname differs from Kozak, so he is probably Nicholas's mother's brother or the husband of an aunt; no record shows which."
+    ],
+    [
+     "Norwich, 1917 (S254)",
+     "Michael Woroniuk, 36, of 386 North Main Street, Norwich, on the Connecticut military census of 20 February 1917: married with three dependents, a Russian subject, a year in the Russian infantry, working in the shipping room of a firearms factory, formerly a mill hand. 6 ft, 195 lb."
+    ],
+    [
+     "Wife and children not found (S290)",
+     "Not in the Connecticut marriage or death index under any Woroniuk-like spelling tried. His wife, three children and death need the 1920 and 1930 Norwich censuses (FamilySearch) or a naturalization."
+    ],
+    [
+     "Possible kin, unproven (S290)",
+     "Other Woroniuk-like families turn up at Norwich: Paul Woronuk (1893-1959) and Stella (1896-1953) in Saint Joseph Cemetery, and 1906-1916 marriages of a Woromink, Woronick, Worinink, Woronink, Woronik and Voronuk. Nothing links any of them to Michael."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    71
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "The uncle Nicholas Kozak named on his 1914 manifest and went to join, living at 386 North Main Street in Norwich in 1917 with a wife and three dependents. His wife, children, village and death are not yet found."
   }
  },
  "sources": {
@@ -16684,6 +16723,13 @@
    "clue": "The state marriage index (data.ct.gov dataset fy7b-hj53) lists MIKOLAK KOZAK x ANNA BYCHKOWSKA, married at Norwich on 26 November 1922. This is the marriage another researcher's tree gave without a source (S250); the date and town now stand on an index of the town record. 'Mikolak' is the Polish Mikolaj written as the clerk heard it; Anna's surname is spelled Bychkowska here, Byczkowska elsewhere and BITZKOWSKI on her death record (S276). The index gives no parents. An earlier search of FamilySearch for this marriage found nothing (S286): the Connecticut state index is the place it appears. The Norwich town marriage register would add each party's parents.",
    "type": "State marriage index (Tier 2), read 2026-12-24",
    "citation": "https://data.ct.gov/resource/fy7b-hj53.json?groom_surname=KOZAK&city_town=NORWICH (Connecticut Vital Records Index of Marriages 1897-2001), row dated 11/26/1922."
+  },
+  "S290": {
+   "person": "Norwich Woroniuk-variant marriages and deaths (CT indexes) and Find a Grave, searched 2026-12-24",
+   "relatedPerson": "Michael Woroniuk (Nicholas Kozak's uncle)",
+   "clue": "Michael Woroniuk himself (36 in 1917, S254) is NOT in the Connecticut marriage or death indexes under Woroniuk, Woronick, Woronuk, Voronuk or the other spellings tried, so his wife and death are still unknown (an index gap, not a finding). What the Norwich indexes do hold is a cluster of Woroniuk-like names, each unproven as kin: marriages at Norwich of Ignatius Tulka x Michalina WOROMINK (17 Sep 1906), Joseph WORONICK x Anna Awizzcz (20 Feb 1906), Paul WORININK x Julia Janowicz (12 Sep 1909), Boleslaus Pietrowski x Rosalie WORONINK (28 Sep 1909), John Kopozowski x Anna WORONIK (6 Jul 1914) and Nicholas VORONUK x Mary Povlovich (11 Jun 1916). Find a Grave, Saint Joseph Cemetery, Norwich: Paul Woronuk (24 Jun 1893 - 24 Jan 1959) and wife Stella (1896 - 24 May 1953), whose son Stanley Paul Woronik (1921-2004) is buried at Salem; and Joseph Voronuk (1923-1995, born Montville). Paul is 12 years younger than Michael, so he could be a brother or a cousin, or no kin: spelling and town only. Nothing links any of them to Michael or to the Kozaks.",
+   "type": "State marriage and death indexes (Tier 2) and Find a Grave (Tier 3), read 2026-12-24",
+   "citation": "https://data.ct.gov/resource/fy7b-hj53.json and https://data.ct.gov/resource/psf6-3vsu.json (surname prefix WOR/VOR, city NORWICH); Find a Grave memorials 184518924 (Paul Woronuk), 184518925 (Stella), 71700077 (Stanley Paul Woronik), 185405775 (Joseph Voronuk); tools/fg.py search --surname Woronuk/Voronuk/Woronick --location-id state_8."
   }
  },
  "businesses": {
@@ -18044,15 +18090,17 @@
    "sourceRefs": [
     "S287",
     "S288",
-    "S289"
+    "S289",
+    "S290"
    ],
    "personRefs": [
     "john-kozak-wilno",
     "grant-12",
     "grant-13",
-    "william-gill-norwich"
+    "william-gill-norwich",
+    "michael-woroniuk"
    ],
-   "summary": "Connecticut's own death index runs from 1897, not 1949 as the site had said, and it lists a John Kozak dying at Norwich on 14 August 1941: probably Nicholas's father, last seen at the April 1940 census (S287). The marriage index gives Nicholas ('Mikolak') and Anna Bychkowska on 26 November 1922 at Norwich, the date another researcher's tree had given without a source (S289). And a William Gill (1886-1963) lies in Divine Providence Cemetery beside Mary Gill Ustaszewska's stone: probably Frank Ustaseski's brother-in-law, though his headstone age is six years off the census (S288).\n\nA Norwich Bulletin notice for John Kozak's death was not searched: the Library of Congress archive was returning server errors that night."
+   "summary": "Connecticut's own death index runs from 1897, not 1949 as the site had said, and it lists a John Kozak dying at Norwich on 14 August 1941: probably Nicholas's father, last seen at the April 1940 census (S287). The marriage index gives Nicholas ('Mikolak') and Anna Bychkowska on 26 November 1922 at Norwich, the date another researcher's tree had given without a source (S289). And a William Gill (1886-1963) lies in Divine Providence Cemetery beside Mary Gill Ustaszewska's stone: probably Frank Ustaseski's brother-in-law, though his headstone age is six years off the census (S288).\n\nA Norwich Bulletin notice for John Kozak's death was not searched: the Library of Congress archive was returning server errors that night.\n\nThe uncle Michael Woroniuk now has his own record. He is in no Connecticut marriage or death index under any Woroniuk-like spelling, so his wife and death stay open; Norwich indexes show other Woroniuk-like families (a Paul and Stella Woronuk buried at Saint Joseph), but nothing ties them to him (S290)."
   }
  }
 }
