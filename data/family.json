@@ -9892,7 +9892,7 @@
     ],
     [
      "Her Horton husband: still unknown (searched again 2026-12-23)",
-     "No Horton marriage for an Estelle or Stella in the California, Nevada, Illinois or other indexes on FamilySearch, and the 1950 census does not show her under Horton. Her Horton marriage was probably about 1950-1955, likely in Los Angeles or Nevada; Los Angeles County marriage records after 1952 and Nevada records before 1956 are not indexed online. Next steps: the 1964 Clark County marriage certificate (Clark County Recorder), which records each party's previous marriages; and Jessica's father David, who would know his own father's name."
+     "No Horton marriage for an Estelle or Stella in the California, Nevada, Illinois or other indexes on FamilySearch, and the 1950 census does not show her under Horton. Her Horton marriage was probably about 1950-1955, likely in Los Angeles or Nevada; Los Angeles County marriage records after 1952 and Nevada records before 1956 are not indexed online. Next steps: Jessica's father David, who would know his own father's name. The 1964 Clark County marriage certificate (held by the Clark County Clerk, about $20) would mainly confirm which John Sykes she married; Grant chose to skip it for now (2026-12-23). The Los Angeles County death register for John R. Sykes (1971) is an index line only and names no spouse."
     ]
    ],
    "parents": [
@@ -11381,12 +11381,12 @@
    "name": "Chester P. Cikatz",
    "branch": "kozak",
    "relation": "Husband of Jane Ustaseski, Helen Kozak's sister",
-   "note": "1913-1971 (S276)",
+   "note": "b. 10 Nov 1913 Southington · d. 1971 (S276, S285)",
    "prob": false,
    "facts": [
     [
      "Born",
-     "10 November 1913 (Social Security, S276)"
+     "10 November 1913, Southington, Connecticut (Social Security, S276; his father's naturalization petition, S285)"
     ],
     [
      "Died",
@@ -11395,20 +11395,28 @@
     [
      "1950",
      "Living with his wife Jane in her father Frank Ustaseski's household, Norwich (S224)"
+    ],
+    [
+     "Parents (S285)",
+     "Peter and Annie Cikatz of Southington. His father's 1918 naturalization petition lists one child, written 'Tesse P.', born 10 November 1913 at Southington: Chester's exact birth date and middle initial."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    64
+    64,
+    70
    ],
-   "parents": [],
+   "parents": [
+    "peter-cikatz",
+    "anna-cikatz"
+   ],
    "sameAs": null,
    "spouses": [
     "jane-m-ustaseski"
    ],
-   "summary": "Jane Ustaseski's husband, born in 1913. In 1950 they lived with her father on Golden Street; he died in Norwich in 1971."
+   "summary": "Jane Ustaseski's husband, born in Southington in 1913, the only child named on his Polish-born father Peter's 1918 naturalization petition. In 1950 he and Jane lived with her father on Golden Street; he died in Norwich in 1971."
   },
   "bob-cikatz": {
    "id": "bob-cikatz",
@@ -11816,6 +11824,84 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Baptized at Duagh, County Kerry, on 3 September 1837, a daughter of James Relihan and Mary Connor: probably Maurice Relihan's elder sister."
+  },
+  "peter-cikatz": {
+   "id": "peter-cikatz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Peter Cikatz",
+   "branch": "kozak",
+   "relation": "Chester Cikatz's father",
+   "note": "b. 26 Jun 1887 Makow, Russian Poland · d. 1927, Southington CT (S285)",
+   "prob": false,
+   "facts": [
+    [
+     "Born",
+     "26 June 1887, Makow, Russia (his 1918 naturalization petition, S285). Find a Grave gives 1883."
+    ],
+    [
+     "Came to America",
+     "Arrived at Baltimore in 1905 on the Hanover; in Connecticut from March 1912 (S285)."
+    ],
+    [
+     "Naturalization",
+     "Declared intention at New London, 27 April 1912; petitioned at Hartford, 31 December 1918, as a foreman living on West Center Street, Southington (S285)."
+    ],
+    [
+     "Died",
+     "1927; buried in Southington (Find a Grave, S285)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    70
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-cikatz"
+   ],
+   "summary": "Chester Cikatz's father, born in Makow in Russian Poland in 1887. He came to America in 1905, worked as a foreman in Southington, Connecticut, became a citizen after 1918, and died in 1927."
+  },
+  "anna-cikatz": {
+   "id": "anna-cikatz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna (Annie) Cikatz",
+   "branch": "kozak",
+   "relation": "Chester Cikatz's mother",
+   "note": "b. 16 Mar 1892, Russia · d. 1948, Southington CT (S285)",
+   "prob": false,
+   "facts": [
+    [
+     "Born",
+     "16 March 1892, Russia (her husband's 1918 naturalization petition, S285)."
+    ],
+    [
+     "Maiden name (probable)",
+     "Ostroski, from Find a Grave; not yet on a record (S285)."
+    ],
+    [
+     "Died",
+     "1948; buried in Southington (Find a Grave, S285)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    70
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "peter-cikatz"
+   ],
+   "summary": "Chester Cikatz's mother, born in Russian Poland in 1892, probably née Ostroski. She lived in Southington, Connecticut, and died in 1948."
   }
  },
  "sources": {
@@ -16544,6 +16630,13 @@
    "clue": "The Nevada marriage index has John R. Sykes marrying Estelle Horton on 8 October 1964, registered in Clark County. This is the Sykes marriage Grant remembered and that her mother's 1975 notice implies ('Estelle Sykes'). So Estelle was still using the Horton name in 1964; California birth-index entries for her Horton sons (mother's maiden name Orwat) show the Horton marriage lasted into the early 1960s. The index gives no ages or parents, so which John R. Sykes is not proven. A strong candidate: John Richard Sykes, born 26 July 1918 in South Bend, Indiana, son of Thomas G. Sykes and Olyve M. Brumbaugh, World War II sergeant, died in Los Angeles County on 18 November 1971 and buried at Forest Lawn, Covina. His death would explain why Estelle appears as a Sykes, not a Horton, in 1975, and she never remarried under another name in the records found. Not proven: no record found links him to Estelle.",
    "type": "State marriage index (Tier 2), death index and Find a Grave, read 2026-12-23",
    "citation": "FamilySearch 'Nevada, Marriage Index, 1956-2005', John R Sykes and Estelle Horton, 8 Oct 1964, Clark County, https://www.familysearch.org/ark:/61903/1:1:VVVC-M27 and https://www.familysearch.org/ark:/61903/1:1:VVBS-4QG ; 'California, Death Index, 1940-1997', John R Sykes, b. 26 Jul 1918 Indiana, d. 18 Nov 1971 Los Angeles, https://www.familysearch.org/ark:/61903/1:1:VPXH-HWD ; Find a Grave memorial 94405228, John Richard Sykes, Forest Lawn Memorial Park, Covina, https://www.findagrave.com/memorial/94405228/john-richard-sykes ."
+  },
+  "S285": {
+   "person": "Peter Cikatz, petition for naturalization, Hartford, Connecticut, filed 31 December 1918",
+   "relatedPerson": "Chester P. Cikatz; his parents Peter and Annie (Anna) Cikatz",
+   "clue": "Peter Cikatz of West Center Street, Southington, a foreman, born 26 June 1887 at Makow, Russia (Russian Poland), arrived at Baltimore in 1905 on the ship Hanover and has lived in Connecticut since 26 March 1912; he declared his intention at New London on 27 April 1912. His wife is Annie, born 16 March 1892 in Russia, living with him in Southington. He lists one child: written 'Tesse P.', born 10 November 1913, 'born and resides at Southington'. The birth date and middle initial are exactly those of Chester P. Cikatz (born 10 November 1913, Social Security, S276), and no other Cikatz family appears in Connecticut, so this is Chester and Peter and Annie are his parents. The indexed record gives Annie's birthplace as New London County; the image says Russia. Find a Grave has Peter (1883-1927) and Anna (Ostroski) Cikatz (1892-1948) buried in Southington; Anna's 1892 birth year matches.",
+   "type": "Naturalization petition, image read (Tier 1), 2026-12-23",
+   "citation": "FamilySearch 'Connecticut, Naturalization Records, 1795-1945', Peter Cikatz, 31 Dec 1918, Hartford, https://www.familysearch.org/ark:/61903/1:1:6R8G-3YBB , image https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM7-RJH (film 007765193, image 1445); declaration 27 Apr 1912 New London, https://www.familysearch.org/ark:/61903/1:1:6R8F-Y1K7 ; Find a Grave memorials 190196445 and 190196446 (Peter and Anna Cikatz, Southington)."
   }
  },
  "businesses": {
@@ -17882,6 +17975,20 @@
     "estelle-horton"
    ],
    "summary": "Jessica's grandmother Estelle (born Orwat) married John R. Sykes in Clark County, Nevada, on 8 October 1964, as 'Estelle Horton' (S284). That fits Grant's memory of a Sykes marriage and her mother's 1975 death notice naming 'Estelle Sykes', and it shows she used the Horton name until 1964.\n\nThe likeliest John R. Sykes is John Richard Sykes (1918-1971) of South Bend, Indiana, a World War II sergeant who died in Los Angeles County in 1971, though nothing yet proves it.\n\nHer Horton husband, Jessica's grandfather, is still unknown: no Horton marriage for her is indexed online. The 1964 marriage certificate, which records previous marriages, is the next record to get."
+  },
+  "70": {
+   "number": 70,
+   "date": "2026-12-23",
+   "title": "Chester Cikatz's parents: Peter and Annie of Southington",
+   "sourceRefs": [
+    "S285"
+   ],
+   "personRefs": [
+    "chester-p-cikatz",
+    "peter-cikatz",
+    "anna-cikatz"
+   ],
+   "summary": "Chester P. Cikatz, Jane Ustaseski's husband, had no known parents. His father turns out to be Peter Cikatz of Southington, Connecticut, born in 1887 at Makow in Russian Poland, who arrived at Baltimore in 1905 on the Hanover.\n\nPeter's 1918 naturalization petition names his wife Annie, born 16 March 1892 in Russia, and one child, born 10 November 1913 at Southington, which is Chester's exact birth date, with the middle initial P (S285).\n\nFind a Grave has Peter dying in 1927 and Anna, probably née Ostroski, in 1948, both buried in Southington. Her maiden name still needs a record."
   }
  }
 }
