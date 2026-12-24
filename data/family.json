@@ -682,8 +682,8 @@
      "'Downary' (manifest) / 'Dogowzy' (1917 draft card) / 'dovkary, Oshmiany' (another researcher's tree, unsourced, S250). An Oszmiana-district village is a lead, not a finding. Uncle Mike Woroniuk's own records may name the village."
     ],
     [
-     "Marriage date, lead (S250)",
-     "Another researcher's tree gives the marriage to Anna as 26 November 1922, Norwich, without a source shown. Norwich's 1922 marriage register would confirm it."
+     "Marriage, 26 November 1922, Norwich (S289)",
+     "Connecticut marriage index: MIKOLAK KOZAK x ANNA BYCHKOWSKA, Norwich, 26 Nov 1922. This replaces the unsourced date from another researcher's tree (S250), which it matches. The index gives no parents."
     ],
     [
      "The uncle in Norwich found (S254)",
@@ -711,7 +711,8 @@
    "childGroupInfo": null,
    "partRefs": [
     52,
-    60
+    60,
+    71
    ],
    "openQuestions": [
     {
@@ -741,7 +742,8 @@
    "summary": "Born 22 September 1893, recorded as Wilno (today's Vilnius, Lithuania). He was part of the Polish community around Divine Providence church in Norwich and died there on 8 March 1950. When and how he came to America has not been found. Drafted from 627 North Main Street, Greeneville, in 1917 as Mikolaj Kozak, he served in the U.S. Army at home until January 1919; his service record gives his birthplace as 'Dogowzy, Poland' and implies he was born in 1892. In 1920 he stood as a cousin of the bride at a Russian Orthodox wedding in Greeneville. His own 1942 draft card gives his birth as 22 September 1893 at Wilno, Poland, and the censuses of 1930 and 1940 show his widowed father, John Kozak, living with the family in Norwich.",
    "altNames": [
     "Micholaj Kozak",
-    "Mikolaj Kozak"
+    "Mikolaj Kozak",
+    "Mikolak Kozak"
    ],
    "linkNotes": [
     {
@@ -826,6 +828,10 @@
     [
      "Marriage and naturalization searched (S286)",
      "No indexed 1920-1924 Connecticut marriage of Nicholas and Anna, and the one Connecticut naturalization of an Anna Kozak (Hartford, 1944) is a different woman. Her father's first name (Konstanty is the strong candidate) still waits on the Norwich town marriage register for late 1922."
+    ],
+    [
+     "Married 26 November 1922, Norwich (S289)",
+     "Connecticut marriage index: MIKOLAK KOZAK x ANNA BYCHKOWSKA, Norwich, 26 Nov 1922. This is the marriage record that S286 could not find on FamilySearch. The bride's surname is spelled BYCHKOWSKA, a third spelling beside Byczkowska and the death record's BITZKOWSKI. The index names no parents: her father's first name (Konstanty is the candidate) waits on the Norwich town register."
     ]
    ],
    "confirm": null,
@@ -833,11 +839,16 @@
    "childGroupInfo": null,
    "partRefs": [
     52,
-    60
+    60,
+    71
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Anna Byczkowska was born on 17 December 1894 in the old Polish lands and came to America in 1913. She married Nicholas Kozak and kept the house at 103 Golden Street, Norwich, for thirty years after his death, dying there on 14 November 1981. Her father's surname, Byczkowski, is on her death record."
+   "summary": "Anna Byczkowska was born on 17 December 1894 in the old Polish lands and came to America in 1913. She married Nicholas Kozak and kept the house at 103 Golden Street, Norwich, for thirty years after his death, dying there on 14 November 1981. Her father's surname, Byczkowski, is on her death record.",
+   "altNames": [
+    "Anna Bychkowska",
+    "Anna Bitzkowski"
+   ]
   },
   "grant-cg0-1": {
    "id": "grant-cg0-1",
@@ -10172,7 +10183,7 @@
    "name": "William Gill",
    "branch": "kozak",
    "relation": "Frank Ustaseski's brother-in-law in 1940; probably Mary Gill Ustaszewska's brother, so Helen Kozak's uncle",
-   "note": "b. about 1892, Poland · d. probably 19 Feb 1963, Norwich CT (candidate) · Norwich CT, 1940",
+   "note": "b. 1 Jan 1886 (headstone; census age implies about 1892), Poland · d. 20 Feb 1963, Norwich CT, probable (S288, S201) · Norwich CT, 1940",
    "prob": true,
    "facts": [
     [
@@ -10180,8 +10191,8 @@
      "Brother-in-law William Gill, 48, born Poland, in Frank Ustaseski's household, Norwich."
     ],
     [
-     "Death, candidate only (S201)",
-     "The Connecticut death index has a William Gill dying in Norwich on 19 February 1963. No age is given, so this is not adopted."
+     "Death and burial, PROBABLE (S288, S201)",
+     "A William Gill, born 1 January 1886, died 20 February 1963 (aged 77) and is buried in Divine Providence Cemetery, Norwich, the same parish cemetery as Mary (Gill) Ustaszewska (Find a Grave 203286168). The state death index has William Gill dying at Norwich on 19 February 1963, a day earlier. The memorial has no family links. The headstone year (1886) is six years off the 1940 census age (48, about 1892): treat as probable that it is one man, with the age gap open. No record yet says he was Mary's brother."
     ],
     [
      "Why he matters",
@@ -10191,11 +10202,13 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    71
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [],
-   "summary": "William Gill, born about 1892 in Poland, lived with Frank Ustaseski and his daughters in Norwich in 1940, listed as Frank's brother-in-law. He was most likely the brother of Frank's late wife Mary Gill, which would make him Helen Kozak's uncle. A William Gill died in Norwich in 1963, possibly him."
+   "summary": "William Gill, born about 1892 in Poland, lived with Frank Ustaseski and his daughters in Norwich in 1940, listed as Frank's brother-in-law. He was most likely the brother of Frank's late wife Mary Gill, which would make him Helen Kozak's uncle. A William Gill (1886-1963) is buried in the Divine Providence parish cemetery in Norwich and the state death index has him dying there in February 1963: probably the same man, though the stone's birth year is six years earlier than the census age."
   },
   "thomas-dolan-roscommon": {
    "id": "thomas-dolan-roscommon",
@@ -10588,7 +10601,7 @@
    "name": "John Kozak",
    "branch": "kozak",
    "relation": "Nicholas Kozak's father; Grant's great-great-grandfather",
-   "note": "b. about 1860-1862, Dewnary (Wilno region), Poland · arrived New York Aug 1929 (S262) · d. after April 1940, probably Norwich CT",
+   "note": "b. about 1860-1862, Dewnary (Wilno region), Poland · arrived New York Aug 1929 (S262) · d. probably 14 Aug 1941, Norwich CT (S287)",
    "prob": false,
    "facts": [
     [
@@ -10608,8 +10621,8 @@
      "Not named in any record found yet; she had died before 1930."
     ],
     [
-     "Death not yet found (S240)",
-     "No Find a Grave memorial for him, and Connecticut's death index starts in 1949, after he must have died (1950 census: Anna Kozak widowed, no John in her household). Single record that would settle it: Norwich town-clerk death register 1940-1948 or his funeral notice in the Norwich Bulletin."
+     "Death, PROBABLE: 14 August 1941, Norwich (S287)",
+     "The Connecticut death index (it runs from 1897; the earlier note here that it starts in 1949 was wrong) lists JOHN KOZAK dying at Norwich on 14 August 1941, sixteen months after he was an 80-year-old widower in Nicholas's house at the April 1940 census. It is the only John Kozak death in Norwich in the index to 1960. The index carries no age, spouse or parents, so it is probable, not proven. No Find a Grave memorial for him, and 1950: Anna Kozak widowed with no John in her household, which fits. To settle it: the Norwich Bulletin notice for mid-August 1941 (the Library of Congress search failed with server errors on 2026-12-24, so this was not searched), the 1940-48 town-clerk death register, or his burial (probably Divine Providence PNCC or a Norwich Orthodox cemetery)."
     ],
     [
      "Death search, second night (S245, S246)",
@@ -10617,7 +10630,7 @@
     ],
     [
      "Still open",
-     "His death (between 1940 and about 1950, probably Norwich), his wife's name, and where 'Dewnary' is on today's map."
+     "His wife's name, and the proof of his death (a notice or register entry for 14 August 1941). His birth village is probably Downary (S263)."
     ],
     [
      "Where Dewnary is, PROBABLE (S263)",
@@ -10627,11 +10640,13 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    71
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [],
-   "summary": "John (Jan) Kozak was Nicholas Kozak's father. Born about 1860 in the village Nicholas called Downary and he called Dewnary, in the Wilno region, he was a widowed farmer of 67 when he followed his son to America in August 1929, sailing from Copenhagen. He lived with Nicholas's family at 103 Golden Street, Norwich, and was 80 at the 1940 census. When and where he died, and his wife's name, are still to be found.",
+   "summary": "John (Jan) Kozak was Nicholas Kozak's father. Born about 1860 in the village Nicholas called Downary and he called Dewnary, in the Wilno region, he was a widowed farmer of 67 when he followed his son to America in August 1929, sailing from Copenhagen. He lived with Nicholas's family at 103 Golden Street, Norwich, and was 80 at the 1940 census. The state death index has a John Kozak dying at Norwich on 14 August 1941, probably him; his wife's name is still to be found.",
    "linkNotes": []
   },
   "paul-ustaszewski": {
@@ -16648,6 +16663,27 @@
    "clue": "No 1920-1924 marriage of Nicholas Kozak to an Anna is indexed for Connecticut on FamilySearch, under Byczkowska or any near spelling; the 'Nicholas Kozak and Doci Pidnarowska' marriage (groom born 1895, parents Fedor Kozak and Paraska Stadnyk) is a different man. The only Anna Kozak in 'Connecticut, Naturalization Records, 1795-1945' (Hartford, 27 March 1944) is a different woman: born 15 April 1895 at Golovonevsk, Russia, living on Sigourney Street, Hartford, wife of David, with four Hartford-born children. That fits the 1950 census, which shows our Anna had not naturalized. Her father's first name still rests on the Norwich 1922 marriage register, which is not indexed online.",
    "type": "Index searches and one image read (negative), 2026-12-23",
    "citation": "FamilySearch searches 2026-12-23; Anna Kozak naturalization, Hartford, 27 Mar 1944, https://www.familysearch.org/ark:/61903/1:1:6R7L-6QQF (image https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-W3NS-7, film 007765315); Nicholas Kozak and Doci Pidnarowska, https://www.familysearch.org/ark:/61903/1:1:27DK-Q53 ."
+  },
+  "S287": {
+   "person": "Connecticut Vital Records Index of Deaths, 1897-2001: John Kozak, Norwich, 14 Aug 1941",
+   "relatedPerson": "John Kozak (Nicholas Kozak's father)",
+   "clue": "The state's own death index (the data.ct.gov dataset, which runs from 1897, not 1949) lists JOHN KOZAK, died 14 August 1941 at Norwich. It gives only name, date and town (no age, parents or spouse), so it cannot say which John Kozak this is. It is the only John Kozak death in Norwich in the whole index 1897-1960 (the other Norwich Kozak deaths are Mary Kozaczenska 1918, Frank 1948, Nicholas 1950, Micha 1955). Our John Kozak, a widower of about 80, was living with his son Nicholas at 103 Golden Street at the April 1940 census (S217) and is in no later record; a death 16 months after that census fits. PROBABLE, not proven. A Norwich Bulletin notice would settle it: the Library of Congress site was returning errors on the night of 2026-12-24, so that search is not done (an error, not a negative).",
+   "type": "State death index (Tier 2), read 2026-12-24",
+   "citation": "https://data.ct.gov/resource/psf6-3vsu.json?lastname=KOZAK&city=NORWICH (Connecticut Vital Records Index of Deaths 1897-2001); same data via tools/ctvital.py deaths Kozak --city Norwich --to 1960."
+  },
+  "S288": {
+   "person": "Find a Grave memorial 203286168: William Gill, 1886-1963, Divine Providence Cemetery, Norwich",
+   "relatedPerson": "William Gill (Frank Ustaseski's brother-in-law)",
+   "clue": "William Gill, born 1 January 1886, died 20 February 1963 (aged 77), buried in Divine Providence Cemetery, Norwich: the same small parish cemetery as Mary (Gill) Ustaszewska (memorial 203286143, S154). The memorial is a bare transcription with no family links, so it names no parent or sibling. It fits the William Gill who died at Norwich on 19 February 1963 in the death index (S201; one day off the stone), and who lived with Frank Ustaseski in 1940 as brother-in-law (S198). The birth year differs: 1886 on the memorial, about 1892 from the 1940 census age of 48. PROBABLE that this is the same man; the six-year gap in his age is unexplained, and no record yet says he was Mary's brother. No other William Gill dies in Norwich in the death index.",
+   "type": "Find a Grave transcription (Tier 3), read 2026-12-24",
+   "citation": "https://www.findagrave.com/memorial/203286168 (found with tools/fg.py search --surname Gill --cemetery-id 2146742); CT death index, WILLI GILL, Norwich, 1963-02-19."
+  },
+  "S289": {
+   "person": "Connecticut Vital Records Index of Marriages, 1897-2001: Mikolak Kozak and Anna Bychkowska, Norwich, 26 Nov 1922",
+   "relatedPerson": "Nicholas Kozak; Anna (Byczkowska) Kozak",
+   "clue": "The state marriage index (data.ct.gov dataset fy7b-hj53) lists MIKOLAK KOZAK x ANNA BYCHKOWSKA, married at Norwich on 26 November 1922. This is the marriage another researcher's tree gave without a source (S250); the date and town now stand on an index of the town record. 'Mikolak' is the Polish Mikolaj written as the clerk heard it; Anna's surname is spelled Bychkowska here, Byczkowska elsewhere and BITZKOWSKI on her death record (S276). The index gives no parents. An earlier search of FamilySearch for this marriage found nothing (S286): the Connecticut state index is the place it appears. The Norwich town marriage register would add each party's parents.",
+   "type": "State marriage index (Tier 2), read 2026-12-24",
+   "citation": "https://data.ct.gov/resource/fy7b-hj53.json?groom_surname=KOZAK&city_town=NORWICH (Connecticut Vital Records Index of Marriages 1897-2001), row dated 11/26/1922."
   }
  },
  "businesses": {
@@ -18000,6 +18036,23 @@
     "anna-cikatz"
    ],
    "summary": "Chester P. Cikatz, Jane Ustaseski's husband, had no known parents. His father turns out to be Peter Cikatz of Southington, Connecticut, born in 1887 at Makow in Russian Poland, who arrived at Baltimore in 1905 on the Hanover.\n\nPeter's 1918 naturalization petition names his wife Annie, born 16 March 1892 in Russia, and one child, born 10 November 1913 at Southington, which is Chester's exact birth date, with the middle initial P (S285).\n\nFind a Grave has Peter dying in 1927 and Anna, probably née Ostroski, in 1948, both buried in Southington. Her maiden name still needs a record."
+  },
+  "71": {
+   "number": 71,
+   "date": "2026-12-24",
+   "title": "Night check of the Connecticut indexes: John Kozak's death, Nicholas and Anna's marriage, William Gill's grave",
+   "sourceRefs": [
+    "S287",
+    "S288",
+    "S289"
+   ],
+   "personRefs": [
+    "john-kozak-wilno",
+    "grant-12",
+    "grant-13",
+    "william-gill-norwich"
+   ],
+   "summary": "Connecticut's own death index runs from 1897, not 1949 as the site had said, and it lists a John Kozak dying at Norwich on 14 August 1941: probably Nicholas's father, last seen at the April 1940 census (S287). The marriage index gives Nicholas ('Mikolak') and Anna Bychkowska on 26 November 1922 at Norwich, the date another researcher's tree had given without a source (S289). And a William Gill (1886-1963) lies in Divine Providence Cemetery beside Mary Gill Ustaszewska's stone: probably Frank Ustaseski's brother-in-law, though his headstone age is six years off the census (S288).\n\nA Norwich Bulletin notice for John Kozak's death was not searched: the Library of Congress archive was returning server errors that night."
   }
  }
 }
