@@ -836,6 +836,10 @@
     [
      "Amelia's later life searched (S291)",
      "No Bartoszewicz grave or Connecticut index entry fits Amelia or her children: the family went to Rhode Island, so the Rhode Island census and death records are the next step (queued)."
+    ],
+    [
+     "Amelia Bartoszewicz in Rhode Island (S292)",
+     "Her probable sister Amelia is not in the 1930 or 1940 Rhode Island census under the spelling Bartoszewicz; the Providence Bartoszewicz family of 1930 is a different household."
     ]
    ],
    "confirm": null,
@@ -2638,6 +2642,10 @@
     [
      "Kerry baptisms read in full (S282)",
      "All transcribed Relihan baptisms in Kerry 1830-1866 were read: James Relihan and Mary Connor had Mary (1837) and Patrick (1849) baptized at Duagh; Maurice himself is not there under that spelling."
+    ],
+    [
+     "Parents not in the Connecticut censuses 1860-1880 (S292)",
+     "Searched 2026-12-24 under eight spellings and by his first name: no Maurice or Morris, and no James-and-Mary Relihan household, in Connecticut in 1860, 1870 or 1880. The family is probably indexed under another spelling, or lived outside Connecticut until about 1886."
     ]
    ],
    "confirm": null,
@@ -11960,6 +11968,10 @@
     [
      "Possible kin, unproven (S290)",
      "Other Woroniuk-like families turn up at Norwich: Paul Woronuk (1893-1959) and Stella (1896-1953) in Saint Joseph Cemetery, and 1906-1916 marriages of a Woromink, Woronick, Worinink, Woronink, Woronik and Voronuk. Nothing links any of them to Michael."
+    ],
+    [
+     "Draft cards and censuses (S292)",
+     "No World War I draft card for him at Norwich, and no Woroniuk at Norwich in 1920 or 1930. A Michael Woroniuk of Branford is named on John Woroniuk's 1917 draft card (John born 13 Nov 1882); not yet shown to be the same man."
     ]
    ],
    "confirm": null,
@@ -16749,6 +16761,13 @@
    "clue": "(1) AMELIA BARTOSZEWICZ, Anna Kozak's probable sister: Find a Grave has no Amelia, Joseph, Helen or Anna Bartoszewicz of the right ages in Rhode Island (only a Pawtucket Anna, 1913-1978, and a Dolores), and the Connecticut marriage and death indexes show nothing for the children; the family left Connecticut for Rhode Island, so her later life needs the Rhode Island census and death records (queued for FamilySearch). (2) DERBY DOLANS: eight Dolan memorials at Mount Saint Peter, Derby (John d. 1923 and Bridget Higgins d. 1925; Jane d. 1922; John J. 1901-1982 and Mabelle Cotter; Christopher James, born Derby 7 Jul 1879, 1879-1965, and Sarah McKenzie of Lancashire; Robert J. 1906-1931) carry no family link to Mary Dolan Relihan, who came in 1878 and died in Derby in 1911; Christopher James, born at Derby the year after she arrived, is the only one with a birth that could fit a younger brother, a pure guess with no record. No Mary Dolan Relihan memorial exists there. (3) KOZAKIEWICZ at Lisbon, CT: Alexander Kozakiewicz (1885-1945, Find a Grave 211769771) has no family section; the surname is distinct from Kozak and nothing connects it to Nicholas. (4) FRANK USTASESKI's surname: the death index also holds Joseph USTASZEWSKI, died at Bridgeport on 25 October 1917, a rare spelling like Mary's headstone; no age or kin, and Joseph does not appear elsewhere on the site, so he is recorded as a possible relative only. (5) NEWSPAPERS (Library of Congress): the Norwich Bulletin has no digitized pages after 1922, so no 1941 notice of John Kozak can be searched there; the only Connecticut paper digitized for August 1941 in the search was the Waterbury Democrat, which returned nothing for Kozak in Norwich. Relihan in Connecticut papers 1895-1925: 33 hits, all in the Norfolk, Greenwich/Norwalk and Bridgeport papers about other Relihan families (a 1920 Greenwich divorce, deaths at Norfolk, Noroton Heights, a 1921 Bridgeport funeral with a William Relihan as pallbearer); none names Maurice or the Derby-Shelton family. Woroniuk, Woronuk, Woroniak and Byczkowska/Bychkowska/Bitzkowski spellings in Connecticut newspapers 1900-1930: nothing for Michael or for Anna's family (one 1923 Chicago accident). Woronick/Woronik do appear in the Norwich Bulletin: Joseph Woronick of 93 West Main Street on the September 1918 draft registration list, John S. Woronick of Norwich, wounded severely in France (December 1918, address 93 West Main), and Archien and Steve Woronik in 1917 lists; a Norwich Woronick household, kin to Michael unproven. No Bulletin page of November 1922 mentions a Kozak wedding (the Bulletin's 1922-1923 Kozak hit is a New Britain motorcyclist). (6) MAURICE RELIHAN himself: Find a Grave's 53 Connecticut Relihan memorials include no Maurice and no Mary Dolan Relihan; the Norfolk (Litchfield County) Relihans are a separate family, so his burial place (probably Shelton or Derby) is still unknown.",
    "type": "Index, Find a Grave and newspaper searches, mostly negative, read 2026-12-24",
    "citation": "tools/fg.py search (Bartoszewicz, Bartusiewicz, Bartasewicz, Dolan at cemetery 103492), https://www.findagrave.com/memorial/157874119 and /211769771; https://data.ct.gov/resource/psf6-3vsu.json?lastname=USTASZEWSKI ; Library of Congress Chronicling America full-text search (loc.gov), queries and dates in tools/searches.jsonl. loc.gov returned HTTP 503 several times that night; those attempts were repeated and are not counted as negatives."
+  },
+  "S292": {
+   "person": "FamilySearch searches of 2026-12-24 (signed in) that found nothing new: Maurice Relihan's parents, Michael Woroniuk, Amelia Bartoszewicz, Estelle Orwat's Horton marriage",
+   "relatedPerson": "Maurice Relihan; James Relihan and Mary O'Connor; Michael Woroniuk; Anna (Byczkowska) Kozak; Estelle (Orwat) Horton Sykes",
+   "clue": "(1) MAURICE RELIHAN'S PARENTS: the 1860, 1870 and 1880 United States censuses for Connecticut, searched with the exact surnames Relihan, Rellihan, Relehan, Ralihan, Rolihan, Reilahan, Relahan and Rellahan, and again by given name Maurice or Morris born 1849-1858 with a loose surname, hold no Maurice/Morris and no James-and-Mary Relihan household. The Connecticut Relihans indexed there are other families: John and Mary at Norfolk (1870); John and Mary with Michael, Mary and a son Park at Hartford (1870, spelled Relahan); Thomas and Mary at Hartford, Edward and Margret at Hartford, and William and Cornelius Relihan at Darien (1880); Francis Ralihan at Hartford (1880). So the family is probably indexed under a spelling not yet tried, or lived outside Connecticut until Maurice's marriage at Waterbury about 1886. (2) MICHAEL WORONIUK: no World War I draft card for a Michael or Mike Woroniuk at Norwich, and no Woroniuk in the 1920 or 1930 census at Norwich. A Michael Woroniuk of Branford is named on the 1917 draft card of John Woroniuk (born 13 Nov 1882), probably as his nearest relative; Find a Grave has a John Woroniuk (died 6 Dec 1930) and a Dimitry Woroniuk (died 9 Oct 1928) at Saint Agnes Cemetery, Branford. Whether this Branford Michael is Nicholas's uncle of 386 North Main Street, Norwich, is unproven. (3) AMELIA BARTOSZEWICZ: not found in the 1930 or 1940 census of Rhode Island under that spelling. The Providence Bartoszewicz household of 1930 (Nichol, born 1881 Poland, and Sophia, with Anna born 1913 and Henry born 1917) is a different family. (4) ESTELLE'S HORTON MARRIAGE: still no marriage record for an Estelle Horton, 1942-1956. The California Birth Index again gives her two Horton sons (born Los Angeles 1955 and 1961) with Orwat as the mother's maiden name, both already on the site; the 1961 birth puts the Horton marriage into the early 1960s, before her Sykes marriage in 1964.",
+   "type": "FamilySearch index searches, negative, 2026-12-24",
+   "citation": "FamilySearch historical records search (signed in): United States Census 1860, 1870, 1880 (Connecticut), 1920, 1930, 1940; World War I Draft Registration Cards 1917-1918 (John Woroniuk, ark 61903/1:1:4VYC-B5MM); California Birth Index 1905-1995. Searches paced about one every 3.5 seconds."
   }
  },
  "businesses": {
