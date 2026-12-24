@@ -832,6 +832,10 @@
     [
      "Married 26 November 1922, Norwich (S289)",
      "Connecticut marriage index: MIKOLAK KOZAK x ANNA BYCHKOWSKA, Norwich, 26 Nov 1922. This is the marriage record that S286 could not find on FamilySearch. The bride's surname is spelled BYCHKOWSKA, a third spelling beside Byczkowska and the death record's BITZKOWSKI. The index names no parents: her father's first name (Konstanty is the candidate) waits on the Norwich town register."
+    ],
+    [
+     "Amelia's later life searched (S291)",
+     "No Bartoszewicz grave or Connecticut index entry fits Amelia or her children: the family went to Rhode Island, so the Rhode Island census and death records are the next step (queued)."
     ]
    ],
    "confirm": null,
@@ -2744,6 +2748,10 @@
     [
      "Next step",
      "Her Catholic baptism about 1859-60 in the Roscommon parish registers (National Library of Ireland microfilm images, unindexed), searched by parish once her parish is known; her 1911 Derby death certificate or an obituary may name the parish."
+    ],
+    [
+     "Derby Dolans searched (S291)",
+     "Eight Dolan memorials at Mount Saint Peter, Derby, none with a stated link to Mary. Only Christopher James Dolan (born Derby 7 Jul 1879, died 1965) is of an age to be a younger brother, since Mary came in 1878; that is a guess with no record behind it. Her 1911 Derby death record is what would name her parents."
     ]
    ],
    "confirm": null,
@@ -7086,6 +7094,10 @@
     [
      "1884 Lomza birth register not online (S242)",
      "The State Archives' Lomza Roman Catholic parish fonds (5/514/0) covers 1597-1835 and 1890-1939 only, so there is no 1884 volume to read on szukajwarchiwach.gov.pl. The 1884 register would be at the diocesan archive in Lomza or on a FamilySearch film. Not found in Geneteka either (see earlier notes)."
+    ],
+    [
+     "Another rare-surname death (S291)",
+     "JOSEPH USTASZEWSKI died at Bridgeport on 25 October 1917, the same spelling as Mary's headstone (index only: no age or kin). Possible relative of Frank; nothing links them."
     ]
    ],
    "confirm": null,
@@ -10622,7 +10634,7 @@
     ],
     [
      "Death, PROBABLE: 14 August 1941, Norwich (S287)",
-     "The Connecticut death index (it runs from 1897; the earlier note here that it starts in 1949 was wrong) lists JOHN KOZAK dying at Norwich on 14 August 1941, sixteen months after he was an 80-year-old widower in Nicholas's house at the April 1940 census. It is the only John Kozak death in Norwich in the index to 1960. The index carries no age, spouse or parents, so it is probable, not proven. No Find a Grave memorial for him, and 1950: Anna Kozak widowed with no John in her household, which fits. To settle it: the Norwich Bulletin notice for mid-August 1941 (the Library of Congress search failed with server errors on 2026-12-24, so this was not searched), the 1940-48 town-clerk death register, or his burial (probably Divine Providence PNCC or a Norwich Orthodox cemetery)."
+     "The Connecticut death index (it runs from 1897; the earlier note here that it starts in 1949 was wrong) lists JOHN KOZAK dying at Norwich on 14 August 1941, sixteen months after he was an 80-year-old widower in Nicholas's house at the April 1940 census. It is the only John Kozak death in Norwich in the index to 1960. The index carries no age, spouse or parents, so it is probable, not proven. No Find a Grave memorial for him, and 1950: Anna Kozak widowed with no John in her household, which fits. To settle it: the Norwich Bulletin notice for mid-August 1941 (the Library of Congress search failed with server errors on 2026-12-24, so this was not searched), the 1940-48 town-clerk death register, or his burial (probably Divine Providence PNCC or a Norwich Orthodox cemetery). Newspaper note (S291): the Norwich Bulletin is not digitized at the Library of Congress after 1922, so its notice cannot be searched online."
     ],
     [
      "Death search, second night (S245, S246)",
@@ -16730,6 +16742,13 @@
    "clue": "Michael Woroniuk himself (36 in 1917, S254) is NOT in the Connecticut marriage or death indexes under Woroniuk, Woronick, Woronuk, Voronuk or the other spellings tried, so his wife and death are still unknown (an index gap, not a finding). What the Norwich indexes do hold is a cluster of Woroniuk-like names, each unproven as kin: marriages at Norwich of Ignatius Tulka x Michalina WOROMINK (17 Sep 1906), Joseph WORONICK x Anna Awizzcz (20 Feb 1906), Paul WORININK x Julia Janowicz (12 Sep 1909), Boleslaus Pietrowski x Rosalie WORONINK (28 Sep 1909), John Kopozowski x Anna WORONIK (6 Jul 1914) and Nicholas VORONUK x Mary Povlovich (11 Jun 1916). Find a Grave, Saint Joseph Cemetery, Norwich: Paul Woronuk (24 Jun 1893 - 24 Jan 1959) and wife Stella (1896 - 24 May 1953), whose son Stanley Paul Woronik (1921-2004) is buried at Salem; and Joseph Voronuk (1923-1995, born Montville). Paul is 12 years younger than Michael, so he could be a brother or a cousin, or no kin: spelling and town only. Nothing links any of them to Michael or to the Kozaks.",
    "type": "State marriage and death indexes (Tier 2) and Find a Grave (Tier 3), read 2026-12-24",
    "citation": "https://data.ct.gov/resource/fy7b-hj53.json and https://data.ct.gov/resource/psf6-3vsu.json (surname prefix WOR/VOR, city NORWICH); Find a Grave memorials 184518924 (Paul Woronuk), 184518925 (Stella), 71700077 (Stanley Paul Woronik), 185405775 (Joseph Voronuk); tools/fg.py search --surname Woronuk/Voronuk/Woronick --location-id state_8."
+  },
+  "S291": {
+   "person": "Searches of 2026-12-24 that found nothing new: Amelia Bartoszewicz, Derby Dolans, Lisbon Kozakiewiczes, Connecticut newspapers 1895-1941",
+   "relatedPerson": "Anna (Byczkowska) Kozak; Mary Dolan Relihan; John Kozak; Frank Ustaseski",
+   "clue": "(1) AMELIA BARTOSZEWICZ, Anna Kozak's probable sister: Find a Grave has no Amelia, Joseph, Helen or Anna Bartoszewicz of the right ages in Rhode Island (only a Pawtucket Anna, 1913-1978, and a Dolores), and the Connecticut marriage and death indexes show nothing for the children; the family left Connecticut for Rhode Island, so her later life needs the Rhode Island census and death records (queued for FamilySearch). (2) DERBY DOLANS: eight Dolan memorials at Mount Saint Peter, Derby (John d. 1923 and Bridget Higgins d. 1925; Jane d. 1922; John J. 1901-1982 and Mabelle Cotter; Christopher James, born Derby 7 Jul 1879, 1879-1965, and Sarah McKenzie of Lancashire; Robert J. 1906-1931) carry no family link to Mary Dolan Relihan, who came in 1878 and died in Derby in 1911; Christopher James, born at Derby the year after she arrived, is the only one with a birth that could fit a younger brother, a pure guess with no record. No Mary Dolan Relihan memorial exists there. (3) KOZAKIEWICZ at Lisbon, CT: Alexander Kozakiewicz (1885-1945, Find a Grave 211769771) has no family section; the surname is distinct from Kozak and nothing connects it to Nicholas. (4) FRANK USTASESKI's surname: the death index also holds Joseph USTASZEWSKI, died at Bridgeport on 25 October 1917, a rare spelling like Mary's headstone; no age or kin, and Joseph does not appear elsewhere on the site, so he is recorded as a possible relative only. (5) NEWSPAPERS (Library of Congress): the Norwich Bulletin has no digitized pages after 1922, so no 1941 notice of John Kozak can be searched there; the only Connecticut paper digitized for August 1941 in the search was the Waterbury Democrat, which returned nothing for Kozak in Norwich. Relihan in Connecticut papers 1895-1925: 33 hits, all in the Norfolk, Greenwich/Norwalk and Bridgeport papers about other Relihan families (a 1920 Greenwich divorce, deaths at Norfolk, Noroton Heights, a 1921 Bridgeport funeral with a William Relihan as pallbearer); none names Maurice or the Derby-Shelton family. Woroniuk, Woronuk, Woroniak and Byczkowska/Bychkowska/Bitzkowski spellings in Connecticut newspapers 1900-1930: nothing for Michael or for Anna's family (one 1923 Chicago accident). Woronick/Woronik do appear in the Norwich Bulletin: Joseph Woronick of 93 West Main Street on the September 1918 draft registration list, John S. Woronick of Norwich, wounded severely in France (December 1918, address 93 West Main), and Archien and Steve Woronik in 1917 lists; a Norwich Woronick household, kin to Michael unproven. No Bulletin page of November 1922 mentions a Kozak wedding (the Bulletin's 1922-1923 Kozak hit is a New Britain motorcyclist).",
+   "type": "Index, Find a Grave and newspaper searches, mostly negative, read 2026-12-24",
+   "citation": "tools/fg.py search (Bartoszewicz, Bartusiewicz, Bartasewicz, Dolan at cemetery 103492), https://www.findagrave.com/memorial/157874119 and /211769771; https://data.ct.gov/resource/psf6-3vsu.json?lastname=USTASZEWSKI ; Library of Congress Chronicling America full-text search (loc.gov), queries and dates in tools/searches.jsonl. loc.gov returned HTTP 503 several times that night; those attempts were repeated and are not counted as negatives."
   }
  },
  "businesses": {
@@ -18091,7 +18110,8 @@
     "S287",
     "S288",
     "S289",
-    "S290"
+    "S290",
+    "S291"
    ],
    "personRefs": [
     "john-kozak-wilno",
@@ -18100,7 +18120,7 @@
     "william-gill-norwich",
     "michael-woroniuk"
    ],
-   "summary": "Connecticut's own death index runs from 1897, not 1949 as the site had said, and it lists a John Kozak dying at Norwich on 14 August 1941: probably Nicholas's father, last seen at the April 1940 census (S287). The marriage index gives Nicholas ('Mikolak') and Anna Bychkowska on 26 November 1922 at Norwich, the date another researcher's tree had given without a source (S289). And a William Gill (1886-1963) lies in Divine Providence Cemetery beside Mary Gill Ustaszewska's stone: probably Frank Ustaseski's brother-in-law, though his headstone age is six years off the census (S288).\n\nA Norwich Bulletin notice for John Kozak's death was not searched: the Library of Congress archive was returning server errors that night.\n\nThe uncle Michael Woroniuk now has his own record. He is in no Connecticut marriage or death index under any Woroniuk-like spelling, so his wife and death stay open; Norwich indexes show other Woroniuk-like families (a Paul and Stella Woronuk buried at Saint Joseph), but nothing ties them to him (S290)."
+   "summary": "Connecticut's own death index runs from 1897, not 1949 as the site had said, and it lists a John Kozak dying at Norwich on 14 August 1941: probably Nicholas's father, last seen at the April 1940 census (S287). The marriage index gives Nicholas ('Mikolak') and Anna Bychkowska on 26 November 1922 at Norwich, the date another researcher's tree had given without a source (S289). And a William Gill (1886-1963) lies in Divine Providence Cemetery beside Mary Gill Ustaszewska's stone: probably Frank Ustaseski's brother-in-law, though his headstone age is six years off the census (S288).\n\nA Norwich Bulletin notice for John Kozak's death was not searched: the Library of Congress archive was returning server errors that night.\n\nThe uncle Michael Woroniuk now has his own record. He is in no Connecticut marriage or death index under any Woroniuk-like spelling, so his wife and death stay open; Norwich indexes show other Woroniuk-like families (a Paul and Stella Woronuk buried at Saint Joseph), but nothing ties them to him (S290).\n\nSearches that found nothing are recorded in S291: Amelia Bartoszewicz's later life (she moved to Rhode Island), the Derby Dolans, a Lisbon Kozakiewicz couple, and Connecticut newspapers (the Norwich Bulletin is not online after 1922)."
   }
  }
 }
