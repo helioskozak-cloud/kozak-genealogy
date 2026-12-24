@@ -75,6 +75,17 @@ details.facts[open] summary::after{content:" hide"}
 .find a{color:var(--accent);text-decoration:none;cursor:pointer}
 .list{columns:2;column-gap:18px;font-size:14px}
 .list div{break-inside:avoid;padding:2px 0}
+.tell{margin-top:22px;padding:14px 14px 12px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+.tell h3{font:600 12px Inter;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:0 0 4px}
+.tell p{margin:0 0 8px;font-size:13.5px;color:var(--muted)}
+.tell textarea,.tell input,.tell select{font:inherit;font-size:14px;width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:var(--card);margin:0 0 7px}
+.tell textarea{min-height:84px;resize:vertical}
+.tell .two{display:flex;gap:7px}.tell .two input{flex:1;min-width:0}
+.tell .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.tell button{font:600 13.5px Inter;padding:7px 14px;border:0;border-radius:8px;background:var(--accent);color:#fff;cursor:pointer}
+.tell button:disabled{opacity:.6;cursor:default}
+.tell .msg{font-size:13.5px;margin-top:6px}
+.tell .msg.ok{color:#2f6b3f}.tell .msg.err{color:#a3261b}
 .zoom{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;gap:6px}
 .zoom button{width:38px;height:38px;font-size:18px}
 .legend{position:absolute;left:14px;bottom:14px;background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12.5px;color:var(--muted)}
@@ -572,9 +583,48 @@ function select(id, center) {
   if (qs.length) h += `<div class="sect"><h3>Still unknown</h3>${qs.map(q => `<div>${esc(q)}</div>`).join("")}</div>`;
   if (srcs.length) h += `<details class="sect facts"><summary><h3>Where this comes from</h3></summary>${srcs.slice(0, 12).map(s =>
       `<div class="src">${esc(plain(s.type) || "Record")}${s.citation ? ": " + esc(plain(s.citation)) : ""}${s.date ? `, ${esc(s.date)}` : ""}<div class="k">${esc(s.confidence || "")}${s.clue ? " · " + esc(plain(s.clue)) : ""}</div></div>`).join("")}</details>`;
+  const first = p.name.replace(/\(.*?\)/g, "").trim().split(/\s+/)[0];
+  const ask = !placed.has(p.id) ? `Do you know how ${p.name} is related to the family?`
+    : !p.parents.length ? `Do you know who ${first}'s parents were, or anything else about ${first}?`
+    : `Do you have a date, a place, a story or a correction for ${first}?`;
+  h += tellBox(p.id, p.name, ask, living);
   const panel = document.getElementById("panel");
   panel.innerHTML = h; panel.scrollTop = 0;
   panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => goTo(a.dataset.go));
+  wireTell(panel);
+}
+
+/* FAMILY NOTES (owner 12-24): anyone can tell us what they know about a person.
+   Notes go to a private inbox (kozak-family-notes.vercel.app) that the research
+   sessions read; nothing typed here appears on the site until it has been checked. */
+const NOTES_URL = "https://kozak-family-notes.vercel.app/api/note";
+function tellBox(pid, pname, ask, living) {
+  return `<div class="tell" data-pid="${esc(pid)}" data-pname="${esc(pname)}">
+    <h3>Know something?</h3><p>${esc(ask)}${living ? " For living relatives, names and relationships only, please." : ""} Nothing you send shows on the site until it has been checked.</p>
+    <select class="t-kind"><option value="">What kind of thing?</option><option>Parents, children or marriage</option><option>Dates or places</option><option>A story or memory</option><option>A correction</option><option>Other</option></select>
+    <textarea class="t-note" maxlength="4000" placeholder="What you know, and how you know it (a family story, a document, a headstone...)"></textarea>
+    <div class="two"><input class="t-from" maxlength="120" placeholder="Your name (optional)"><input class="t-contact" maxlength="200" placeholder="Email or phone (optional)"></div>
+    <input class="hp t-web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="button" class="t-send">Send</button><div class="msg"></div></div>`;
+}
+function wireTell(root) {
+  root.querySelectorAll(".tell").forEach(box => {
+    const q = c => box.querySelector(c), btn = q(".t-send"), msg = q(".msg");
+    if (!btn) return;
+    btn.onclick = async () => {
+      const note = q(".t-note").value.trim();
+      if (note.length < 3) { msg.className = "msg err"; msg.textContent = "Type what you know first."; return; }
+      btn.disabled = true; msg.className = "msg"; msg.textContent = "Sending...";
+      try {
+        const r = await fetch(NOTES_URL, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({
+          personId: box.dataset.pid, personName: box.dataset.pname, kind: q(".t-kind").value, note,
+          from: q(".t-from").value, contact: q(".t-contact").value, website: q(".t-web").value, page: location.href})});
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || !j.ok) throw new Error(j.error || "Something went wrong.");
+        box.innerHTML = `<h3>Thank you</h3><p style="margin:0">Got it. It will be checked against the records and added if it fits.</p>`;
+      } catch (e) { btn.disabled = false; msg.className = "msg err"; msg.textContent = (e.message || "Could not send.") + " Please try again."; }
+    };
+  });
 }
 
 function intro() {
@@ -584,6 +634,7 @@ function intro() {
     <p>Grant Kozak's ancestors and relatives on both sides: the Kozaks of Norwich, the Relihans of Derby and Bridgeport, the Shomskys and Demchaks, and the families that married in, among them the Skerrys and Cooks.</p>
     <p>Each box is a person, with parents above their children. A solid box is backed by a record; a dashed one is likely but not yet proven.</p>
     <p>Click anyone to see what is known about them, where it comes from, and what is still missing. Use the coloured buttons to show one family line.</p>
+    <p><b>Know something we don't?</b> Click anyone and use the "Know something?" box at the bottom of their card. Names, dates, stories and corrections all help, especially for people whose parents are still unknown.</p>
     <div class="sect"><h3>Best finds</h3>
       <div class="find"><b>A Revolutionary War patriot.</b> ${link("william-spalding")}, a Massachusetts corporal in the Saratoga campaign, is the Appel cousins' 5th-great-grandfather, through the Cook and Spaulding families.</div>
       <div class="find"><b>The Knights of Columbus founder.</b> ${link("mcgivney_family-cg0-0")} was a second cousin of Peter G. McGivney, who married Maurice Relihan's daughter Helen in 1921.</div>
@@ -614,8 +665,10 @@ function showQuestions() {
   sel = null; paint();
   const panel = document.getElementById("panel");
   panel.innerHTML = `<h2>Open questions</h2><p class="sub">What the family history still doesn't know, and the single record or visit that would answer each.</p>` +
-    QUESTIONS.map(([id, q, how]) => `<div class="find"><b>${esc(q)}</b><div style="margin-top:4px">${esc(how)}</div><div style="margin-top:4px">${link(id)}</div></div>`).join("");
+    QUESTIONS.map(([id, q, how]) => `<div class="find"><b>${esc(q)}</b><div style="margin-top:4px">${esc(how)}</div><div style="margin-top:4px">${link(id)}</div></div>`).join("") +
+    tellBox("open-questions", "Open questions", "Can you answer any of these? Say which question and what you know.", false);
   panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => goTo(a.dataset.go));
+  wireTell(panel);
 }
 
 function showUnplaced() {
@@ -624,8 +677,10 @@ function showUnplaced() {
   panel.innerHTML = `<h2>Not yet joined to the tree</h2>
     <p class="sub">People the research has found who aren't yet linked to the main family. They're kept here until a record joins them.</p>
     ${islands.length ? `<div class="sect"><h3>Branches waiting for a link</h3>${islands.map(g => `<div class="find">${g.map(p => link(p.id)).join(" · ")}</div>`).join("")}</div>` : ""}
-    <div class="sect"><h3>Single people</h3><div class="list">${unplaced.map(p => `<div>${link(p.id)}</div>`).join("")}</div></div>`;
+    <div class="sect"><h3>Single people</h3><div class="list">${unplaced.map(p => `<div>${link(p.id)}</div>`).join("")}</div></div>
+    ${tellBox("not-yet-joined", "Not yet joined list", "Do you know how any of these people fit into the family? Name them and say how.", false)}`;
   panel.querySelectorAll("[data-go]").forEach(a => a.onclick = () => goTo(a.dataset.go));
+  wireTell(panel);
 }
 
 /* pan and zoom */
