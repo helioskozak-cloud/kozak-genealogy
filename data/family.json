@@ -822,6 +822,10 @@
     [
      "Amelia traced (S280)",
      "The possible sister Amelia Byczkowska was born at WILNO about 1893-1895 and came to America in 1912; married at Griswold in 1915 to Joseph Bartoszewicz, she had Joseph (1915), Helen (1917) and Anna (1919), and the family later lived in Rhode Island. Same region and nearly the same year as Anna. Sisters is likely; Anna's 1922 marriage record would prove or disprove it."
+    ],
+    [
+     "Marriage and naturalization searched (S286)",
+     "No indexed 1920-1924 Connecticut marriage of Nicholas and Anna, and the one Connecticut naturalization of an Anna Kozak (Hartford, 1944) is a different woman. Her father's first name (Konstanty is the strong candidate) still waits on the Norwich town marriage register for late 1922."
     ]
    ],
    "confirm": null,
@@ -16637,6 +16641,13 @@
    "clue": "Peter Cikatz of West Center Street, Southington, a foreman, born 26 June 1887 at Makow, Russia (Russian Poland), arrived at Baltimore in 1905 on the ship Hanover and has lived in Connecticut since 26 March 1912; he declared his intention at New London on 27 April 1912. His wife is Annie, born 16 March 1892 in Russia, living with him in Southington. He lists one child: written 'Tesse P.', born 10 November 1913, 'born and resides at Southington'. The birth date and middle initial are exactly those of Chester P. Cikatz (born 10 November 1913, Social Security, S276), and no other Cikatz family appears in Connecticut, so this is Chester and Peter and Annie are his parents. The indexed record gives Annie's birthplace as New London County; the image says Russia. Find a Grave has Peter (1883-1927) and Anna (Ostroski) Cikatz (1892-1948) buried in Southington; Anna's 1892 birth year matches.",
    "type": "Naturalization petition, image read (Tier 1), 2026-12-23",
    "citation": "FamilySearch 'Connecticut, Naturalization Records, 1795-1945', Peter Cikatz, 31 Dec 1918, Hartford, https://www.familysearch.org/ark:/61903/1:1:6R8G-3YBB , image https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM7-RJH (film 007765193, image 1445); declaration 27 Apr 1912 New London, https://www.familysearch.org/ark:/61903/1:1:6R8F-Y1K7 ; Find a Grave memorials 190196445 and 190196446 (Peter and Anna Cikatz, Southington)."
+  },
+  "S286": {
+   "person": "Searches for Anna (Byczkowska) Kozak's marriage and naturalization, 2026-12-23 (negative)",
+   "relatedPerson": "Anna (Byczkowska) Kozak",
+   "clue": "No 1920-1924 marriage of Nicholas Kozak to an Anna is indexed for Connecticut on FamilySearch, under Byczkowska or any near spelling; the 'Nicholas Kozak and Doci Pidnarowska' marriage (groom born 1895, parents Fedor Kozak and Paraska Stadnyk) is a different man. The only Anna Kozak in 'Connecticut, Naturalization Records, 1795-1945' (Hartford, 27 March 1944) is a different woman: born 15 April 1895 at Golovonevsk, Russia, living on Sigourney Street, Hartford, wife of David, with four Hartford-born children. That fits the 1950 census, which shows our Anna had not naturalized. Her father's first name still rests on the Norwich 1922 marriage register, which is not indexed online.",
+   "type": "Index searches and one image read (negative), 2026-12-23",
+   "citation": "FamilySearch searches 2026-12-23; Anna Kozak naturalization, Hartford, 27 Mar 1944, https://www.familysearch.org/ark:/61903/1:1:6R7L-6QQF (image https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-W3NS-7, film 007765315); Nicholas Kozak and Doci Pidnarowska, https://www.familysearch.org/ark:/61903/1:1:27DK-Q53 ."
   }
  },
  "businesses": {
