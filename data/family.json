@@ -4899,12 +4899,18 @@
     [
      "Children",
      "James M. Relihan; Joseph R. Relihan (S67; S69)"
+    ],
+    [
+     "1950 (S297)",
+     "Widowed, 52, living at 197 Hawkins Street, Derby, with her two sons and working as an assembler in a tack shop."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    73
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -9942,6 +9948,10 @@
     [
      "Her Horton husband: still unknown (searched again 2026-12-23)",
      "No Horton marriage for an Estelle or Stella in the California, Nevada, Illinois or other indexes on FamilySearch, and the 1950 census does not show her under Horton. Her Horton marriage was probably about 1950-1955, likely in Los Angeles or Nevada; Los Angeles County marriage records after 1952 and Nevada records before 1956 are not indexed online. Next steps: Jessica's father David, who would know his own father's name. The 1964 Clark County marriage certificate (held by the Clark County Clerk, about $20) would mainly confirm which John Sykes she married; Grant chose to skip it for now (2026-12-23). The Los Angeles County death register for John R. Sykes (1971) is an index line only and names no spouse."
+    ],
+    [
+     "1950 name search (S297)",
+     "Not found by name in the 1950 census index for Los Angeles or Cook counties."
     ]
    ],
    "parents": [
@@ -9967,6 +9977,9 @@
    "altNames": [
     "Estelle Sykes",
     "Stella Orwat"
+   ],
+   "partRefs": [
+    73
    ]
   },
   "phillip-horton": {
@@ -16979,6 +16992,17 @@
    "confidenceClass": "cp",
    "confidence": "Probable",
    "notes": "PCAD does not name Helen's parents. The 1900 Chicago census at 5751 Drexel Avenue would."
+  },
+  "S297": {
+   "person": "1950 census name searches of 2026-12-25: Derby Relihan household read; Estelle Horton, Amelia Bartoszewicz and the Bernards not found",
+   "relatedPerson": "Mary (O'Connell) Relihan; Estelle (Orwat) Horton; Amelia Bartoszewicz; Edgar and Alma Bernard",
+   "clue": "Image, ED 5-55 sheet 16, 197 Hawkins Street, Derby: 'Relihan, Mary A.', head, 52, widowed, born Connecticut, assembler in a tack shop, with her two sons. Name searches that returned no match: Estelle or Stella Horton and Orwat (Los Angeles and Cook counties); Bartoszewicz and Bartas- (Providence county, Rhode Island); Edgar or Alma Bernard (Los Angeles, Hennepin and Ramsey counties).",
+   "type": "1950 census image and machine-read name index",
+   "citation": "https://1950census.archives.gov ; searched 2026-12-25.",
+   "date": "2026-12-25",
+   "confidenceClass": "cp",
+   "confidence": "Negative result",
+   "notes": "The name index is machine-read and often wrong, so a miss does not show that a person was not enumerated there."
   }
  },
  "businesses": {
@@ -18373,9 +18397,10 @@
   "73": {
    "number": 73,
    "date": "2026-12-25",
-   "title": "The Lindseys: dates, a brother and a sister",
+   "title": "The Lindseys: dates, a brother and a sister; more 1950 census searches",
    "sourceRefs": [
-    "S296"
+    "S296",
+    "S297"
    ],
    "personRefs": [
     "william-albert-lindsey",
@@ -18384,9 +18409,11 @@
     "helen-marie-chandler",
     "george-chandler-lindsey",
     "cora-lindsey-burd",
-    "william-alexander-lindsey"
+    "william-alexander-lindsey",
+    "mary-oconnell-relihan",
+    "estelle-horton"
    ],
-   "summary": "The architecture database biography of George M. Lindsey, read in full, gives his parents' dates: William Albert Lindsey (born 1852 in Kentucky, died 1906 in Los Angeles) and Anna Eliza Morrison (born 1857 in Canada to Scottish parents, died 1943). George had a sister, Cora (Mrs. Burd), and a brother, William Alexander, also an architect (S296).\n\nHis wife Helen Chandler's parents are still unnamed. Her family lived at 5751 Drexel Avenue in Chicago in 1900, which gives the next record to read. The whole line is probable, because Jessica's link runs through her grandmother Dianne."
+   "summary": "The architecture database biography of George M. Lindsey, read in full, gives his parents' dates: William Albert Lindsey (born 1852 in Kentucky, died 1906 in Los Angeles) and Anna Eliza Morrison (born 1857 in Canada to Scottish parents, died 1943). George had a sister, Cora (Mrs. Burd), and a brother, William Alexander, also an architect (S296).\n\nHis wife Helen Chandler's parents are still unnamed. Her family lived at 5751 Drexel Avenue in Chicago in 1900, which gives the next record to read. The whole line is probable, because Jessica's link runs through her grandmother Dianne.\n\nThe 1950 census shows Mary (O'Connell) Relihan widowed on Hawkins Street in Derby with her two sons. Name searches for Estelle Horton, Amelia Bartoszewicz and the Bernards found nothing (S297)."
   }
  }
 }
