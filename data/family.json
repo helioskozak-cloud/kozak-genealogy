@@ -778,8 +778,8 @@
      "No Anna Byczkowska in the free passenger indexes. Eleven Byczkowskas and thirty-seven Byczkowskis, none of them her (S187)."
     ],
     [
-     "HER FAMILY WAS NOT IN NORWICH",
-     "The most useful thing Batch E established. There are ZERO Byczkowski or Byczkowska deaths in Connecticut in 104 years, and none of the near-spellings that do exist is in Norwich or anywhere in New London County (S188). So she came to Norwich from elsewhere, and Norwich records are the wrong place to look for her origins."
+     "Corrected: her surname was in Norwich under other spellings (S293)",
+     "An earlier note here said no Byczkowski had died in Connecticut and that her family was not in Norwich (S188). That search used only the Byczkowski-style spellings. Under BITZKOWSKI and BYCHKOWSKY the state indexes do hold Norwich people. Whether any of them is her kin is not yet shown."
     ],
     [
      "A cluster recorded with no claim attached",
@@ -840,6 +840,14 @@
     [
      "Amelia Bartoszewicz in Rhode Island (S292)",
      "Her probable sister Amelia is not in the 1930 or 1940 Rhode Island census under the spelling Bartoszewicz; the Providence Bartoszewicz family of 1930 is a different household."
+    ],
+    [
+     "A Bitzkowski family in Norwich (S293), kinship unproven",
+     "Edward (born about 1918), Charles (about 1923), Benjamin (1921-2010), Helen (1925-2015, married Frank Berardo), Theodore (born 1927) and Raymond (1929-2021) Bitzkowski: Norwich people bearing the spelling Anna's death record gives her father. Their parents are not named in anything read so far; a Mary Bitzkowski died at Norwich in 1965. A brother of Anna's would explain them, but nothing yet shows one."
+    ],
+    [
+     "Other brides of the name, 1915-1916 (S294), leads",
+     "Anna 'Byozkowska' married Joseph Majda (Feb 1915), Agafie 'Bychkovska' married Karille Laput (Nov 1915) and John 'Bichkovsky' married Mary Stankevich (June 1916), all at Norwich. Their register entries would name parents to compare with Konstanty."
     ]
    ],
    "confirm": null,
@@ -848,7 +856,8 @@
    "partRefs": [
     52,
     60,
-    71
+    71,
+    72
    ],
    "parents": [],
    "sameAs": null,
@@ -7106,6 +7115,10 @@
     [
      "Another rare-surname death (S291)",
      "JOSEPH USTASZEWSKI died at Bridgeport on 25 October 1917, the same spelling as Mary's headstone (index only: no age or kin). Possible relative of Frank; nothing links them."
+    ],
+    [
+     "1950 census image (S295)",
+     "At 118 (apartment 1), widowed, 66, born Poland, retired, and marked as not naturalized, so no naturalization file from before April 1950 should be expected."
     ]
    ],
    "confirm": null,
@@ -7114,7 +7127,8 @@
    "partRefs": [
     52,
     54,
-    59
+    59,
+    72
    ],
    "parents": [
     "paul-ustaszewski",
@@ -10217,13 +10231,18 @@
     [
      "Why he matters",
      "If he was Mary's brother, his death certificate or obituary would name their parents: Helen's maternal grandparents."
+    ],
+    [
+     "1950 (S295)",
+     "No readable William Gill born in Poland in the machine-read 1950 census names for Norwich. The names are often garbled, so this does not show he was elsewhere."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    71
+    71,
+    72
    ],
    "parents": [],
    "sameAs": null,
@@ -10655,13 +10674,18 @@
     [
      "Where Dewnary is, PROBABLE (S263)",
      "Nicholas's 'Downary' (1914) and his father's 'Dewnary' (1929) are very probably DOWNARY, a village now in the Bakshty village council of Ivye district, Grodno region, Belarus. Before 1918 it lay in Bakszty volost, Oszmiana district, Vilna province, which explains why every record says 'Wilno' and why another researcher's tree says 'Oshmiany, Vilna' (S263). A Connecticut Woroniuk, Alexander (b. 1882), was born in Bakszty itself (S264), so the uncle's family came from the same district. Probable: no record yet names Downary together with Bakszty or Oszmiana."
+    ],
+    [
+     "No grave at St Nicholas (S295)",
+     "Find a Grave has no Kozak memorial at Saint Nicholas Orthodox Cemetery, Norwich. His burial place is still unknown."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    71
+    71,
+    72
    ],
    "parents": [],
    "sameAs": null,
@@ -11972,13 +11996,18 @@
     [
      "Draft cards and censuses (S292)",
      "No World War I draft card for him at Norwich, and no Woroniuk at Norwich in 1920 or 1930. A Michael Woroniuk of Branford is named on John Woroniuk's 1917 draft card (John born 13 Nov 1882); not yet shown to be the same man."
+    ],
+    [
+     "Branford checked (S295)",
+     "No Woroniuk heads a Branford household in the 1920 census transcription, and the state death index has no Michael Woroniuk under five spellings. The Branford John Woroniuk died 6 December 1930 at New Haven. Nothing yet ties the Branford family to this Michael."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    71
+    71,
+    72
    ],
    "parents": [],
    "sameAs": null,
@@ -16768,6 +16797,39 @@
    "clue": "(1) MAURICE RELIHAN'S PARENTS: the 1860, 1870 and 1880 United States censuses for Connecticut, searched with the exact surnames Relihan, Rellihan, Relehan, Ralihan, Rolihan, Reilahan, Relahan and Rellahan, and again by given name Maurice or Morris born 1849-1858 with a loose surname, hold no Maurice/Morris and no James-and-Mary Relihan household. The Connecticut Relihans indexed there are other families: John and Mary at Norfolk (1870); John and Mary with Michael, Mary and a son Park at Hartford (1870, spelled Relahan); Thomas and Mary at Hartford, Edward and Margret at Hartford, and William and Cornelius Relihan at Darien (1880); Francis Ralihan at Hartford (1880). So the family is probably indexed under a spelling not yet tried, or lived outside Connecticut until Maurice's marriage at Waterbury about 1886. (2) MICHAEL WORONIUK: no World War I draft card for a Michael or Mike Woroniuk at Norwich, and no Woroniuk in the 1920 or 1930 census at Norwich. A Michael Woroniuk of Branford is named on the 1917 draft card of John Woroniuk (born 13 Nov 1882), probably as his nearest relative; Find a Grave has a John Woroniuk (died 6 Dec 1930) and a Dimitry Woroniuk (died 9 Oct 1928) at Saint Agnes Cemetery, Branford. Whether this Branford Michael is Nicholas's uncle of 386 North Main Street, Norwich, is unproven. (3) AMELIA BARTOSZEWICZ: not found in the 1930 or 1940 census of Rhode Island under that spelling. The Providence Bartoszewicz household of 1930 (Nichol, born 1881 Poland, and Sophia, with Anna born 1913 and Henry born 1917) is a different family. (4) ESTELLE'S HORTON MARRIAGE: still no marriage record for an Estelle Horton, 1942-1956. The California Birth Index again gives her two Horton sons (born Los Angeles 1955 and 1961) with Orwat as the mother's maiden name, both already on the site; the 1961 birth puts the Horton marriage into the early 1960s, before her Sykes marriage in 1964.",
    "type": "FamilySearch index searches, negative, 2026-12-24",
    "citation": "FamilySearch historical records search (signed in): United States Census 1860, 1870, 1880 (Connecticut), 1920, 1930, 1940; World War I Draft Registration Cards 1917-1918 (John Woroniuk, ark 61903/1:1:4VYC-B5MM); California Birth Index 1905-1995. Searches paced about one every 3.5 seconds."
+  },
+  "S293": {
+   "person": "Bitzkowski family of Norwich, the spelling Anna Kozak's death record gives her father",
+   "relatedPerson": "Anna (Byczkowska) Kozak",
+   "clue": "Connecticut's marriage and death indexes, searched under the death-record spelling, hold a Bitzkowski family at Norwich: EDWARD BITZKOWSKI x FLORENCE DUBICKI 28 Jun 1941; CHARLES BITZKOWSKI x JENNIE GULAK 10 Jan 1942; BENJAMIN BITZKOWSKI JR x GENEVIEVE SERWANSKI 13 Feb 1943 (Windham); HELEN BITZKOWSKI x FRANK BERARDO 26 Jun 1948; THEODORE BITZKOWSKI x BARBARA PERKINS 14 Oct 1950 (New Britain); deaths MARY BITZKOWSKI 12 Jun 1965 and EDWARD 10 Apr 1967, both Norwich. Benjamin's obituary: 'He was born February 24, 1921 in Norwich, CT' and 'He is also survived by his brother Raymond Bitzkowski of Norwich, CT; his sister Helen Berardo of Westerly, RI'. Theodore's Find a Grave obituary: 'a native of Norwich, CT', survived by 'sister Helen Barardo of Westerly, RI'. The 1950 census (ED 6-120, sheet 39; ED 6-105, sheet 16) shows Edward Bitzkowski, 32, son-in-law of Joseph Dubicki, and Charles 'Bichkowski', 27, both born Connecticut.",
+   "type": "State vital indexes; newspaper obituaries; Find a Grave; 1950 census images (read)",
+   "citation": "data.ct.gov fy7b-hj53 and psf6-3vsu; Hartford Courant obituary of Benjamin S. Bitzkowski, Jan 2010, https://www.legacy.com/us/obituaries/hartfordcourant/name/benjamin-bitzkowski-obituary?id=22070351 ; Find a Grave 46620508, 24435135, 218873746, 184290657; 1950 census https://1950census.archives.gov (CT, New London, ED 6-120 and 6-105); read 2026-12-25.",
+   "date": "2026-12-25",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The family itself is documented. Its link to Anna is NOT: no record read names the parents of these siblings or calls any of them Anna's kin. The one tie is the surname spelling BITZKOWSKI on Anna's death-index entry (S276). This corrects S188, which searched only the BYCZKOW/BICZKOW/BYCKOW/BUCZKOW spellings and concluded her family was not in Norwich."
+  },
+  "S294": {
+   "person": "Other Byczkowski-type brides and grooms at Norwich, 1915-1916, and the Bychkowsky family of St Nicholas Orthodox cemetery",
+   "relatedPerson": "Anna (Byczkowska) Kozak",
+   "clue": "Connecticut marriage index, Norwich: ANNA BYOZKOWSKA x JOSEPH MAJDA 8 Feb 1915 (a week after Amelia Byczkowska's Griswold marriage); AGAFIE BYCHKOVSKA x KARILLE LAPUT 14 Nov 1915; JOHN BICHKOVSKY x MARY STANKEVICH 18 Jun 1916. Deaths at Norwich: ELIZABETH BYCHKOWSKY 7 Jun 1935, HARRY BYCHKOW 19 Dec 1936, THEODORE 16 Apr 1967, MICHAEL BYCHKOWSKY 5 May 1971. Find a Grave, Saint Nicholas Cemetery, Norwich: Michael Bychkowsky, born 20 Dec 1879, 'Wed Elizabeth' (1888-1935), with son Theodore (1924-1967).",
+   "type": "State vital indexes; Find a Grave",
+   "citation": "data.ct.gov fy7b-hj53 and psf6-3vsu; Find a Grave 77295261, 77295262, 77295263; read 2026-12-25.",
+   "date": "2026-12-25",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "Leads only. None of these is shown to be kin of Anna. Each marriage register entry should name the parents, which would test them against Konstanty and Michalina (S278)."
+  },
+  "S295": {
+   "person": "Night searches of 2026-12-25 for Michael Woroniuk, William Gill and John Kozak; Frank Ustaseski's 1950 sheet read from the image",
+   "relatedPerson": "Michael Woroniuk; William Gill; John Kozak; Frank Ustaseski",
+   "clue": "(1) Branford: the Blackstone Library's 1920 census transcription lists no Woroniuk, Voroniuk or Waroniuk head of household; no Michael Woroniuk death is in the Connecticut index under the Woroniuk, Woronik, Worinick, Woronink or Voronuk spellings. John Woroniuk of Branford (Find a Grave 131016954, died 6 Dec 1930, age 46) is in the state index as JOHN WORINICK, died 6 Dec 1930 at New Haven; Dimitry Woroniuk (grave: 9 Oct 1928, age 37) appears as DIMITRY WORONIK, 9 Oct 1927, New Haven. (2) The 1950 census machine-read names for Norwich (EDs 6-92 to 6-132, 1,389 sheets) show no Woroniuk and no readable William Gill born in Poland. (3) Find a Grave, Saint Nicholas Orthodox Cemetery, Norwich: no Kozak, Woroniuk or Gill memorial. (4) 1950 census image, ED 6-109 sheet 27: Frank 'Ustasiewski', 118 (apt. 1), 66, widowed, born Poland, naturalized 'no', retired.",
+   "type": "Negative searches; census transcription; state index; 1950 census image",
+   "citation": "https://blackstonelibrary.org/archives758/files/original/54a07787bac86c00669409069235248c.pdf ; data.ct.gov psf6-3vsu; https://1950census.archives.gov ; findagrave.com; searched 2026-12-25.",
+   "date": "2026-12-25",
+   "confidenceClass": "cp",
+   "confidence": "Negative result",
+   "notes": "Machine-read census names are often garbled, so a name missing from them does not show a person was absent. Find a Grave refused further automated pages during the night (HTTP 403), so the cemetery was not listed in full."
   }
  },
  "businesses": {
@@ -18140,6 +18202,24 @@
     "michael-woroniuk"
    ],
    "summary": "Connecticut's own death index runs from 1897, not 1949 as the site had said, and it lists a John Kozak dying at Norwich on 14 August 1941: probably Nicholas's father, last seen at the April 1940 census (S287). The marriage index gives Nicholas ('Mikolak') and Anna Bychkowska on 26 November 1922 at Norwich, the date another researcher's tree had given without a source (S289). And a William Gill (1886-1963) lies in Divine Providence Cemetery beside Mary Gill Ustaszewska's stone: probably Frank Ustaseski's brother-in-law, though his headstone age is six years off the census (S288).\n\nA Norwich Bulletin notice for John Kozak's death was not searched: the Library of Congress archive was returning server errors that night.\n\nThe uncle Michael Woroniuk now has his own record. He is in no Connecticut marriage or death index under any Woroniuk-like spelling, so his wife and death stay open; Norwich indexes show other Woroniuk-like families (a Paul and Stella Woronuk buried at Saint Joseph), but nothing ties them to him (S290).\n\nSearches that found nothing are recorded in S291: Amelia Bartoszewicz's later life (she moved to Rhode Island), the Derby Dolans, a Lisbon Kozakiewicz couple, and Connecticut newspapers (the Norwich Bulletin is not online after 1922)."
+  },
+  "72": {
+   "number": 72,
+   "date": "2026-12-25",
+   "title": "The Bitzkowskis of Norwich: a correction about Anna's family",
+   "sourceRefs": [
+    "S293",
+    "S294",
+    "S295"
+   ],
+   "personRefs": [
+    "grant-13",
+    "michael-woroniuk",
+    "william-gill-norwich",
+    "john-kozak-wilno",
+    "frank-ustaseski"
+   ],
+   "summary": "The site had said that Anna (Byczkowska) Kozak's family was not in Norwich. That was wrong as stated: the search behind it used only Byczkowski-style spellings. Her death record gives her father as BITZKOWSKI, and under that spelling Norwich has a whole family: brothers and a sister born about 1918 to 1929, who married there in the 1940s (S293). Nothing read so far names their parents, so their tie to Anna is an open question, not a finding.\n\nThree Norwich marriages of 1915 and 1916 under other spellings, and the Bychkowsky family buried at Saint Nicholas Orthodox cemetery, are recorded as further leads (S294). The town marriage register entries would name parents.\n\nThe Branford Woroniuk lead did not connect to Nicholas's uncle Michael, and nothing new turned up for William Gill or for John Kozak's grave (S295)."
   }
  }
 }
