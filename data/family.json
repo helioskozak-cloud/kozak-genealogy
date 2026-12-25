@@ -10933,12 +10933,18 @@
     [
      "Family (S234)",
      "Married Helen Marie Chandler in Los Angeles in June 1913 (they parted about 1940) and later Geraldine T.; sons George Chandler Lindsey (1914-1994) and Robert M. (1916-1977). His parents: William Albert Lindsey and Anna Eliza Morrison."
+    ],
+    [
+     "Brother and sister (S296)",
+     "Cora McKay Lindsey (Mrs. David C. Burd) and William Alexander Lindsey, also an architect, who lived with George in Detroit in 1920."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    73
+   ],
    "parents": [
     "william-albert-lindsey",
     "anna-eliza-morrison-lindsey"
@@ -10975,12 +10981,18 @@
     [
      "Dates (S234)",
      "Born 1894 in Kansas City, Missouri; died 1974 in Los Angeles (PCAD). Married George M. Lindsey June 1913."
+    ],
+    [
+     "Chicago childhood (S296)",
+     "Born 20 October 1894 in Kansas City, Missouri; died 12 March 1974 in Los Angeles. Her family lived at 5751 Drexel Avenue, Chicago, in 1900, so that census entry should name her parents. Married George on 15 June 1913 at Highland Park, Los Angeles."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    73
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -11057,18 +11069,24 @@
    "name": "William Albert Lindsey",
    "branch": "hort",
    "relation": "George M. Lindsey's father; Jessica's probable 3rd-great-grandfather",
-   "note": "teacher (1900) and architect · Denver, then Los Angeles",
+   "note": "b. 3 Feb 1852, Kentucky · d. 26 Dec 1906, Los Angeles",
    "prob": true,
    "facts": [
     [
      "Named as George's father (S234)",
      "PCAD: George Morrison Lindsey's parents were William Albert Lindsey, 'a teacher in 1900' who was also an architect, and Anna Eliza Morrison."
+    ],
+    [
+     "Dates (S296), probable",
+     "Born 3 February 1852 in Kentucky; died 26 December 1906 in Los Angeles. Children: Cora (born 1885), William Alexander (1886-1961) and George (born 1891)."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    73
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -11085,18 +11103,24 @@
    "name": "Anna Eliza (Morrison) Lindsey",
    "branch": "hort",
    "relation": "George M. Lindsey's mother; Jessica's probable 3rd-great-grandmother",
-   "note": "born Canada",
+   "note": "b. 20 Dec 1857, Canada · d. 12 Jan 1943, Los Angeles County",
    "prob": true,
    "facts": [
     [
      "Named as George's mother (S234)",
      "PCAD: 'Anna Eliza Morrison Lindsey', Canadian-born, mother of George Morrison Lindsey. Morrison became the family's middle name."
+    ],
+    [
+     "Dates (S296), probable",
+     "Born 20 December 1857 in Canada to Scottish-born parents; died 12 January 1943 in Los Angeles County."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    73
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -12013,6 +12037,120 @@
    "sameAs": null,
    "spouses": [],
    "summary": "The uncle Nicholas Kozak named on his 1914 manifest and went to join, living at 386 North Main Street in Norwich in 1917 with a wife and three dependents. His wife, children, village and death are not yet found."
+  },
+  "george-chandler-lindsey": {
+   "id": "george-chandler-lindsey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Chandler Lindsey",
+   "branch": "hort",
+   "relation": "Robert M. Lindsey's brother",
+   "note": "b. 28 Dec 1914, Los Angeles · d. 1994, Kern County, California",
+   "prob": true,
+   "facts": [
+    [
+     "Family (S234, S296)",
+     "Elder son of George Morrison Lindsey and Helen Marie Chandler. Born at Los Angeles 28 December 1914; died in Kern County in 1994."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    73
+   ],
+   "parents": [
+    "george-morrison-lindsey",
+    "helen-marie-chandler"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "George Chandler Lindsey (1914-1994) was the elder son of the architect George M. Lindsey and Helen Chandler, and the brother of Robert, very probably Jessica's great-grandfather.",
+   "linkNotes": [
+    {
+     "parent": "george-morrison-lindsey + helen-marie-chandler",
+     "rule": "probable, 2026-12-25",
+     "from": "S296 (PCAD biography)",
+     "added": "2026-12-25"
+    }
+   ]
+  },
+  "cora-lindsey-burd": {
+   "id": "cora-lindsey-burd",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Cora McKay (Lindsey) Burd",
+   "branch": "hort",
+   "relation": "George M. Lindsey's sister",
+   "note": "b. 1885, Denver, Colorado",
+   "prob": true,
+   "facts": [
+    [
+     "Family (S296)",
+     "Born at Denver in 1885. Married David Clarence Burd (1887-1962), an assistant pastor of Highland Park Presbyterian Church, Los Angeles."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    73
+   ],
+   "parents": [
+    "william-albert-lindsey",
+    "anna-eliza-morrison-lindsey"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Cora Lindsey, born at Denver in 1885, was the sister of the architect George M. Lindsey. She married the Reverend David Clarence Burd.",
+   "linkNotes": [
+    {
+     "parent": "william-albert-lindsey + anna-eliza-morrison-lindsey",
+     "rule": "probable, 2026-12-25",
+     "from": "S296 (PCAD biography)",
+     "added": "2026-12-25"
+    }
+   ]
+  },
+  "william-alexander-lindsey": {
+   "id": "william-alexander-lindsey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Alexander Lindsey",
+   "branch": "hort",
+   "relation": "George M. Lindsey's brother",
+   "note": "b. 30 Oct 1886, Denver · d. 22 Mar 1961, Los Angeles County",
+   "prob": true,
+   "facts": [
+    [
+     "Family (S296)",
+     "Born at Denver 30 October 1886, died in Los Angeles County 22 March 1961. An architect; he lived with George's family in Detroit in 1920."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    73
+   ],
+   "parents": [
+    "william-albert-lindsey",
+    "anna-eliza-morrison-lindsey"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Alexander Lindsey (1886-1961), born at Denver, was an architect and the brother of George M. Lindsey.",
+   "linkNotes": [
+    {
+     "parent": "william-albert-lindsey + anna-eliza-morrison-lindsey",
+     "rule": "probable, 2026-12-25",
+     "from": "S296 (PCAD biography)",
+     "added": "2026-12-25"
+    }
+   ]
   }
  },
  "sources": {
@@ -16830,6 +16968,17 @@
    "confidenceClass": "cp",
    "confidence": "Negative result",
    "notes": "Machine-read census names are often garbled, so a name missing from them does not show a person was absent. Find a Grave refused further automated pages during the night (HTTP 403), so the cemetery was not listed in full."
+  },
+  "S296": {
+   "person": "George M. Lindsey and Robert M. Lindsey: Pacific Coast Architecture Database biographies, read in full",
+   "relatedPerson": "George Morrison Lindsey; Helen Marie (Chandler) Lindsey; William Albert Lindsey; Anna Eliza (Morrison) Lindsey",
+   "clue": "George's mother 'Anna Eliza Morrison Lindsey (born 12/20/1857 in Canada-d. 01/12/1943 in Los Angeles County, CA)', whose parents 'were both born in Scotland'; 'She married William Albert Lindsey (born 02/03/1852 in KY-d. 12/26/1906 in Los Angeles, CA)'. Their other children: 'Cora McKay Lindsey Burd' (born Denver 1885; married David Clarence Burd) and 'William Alexander Lindsey (born 10/30/1886 in Denver, CO-d. 03/22/1961 in Los Angeles County, CA)'. George married 'Helen Marie Chandler (born 10/20/1894 in Kansas City, MO-d 03/12/1974 in Los Angeles, CA)' on 06/15/1913 at Highland Park, Los Angeles; 'In 1900, Helen's family lived at 5751 Drexel Avenue in Chicago, IL.' Sons George Chandler Lindsey (born Los Angeles 12/28/1914, died Kern County 1994) and Robert M.",
+   "type": "Architect biography (compiled, secondary)",
+   "citation": "PCAD https://pcad.lib.washington.edu/person/4865/ and https://pcad.lib.washington.edu/person/7783/ ; read 2026-12-25.",
+   "date": "2026-12-25",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "PCAD does not name Helen's parents. The 1900 Chicago census at 5751 Drexel Avenue would."
   }
  },
  "businesses": {
@@ -18220,6 +18369,24 @@
     "frank-ustaseski"
    ],
    "summary": "The site had said that Anna (Byczkowska) Kozak's family was not in Norwich. That was wrong as stated: the search behind it used only Byczkowski-style spellings. Her death record gives her father as BITZKOWSKI, and under that spelling Norwich has a whole family: brothers and a sister born about 1918 to 1929, who married there in the 1940s (S293). Nothing read so far names their parents, so their tie to Anna is an open question, not a finding.\n\nThree Norwich marriages of 1915 and 1916 under other spellings, and the Bychkowsky family buried at Saint Nicholas Orthodox cemetery, are recorded as further leads (S294). The town marriage register entries would name parents.\n\nThe Branford Woroniuk lead did not connect to Nicholas's uncle Michael, and nothing new turned up for William Gill or for John Kozak's grave (S295)."
+  },
+  "73": {
+   "number": 73,
+   "date": "2026-12-25",
+   "title": "The Lindseys: dates, a brother and a sister",
+   "sourceRefs": [
+    "S296"
+   ],
+   "personRefs": [
+    "william-albert-lindsey",
+    "anna-eliza-morrison-lindsey",
+    "george-morrison-lindsey",
+    "helen-marie-chandler",
+    "george-chandler-lindsey",
+    "cora-lindsey-burd",
+    "william-alexander-lindsey"
+   ],
+   "summary": "The architecture database biography of George M. Lindsey, read in full, gives his parents' dates: William Albert Lindsey (born 1852 in Kentucky, died 1906 in Los Angeles) and Anna Eliza Morrison (born 1857 in Canada to Scottish parents, died 1943). George had a sister, Cora (Mrs. Burd), and a brother, William Alexander, also an architect (S296).\n\nHis wife Helen Chandler's parents are still unnamed. Her family lived at 5751 Drexel Avenue in Chicago in 1900, which gives the next record to read. The whole line is probable, because Jessica's link runs through her grandmother Dianne."
   }
  }
 }
