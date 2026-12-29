@@ -14301,15 +14301,26 @@
    "childGroupInfo": null,
    "partRefs": [
     77,
-    82
+    82,
+    90
    ],
-   "parents": [],
+   "parents": [
+    "pierson-eaton",
+    "anna-eaton-lunenburg"
+   ],
    "sameAs": null,
    "spouses": [
     "lydia-eaton-ashby"
    ],
    "summary": "Benjamin Eaton and his wife Lydia had their children at Ashby, Massachusetts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "pierson-eaton + anna-eaton-lunenburg",
+     "rule": "town birth record",
+     "from": "S358",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "lydia-eaton-ashby": {
    "id": "lydia-eaton-ashby",
@@ -14323,12 +14334,12 @@
    "prob": false,
    "facts": [
     [
-     "Maiden name (S311)",
-     "Not found."
-    ],
-    [
      "Maiden name (S337)",
      "Ireland. Married 1785."
+    ],
+    [
+     "Parents (S358)",
+     "Not found. Abraham and Meribah Ireland of Lunenburg are ruled out by the dates."
     ]
    ],
    "confirm": null,
@@ -14337,14 +14348,15 @@
    "partRefs": [
     77,
     80,
-    82
+    82,
+    90
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "benjamin-eaton-ashby"
    ],
-   "summary": "Lydia was the wife of Benjamin Eaton of Ashby. Her maiden name is not known.",
+   "summary": "Lydia Ireland married Benjamin Eaton in 1785 and raised her children at Ashby, Massachusetts. She died in Maine at 87.",
    "linkNotes": []
   },
   "oliver-marble-stow": {
@@ -23077,6 +23089,66 @@
    ],
    "summary": "Jane Smith outlived her husband by 26 years.",
    "linkNotes": []
+  },
+  "pierson-eaton": {
+   "id": "pierson-eaton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Pierson Eaton",
+   "branch": "other",
+   "relation": "Benjamin Eaton's father",
+   "note": "of Lunenburg, Massachusetts, 1753-1774",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S358)",
+     "Rebekah, Pierson, Joseph, Anne, John, Benjamin, William, Sarah, Ebenezer and Calvin."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    90
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-eaton-lunenburg"
+   ],
+   "summary": "Pierson Eaton raised a large family at Lunenburg. The clerk spelled his first name four ways.",
+   "linkNotes": []
+  },
+  "anna-eaton-lunenburg": {
+   "id": "anna-eaton-lunenburg",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Eaton",
+   "branch": "other",
+   "relation": "Benjamin Eaton's mother",
+   "note": "of Lunenburg, Massachusetts, 1753-1774",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S358)",
+     "Not found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    90
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "pierson-eaton"
+   ],
+   "summary": "Anna and Pierson Eaton had children at Lunenburg for more than twenty years.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -29288,6 +29360,25 @@
    ],
    "url": null,
    "num": 357
+  },
+  "S358": {
+   "person": "Benjamin Eaton's birth and parents in the Lunenburg town book",
+   "relatedPerson": "Benjamin Eaton; Pierson Eaton; Anna Eaton; Lydia Ireland",
+   "clue": "The Lunenburg town book records Benjamin, son of Pearson and Anna Eaton, born on 4 March 1762. It lists ten children of the couple, from Rebekah in 1753 to Calvin in 1774. It also lists the children of Abraham Ireland Jr. and Meribah, but no Lydia.",
+   "type": "Published town records, read directly",
+   "citation": "The Early Records of the Town of Lunenburg, Massachusetts, 1719-1764, compiled by Walter A. Davis (Fitchburg, 1896), Births, Eaton and Ireland entries, page 305 and nearby, Internet Archive earlyrecordsofto00lune, https://archive.org/details/earlyrecordsofto00lune . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The scanned text prints Benjamin's year as 1702, a misreading of 1762: he sits between John (February 1760) and William (March 1767). The date matches his memorial (S337). Lydia Ireland, born 6 May 1767 by her memorial, cannot be a child of Abraham and Meribah, who had daughters in September 1766 and January 1768. Her parents are still not found.",
+   "personRefs": [
+    "benjamin-eaton-ashby",
+    "lydia-eaton-ashby",
+    "pierson-eaton",
+    "anna-eaton-lunenburg"
+   ],
+   "url": null,
+   "num": 358
   }
  },
  "businesses": {
@@ -31320,6 +31411,21 @@
     "william-j-chandler"
    ],
    "summary": "The Chandler family now has a printed genealogy behind it, from William James Chandler of Pleasant Hill, Missouri, back to Wiltshire, England. George and Jane Chandler sailed for Pennsylvania with their children about 1687. George died at sea (S356).\n\nWilliam's grandmother Mary Hollingsworth descends from Valentine Hollingsworth, a Quaker from County Armagh who arrived in 1682 and sat in the first Pennsylvania Assembly (S357). Isaac Chandler and his wife Esther were cousins, so the family descends from George and Jane twice."
+  },
+  "90": {
+   "number": 90,
+   "date": "2026-12-28",
+   "title": "Benjamin Eaton's parents",
+   "sourceRefs": [
+    "S358"
+   ],
+   "personRefs": [
+    "benjamin-eaton-ashby",
+    "lydia-eaton-ashby",
+    "pierson-eaton",
+    "anna-eaton-lunenburg"
+   ],
+   "summary": "The Lunenburg town book gives Benjamin Eaton's birth on 4 March 1762 as a son of Pierson and Anna Eaton (S358). His wife Lydia Ireland's parents are not found, and one couple was ruled out."
   }
  }
 }
