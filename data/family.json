@@ -10666,6 +10666,10 @@
     [
      "Her own handwriting (S442)",
      "When an investigator showed her the passport photograph, she wrote and signed a note saying it was 'immediately recognized by me as my husbands sister'. Image: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DZ-CHKF"
+    ],
+    [
+     "An uncle near Chicago (S452)",
+     "Ludwig Ciomber, her mother's brother, died at Park Ridge in 1966."
     ]
    ],
    "parents": [
@@ -13852,12 +13856,16 @@
    "name": "Walenty (Valentine) Ciombor",
    "branch": "hort",
    "relation": "Marianna Ciombor's father; Jessica's 3rd-great-grandfather",
-   "note": "Bagienica, Poland · children baptized 1870-1890",
+   "note": "b. about 1838 (probable) · house 104, Dabrowa Tarnowska parish, Poland, in 1890 and 1900",
    "prob": false,
    "facts": [
     [
      "Family (S305)",
      "He and Anna Wajda had children baptized at Bagienica from 1870 to 1890, Marianna the earliest found."
+    ],
+    [
+     "Married again, probable (S451)",
+     "Helena Swierczek, on 4 July 1900, when he was 62 and she was 61."
     ]
    ],
    "confirm": null,
@@ -13866,13 +13874,22 @@
    "partRefs": [
     75
    ],
-   "parents": [],
+   "parents": [
+    "margaretha-ciombor"
+   ],
    "sameAs": null,
    "spouses": [
     "anna-wajda-ciombor"
    ],
    "summary": "Walenty Ciombor and Anna Wajda raised their family at Bagienica, near Dabrowa Tarnowska, between 1870 and 1890.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "margaretha-ciombor",
+     "rule": "Probable: name, age and house 104 agree",
+     "from": "S451",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "anna-wajda-ciombor": {
    "id": "anna-wajda-ciombor",
@@ -36235,6 +36252,104 @@
      "added": "2026-12-29"
     }
    ]
+  },
+  "margaretha-ciombor": {
+   "id": "margaretha-ciombor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaretha (Małgorzata) Ciombor",
+   "branch": "hort",
+   "relation": "Walenty Ciombor's probable mother; Jessica's 4th-great-grandmother",
+   "note": "Dabrowa Tarnowska district, Poland · son born about 1838",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S451)",
+     "As mother on Walenty's 1900 marriage record. No father is indexed."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Margaretha Ciombor is known only from her son Walenty's records.",
+   "linkNotes": []
+  },
+  "ludwig-ciomber": {
+   "id": "ludwig-ciomber",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ludwig (Ludwik) Ciomber",
+   "branch": "hort",
+   "relation": "Marianna Ciombor's brother; Emily Orwat's uncle",
+   "note": "b. 25 Aug 1882, Poland · d. 4 Apr 1966, Park Ridge, Illinois · buried Niles, Illinois",
+   "prob": false,
+   "facts": [
+    [
+     "Death record (S452)",
+     "Names his parents, Valentine Ciomber and Anna Wajda, and his wife, Barbara Schultz. He was a retired railroad worker."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "walenty-ciombor",
+    "anna-wajda-ciombor"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Ludwig Ciomber left the Dabrowa Tarnowska district of Poland and worked for a railroad in the Chicago area, where his niece Emily Orwat also settled.",
+   "linkNotes": [
+    {
+     "parent": "walenty-ciombor + anna-wajda-ciombor",
+     "rule": "Named as parents on the Cook County death record (index)",
+     "from": "S452",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "adam-bator-younger": {
+   "id": "adam-bator-younger",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Bator (the younger)",
+   "branch": "hort",
+   "relation": "Mathias Bator's brother; Emily Orwat's uncle",
+   "note": "Dabrowa Tarnowska district, Poland",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S452)",
+     "Apollonia Pecak, daughter of Paul Pecak and Catharina Kolodziej. The index gives no date."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "adam-bator",
+    "marianna-chrzaszcz-bator"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Adam Bator the younger is known from his marriage record, which names the same parents as Mathias Bator's.",
+   "linkNotes": [
+    {
+     "parent": "adam-bator + marianna-chrzaszcz-bator",
+     "rule": "Named as parents on the marriage record (index)",
+     "from": "S452",
+     "added": "2026-12-29"
+    }
+   ]
   }
  },
  "sources": {
@@ -44470,6 +44585,46 @@
    ],
    "url": null,
    "num": 450
+  },
+  "S451": {
+   "person": "Walenty Ciombor's second marriage, 1900, naming his mother",
+   "relatedPerson": "Walenty (Valentine) Ciombor; Margaretha Ciombor; Anna Wajda; Helena Swierczek",
+   "clue": "(1) On 4 July 1900 Valentinus Ciombor, 62, of house 104, married Helena Swierczek, 61, of house 83. His mother is given as Margaretha Ciombor and no father is indexed. (2) Ten years earlier, on 21 December 1890, Ladislaus, son of Valentinus Ciomber and Anna Wajda, was baptized from house 104 in the parish of Dabrowa Tarnowska. (3) A Valentinus, son of Margaretha with no father indexed, was born at house 1 in the same parish on 13 February 1838; the Tarnow diocese index has a Valentinus Czabor, son of Margaretha Czabor, baptized 18 February 1838.",
+   "type": "Parish marriage and baptism record indexes",
+   "citation": "(1) https://www.familysearch.org/ark:/61903/1:1:6KSQ-7MN6 . (2) https://www.familysearch.org/ark:/61903/1:1:6VQK-MJKK . (3) https://www.familysearch.org/ark:/61903/1:1:6VQL-43GY and https://www.familysearch.org/ark:/61903/1:1:X59M-BX4 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The name, the house number and the age fit one man, so this is probably Emily Orwat's grandfather marrying again after Anna Wajda's death; Anna's death record has not been found. The page images are not online, so the entry cannot be checked for the word widower. The missing father may mean Margaretha was unmarried, or only that the index left him out. The two 1838 baptism entries are five days apart and may or may not be the same child.",
+   "personRefs": [
+    "walenty-ciombor",
+    "anna-wajda-ciombor",
+    "margaretha-ciombor"
+   ],
+   "url": null,
+   "num": 451
+  },
+  "S452": {
+   "person": "Emily Orwat's uncles: Ludwig Ciomber in Chicago and Adam Bator at home",
+   "relatedPerson": "Ludwig (Ludwik) Ciomber; Walenty Ciombor; Anna Wajda; Adam Bator the younger; Emily (Bator) Orwat",
+   "clue": "(1) Ludwig Ciomber died at Park Ridge, Cook County, Illinois, on 4 April 1966, aged 83, and was buried at Niles on 7 April. He was a widower and a retired railroad worker, born in Poland on 25 August 1882, son of Valentine Ciomber and Anna Wajda, and his wife is given as Barbara Schultz. (2) A baptism index entry names Ludovicus, son of Valentinus Ciombor and Anna Wajda. (3) A marriage index entry names Adam Bator, son of Adam Bator and Marianna Chrzaszcz, and Apollonia Pecak, daughter of Paul Pecak and Catharina Kolodziej.",
+   "type": "Death, baptism and marriage record indexes",
+   "citation": "(1) https://www.familysearch.org/ark:/61903/1:1:Q2MX-D6MB . (2) https://www.familysearch.org/ark:/61903/1:1:X543-CM8 . (3) https://www.familysearch.org/ark:/61903/1:1:6V91-WXK3 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Ludwig was the brother of Emily's mother, so Emily had an uncle in the Chicago area. Other Ciombers lived in Chicago in the 1910s, among them another household headed by a Ludwig, and it is not shown which of them were his.",
+   "personRefs": [
+    "walenty-ciombor",
+    "anna-wajda-ciombor",
+    "emily-orwat",
+    "adam-bator",
+    "marianna-chrzaszcz-bator",
+    "ludwig-ciomber",
+    "adam-bator-younger"
+   ],
+   "url": null,
+   "num": 452
   }
  },
  "businesses": {
