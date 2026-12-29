@@ -7967,7 +7967,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    56
+    56,
+    94
    ],
    "parents": [
     "william-spalding",
@@ -8057,7 +8058,8 @@
    "childGroupInfo": null,
    "partRefs": [
     56,
-    77
+    77,
+    94
    ],
    "parents": [
     "john-spaulding",
@@ -8110,7 +8112,8 @@
    "childGroupInfo": null,
    "partRefs": [
     56,
-    77
+    77,
+    94
    ],
    "parents": [],
    "sameAs": null,
@@ -14863,7 +14866,8 @@
    "childGroupInfo": null,
    "partRefs": [
     78,
-    81
+    81,
+    94
    ],
    "parents": [
     "andrew-g-bushong",
@@ -15686,23 +15690,30 @@
    "name": "Henry Jefts",
    "branch": "other",
    "relation": "Hannah Jefts Spaulding's father",
-   "note": "of Billerica, Massachusetts",
+   "note": "b. about 1606 · d. 24 May 1700, Billerica, Massachusetts",
    "prob": false,
    "facts": [
     [
      "Named as father (S320)",
      "On Hannah's 1655 birth record and in her marriage record."
+    ],
+    [
+     "Settler (S368)",
+     "One of the first settlers of Billerica. Married four times."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    94
    ],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "hannah-births-jefts"
+   ],
    "summary": "Henry Jefts lived at Billerica, Massachusetts by 1655.",
    "linkNotes": []
   },
@@ -15759,16 +15770,22 @@
     [
      "Born (S320)",
      "4 February 1655, Billerica, to Henry and Hannah Jefts."
+    ],
+    [
+     "First (S368)",
+     "The first girl born in Billerica."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    94
    ],
    "parents": [
-    "henry-jefts"
+    "henry-jefts",
+    "hannah-births-jefts"
    ],
    "sameAs": null,
    "spouses": [
@@ -15780,6 +15797,12 @@
      "parent": "henry-jefts",
      "rule": "Billerica birth record and marriage record",
      "from": "S320",
+     "added": "2026-12-28"
+    },
+    {
+     "parent": "hannah-births-jefts",
+     "rule": "birth record names Henry and Hannah; register gives her surname",
+     "from": "S368",
      "added": "2026-12-28"
     }
    ]
@@ -17366,21 +17389,35 @@
     [
      "Dates (S330)",
      "From Find a Grave memorial 219138176; his will was proved 8 July 1829."
+    ],
+    [
+     "Inheritance (S366)",
+     "Shared his uncle Jacob Light's estate in 1808, including a mill on Conestoga Creek."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    94
    ],
-   "parents": [],
+   "parents": [
+    "john-light-lampeter"
+   ],
    "sameAs": null,
    "spouses": [
     "anna-herr-light"
    ],
    "summary": "Martin Light lived near Lancaster, Pennsylvania.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-light-lampeter",
+     "rule": "county history; probable",
+     "from": "S366",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "christian-b-herr": {
    "id": "christian-b-herr",
@@ -17527,6 +17564,10 @@
     [
      "Dates (S331)",
      "From his memorial."
+    ],
+    [
+     "Farm (S367)",
+     "About 120 acres near Ephrata, where he lived until his death."
     ]
    ],
    "confirm": null,
@@ -17534,7 +17575,8 @@
    "childGroupInfo": null,
    "partRefs": [
     81,
-    93
+    93,
+    94
    ],
    "parents": [
     "casper-steinmetz",
@@ -17657,7 +17699,8 @@
    "childGroupInfo": null,
    "partRefs": [
     81,
-    93
+    93,
+    94
    ],
    "parents": [
     "charles-steinmetz",
@@ -19359,6 +19402,10 @@
     [
      "Fort Conwell (S342)",
      "By his memorial, he and his brother Jehu built it on Dunlap Creek in 1774."
+    ],
+    [
+     "Frontier (S369)",
+     "Settled in June 1767. His daughter Ruth was born inside the fort in 1774. He served through the Revolution."
     ]
    ],
    "confirm": null,
@@ -19366,7 +19413,8 @@
    "childGroupInfo": null,
    "partRefs": [
     84,
-    93
+    93,
+    94
    ],
    "parents": [
     "thomas-conwell-1727",
@@ -21927,21 +21975,36 @@
     [
      "Source (S352)",
      "Linked memorials."
+    ],
+    [
+     "Born (S367)",
+     "1709, in a refugee camp near London. He and Margaret had nineteen children."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    88
+    88,
+    94
    ],
-   "parents": [],
+   "parents": [
+    "adam-lightner",
+    "maud-lightner"
+   ],
    "sameAs": null,
    "spouses": [
     "margaret-la-rue-lightner"
    ],
    "summary": "Nathaniel Lightner's family lived at Leacock in Lancaster County.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "adam-lightner + maud-lightner",
+     "rule": "published county history",
+     "from": "S367",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "margaret-la-rue-lightner": {
    "id": "margaret-la-rue-lightner",
@@ -21957,13 +22020,18 @@
     [
      "Source (S352)",
      "Linked memorials."
+    ],
+    [
+     "Born (S367)",
+     "In France, about 1713."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    88
+    88,
+    94
    ],
    "parents": [],
    "sameAs": null,
@@ -24572,6 +24640,161 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "henry-light-lancaster": {
+   "id": "henry-light-lancaster",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Light",
+   "branch": "other",
+   "relation": "John Light's father",
+   "note": "Lancaster, Pennsylvania, 1700s",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S366)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    94
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Henry Light's stepfather, Peter Lemon, gave him a farm and a mill, sharing equally with his own children.",
+   "linkNotes": []
+  },
+  "john-light-lampeter": {
+   "id": "john-light-lampeter",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Light",
+   "branch": "other",
+   "relation": "Martin Light's probable father",
+   "note": "of Lampeter Township, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S366)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    94
+   ],
+   "parents": [
+    "henry-light-lancaster"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Light sold the farm his father gave him and lived in Lampeter. His brother Jacob left everything to John's two sons.",
+   "linkNotes": [
+    {
+     "parent": "henry-light-lancaster",
+     "rule": "published county history",
+     "from": "S366",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "adam-lightner": {
+   "id": "adam-lightner",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Lightner",
+   "branch": "other",
+   "relation": "Nathaniel Lightner's father",
+   "note": "of the Rhine country · Pequea Valley, Pennsylvania, 1723",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S367)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    94
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "maud-lightner"
+   ],
+   "summary": "Adam Lightner fled religious wars along the Rhine, passed through London in 1709, and ended up in Pennsylvania.",
+   "linkNotes": []
+  },
+  "maud-lightner": {
+   "id": "maud-lightner",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maud Lightner",
+   "branch": "other",
+   "relation": "Nathaniel Lightner's mother",
+   "note": "of the Rhine country",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S367)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    94
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "adam-lightner"
+   ],
+   "summary": "Maud gave birth to Nathaniel in a refugee camp near London.",
+   "linkNotes": []
+  },
+  "hannah-births-jefts": {
+   "id": "hannah-births-jefts",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Births) Jefts",
+   "branch": "other",
+   "relation": "Hannah Jefts Spaulding's mother",
+   "note": "d. 15 Sep 1662, Billerica, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S368)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    94
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-jefts"
+   ],
+   "summary": "Hannah Births was among the first women in Billerica.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -30965,6 +31188,83 @@
    ],
    "url": null,
    "num": 365
+  },
+  "S366": {
+   "person": "Martin Light's father and grandfather",
+   "relatedPerson": "Martin Light; John Light; Henry Light; Jacob Light; Peter Lemon",
+   "clue": "The Lancaster County history says Jacob Light, who died in 1808, left all his property, including a grist and clover mill on Conestoga Creek, to his nephews Samuel and Martin Light. They were sons of his brother John Light of Lampeter Township. Jacob and John were sons of Henry Light, whose widowed mother married Peter Lemon, a Swiss Mennonite who settled near Lancaster in 1717.",
+   "type": "Published county history, read directly",
+   "citation": "Franklin Ellis and Samuel Evans, History of Lancaster County, Pennsylvania (Philadelphia, 1883), Internet Archive historyoflancast02elli, https://archive.org/details/historyoflancast02elli, Lancaster Township chapter. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Our Martin Light (1768 to 1829) died in Lancaster Township, where the mill stood (S330). Name, time and place fit, but the book does not name his wife, so the link is probable. A grave memorial for a different John Light, who died in Ohio in 1822, does not fit this family.",
+   "personRefs": [
+    "martin-light",
+    "henry-light-lancaster",
+    "john-light-lampeter"
+   ],
+   "url": null,
+   "num": 366
+  },
+  "S367": {
+   "person": "The Lightner and Steinmetz families in the Lancaster County history",
+   "relatedPerson": "Nathaniel Lightner; Adam Lightner; Maud Lightner; Margaret La Rue; Charles Steinmetz; Sarah Steinmetz Bushong; Emma Bushong Roberts",
+   "clue": "Nathaniel Lightner was born in 1709 while his parents, Adam and Maud, were camped near London with thousands of other refugees from the Rhine. The family reached America the same year, lived in Ulster County, New York, and moved to Pequea Valley, Pennsylvania, in 1723. Nathaniel married Margaret La Rue, who was born in France, and they had nineteen children. The book also says Charles Steinmetz came from the Rhine country and took up 120 acres near Ephrata. His daughter Sarah Bushong was still living in 1883 with her daughter, the wife of Anthony E. Roberts.",
+   "type": "Published county history, read directly",
+   "citation": "Franklin Ellis and Samuel Evans, History of Lancaster County, Pennsylvania (Philadelphia, 1883), Internet Archive historyoflancast02elli, https://archive.org/details/historyoflancast02elli, Leacock Township chapter (The Lightner Family) and East Cocalico Township, page 709 (George W. Steinmetz). Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Confirms the Lightner, Steinmetz and Bushong links in S331 and S352. The scan of this book is poor and a few words were read from context.",
+   "personRefs": [
+    "nathaniel-lightner",
+    "margaret-la-rue-lightner",
+    "charles-steinmetz",
+    "sarah-steinmetz-bushong",
+    "emma-bushong-roberts",
+    "adam-lightner",
+    "maud-lightner"
+   ],
+   "url": null,
+   "num": 367
+  },
+  "S368": {
+   "person": "Hannah Jefts, first girl born in Billerica, and her parents",
+   "relatedPerson": "Hannah (Jefts) Spaulding; Henry Jefts; Hannah Births; Andrew Spaulding",
+   "clue": "The Billerica register says Henry Jefts came from Woburn and was one of the first settlers. He married Ann Stowers in 1647 and then Hannah Births, who died on 15 September 1662. Their daughter Hannah, born 4 February 1654/5, was the first girl born in the town and married Andrew Spalding of Chelmsford. Henry married twice more and died on 24 May 1700, aged about 94. His daughter Joanna Dunkin was killed in an Indian attack in 1692.",
+   "type": "Published town history with genealogical register, read directly",
+   "citation": "Henry A. Hazen, History of Billerica, Massachusetts, with a Genealogical Register (Boston, 1883), register pages 78-79, Internet Archive historyofbilleri00hazen, https://archive.org/details/historyofbilleri00hazen . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Hannah's birth record names her parents as Henry and Hannah (S320), which makes Hannah Births her mother.",
+   "personRefs": [
+    "henry-jefts",
+    "hannah-jefts-spaulding",
+    "hannah-births-jefts"
+   ],
+   "url": null,
+   "num": 368
+  },
+  "S369": {
+   "person": "Capt. William Conwell on the Pennsylvania frontier; Nathaniel Spaulding's family",
+   "relatedPerson": "William Conwell; Jehu Conwell; Nathaniel Spaulding; Anna Swift",
+   "clue": "The Fayette County history says Jehu Conwell and his brother Capt. William came from Delaware in June 1767 and bought a settler's cabin claim. In 1774 they led the building of a log fort on Dunlap's Creek, where William's daughter Ruth was born. Both served through the Revolution. Separately, the Windsor County, Vermont, history lists Nathaniel Spaulding, son of John, born in Cavendish on 7 October 1801, his wife Anna Swift and their nine children.",
+   "type": "Published county histories, read directly",
+   "citation": "Franklin Ellis, History of Fayette County, Pennsylvania (Philadelphia, 1882), Luzerne Township, Internet Archive historyoffayette00elli ; History of Windsor County, Vermont (Syracuse, 1891), Springfield chapter, Internet Archive historyofwindsor00ald . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Supports S342 on the Conwells and S159 and S160 on the Spauldings. The Fayette book does not name the Conwell brothers' parents. The Windsor book gives Anna's death as 11 December 1880, two days earlier than S159.",
+   "personRefs": [
+    "william-conwell",
+    "nathaniel-spaulding",
+    "anna-swift-spaulding",
+    "john-spaulding"
+   ],
+   "url": null,
+   "num": 369
   }
  },
  "businesses": {
@@ -33106,6 +33406,37 @@
     "william-conwell"
    ],
    "summary": "Emma Bushong Roberts's great-grandfather was John Beaver, or Bieber, a Pennsylvania farmer. He joined Washington's army in 1776, was captured at Fort Washington, and escaped from New York six days later. His statement to the officers at Peekskill survives in print (S363). He died on 15 December 1777.\n\nThe family story puts Washington at his bedside at Valley Forge. The army arrived there four days after he died, so that part is probably legend.\n\nOn Jessica's side, two county histories confirm that James Burney married a daughter of Alexander Sloan (S364). Capt. William Conwell's parents are probably Thomas Conwell and Elizabeth Claypoole of Delaware (S365)."
+  },
+  "94": {
+   "number": 94,
+   "date": "2026-12-28",
+   "title": "Frontier forts and a refugee camp: four more family stories",
+   "sourceRefs": [
+    "S366",
+    "S367",
+    "S368",
+    "S369"
+   ],
+   "personRefs": [
+    "adam-lightner",
+    "anna-swift-spaulding",
+    "charles-steinmetz",
+    "emma-bushong-roberts",
+    "hannah-births-jefts",
+    "hannah-jefts-spaulding",
+    "henry-jefts",
+    "henry-light-lancaster",
+    "john-light-lampeter",
+    "john-spaulding",
+    "margaret-la-rue-lightner",
+    "martin-light",
+    "maud-lightner",
+    "nathaniel-lightner",
+    "nathaniel-spaulding",
+    "sarah-steinmetz-bushong",
+    "william-conwell"
+   ],
+   "summary": "Nathaniel Lightner was born in 1709 in a refugee camp near London, on the way from the Rhine to America (S367). Hannah Jefts was the first girl born in Billerica, Massachusetts (S368). Capt. William Conwell's daughter was born inside a log fort in 1774 (S369).\n\nMartin Light, an ancestor of Anna Herr Appel, was probably a son of John Light and grandson of Henry Light of Lancaster (S366)."
   }
  }
 }
