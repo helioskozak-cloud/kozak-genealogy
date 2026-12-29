@@ -11427,7 +11427,8 @@
    "childGroupInfo": null,
    "partRefs": [
     73,
-    74
+    74,
+    85
    ],
    "parents": [
     "robert-lindsey-ky",
@@ -12546,29 +12547,34 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Robert Lindsey",
+   "name": "Robert R. Lindsey",
    "branch": "hort",
    "relation": "William Albert Lindsey's father; Jessica's probable 4th-great-grandfather",
-   "note": "Kentucky, 1852 · dates not known",
+   "note": "b. 1816, Pennsylvania · d. 9 Mar 1852, Montgomery County, Kentucky",
    "prob": true,
    "facts": [
     [
      "Named as father (S299)",
      "On William Albert Lindsey's 1906 Los Angeles death record. William was born in Kentucky in 1852; Robert's own dates and birthplace are not yet known."
+    ],
+    [
+     "Newspapers (S345)",
+     "The Clinton Republican (by 1839 to 1846) and the People's Press (1847), at Wilmington, Ohio; then the Mt. Sterling Whig in Kentucky."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    85
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "harriette-dawson-lindsey"
    ],
-   "summary": "Robert Lindsey was the father of William Albert Lindsey, who was born in Kentucky in 1852.",
+   "summary": "Robert Lindsey published newspapers in Wilmington, Ohio, and then in Mt. Sterling, Kentucky. He died at about 35, a month after his son William was born.",
    "linkNotes": []
   },
   "harriette-dawson-lindsey": {
@@ -12576,30 +12582,45 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Harriette (Dawson) Lindsey",
+   "name": "Harriet Claiborne (Dawson) Lindsey",
    "branch": "hort",
    "relation": "William Albert Lindsey's mother; Jessica's probable 4th-great-grandmother",
-   "note": "Kentucky, 1852 · dates not known",
+   "note": "b. 1815 · of Ohio and Kentucky",
    "prob": true,
    "facts": [
     [
      "Named as mother (S299)",
      "'Harriette Dawson' on William Albert Lindsey's 1906 Los Angeles death record."
+    ],
+    [
+     "Editor (S345)",
+     "By her memorial, the Mt. Sterling Whig after 1852, the Kentucky Garland in 1854, and the Western Garland with her son Robert in 1856."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    85
    ],
-   "parents": [],
+   "parents": [
+    "benjamin-dawson",
+    "anne-pope-dawson"
+   ],
    "sameAs": null,
    "spouses": [
     "robert-lindsey-ky"
    ],
-   "summary": "Harriette Dawson was the mother of William Albert Lindsey, who was born in Kentucky in 1852.",
-   "linkNotes": []
+   "summary": "Harriet Dawson took over her husband's Kentucky newspaper after he died in 1852, with a baby and older children to raise, and is said to have edited a paper of her own in 1854.",
+   "linkNotes": [
+    {
+     "parent": "benjamin-dawson + anne-pope-dawson",
+     "rule": "linked memorials; probable",
+     "from": "S346",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "alexander-morrison-on": {
    "id": "alexander-morrison-on",
@@ -13629,19 +13650,24 @@
    "name": "John P. Weinsheimer",
    "branch": "rel",
    "relation": "Agnes Weinsheimer Lang's father",
-   "note": "New York City",
+   "note": "d. Feb 1898 · buried Green-Wood Cemetery, Brooklyn",
    "prob": true,
    "facts": [
     [
      "Named as father (S306)",
      "On Agnes's marriage record; Phillipp on her 1884 birth record. The censuses say both her parents were born in Germany."
+    ],
+    [
+     "Died (S347)",
+     "February 1898; buried at Green-Wood Cemetery."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    76
+    76,
+    85
    ],
    "parents": [],
    "sameAs": null,
@@ -13757,7 +13783,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    76
+    76,
+    85
    ],
    "parents": [
     "john-p-weinsheimer",
@@ -19840,6 +19867,313 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "daniel-duval": {
+   "id": "daniel-duval",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Daniel DuVal",
+   "branch": "hort",
+   "relation": "Samuel DuVal's father",
+   "note": "b. France · settled Gloucester County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Crossing (S346)",
+     "Sailed on the Nassau in December 1700, by his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Daniel DuVal, an architect and joiner, came from France to Virginia in 1701.",
+   "linkNotes": []
+  },
+  "samuel-duval": {
+   "id": "samuel-duval",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Col. Samuel DuVal",
+   "branch": "hort",
+   "relation": "Lucy DuVal Pope's father",
+   "note": "b. 24 Jan 1714, Gloucester County, Virginia · d. Feb 1784, Henrico County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Public life (S346)",
+     "House of Burgesses, 1773 to 1775, and the Virginia conventions of 1774 and 1775, by a plaque at St. John's Church, Richmond."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [
+    "daniel-duval"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "lucy-claiborne-duval"
+   ],
+   "summary": "Samuel DuVal was a Virginia planter who sat in the House of Burgesses on the eve of the Revolution.",
+   "linkNotes": [
+    {
+     "parent": "daniel-duval",
+     "rule": "linked memorials; probable",
+     "from": "S346",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "lucy-claiborne-duval": {
+   "id": "lucy-claiborne-duval",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lucy (Claiborne) DuVal",
+   "branch": "hort",
+   "relation": "Lucy DuVal Pope's mother",
+   "note": "b. about 1725, Virginia · d. 6 Mar 1810, Henrico County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, by her memorial (S346)",
+     "William Claiborne and Elizabeth Whitehead."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "samuel-duval"
+   ],
+   "summary": "Lucy Claiborne married Samuel DuVal in the 1740s.",
+   "linkNotes": []
+  },
+  "nathaniel-pope-1729": {
+   "id": "nathaniel-pope-1729",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Capt. Nathaniel Pope",
+   "branch": "hort",
+   "relation": "Col. John Pope's father",
+   "note": "b. 1729, Hanover County, Virginia · d. 21 Nov 1806, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Father, by his memorial (S346)",
+     "John Pope (about 1695-1735)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "lucy-fox-pope"
+   ],
+   "summary": "Nathaniel Pope lived in Louisa County, Virginia.",
+   "linkNotes": []
+  },
+  "lucy-fox-pope": {
+   "id": "lucy-fox-pope",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lucy Smith (Fox) Pope",
+   "branch": "hort",
+   "relation": "Col. John Pope's mother",
+   "note": "b. 15 Aug 1732, Virginia · d. 21 Jul 1789, Louisa County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, by her memorial (S346)",
+     "Joseph Fox and Susannah Smith."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-pope-1729"
+   ],
+   "summary": "Lucy Fox married Nathaniel Pope.",
+   "linkNotes": []
+  },
+  "john-pope-travel-writer": {
+   "id": "john-pope-travel-writer",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Col. John Pope",
+   "branch": "hort",
+   "relation": "Anne Pope Dawson's father",
+   "note": "b. about 1755, Louisa County, Virginia · d. 31 Jan 1795, Augusta, Georgia",
+   "prob": true,
+   "facts": [
+    [
+     "His book (S346)",
+     "A Tour through the Southern and Western Territories, printed at Richmond in 1792 for his three children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [
+    "nathaniel-pope-1729",
+    "lucy-fox-pope"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "lucy-duval-pope"
+   ],
+   "summary": "John Pope traveled the American frontier and wrote a book about it, printed in Virginia in 1792.",
+   "linkNotes": [
+    {
+     "parent": "nathaniel-pope-1729 + lucy-fox-pope",
+     "rule": "linked memorials; probable",
+     "from": "S346",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "lucy-duval-pope": {
+   "id": "lucy-duval-pope",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lucy (DuVal) Pope",
+   "branch": "hort",
+   "relation": "Anne Pope Dawson's mother",
+   "note": "b. about 1758, Virginia · d. before 1792",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S346)",
+     "About 1775 or 1776."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [
+    "samuel-duval",
+    "lucy-claiborne-duval"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-pope-travel-writer"
+   ],
+   "summary": "Lucy DuVal died while her three children were young.",
+   "linkNotes": [
+    {
+     "parent": "samuel-duval + lucy-claiborne-duval",
+     "rule": "linked memorials; probable",
+     "from": "S346",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "benjamin-dawson": {
+   "id": "benjamin-dawson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benjamin Dawson",
+   "branch": "hort",
+   "relation": "Harriet Dawson Lindsey's father",
+   "note": "d. 1826 or 1827, Frederick County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S346)",
+     "Six daughters, born 1806 to about 1820."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anne-pope-dawson"
+   ],
+   "summary": "Benjamin Dawson lived in Frederick County, Virginia.",
+   "linkNotes": []
+  },
+  "anne-pope-dawson": {
+   "id": "anne-pope-dawson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anne (Pope) Dawson",
+   "branch": "hort",
+   "relation": "Harriet Dawson Lindsey's mother",
+   "note": "b. about 1782, Virginia · d. Mar 1832, Fayette County, Ohio",
+   "prob": true,
+   "facts": [
+    [
+     "Named in print (S346)",
+     "On the title page of her father's 1792 book."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    85
+   ],
+   "parents": [
+    "john-pope-travel-writer",
+    "lucy-duval-pope"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "benjamin-dawson"
+   ],
+   "summary": "Anne Pope married Benjamin Dawson in 1804 and moved to Ohio after he died.",
+   "linkNotes": [
+    {
+     "parent": "john-pope-travel-writer + lucy-duval-pope",
+     "rule": "linked memorials; probable",
+     "from": "S346",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -25728,6 +26062,66 @@
    ],
    "url": null,
    "num": 344
+  },
+  "S345": {
+   "person": "Robert R. Lindsey and Harriet Claiborne Dawson, newspaper publishers in Ohio and Kentucky",
+   "relatedPerson": "Robert R. Lindsey; Harriet Claiborne Dawson; William Albert Lindsey; Dr. Aquila Jones",
+   "clue": "William Albert Lindsey's memorial links his parents as Robert R. Lindsey (1816 to 9 March 1852) and Harriet Claiborne Dawson (born 1815). The 1882 history of Clinton County, Ohio says R. R. Lindsey bought the county's Whig paper by 1839, renamed it the Clinton Republican, sold it in 1846 and started the People's Press in 1847. It also says Dr. A. Jones of Wilmington was his brother-in-law and paid for the paper. Harriet's sister Caroline Dawson had married Dr. Jones. By Harriet's memorial, the couple moved to Mt. Sterling, Kentucky, where Robert edited the Mt. Sterling Whig; she edited it after he died, then edited the Kentucky Garland in 1854.",
+   "type": "County history, read directly, and Find a Grave memorials",
+   "citation": "The History of Clinton County, Ohio (Chicago: W. H. Beers, 1882), chapter on the press, Internet Archive historyofclinton82dura, https://archive.org/details/historyofclinton82dura ; William https://www.findagrave.com/memorial/92537836 ; Robert https://www.findagrave.com/memorial/173475479 ; Harriet https://www.findagrave.com/memorial/172739336 . Harriet's memorial cites Francis Claiborne Johnston Jr., The Tangled Trail of Two John Popes (Richmond, 2010), 35-36, and James Houston Barr III's Pope family history (Louisville, 2018), 60. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Both names are on William's 1906 death record (S299), and Robert died a month after William was born. The county history independently supports the Jones and Dawson family tie. The two books behind Harriet's newspaper work have not been read, and a web search did not find the Kentucky papers.",
+   "personRefs": [
+    "robert-lindsey-ky",
+    "harriette-dawson-lindsey",
+    "william-albert-lindsey"
+   ],
+   "url": null,
+   "num": 345
+  },
+  "S346": {
+   "person": "Harriet Dawson's parents and the Pope, DuVal and Claiborne families of Virginia",
+   "relatedPerson": "Benjamin Dawson; Anne Pope; Col. John Pope; Lucy DuVal; Samuel DuVal; Lucy Claiborne; Nathaniel Pope",
+   "clue": "Harriet's memorial and her mother's name Benjamin Dawson and Anne Pope, married 1804, as her parents. Anne was a daughter of John Pope, author of A Tour through the Southern and Western Territories (Richmond, 1792), and Lucy DuVal. The book's title page names his children as Alexander D., Lucinda C. and Anne. Lucy was a daughter of Samuel DuVal of Richmond, a member of the House of Burgesses, and Lucy Claiborne.",
+   "type": "Find a Grave memorials citing published family histories; reference article",
+   "citation": "Anne https://www.findagrave.com/memorial/172598577 ; John Pope https://www.findagrave.com/memorial/46496184 ; Lucy https://www.findagrave.com/memorial/46496052 ; Nathaniel https://www.findagrave.com/memorial/16257701 ; Lucy Fox https://www.findagrave.com/memorial/16257943 ; Samuel DuVal https://www.findagrave.com/memorial/15922537 ; Lucy Claiborne https://www.findagrave.com/memorial/15975468 ; Daniel DuVal https://www.findagrave.com/memorial/49278574 ; John Pope (travel writer), Wikipedia, https://en.wikipedia.org/wiki/John_Pope_(travel_writer) . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "John Pope, his wife and his daughter Anne are well documented. That this Anne married Benjamin Dawson rests on the memorials and the books they cite, which have not been read. Harriet's middle name, Claiborne, was her great-grandmother's surname, which fits.",
+   "personRefs": [
+    "harriette-dawson-lindsey",
+    "daniel-duval",
+    "samuel-duval",
+    "lucy-claiborne-duval",
+    "nathaniel-pope-1729",
+    "lucy-fox-pope",
+    "john-pope-travel-writer",
+    "lucy-duval-pope",
+    "benjamin-dawson",
+    "anne-pope-dawson"
+   ],
+   "url": null,
+   "num": 346
+  },
+  "S347": {
+   "person": "John P. Weinsheimer's death and daughters",
+   "relatedPerson": "John P. Weinsheimer; Agnes (Weinsheimer) Lang; Amelia (Weinsheimer) Lang",
+   "clue": "John P. Weinsheimer died in February 1898 and is buried at Green-Wood Cemetery, Brooklyn. His linked daughters are Amelia M. Lang (1862-1946) and Agnes Lang (1884-1921).",
+   "type": "Find a Grave memorial",
+   "citation": "https://www.findagrave.com/memorial/57224926 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The two daughters match the 1900 census household of their mother with Agnes and Amelia.",
+   "personRefs": [
+    "john-p-weinsheimer",
+    "agnes-weinsheimer-lang"
+   ],
+   "url": null,
+   "num": 347
   }
  },
  "businesses": {
@@ -27575,6 +27969,33 @@
     "william-j-chandler"
    ],
    "summary": "William Chandler and Elizabeth Brown are buried at Pleasant Hill, Missouri, and the names, sons and dates fit the censuses (S342). William came from an Ohio family that had been Quakers in Delaware and Pennsylvania. Elizabeth's mother was a Hollingsworth from Maryland.\n\nJohn Ingrum and Phebe Burney are buried at Belton, a few miles away (S343). Their parents were early Missouri settlers from Tennessee and North Carolina. Swen and Hilda Bernard now have birthplaces in Sweden to search (S344).\n\nThe two couples are strong matches. The generations before them come from family links on Find a Grave and are marked probable."
+  },
+  "85": {
+   "number": 85,
+   "date": "2026-12-28",
+   "title": "A newspaper family: Robert Lindsey and Harriet Dawson",
+   "sourceRefs": [
+    "S345",
+    "S346",
+    "S347"
+   ],
+   "personRefs": [
+    "agnes-weinsheimer-lang",
+    "anne-pope-dawson",
+    "benjamin-dawson",
+    "daniel-duval",
+    "harriette-dawson-lindsey",
+    "john-p-weinsheimer",
+    "john-pope-travel-writer",
+    "lucy-claiborne-duval",
+    "lucy-duval-pope",
+    "lucy-fox-pope",
+    "nathaniel-pope-1729",
+    "robert-lindsey-ky",
+    "samuel-duval",
+    "william-albert-lindsey"
+   ],
+   "summary": "William Albert Lindsey's parents ran newspapers. Robert R. Lindsey published the Clinton Republican at Wilmington, Ohio, and died in Kentucky in 1852, when William was a month old. Harriet is said to have carried on his paper and then edited her own (S345).\n\nHarriet's family leads back to Virginia, probably through her mother Anne Pope, whose father John wrote a book of frontier travels in 1792 (S346). John P. Weinsheimer's death and burial were also found (S347)."
   }
  }
 }
