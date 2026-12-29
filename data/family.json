@@ -10559,6 +10559,10 @@
     [
      "Died (S304)",
      "24 February 1955, Chicago; a railroad car inspector living in Cicero. The record gives his birth as 1 May 1887, his grave 1888."
+    ],
+    [
+     "Brought his sister home (S442)",
+     "In January 1924 he signed an affidavit of support for Marja, who had left Chicago in 1905, and sent the money for her passage. He was a naturalized citizen by then."
     ]
    ],
    "parents": [
@@ -10612,6 +10616,10 @@
     [
      "Married (S304)",
      "Wojciech (George) Orwat, in Cook County, when she was 19 and he 23, about 1912-1913."
+    ],
+    [
+     "Her own handwriting (S442)",
+     "When an investigator showed her the passport photograph, she wrote and signed a note saying it was 'immediately recognized by me as my husbands sister'. Image: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DZ-CHKF"
     ]
    ],
    "parents": [
@@ -13493,7 +13501,7 @@
    "name": "Frank (Franciszek) Orwat",
    "branch": "hort",
    "relation": "George Orwat's father; Jessica's great-great-grandfather",
-   "note": "b. 1865, Austrian Poland · in Chicago by 1900 · living 1920, Cicero, Illinois",
+   "note": "b. probably 16 Jul 1865, Bagienica, Austrian Poland · in Chicago by 1900 · farming at Bagienica 1924",
    "prob": true,
    "facts": [
     [
@@ -13509,30 +13517,49 @@
      "After Anna's death in 1902 he married Maryanna Pacanowska and had more children, among them John Stanislaus (1904) and Joseph Frank (1908-1969)."
     ],
     [
-     "Next to find",
-     "His death, and his baptism in Poland. One candidate was baptized at Dabrowa Tarnowska on 16 July 1865, son of Michael and Anna."
+     "Baptism, probable (S443)",
+     "16 July 1865, house 19, Bagienica, son of Michael Orwat and Anna Chłopek. His death has not been found."
+    ],
+    [
+     "Back to Poland (S442)",
+     "His daughter swore in 1924 that he took her there in 1905, returned to America in 1906 and came home in 1920."
+    ],
+    [
+     "Second family in Poland (S443)",
+     "Wladyslaw, his son with Maria Pacanowska, was born in Poland in 1914 and died in Chicago in 1987."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    75
+    75,
+    123
    ],
-   "parents": [],
+   "parents": [
+    "michael-orwat",
+    "anna-chlopek-orwat"
+   ],
    "sameAs": null,
    "spouses": [
     "anna-orwat"
    ],
-   "summary": "Frank Orwat brought his family from Austrian Poland to Chicago in the mid-1890s. He was widowed in 1902 and was living with his son George in Cicero in 1920.",
-   "linkNotes": []
+   "summary": "Frank Orwat went to Chicago from the village of Bagienica in the 1890s. He was widowed in 1902. He took his small daughter Marja home in 1905, went back to America in 1906, and returned to Poland for good, as far as is known, in 1920. In 1924 he was farming at Bagienica.",
+   "linkNotes": [
+    {
+     "parent": "michael-orwat + anna-chlopek-orwat",
+     "rule": "Probable: name, age and home village agree",
+     "from": "S443",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "anna-orwat": {
    "id": "anna-orwat",
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Anna Orwat",
+   "name": "Anna (Gura) Orwat",
    "branch": "hort",
    "relation": "George Orwat's mother; Jessica's great-great-grandmother",
    "note": "b. about 1863-1865, Austrian Poland · d. 17 Dec 1902, Chicago",
@@ -13547,22 +13574,27 @@
      "17 December 1902, Chicago, aged 39."
     ],
     [
-     "Still open",
-     "Her maiden name."
+     "Maiden name, probable (S443)",
+     "Gura, from her daughter Mary's marriage record."
+    ],
+    [
+     "Her youngest child (S442)",
+     "Marja, born 25 August 1901, sixteen months before Anna died."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    75
+    75,
+    123
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "frank-orwat"
    ],
-   "summary": "Anna came to Chicago from Austrian Poland with her husband Frank Orwat and died there in 1902, when her son George was in his teens.",
+   "summary": "Anna came to Chicago from Austrian Poland with her husband Frank Orwat and died there in December 1902. Her son George was in his teens and her daughter Marja was a baby. Her maiden name was probably Gura.",
    "linkNotes": []
   },
   "john-orwat-1895": {
@@ -35846,6 +35878,248 @@
    ],
    "summary": "Zygmunt Sajkowicz landed at New York in June 1913 on the Kaiserin Auguste Victoria. He was a weaver and factory worker at Norwich and Preston.",
    "linkNotes": []
+  },
+  "andrzej-orwat": {
+   "id": "andrzej-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Andrzej Orwat",
+   "branch": "hort",
+   "relation": "Frank Orwat's probable grandfather",
+   "note": "of the Dabrowa Tarnowska district, Poland · son born about 1819",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S443)",
+     "As father on Michael's marriage record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "franciszka-orwat"
+   ],
+   "summary": "Andrzej Orwat is known only from his son Michael's marriage record.",
+   "linkNotes": []
+  },
+  "franciszka-orwat": {
+   "id": "franciszka-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Franciszka Orwat",
+   "branch": "hort",
+   "relation": "Frank Orwat's probable grandmother",
+   "note": "of the Dabrowa Tarnowska district, Poland · son born about 1819",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S443)",
+     "As mother on Michael's marriage record. Her surname is garbled in the index."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "andrzej-orwat"
+   ],
+   "summary": "Franciszka was the wife of Andrzej Orwat.",
+   "linkNotes": []
+  },
+  "marcin-chlopek": {
+   "id": "marcin-chlopek",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Marcin Chłopek",
+   "branch": "hort",
+   "relation": "Frank Orwat's probable grandfather",
+   "note": "of the Dabrowa Tarnowska district, Poland · daughter born about 1825",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S443)",
+     "As father on Anna's marriage record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "marianna-lezon-chlopek"
+   ],
+   "summary": "Marcin Chłopek was the father of Anna, who married Michael Orwat.",
+   "linkNotes": []
+  },
+  "marianna-lezon-chlopek": {
+   "id": "marianna-lezon-chlopek",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Marianna (Leżoń) Chłopek",
+   "branch": "hort",
+   "relation": "Frank Orwat's probable grandmother",
+   "note": "of the Dabrowa Tarnowska district, Poland · daughter born about 1825",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S443)",
+     "As mother on Anna's marriage record, where her surname is written Lezoniowna, the form for an unmarried daughter of a Leżoń."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "marcin-chlopek"
+   ],
+   "summary": "Marianna Leżoń was the mother of Anna Chłopek.",
+   "linkNotes": []
+  },
+  "michael-orwat": {
+   "id": "michael-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael (Michał) Orwat",
+   "branch": "hort",
+   "relation": "Frank Orwat's probable father",
+   "note": "b. about 1819 · house 19, Bagienica, near Dabrowa Tarnowska, Poland",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S443)",
+     "Anna Chłopek, when he was 31 and she was 25."
+    ],
+    [
+     "Children (S443)",
+     "Baptized 1851 to 1868, several of them from house 19."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    123
+   ],
+   "parents": [
+    "andrzej-orwat",
+    "franciszka-orwat"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "anna-chlopek-orwat"
+   ],
+   "summary": "Michael Orwat raised his family at house 19 in Bagienica, a village in southern Poland that was then part of the Austrian Empire.",
+   "linkNotes": [
+    {
+     "parent": "andrzej-orwat + franciszka-orwat",
+     "rule": "Named as parents on the marriage record (index)",
+     "from": "S443",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "anna-chlopek-orwat": {
+   "id": "anna-chlopek-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna (Chłopek) Orwat",
+   "branch": "hort",
+   "relation": "Frank Orwat's probable mother",
+   "note": "b. about 1825 · house 19, Bagienica, near Dabrowa Tarnowska, Poland",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S443)",
+     "As mother in the baptisms of 1851 to 1868."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    123
+   ],
+   "parents": [
+    "marcin-chlopek",
+    "marianna-lezon-chlopek"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "michael-orwat"
+   ],
+   "summary": "Anna Chłopek married Michael Orwat at 25 and had at least seven children at Bagienica.",
+   "linkNotes": [
+    {
+     "parent": "marcin-chlopek + marianna-lezon-chlopek",
+     "rule": "Named as parents on the marriage record (index)",
+     "from": "S443",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "marja-orwat": {
+   "id": "marja-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Marja (Mary) Orwat",
+   "branch": "hort",
+   "relation": "George Orwat's sister",
+   "note": "b. 25 Aug 1901, Chicago · in Poland 1905-1924",
+   "prob": true,
+   "facts": [
+    [
+     "Her own words (S442)",
+     "'My father brought me to Poland in 1905 ... leaving me with my uncle.'"
+    ],
+    [
+     "Photograph",
+     "On her passport application: https://www.familysearch.org/ark:/61903/3:1:3QS7-99DZ-CSHG-4 (free FamilySearch sign-in)."
+    ],
+    [
+     "Later life, probable (S443)",
+     "Married Stanley J. Yesokaetious in Pennsylvania and was in Chicago in January 1930, when their baby son Joseph died there."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    123
+   ],
+   "parents": [
+    "frank-orwat",
+    "anna-orwat"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Marja was born in Chicago, lost her mother as a baby and was taken to her father's village in Poland at four. She stayed nineteen years. Her brother George and his wife Emily sent the money for her to come home in 1924.",
+   "linkNotes": [
+    {
+     "parent": "frank-orwat + anna-orwat",
+     "rule": "Named by Marja and by George in sworn statements",
+     "from": "S442",
+     "added": "2026-12-29"
+    }
+   ]
   }
  },
  "sources": {
@@ -43910,6 +44184,51 @@
    ],
    "url": null,
    "num": 441
+  },
+  "S442": {
+   "person": "Marja Orwat's passport file, Warsaw and Chicago, 1923-1924, with her photograph",
+   "relatedPerson": "Marja Orwat; Frank (Franciszek) Orwat; Anna Orwat; George Orwat; Emily (Bator) Orwat",
+   "clue": "Marja was born in Chicago on 25 August 1901 and baptized at St. John Cantius. At the American consulate in Warsaw on 27 March 1924 she swore: 'My father brought me to Poland in 1905. My mother died in the United States when I was two years old. My father returned to the United States in 1906 leaving me with my uncle. He came back to Poland in 1920.' Her father, Franciszek Orwat, was then farming at Bagienica, near Dabrowa. She had not been able to leave earlier because she 'had to help my step-mother at home' and had no money until her brother sent it. The brother was George Orwat of 4921 West 28th Street, Cicero, Illinois. He signed an affidavit of support in January 1924. When an investigator called with her photograph, George was out, and his wife Emily knew the face at once and wrote and signed a note saying so. The passport was approved on 12 August 1924. The file holds Marja's photograph and all three signatures.",
+   "type": "U.S. passport application with affidavits, page images read",
+   "citation": "U.S. passport applications, FamilySearch: application https://www.familysearch.org/ark:/61903/3:1:3QS7-99DZ-CSHV-T ; photograph and George's affidavit https://www.familysearch.org/ark:/61903/3:1:3QS7-99DZ-CSHG-4 and https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DZ-CHJZ ; Marja's statement https://www.familysearch.org/ark:/61903/3:1:3QS7-99DZ-CSHN-4 ; Emily's note https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DZ-CHKF . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This settles that George's father Frank went home to Poland, and names the village: Bagienica, where Emily Bator was also born. George and Emily came from the same place. The file also names an uncle, Wojciech Druszcz, of 834 Marshfield Avenue, Chicago, and a godfather, Adam Stefanczyk. It does not say how Druszcz was her uncle.",
+   "personRefs": [
+    "george-orwat",
+    "emily-orwat",
+    "frank-orwat",
+    "anna-orwat",
+    "marja-orwat"
+   ],
+   "url": null,
+   "num": 442
+  },
+  "S443": {
+   "person": "Frank Orwat's baptism and parents at Bagienica, and Anna's probable maiden name, Gura",
+   "relatedPerson": "Frank Orwat; Michael Orwat; Anna Chlopek; Anna Gura; Marja Orwat",
+   "clue": "(1) Franciscus Orwat was born and baptized on 16 July 1865 at house 19, Bagienica, in the parish of Dabrowa Tarnowska, son of Michael and Anna. (2) The couple's other children at Bagienica were Marianna (1851, and another in 1854), Stanislaw (1852), Teresa (1857), Jan (1862) and Marcin (1868). The 1852 and 1854 entries give Anna's maiden name as Chlopek. (3) Michael's marriage, when he was 31 and Anna 25, names his parents as Andrzej and Franciszka and hers as Marcin Chlopek and Marianna Lezon. (4) Mary A. Orwat, who married Stanley J. Yesokaetious in Pennsylvania, named her parents as Frank Orwat and Anna Gura. She was born in Chicago and was living there in 1930. (5) Wladyslaw (Walter) Orwat, born in Poland on 10 November 1914, died in Chicago on 2 February 1987, son of Franciszek and Maria Pacanowska.",
+   "type": "Parish, marriage and death record indexes",
+   "citation": "(1) https://www.familysearch.org/ark:/61903/1:1:6VQ2-G7J9 . (2) https://www.familysearch.org/ark:/61903/1:1:6VQ2-K1YR , https://www.familysearch.org/ark:/61903/1:1:6VQ2-Y4YQ , https://www.familysearch.org/ark:/61903/1:1:X596-C3R , https://www.familysearch.org/ark:/61903/1:1:X596-KRL , https://www.familysearch.org/ark:/61903/1:1:6VQ2-CG26 , https://www.familysearch.org/ark:/61903/1:1:6VQ2-BZL2 , https://www.familysearch.org/ark:/61903/1:1:X544-MFQ . (3) https://www.familysearch.org/ark:/61903/1:1:6VQJ-W48H . (4) https://www.familysearch.org/ark:/61903/1:1:Q2ZW-3T3P and https://www.familysearch.org/ark:/61903/1:1:N3WY-PR3 . (5) https://www.familysearch.org/ark:/61903/1:1:QV9K-6L1Z . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The 1865 baptism was found earlier but could not be used (S304). Marja's file (S442) now places Frank at the same village, and his age in the 1920 census, 54, fits July 1865 exactly. The 1900 census says May 1865, so this stays probable. Mary A. Orwat is probably Marja: no other Frank and Anna Orwat with a daughter born in Chicago has turned up. The index garbles Franciszka's surname as 'Okosmunder', so it is left out. No baptism of George and no marriage of Frank and Anna has been found.",
+   "personRefs": [
+    "frank-orwat",
+    "anna-orwat",
+    "george-orwat",
+    "marja-orwat",
+    "michael-orwat",
+    "anna-chlopek-orwat",
+    "andrzej-orwat",
+    "franciszka-orwat",
+    "marcin-chlopek",
+    "marianna-lezon-chlopek"
+   ],
+   "url": null,
+   "num": 443
   }
  },
  "businesses": {
@@ -46738,6 +47057,25 @@
     "zygmunt-sajkowicz"
    ],
    "summary": "For years the family's home was a word spelled three ways on three forms. It is Downary, a village now in Belarus. Church books from 1803 show it was a village of Kozaks, and the next one, Dewergi, a village of Woroniuks, the surname of the uncle Nicholas came to join (S440). Norwich had a small colony from the same place. In 1945 Nicholas stood up in court for a friend whose wife was a Woroniuk from Dewergi (S441). The books for the years when Nicholas and his father were born have not been found."
+  },
+  "123": {
+   "number": 123,
+   "date": "2026-12-29",
+   "title": "The sister left in Poland",
+   "sourceRefs": [
+    "S442",
+    "S443"
+   ],
+   "personRefs": [
+    "marja-orwat",
+    "george-orwat",
+    "emily-orwat",
+    "frank-orwat",
+    "anna-orwat",
+    "michael-orwat",
+    "anna-chlopek-orwat"
+   ],
+   "summary": "Marja Orwat was born in Chicago in 1901 and lost her mother as a baby. Her father Frank took her to his village in Poland when she was four and left her with an uncle. In 1924 her brother George and his wife Emily, Jessica's great-grandparents, paid to bring her back. The passport file has her photograph, George's signature and a note in Emily's own hand (S442). It also names the village, Bagienica, and that led to Frank's probable parents and grandparents (S443)."
   }
  }
 }
