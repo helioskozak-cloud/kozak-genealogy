@@ -15536,6 +15536,10 @@
     [
      "Died (S316)",
      "2 February 1889, when her daughter Anna was eight."
+    ],
+    [
+     "Named for her grandmother (S457)",
+     "Rosina Hubley, founder of the Patriot Daughters of Lancaster."
     ]
    ],
    "confirm": null,
@@ -15543,7 +15547,8 @@
    "childGroupInfo": null,
    "partRefs": [
     78,
-    81
+    81,
+    127
    ],
    "parents": [
     "sarah-hubley",
@@ -17943,6 +17948,10 @@
     [
      "In the book (S330)",
      "Named as Rosina's father."
+    ],
+    [
+     "Other child (S457)",
+     "James J. Hubley, a railroad man, died in January 1878, aged about 30."
     ]
    ],
    "confirm": null,
@@ -17951,13 +17960,23 @@
    "partRefs": [
     81
    ],
-   "parents": [],
+   "parents": [
+    "joseph-hubley-1789",
+    "rosina-weaver-hubley"
+   ],
    "sameAs": null,
    "spouses": [
     "sarah-hubley"
    ],
    "summary": "John A. Hubley married Sarah Young; he was gone from the household by 1860.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "joseph-hubley-1789 + rosina-weaver-hubley",
+     "rule": "His mother is named in the 1894 county biography; family cemetery lot",
+     "from": "S457",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "jacob-bushong-1767": {
    "id": "jacob-bushong-1767",
@@ -36987,6 +37006,288 @@
    ],
    "summary": "Rachel Young was probably the wife of Thomas Gilmore of Easton.",
    "linkNotes": []
+  },
+  "dietrich-stumpf": {
+   "id": "dietrich-stumpf",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Dietrich Stumpf",
+   "branch": "other",
+   "relation": "Rosina Stumpf Hubley's father",
+   "note": "of Germany",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S458)",
+     "As Rosina's father. One grave memorial says she was born at Schwaigern in Württemberg."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Dietrich Stumpf is known only as the father of Rosina.",
+   "linkNotes": []
+  },
+  "michael-hubley": {
+   "id": "michael-hubley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael Hubley",
+   "branch": "other",
+   "relation": "John Hubley's father",
+   "note": "b. 28 Feb 1722, Germany · d. 17 May 1804, Lancaster, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "In the Revolution (S458)",
+     "Justice of the peace, presiding justice of the county courts and barrack-master."
+    ],
+    [
+     "Church (S458)",
+     "Served Trinity Lutheran as warden, elder and trustee for his last 43 years."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    127
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "rosina-stumpf-hubley"
+   ],
+   "summary": "Michael Hubley came from Germany as a boy and became a leading man in Lancaster.",
+   "linkNotes": []
+  },
+  "rosina-stumpf-hubley": {
+   "id": "rosina-stumpf-hubley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rosina (Stumpf) Hubley",
+   "branch": "other",
+   "relation": "John Hubley's mother",
+   "note": "b. 19 Aug 1718, Germany · d. 1803, Lancaster, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S458)",
+     "6 August 1745."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "dietrich-stumpf"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "michael-hubley"
+   ],
+   "summary": "Rosina Stumpf gave the family a first name that was still in use 170 years later.",
+   "linkNotes": [
+    {
+     "parent": "dietrich-stumpf",
+     "rule": "named in Harris's county biography",
+     "from": "S458",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "ludwig-lauman": {
+   "id": "ludwig-lauman",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ludwig Lauman",
+   "branch": "other",
+   "relation": "Maria Magdalena Lauman Hubley's father",
+   "note": "b. 5 May 1725 · d. 22 Mar 1797 · Lancaster, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Legislator (S458)",
+     "Elected to the Pennsylvania legislature in 1776."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Ludwig Lauman was a Lancaster merchant and a strong supporter of the Revolution.",
+   "linkNotes": []
+  },
+  "john-hubley-1747": {
+   "id": "john-hubley-1747",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Hubley",
+   "branch": "other",
+   "relation": "Joseph Hubley's probable father",
+   "note": "b. 25 Dec 1747, Lancaster, Pennsylvania · d. 1821, Lancaster",
+   "prob": true,
+   "facts": [
+    [
+     "1776 (S458)",
+     "Delegate to the convention that wrote Pennsylvania's first constitution."
+    ],
+    [
+     "1777 (S458)",
+     "Put in charge of army stores at Lancaster, he was authorized to set the shoemakers among the Hessian prisoners to work making shoes."
+    ],
+    [
+     "1787 (S458)",
+     "Member of the state convention that ratified the U.S. Constitution."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    127
+   ],
+   "parents": [
+    "michael-hubley",
+    "rosina-stumpf-hubley"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "maria-lauman-hubley"
+   ],
+   "summary": "John Hubley was a Lancaster lawyer who helped write Pennsylvania's constitution and voted in the convention that ratified the country's.",
+   "linkNotes": [
+    {
+     "parent": "michael-hubley + rosina-stumpf-hubley",
+     "rule": "named in Harris's county biography",
+     "from": "S458",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "maria-lauman-hubley": {
+   "id": "maria-lauman-hubley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maria Magdalena (Lauman) Hubley",
+   "branch": "other",
+   "relation": "Joseph Hubley's probable mother",
+   "note": "of Lancaster, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S458)",
+     "As John Hubley's wife."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "ludwig-lauman"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-hubley-1747"
+   ],
+   "summary": "Maria Magdalena Lauman married the lawyer John Hubley.",
+   "linkNotes": [
+    {
+     "parent": "ludwig-lauman",
+     "rule": "named in Harris's county biography",
+     "from": "S458",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "joseph-hubley-1789": {
+   "id": "joseph-hubley-1789",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Hubley",
+   "branch": "other",
+   "relation": "John A. Hubley's father",
+   "note": "b. 21 Feb 1789 · d. 11 Apr 1830 · Lancaster, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Innkeeper (S457)",
+     "Owned and ran the Swan Hotel in Lancaster."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    127
+   ],
+   "parents": [
+    "john-hubley-1747",
+    "maria-lauman-hubley"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rosina-weaver-hubley"
+   ],
+   "summary": "Joseph Hubley kept the Swan Hotel and died at 41.",
+   "linkNotes": [
+    {
+     "parent": "john-hubley-1747 + maria-lauman-hubley",
+     "rule": "Linked memorials; names fit. Probable",
+     "from": "S458",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "rosina-weaver-hubley": {
+   "id": "rosina-weaver-hubley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rosina (Weaver) Hubley",
+   "branch": "other",
+   "relation": "John A. Hubley's mother",
+   "note": "b. 25 Nov 1793 · d. 5 Feb 1875 · Lancaster, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Patriot Daughters (S457)",
+     "Founded the Patriot Daughters of Lancaster in April 1861 and was its president for the whole Civil War."
+    ],
+    [
+     "Gettysburg (S457)",
+     "The Patriot Daughters nursed the wounded at Christ Lutheran Church after the battle."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    127
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joseph-hubley-1789"
+   ],
+   "summary": "Rosina Weaver was widowed at 36, ran the Swan Hotel on her own, and in her late sixties founded a society that nursed the wounded of Gettysburg.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -45350,6 +45651,49 @@
    ],
    "url": null,
    "num": 456
+  },
+  "S457": {
+   "person": "Rosina Hubley, president of the Patriot Daughters of Lancaster",
+   "relatedPerson": "Rosina (Weaver) Hubley; Joseph Hubley; John A. Hubley; Rosina E. (Hubley) Herr",
+   "clue": "(1) A Lancaster County biographical record says Rosina E. Hubley, who married Dr. Martin L. Herr in 1870, was the daughter of John Hubley, and that 'her grandmother, Mrs. Rosina Hubley' was president of the Patriot Daughters during the war. (2) Rosina Weaver was born at Lancaster on 25 November 1793, married Joseph Hubley, owner of the Swan Hotel, in November 1814, and had three children, Edward, John and Mary. After Joseph died in 1830 she ran the hotel herself. Ten days after Fort Sumter she organized the Patriot Daughters of Lancaster, and she led it through the war. Its members went to Gettysburg after the battle and nursed the wounded in Christ Lutheran Church. She died on 5 February 1875. (3) Joseph, Rosina, their son Edward and John's widow Sarah share one family lot at Woodward Hill Cemetery. (4) James J. Hubley, a son of Mrs. Sarah Hubley, died at Lancaster on 24 January 1878, aged about 30.",
+   "type": "Published county biography; grave memorial biographies; cemetery lot",
+   "citation": "(1) Portrait and Biographical Record of Lancaster County (Chapman, 1894), Dr. Martin L. Herr, https://archive.org/details/portraitandbio00chap . (2) https://www.findagrave.com/memorial/300751236 ; the National Park Service has a page on her, seen in search results: https://www.nps.gov/gett/learn/historyculture/wills-house-virtual-identity-rosina-hubley-and-the-patriot-daughters-of-lancaster.htm . (3) https://www.findagrave.com/memorial/300748676 and https://www.findagrave.com/memorial/300748819 , Section I, Lot 121. (4) https://www.findagrave.com/memorial/206830006 , quoting the Lancaster Intelligencer. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The county biography was printed in Dr. Herr's lifetime and names the grandmother outright. It says John lived in Philadelphia and that Rosina was born there. John's own dates have not been found.",
+   "personRefs": [
+    "rosina-hubley-herr",
+    "john-a-hubley",
+    "sarah-hubley",
+    "martin-light-herr",
+    "joseph-hubley-1789",
+    "rosina-weaver-hubley"
+   ],
+   "url": null,
+   "num": 457
+  },
+  "S458": {
+   "person": "The Hubleys and Laumans of Lancaster in the Revolution",
+   "relatedPerson": "John Hubley; Maria Magdalena Lauman; Michael Hubley; Rosina Stumpf; Ludwig Lauman; Joseph Hubley",
+   "clue": "(1) John Hubley, son of Michael, was born at Lancaster on 25 December 1747 and married Maria Magdalena, daughter of Ludwig Lauman. He was a delegate to the convention of July 1776 that wrote Pennsylvania's constitution, sat on the Council of Safety, had charge of army stores at Lancaster with the rank of major, and in 1787 was a member of the state convention that ratified the U.S. Constitution. (2) Michael Hubley, born in Germany on 28 February 1722, landed at Philadelphia with his father as a boy, married Rosina, daughter of Dietrich Stumpf, on 6 August 1745, was presiding justice of the county and barrack-master in the Revolution, and died on 17 May 1804. (3) Ludwig Lauman, a merchant, born 5 May 1725, was elected to the Pennsylvania legislature in 1776 and died on 22 March 1797. (4) Joseph Hubley's grave memorial, 21 February 1789 to 11 April 1830, is linked to John as his father. (5) John's brother Adam was a major in the 10th Pennsylvania Regiment and later a state senator.",
+   "type": "Published county biographies; linked grave memorials",
+   "citation": "(1) (2) (3) (5) Alexander Harris, A Biographical History of Lancaster County (1872), pp. 321-323 and 366-367, https://archive.org/details/biographicalhist00harr . (4) https://www.findagrave.com/memorial/300748676 and https://www.findagrave.com/memorial/36084626 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The one step resting on contributors is that Joseph was John's son. It fits: Joseph named a son Edward Shippen Hubley, and John had studied law under Edward Shippen. The book spells the Stumpf name 'Strumpf', and dates John's death 21 January 1821 where the memorial has 21 June. It also prints Michael's arrival as 1832 for 1732.",
+   "personRefs": [
+    "john-hubley-1747",
+    "maria-lauman-hubley",
+    "michael-hubley",
+    "rosina-stumpf-hubley",
+    "dietrich-stumpf",
+    "ludwig-lauman",
+    "joseph-hubley-1789"
+   ],
+   "url": null,
+   "num": 458
   }
  },
  "businesses": {
@@ -48245,6 +48589,23 @@
     "anne-stillwell-britton"
    ],
    "summary": "Clifford Brittain's ancestor William went to New Brunswick as a Loyalist. Three of his brothers fought against him, and his sister probably married James Moody, the Loyalist spy who escaped from George Washington's camp (S453). The family had come from Staten Island, where a Britton was a justice in 1703 (S454)."
+  },
+  "127": {
+   "number": 127,
+   "date": "2026-12-29",
+   "title": "The Hubleys of Lancaster",
+   "sourceRefs": [
+    "S457",
+    "S458"
+   ],
+   "personRefs": [
+    "rosina-hubley-herr",
+    "rosina-weaver-hubley",
+    "joseph-hubley-1789",
+    "john-hubley-1747",
+    "michael-hubley"
+   ],
+   "summary": "Rosina Hubley Herr was named for her grandmother, who organized the Patriot Daughters of Lancaster ten days after Fort Sumter and sent them to nurse the wounded at Gettysburg (S457). Rosina's probable great-grandfather, John Hubley, helped write Pennsylvania's constitution in 1776 and sat in the convention that ratified the U.S. Constitution in 1787 (S458)."
   }
  }
 }
