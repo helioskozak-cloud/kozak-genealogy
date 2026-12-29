@@ -22107,6 +22107,10 @@
     [
      "Will (S351)",
      "Written 1751, proved 1759."
+    ],
+    [
+     "Parents, probably (S461)",
+     "William Reed and Esther Thompson of Weymouth."
     ]
    ],
    "confirm": null,
@@ -22115,13 +22119,23 @@
    "partRefs": [
     87
    ],
-   "parents": [],
+   "parents": [
+    "william-reed-1639",
+    "esther-thompson-reed"
+   ],
    "sameAs": null,
    "spouses": [
     "josiah-allen-1677"
    ],
    "summary": "Mary Read was widowed by 1736 and wrote her own will in 1751.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-reed-1639 + esther-thompson-reed",
+     "rule": "named unmarried in William's 1705 will; his Bridgewater land; daughters Esther and Sarah; probable",
+     "from": "S461",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "experience-mitchell": {
    "id": "experience-mitchell",
@@ -37632,6 +37646,216 @@
      "added": "2026-12-29"
     }
    ]
+  },
+  "william-reade-weymouth": {
+   "id": "william-reade-weymouth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Reade",
+   "branch": "other",
+   "relation": "William Reed's father",
+   "note": "sailed 1635 · d. 1651-1658, Weymouth, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Crossing (S461)",
+     "On the Assurance of London, from Gravesend, in 1635."
+    ],
+    [
+     "Office (S461)",
+     "Represented Weymouth at the General Court in 1636 and 1638."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "avis-deacon-reade"
+   ],
+   "summary": "William Reade was one of the first settlers of Weymouth.",
+   "linkNotes": []
+  },
+  "avis-deacon-reade": {
+   "id": "avis-deacon-reade",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Avis (Deacon) Reade",
+   "branch": "other",
+   "relation": "William Reed's mother",
+   "note": "b. about 1616 · living 1663, Weymouth, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Crossing (S461)",
+     "On the Alice in July 1635, aged 19."
+    ],
+    [
+     "As a widow (S461)",
+     "In 1658 the town let her take in a garden plot from the swamp before her house."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-reade-weymouth"
+   ],
+   "summary": "Avis Deacon crossed the Atlantic at 19 and married William Reade soon after.",
+   "linkNotes": []
+  },
+  "mary-cooke-thompson": {
+   "id": "mary-cooke-thompson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Cooke) Thompson",
+   "branch": "other",
+   "relation": "Esther Thompson Reed's mother",
+   "note": "b. about 1626, Plymouth · d. 21 Mar 1715, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "A family story (S461)",
+     "That one June she twice walked more than thirteen miles to meeting at Plymouth, carrying a baby, and home again the same day."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "francis-cooke",
+    "hester-mahieu-cooke"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-thompson-plymouth"
+   ],
+   "summary": "Mary Cooke was born at Plymouth to a Mayflower passenger.",
+   "linkNotes": [
+    {
+     "parent": "francis-cooke + hester-mahieu-cooke",
+     "rule": "published family genealogy; probable for this family",
+     "from": "S461",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "john-thompson-plymouth": {
+   "id": "john-thompson-plymouth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Thompson",
+   "branch": "other",
+   "relation": "Esther Thompson Reed's father",
+   "note": "d. 16 Jun 1696, Middleborough, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "King Philip's War (S461)",
+     "His log house, thirteen miles west of Plymouth, was burned."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-cooke-thompson"
+   ],
+   "summary": "John Thompson settled inland from Plymouth and lost his house in the war of 1675-76.",
+   "linkNotes": []
+  },
+  "william-reed-1639": {
+   "id": "william-reed-1639",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Reed",
+   "branch": "other",
+   "relation": "Mary Read Allen's probable father",
+   "note": "b. 15 Oct 1639, Weymouth, Massachusetts · d. 1705-1706",
+   "prob": true,
+   "facts": [
+    [
+     "Office (S461)",
+     "Constable in 1675 and several times selectman."
+    ],
+    [
+     "Will (S461)",
+     "26 October 1705, naming three sons and five daughters."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-reade-weymouth",
+    "avis-deacon-reade"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "esther-thompson-reed"
+   ],
+   "summary": "William Reed held land on both sides of the road from the Hingham line, and part of a sawmill at Bridgewater.",
+   "linkNotes": [
+    {
+     "parent": "william-reade-weymouth + avis-deacon-reade",
+     "rule": "published family genealogy; probable for this family",
+     "from": "S461",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "esther-thompson-reed": {
+   "id": "esther-thompson-reed",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Esther (Thompson) Reed",
+   "branch": "other",
+   "relation": "Mary Read Allen's probable mother",
+   "note": "m. 1675 · d. by Sep 1706, Weymouth, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Grandfather (S461)",
+     "Francis Cooke of the Mayflower."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-thompson-plymouth",
+    "mary-cooke-thompson"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "william-reed-1639"
+   ],
+   "summary": "Esther Thompson was a granddaughter of Francis Cooke. She died between her husband's will and its proving.",
+   "linkNotes": [
+    {
+     "parent": "john-thompson-plymouth + mary-cooke-thompson",
+     "rule": "published family genealogy; probable for this family",
+     "from": "S461",
+     "added": "2026-12-29"
+    }
+   ]
   }
  },
  "sources": {
@@ -46085,6 +46309,31 @@
    ],
    "url": null,
    "num": 460
+  },
+  "S461": {
+   "person": "Mary Read of Bridgewater was probably a great-granddaughter of the Mayflower's Francis Cooke",
+   "relatedPerson": "Mary (Read) Allen; William Reed; Esther Thompson; William Reade; Avis Deacon; John Thompson; Mary Cooke; Francis Cooke",
+   "clue": "(1) William Reed of Weymouth wrote his will on 26 October 1705. It leaves twenty pounds each to five daughters, among them 'my Daughter Mary Reed', so she was not yet married, and leaves his sons land and part of a sawmill at Bridgewater. (2) Mary Read married Josiah Allen at Bridgewater on 25 December 1707 and had daughters named Esther and Sarah, the names of William Reed's wife and youngest daughter. (3) William Reed married Esther Thompson in 1675. She was a daughter of John Thompson and Mary Cooke, and Mary Cooke was a daughter of Francis Cooke of the Mayflower. (4) William was a son of William Reade, who sailed from Gravesend on the Assurance in 1635 and settled at Weymouth, and Avis Deacon, who sailed on the Alice the same month, aged 19.",
+   "type": "Published family genealogy with the will printed in full, and local history",
+   "citation": "John Ludovicus Reed, The Reed Genealogy: Descendants of William Reade of Weymouth, Massachusetts, https://archive.org/details/reedgenealogydes01reed , pages 1 to 14; Nahum Mitchell, History of the Early Settlement of Bridgewater, https://archive.org/details/historyofearlyset00mitcch , Allen section 5. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No record states Mary's parents. Mitchell guessed 'perhaps' a daughter of Micah Read. The Mayflower Descendant, volume 40, pages 197 to 199, is reported to argue for William and Esther, partly because Mary's brother William settled Josiah Allen's estate; that article was not read directly. The Mayflower Society would need its own documents.",
+   "personRefs": [
+    "mary-read-allen",
+    "josiah-allen-1677",
+    "francis-cooke",
+    "hester-mahieu-cooke",
+    "william-reade-weymouth",
+    "avis-deacon-reade",
+    "mary-cooke-thompson",
+    "john-thompson-plymouth",
+    "william-reed-1639",
+    "esther-thompson-reed"
+   ],
+   "url": null,
+   "num": 461
   }
  },
  "businesses": {
