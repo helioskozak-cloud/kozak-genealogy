@@ -23438,7 +23438,7 @@
    "name": "George Chandler",
    "branch": "hort",
    "relation": "Immigrant ancestor of the Chandlers of Chester County",
-   "note": "of Great Hodge, Wiltshire, England · d. at sea about 1687",
+   "note": "chr. 8 Apr 1633, Wilcot, Wiltshire, England · d. at sea, 13 Dec 1687",
    "prob": false,
    "facts": [
     [
@@ -23465,15 +23465,19 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Jane Chandler",
+   "name": "Jane (Smith) Chandler",
    "branch": "hort",
    "relation": "George Chandler's wife",
-   "note": "of Wiltshire, England, and Chester County, Pennsylvania",
+   "note": "b. about 1639, Wiltshire, England · m. 3 May 1669 · living 1713, Pennsylvania",
    "prob": false,
    "facts": [
     [
      "Named (S356)",
      "In the published genealogy."
+    ],
+    [
+     "Later marriages (S470)",
+     "William Hawkes, then James Bayliss by October 1695."
     ]
    ],
    "confirm": null,
@@ -23487,7 +23491,7 @@
    "spouses": [
     "george-chandler-wiltshire"
    ],
-   "summary": "Jane arrived in Pennsylvania a widow with children to raise. Her maiden name is not given here.",
+   "summary": "Jane Smith landed in Pennsylvania as a widow with seven children. She married twice more and outlived her son George's 1713 will.",
    "linkNotes": []
   },
   "george-chandler-1671": {
@@ -23839,13 +23843,23 @@
    "partRefs": [
     89
    ],
-   "parents": [],
+   "parents": [
+    "henry-hollingsworth-seagoe",
+    "katheran-hollingsworth"
+   ],
    "sameAs": null,
    "spouses": [
     "ann-ree-hollingsworth"
    ],
    "summary": "Valentine Hollingsworth, a Quaker, came from Ireland in 1682, months after William Penn, and sat in the first Pennsylvania Assembly.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "henry-hollingsworth-seagoe + katheran-hollingsworth",
+     "rule": "local history of Seagoe; probable",
+     "from": "S469",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "ann-ree-hollingsworth": {
    "id": "ann-ree-hollingsworth",
@@ -23869,13 +23883,22 @@
    "partRefs": [
     89
    ],
-   "parents": [],
+   "parents": [
+    "nicholas-ree"
+   ],
    "sameAs": null,
    "spouses": [
     "valentine-hollingsworth"
    ],
    "summary": "Ann Ree married Valentine Hollingsworth in 1655 and died in Ireland, before the family left.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "nicholas-ree",
+     "rule": "named in published accounts; probable",
+     "from": "S469",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "thomas-hollingsworth-1661": {
    "id": "thomas-hollingsworth-1661",
@@ -28212,13 +28235,23 @@
    "partRefs": [
     99
    ],
-   "parents": [],
+   "parents": [
+    "original-brown",
+    "jane-brooke-brown"
+   ],
    "sameAs": null,
    "spouses": [
     "nathaniel-pope-1660"
    ],
    "summary": "Jane Browne lived to about 80.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "original-brown + jane-brooke-brown",
+     "rule": "named as daughter in her father's 1698 will, as abstracted",
+     "from": "S468",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "john-pope-1695": {
    "id": "john-pope-1695",
@@ -28432,13 +28465,22 @@
    "partRefs": [
     99
    ],
-   "parents": [],
+   "parents": [
+    "philip-whitehead"
+   ],
    "sameAs": null,
    "spouses": [
     "william-claiborne-romancoke"
    ],
    "summary": "One of Elizabeth's sons was named Philip Whitehead Claiborne.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "philip-whitehead",
+     "rule": "published biography; first name not stated; probable",
+     "from": "S471",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "nathaniel-hollingsworth-1755": {
    "id": "nathaniel-hollingsworth-1755",
@@ -35754,11 +35796,23 @@
    "partRefs": [
     116
    ],
-   "parents": [],
+   "parents": [
+    "david-cecil-stamford",
+    "alice-dicons-cecil"
+   ],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "jane-heckington-cecil"
+   ],
    "summary": "Richard Cecil was sheriff of Northamptonshire. His son William became Lord Burghley, chief minister to Queen Elizabeth I.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "david-cecil-stamford + alice-dicons-cecil",
+     "rule": "standard accounts",
+     "from": "S472",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "robert-wingfield-upton": {
    "id": "robert-wingfield-upton",
@@ -35801,7 +35855,8 @@
     116
    ],
    "parents": [
-    "richard-cecil"
+    "richard-cecil",
+    "jane-heckington-cecil"
    ],
    "sameAs": null,
    "spouses": [
@@ -35813,6 +35868,12 @@
      "parent": "richard-cecil",
      "rule": "Named as parents in a published genealogy",
      "from": "S427",
+     "added": "2026-12-29"
+    },
+    {
+     "parent": "jane-heckington-cecil",
+     "rule": "wife of Richard Cecil in the standard accounts",
+     "from": "S472",
      "added": "2026-12-29"
     }
    ]
@@ -40191,6 +40252,429 @@
     "john-bent-weyhill"
    ],
    "summary": "Edith Bent outlived her husband by 13 years.",
+   "linkNotes": []
+  },
+  "original-brown": {
+   "id": "original-brown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Original Brown",
+   "branch": "hort",
+   "relation": "Jane (Browne) Pope's father",
+   "note": "will proved 27 Apr 1698, Westmoreland County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S468)",
+     "His will names his wife and four children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-brooke-brown"
+   ],
+   "summary": "Original Brown owned pistols, bayonets and books. His unusual first name passed to two grandsons.",
+   "linkNotes": []
+  },
+  "jane-brooke-brown": {
+   "id": "jane-brooke-brown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Brooke) Brown",
+   "branch": "hort",
+   "relation": "Jane (Browne) Pope's mother",
+   "note": "b. before 1648 · living 1702, Westmoreland County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S468)",
+     "First the wife of a Mr. Higdon, then of Original Brown."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "henry-brooke-westmoreland"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "original-brown"
+   ],
+   "summary": "Jane Brooke came to Virginia as a small child and was married at least twice.",
+   "linkNotes": [
+    {
+     "parent": "henry-brooke-westmoreland",
+     "rule": "family report from land patents; probable",
+     "from": "S468",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "henry-brooke-westmoreland": {
+   "id": "henry-brooke-westmoreland",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Brooke",
+   "branch": "hort",
+   "relation": "Jane (Brooke) Brown's father",
+   "note": "of Maryland by 1641 · land in Westmoreland County, Virginia, 1650",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S468)",
+     "He patented land beside Nathaniel Pope in 1650."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Henry Brooke, a shipwright, settled in Maryland and then crossed the Potomac to Virginia.",
+   "linkNotes": []
+  },
+  "henry-hollingsworth-seagoe": {
+   "id": "henry-hollingsworth-seagoe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Hollingsworth",
+   "branch": "hort",
+   "relation": "Valentine Hollingsworth's father",
+   "note": "of Seagoe parish, County Armagh, Ireland, 1632",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S469)",
+     "In the local history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "katheran-hollingsworth"
+   ],
+   "summary": "Henry Hollingsworth was probably an English settler in the Plantation of Ulster.",
+   "linkNotes": []
+  },
+  "katheran-hollingsworth": {
+   "id": "katheran-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Katheran Hollingsworth",
+   "branch": "hort",
+   "relation": "Valentine Hollingsworth's mother",
+   "note": "of Seagoe parish, County Armagh, Ireland, 1632",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S469)",
+     "In the local history. Her maiden name is uncertain."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-hollingsworth-seagoe"
+   ],
+   "summary": "Katheran seems to have had one son, Valentine, who took his family to Pennsylvania 50 years later.",
+   "linkNotes": []
+  },
+  "nicholas-ree": {
+   "id": "nicholas-ree",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nicholas Ree",
+   "branch": "hort",
+   "relation": "Ann (Ree) Hollingsworth's father",
+   "note": "of Tanderagee, County Armagh, Ireland",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S469)",
+     "In the county biography page."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Nicholas Ree's daughter married into the Quaker Hollingsworths.",
+   "linkNotes": []
+  },
+  "philip-whitehead": {
+   "id": "philip-whitehead",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Philip Whitehead",
+   "branch": "hort",
+   "relation": "Elizabeth (Whitehead) Claiborne's father",
+   "note": "burgess for King William County, Virginia, 1723-1734",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S471)",
+     "In the published biography."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "richard-whitehead"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Philip Whitehead sat in Virginia's House of Burgesses. A grandson was given his full name.",
+   "linkNotes": [
+    {
+     "parent": "richard-whitehead",
+     "rule": "published biography; probable",
+     "from": "S471",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "richard-whitehead": {
+   "id": "richard-whitehead",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Whitehead",
+   "branch": "hort",
+   "relation": "Philip Whitehead's father",
+   "note": "of Gloucester County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S471)",
+     "In the published biography."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Richard Whitehead lived in Gloucester County, Virginia.",
+   "linkNotes": []
+  },
+  "jane-heckington-cecil": {
+   "id": "jane-heckington-cecil",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Heckington) Cecil",
+   "branch": "hort",
+   "relation": "Elizabeth (Cecil) Wingfield's mother",
+   "note": "of Bourne, Lincolnshire, England · d. Mar 1587",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S472)",
+     "Heiress of William Heckington."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-heckington"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "richard-cecil"
+   ],
+   "summary": "Jane Heckington lived to see her son William become the most powerful man in Queen Elizabeth's government.",
+   "linkNotes": [
+    {
+     "parent": "william-heckington",
+     "rule": "standard accounts",
+     "from": "S472",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "william-heckington": {
+   "id": "william-heckington",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Heckington",
+   "branch": "hort",
+   "relation": "Jane (Heckington) Cecil's father",
+   "note": "of Bourne, Lincolnshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S472)",
+     "In the standard accounts."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Heckington's daughter and heiress married Richard Cecil.",
+   "linkNotes": []
+  },
+  "david-cecil-stamford": {
+   "id": "david-cecil-stamford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sir David Cecil",
+   "branch": "hort",
+   "relation": "Richard Cecil's father",
+   "note": "b. about 1460, Welsh border · d. about 1540, Stamford, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S472)",
+     "Member of Parliament for Stamford five times from 1504."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "richard-ap-philip-seisyllt"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "alice-dicons-cecil"
+   ],
+   "summary": "David Cecil, a Welsh younger son, followed Henry Tudor and rose at court.",
+   "linkNotes": [
+    {
+     "parent": "richard-ap-philip-seisyllt",
+     "rule": "standard accounts",
+     "from": "S472",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "alice-dicons-cecil": {
+   "id": "alice-dicons-cecil",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alice (Dicons) Cecil",
+   "branch": "hort",
+   "relation": "Richard Cecil's mother",
+   "note": "of Stamford, Lincolnshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S472)",
+     "David Cecil's first wife."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-dicons-stamford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "david-cecil-stamford"
+   ],
+   "summary": "Alice Dicons was the grandmother of Lord Burghley.",
+   "linkNotes": [
+    {
+     "parent": "john-dicons-stamford",
+     "rule": "standard accounts",
+     "from": "S472",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "john-dicons-stamford": {
+   "id": "john-dicons-stamford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Dicons",
+   "branch": "hort",
+   "relation": "Alice (Dicons) Cecil's father",
+   "note": "of Stamford, Lincolnshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S472)",
+     "In the standard accounts."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Dicons lived at Stamford.",
+   "linkNotes": []
+  },
+  "richard-ap-philip-seisyllt": {
+   "id": "richard-ap-philip-seisyllt",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard ap Philip Seisyllt",
+   "branch": "hort",
+   "relation": "Sir David Cecil's father",
+   "note": "of Alt-yr-Ynys, on the border of Wales and England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S472)",
+     "In the standard accounts. Seisyllt became Cecil."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Richard's third son, David, left the Welsh border and founded the Cecil fortunes.",
    "linkNotes": []
   }
  },
@@ -48862,6 +49346,109 @@
    ],
    "url": null,
    "num": 467
+  },
+  "S468": {
+   "person": "Jane Browne Pope's parents: her father's 1698 will",
+   "relatedPerson": "Jane Browne Pope; Original Brown; Jane Brooke; Henry Brooke; Nathaniel Pope; William Wroe; Judith Brown Wroe",
+   "clue": "Original Brown of Westmoreland County, Virginia, made his will on 5 February 1697/8; it was proved on 27 April 1698. He left a chest of drawers to his daughter Jane Pope. To his daughter Mary, then under 16, he left an enslaved girl, listed among the furniture, whose name the abstract does not give. His wife Jane was his executor. In February 1702/3 Nathaniel Pope, a lawyer, deeded land to William Wroe and his wife Judith, Jane's sister, out of 'the Love I beare unto' them. Jane's mother was Jane Brooke, daughter of Henry Brooke, who patented land beside Nathaniel Pope the elder on 31 May 1650.",
+   "type": "Family-history report quoting wills, a deed and land patents",
+   "citation": "Combs &c. research report, Descendants of Jane Brooke Higdon Brown, https://combs-families.org/combs/assoc/original.htm , citing Fothergill, Westmoreland County Wills 1654-1800, and Virginia Land Patent Book 2:225. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The will names Jane Pope directly. Her mother's Brooke parentage is the report's reading of the records. The report is unsure who Henry Brooke's wife was when Jane was born, so no mother is entered for her.",
+   "personRefs": [
+    "jane-browne-pope",
+    "nathaniel-pope-1660",
+    "nathaniel-pope-immigrant",
+    "original-brown",
+    "jane-brooke-brown",
+    "henry-brooke-westmoreland"
+   ],
+   "url": null,
+   "num": 468
+  },
+  "S469": {
+   "person": "Valentine Hollingsworth's parents, and Ann Ree's father",
+   "relatedPerson": "Valentine Hollingsworth; Henry Hollingsworth; Katheran Hollingsworth; Ann Ree; Nicholas Ree",
+   "clue": "Henry Hollingsworth and his wife Katheran settled in Seagoe parish, County Armagh, during the Plantation of Ulster. Their son Valentine, born in 1632, inherited the house and farm and paid hearth tax in 1664. He married Ann Ree of Tanderagee, daughter of Nicholas Ree. She died in 1671 and was buried in the Friends' ground at Moyraverty. In June 1672 he married Ann Calvert.",
+   "type": "Local-history article and county biography page",
+   "citation": "(1) Craigavon Historical Society, https://craigavonhistoricalsociety.org.uk/rev/chapmanearlyemigrant.php ; (2) https://www.chester.pa-roots.com/biographies/hollingsworth_valentine.html . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The two pages disagree on whether the first marriage was in 1655 or 1656. Katheran's maiden name appears in online trees in two versions, so neither is entered.",
+   "personRefs": [
+    "valentine-hollingsworth",
+    "ann-ree-hollingsworth",
+    "henry-hollingsworth-seagoe",
+    "katheran-hollingsworth",
+    "nicholas-ree"
+   ],
+   "url": null,
+   "num": 469
+  },
+  "S470": {
+   "person": "Jane Chandler was probably Jane Smith",
+   "relatedPerson": "George Chandler; Jane Smith Chandler; Swithin Chandler; Ann Chandler",
+   "clue": "George Chandler was christened at Wilcot, Wiltshire, on 8 April 1633 and married Jane Smith at Wilsford, Wiltshire, on 3 May 1669. He died at sea on 13 December 1687. Jane and seven of their eight children reached Pennsylvania that winter. She married twice more, to William Hawkes and then, by October 1695, to James Bayliss. Her son George left her 5 pounds in his will of 1713. Swithin and Ann Chandler married in 1704 and had 12 or more children.",
+   "type": "Family association genealogy with sources listed",
+   "citation": "Chandler Family Association, Descendants of George Chandler 1633-1687, https://www.chandlerfamilyassociation.org/genealogy/family7b/d1.htm . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The association lists its sources; the marriage register was not read.",
+   "personRefs": [
+    "george-chandler-wiltshire",
+    "jane-chandler-wiltshire",
+    "swithin-chandler-sr",
+    "ann-chandler-swithin"
+   ],
+   "url": null,
+   "num": 470
+  },
+  "S471": {
+   "person": "Elizabeth Whitehead Claiborne's father",
+   "relatedPerson": "Elizabeth Whitehead Claiborne; Philip Whitehead; Richard Whitehead; William Claiborne of Romancoke",
+   "clue": "Philip Whitehead, son of Richard Whitehead of Gloucester County, Virginia, sat for King William County in the House of Burgesses from 1723 to 1726 and 1727 to 1734. A daughter of his married William Claiborne of Romancoke.",
+   "type": "Published biography",
+   "citation": "Tyler, Encyclopedia of Virginia Biography, volume 1 (1915), page 359, https://en.wikisource.org/wiki/Page:Encyclopedia_of_Virginia_Biography_volume_1.djvu/395 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The entry does not give the daughter's first name. Elizabeth's son Philip Whitehead Claiborne carried her father's full name, which supports the match.",
+   "personRefs": [
+    "elizabeth-whitehead-claiborne",
+    "william-claiborne-romancoke",
+    "philip-whitehead",
+    "richard-whitehead"
+   ],
+   "url": null,
+   "num": 471
+  },
+  "S472": {
+   "person": "The Cecils before Lord Burghley",
+   "relatedPerson": "Elizabeth Cecil Wingfield; Richard Cecil; Jane Heckington; William Heckington; David Cecil; Alice Dicons; John Dicons; Richard ap Philip Seisyllt",
+   "clue": "Richard Cecil, a royal page in 1517, was at the Field of the Cloth of Gold in 1520. He married Jane, daughter of William Heckington of Bourne, Lincolnshire. She lived as a widow for more than 30 years and died in March 1587. His father, Sir David Cecil, came from Alt-yr-Ynys on the Welsh border, joined Henry Tudor's cause and sat in Parliament for Stamford. David's first wife was Alice, daughter of John Dicons of Stamford. Elizabeth Cecil married Robert Wingfield of Upton in September 1555, with a puppet show at the wedding that her brother William helped pay for.",
+   "type": "Encyclopedia articles",
+   "citation": "Wikipedia: https://en.wikipedia.org/wiki/Richard_Cecil_(courtier) ; https://en.wikipedia.org/wiki/David_Cecil_(courtier) ; https://en.wikipedia.org/wiki/John_Wingfield_(MP) . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The Cecils are well recorded. Jessica's own link to them, through the Wingfields and Claypooles, remains probable.",
+   "personRefs": [
+    "richard-cecil",
+    "elizabeth-cecil-wingfield",
+    "robert-wingfield-upton",
+    "jane-heckington-cecil",
+    "william-heckington",
+    "david-cecil-stamford",
+    "alice-dicons-cecil",
+    "john-dicons-stamford",
+    "richard-ap-philip-seisyllt"
+   ],
+   "url": null,
+   "num": 472
   }
  },
  "businesses": {
