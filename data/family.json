@@ -719,6 +719,10 @@
     [
      "A citizen witness, 1945 (S441)",
      "On 17 August 1945 he signed as 'Mikolaj Kozak' of 103 Golden Street for Zygmunt Sajkowicz, whose wife Mary was a Woroniuk from Dewergi."
+    ],
+    [
+     "A citizen by 1929 (S478)",
+     "A note on his father's 1929 passenger list appears to say so. The citizenship paper itself has not been found."
     ]
    ],
    "confirm": null,
@@ -11253,6 +11257,14 @@
     [
      "Earlier Kozaks at Downary (S440)",
      "Jozef Kozak and Marianna Woroniuk married in 1829 and had a son Jozef at Downary on 4 January 1836. They are of the right age and place to be John's grandparents or great-uncle and aunt, but the books for 1844 to 1914 have not been found, so his parents are unknown."
+    ],
+    [
+     "At Ellis Island (S478)",
+     "A doctor noted 'senility', and he was let in to join a son who was a citizen. He was 5 feet 8 inches tall, with brown hair and blue eyes."
+    ],
+    [
+     "His wife's surname, two leads (S478)",
+     "He called Stanislaw Kozak of Downary his brother-in-law, so his wife may have been born a Kozak. She may instead have been a Woroniuk, like Nicholas's uncle."
     ]
    ],
    "confirm": null,
@@ -49639,6 +49651,23 @@
    ],
    "url": null,
    "num": 477
+  },
+  "S478": {
+   "person": "John Kozak at Ellis Island, 1929: the handwritten notes on his line",
+   "relatedPerson": "John Kozak; Nicholas Kozak; Stanislaw Kozak",
+   "clue": "Officials wrote over John's typed line on the 1929 passenger list: 'Son USC. Med Cert. Senility', and then 'Landing'. So a doctor certified the 67-year-old farmer as senile, a word then used for the ordinary weakness of old age, and he was let in. 'Son USC' appears to mean that his son was a United States citizen. The typed columns say he was 5 feet 8 inches tall with a medium complexion, brown hair and blue eyes, was in good health, and was coming to stay for good. The relative he left behind is typed as 'br.i.l. Stanislaw Kozak'.",
+   "type": "Passenger list, page image read",
+   "citation": "S.S. Hellig Olav, New York, 27 August 1929, list 11, line 7: https://www.familysearch.org/ark:/61903/3:1:33S7-95HC-H6L and https://www.familysearch.org/ark:/61903/3:1:33S7-95HC-H8G (free FamilySearch sign-in). Read 2026-12-29. See also S262.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The handwriting is faint. 'Senility' is written the same way on the line of an older widow just above him. If Nicholas was a citizen by 1929, his citizenship paper should exist from between 1918 and 1929; two text searches did not find it. Downary was full of Kozaks, so a brother-in-law named Kozak could be the brother of John's wife. That would make her a Kozak by birth. This is a possibility, not a finding.",
+   "personRefs": [
+    "john-kozak-wilno",
+    "grant-12"
+   ],
+   "url": null,
+   "num": 478
   }
  },
  "businesses": {
