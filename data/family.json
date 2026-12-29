@@ -889,6 +889,14 @@
     [
      "Other Byczkowskis near her (S477)",
      "Anastasia Byczkowska's daughter married a Woroniuk at Norwich in 1909. Pawel Byczkowski of New London came from Grabowo, or Hrabowo, near Nicholas's village. Their kinship to Anna is unproven."
+    ],
+    [
+     "A Byczkowska at Dewergi in 1932 (S480)",
+     "Feodora Byczkowska lived at Dewergi, next to Nicholas's village. Her daughter Mary, born there about 1895, came to New York in 1914, a year after Anna. She may have been Anna's sister or cousin. No record says so yet."
+    ],
+    [
+     "A Byczkowski beside Norwich (S480)",
+     "Nicolay Byczkowski, a cousin of a Bakszty man, lived at Fitchville in 1924 and later at Norwich. His parents were Fadei and Natalia. Anna's 1922 marriage record is still the one to get: it should name her parents."
     ]
    ],
    "confirm": null,
@@ -11304,6 +11312,10 @@
     [
      "Not searchable online (S242)",
      "No 1884 Lomza parish volume exists on the State Archives' site (gap 1836-1889), so Pawel and Adolfa's son Franciszek could not be read tonight."
+    ],
+    [
+     "A Paweł at Miastkowo in 1894 (S481)",
+     "A Paweł Ustasiewski and his wife Michalina Witkowska lost a two-year-old son there. Whether he was Frank's father is not known."
     ]
    ],
    "confirm": null,
@@ -49756,6 +49768,39 @@
    ],
    "url": null,
    "num": 479
+  },
+  "S480": {
+   "person": "Byczkowskis from the Kozak home villages: Feodora at Dewergi, and Nicolay of Fitchville",
+   "relatedPerson": "Anna (Byczkowska) Kozak",
+   "clue": "(1) On 14 July 1932 Mary Kowhan, 37, landed at New York from Gdynia with Sophie Kowhan, 8, and Helen Cohen, both born in New York. Mary was born at 'Zidewigi', and her nearest relative there was her mother, 'Feodora Byczkowska, Zidewigi, P. Baksty, Poland'. This fits Dewergi, near Bakszty, the Woroniuk village next to the Kozaks' Downary. Mary was going to her husband, Sam, of 1619 Bathgate Avenue, New York. In the 1930 Bronx census she is 36 and had come in 1914. (2) In late November 1924 Szymon Bucko and his wife, both 34, came back from Bakszty, where his mother lived. They were going to his cousin 'Mikolaj Byczkowski' at Fitchville, in Bozrah, next to Norwich. (3) Nicolay Bychkovsky and Elisaveta, both of Norwich, married at New Britain in February 1910. The Norwich register names his parents as Fadei Bychkovsky and Natalia Sokowolich. He is probably the Mike or Michael Bychkowsky of Norwich, whose wife was Elizabeth and whose son Theodore was born at Fitchville in 1924. The 1920 census gives Mike's birthplace as Vilna, Russia. He died at Norwich on 5 May 1971. (4) Pawel Byczkowsky of New London, from Grabowo, was a son of Daniel and Mary. Agafia Bychkovska, who married at Norwich in 1915, also had parents named Daniel and Mary, so she was probably his sister.",
+   "type": "Passenger lists and a town marriage register, page images; census and marriage index entries",
+   "citation": "(1) https://www.familysearch.org/ark:/61903/3:1:33S7-95DL-43Z and https://www.familysearch.org/ark:/61903/3:1:33SQ-G5DL-7B4 ; 1930 census https://www.familysearch.org/ark:/61903/1:1:X76Z-C85 . (2) https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PY-F93Q-1 and https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PY-F933-L . (3) https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9V5-K9PR ; 1920 census https://www.familysearch.org/ark:/61903/1:1:MCNR-W9X ; Theodore's draft card https://www.familysearch.org/ark:/61903/1:1:Q2CR-SYG7 . (4) https://www.familysearch.org/ark:/61903/1:1:QLM7-5CY8 . Free FamilySearch sign-in. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "None of these records names Anna. They show at least three Byczkowski families from her husband's home parish in New York and around Norwich. Mary was close to Anna in age, so Feodora is now one candidate for Anna's mother, beside Konstanty and Michalina of Wilno. Not found: Mary's own 1914 arrival or her marriage, either of which could name her father. Whether Byczkowska was Feodora's surname by marriage is assumed, not shown.",
+   "personRefs": [
+    "grant-13"
+   ],
+   "url": null,
+   "num": 480
+  },
+  "S481": {
+   "person": "A Paweł Ustasiewski at Miastkowo in 1894",
+   "relatedPerson": "Frank Ustaseski; Paul (Paweł) Ustaszewski",
+   "clue": "The Polish parish index has one entry with a father of the right name: Aleksander Ustasiewski, aged two, who died in Miastkowo parish in 1894, son of Paweł and Michalina Witkowska. Two marriages in the same parish use this spelling: Antoni in 1855 and Jakub in 1857. Frank's father was also a Paweł, but his mother was Adolpha. John Ustasiewski of Chicago, born at Miastkowo in 1877, was the son of a Paul too.",
+   "type": "Parish index search, spelling Ustasiewski",
+   "citation": "Geneteka, https://geneteka.genealodzy.pl , Podlaskie (10pl), births, marriages and deaths, 1855-1915, surname Ustasiewski: 1894 death act 83, Miastkowo. Searched 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "Paweł and Michalina could be a second marriage of Frank's father or a different couple. No birth of Frank was found under this spelling. Four FamilySearch text hits for Ustaszeski in North Carolina, Toledo, Massachusetts and Illinois were read, and none could be linked to the family.",
+   "personRefs": [
+    "frank-ustaseski",
+    "paul-ustaszewski"
+   ],
+   "url": null,
+   "num": 481
   }
  },
  "businesses": {
