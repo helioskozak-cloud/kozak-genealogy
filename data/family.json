@@ -7457,7 +7457,8 @@
     57,
     91,
     96,
-    112
+    112,
+    113
    ],
    "parents": [
     "noah-rockwell",
@@ -23773,15 +23774,19 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Margaret Rockwell",
+   "name": "Margaret (Bush) Rockwell",
    "branch": "other",
    "relation": "Joseph Rockwell's mother",
-   "note": "of Connecticut and Cornwallis, Nova Scotia",
+   "note": "probably b. 8 Feb 1717, Enfield, Connecticut · m. 5 Nov 1745, Somers · Cornwallis, Nova Scotia",
    "prob": false,
    "facts": [
     [
      "Named (S359)",
      "In the published history."
+    ],
+    [
+     "Maiden name found (S419)",
+     "The marriage record at Somers calls her Margaret Bush."
     ]
    ],
    "confirm": null,
@@ -23789,15 +23794,26 @@
    "childGroupInfo": null,
    "partRefs": [
     91,
-    96
+    96,
+    113
    ],
-   "parents": [],
+   "parents": [
+    "john-bush-enfield",
+    "hannah-bush-enfield"
+   ],
    "sameAs": null,
    "spouses": [
     "jonathan-rockwell"
    ],
-   "summary": "Margaret had most of her children before the move north. Her maiden name is not known.",
-   "linkNotes": []
+   "summary": "Margaret Bush married Jonathan Rockwell at Somers, Connecticut, in 1745. About 1761 they took their children to a new farm in Nova Scotia.",
+   "linkNotes": [
+    {
+     "parent": "john-bush-enfield + hannah-bush-enfield",
+     "rule": "The only Margaret Bush in the town records",
+     "from": "S419",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "joseph-rockwell-1751": {
    "id": "joseph-rockwell-1751",
@@ -24294,15 +24310,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    113
    ],
-   "parents": [],
+   "parents": [
+    "thomas-white-1701",
+    "sarah-miller-white"
+   ],
    "sameAs": null,
    "spouses": [
     "david-eaton-1729"
    ],
    "summary": "Deborah was a daughter of Thomas and Sarah (Miller) White of Coventry, Connecticut.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-white-1701 + sarah-miller-white",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S418",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "elijah-eaton-1763": {
    "id": "elijah-eaton-1763",
@@ -24524,7 +24551,8 @@
     97
    ],
    "parents": [
-    "esbon-sanford"
+    "esbon-sanford",
+    "mary-woodward-sanford"
    ],
    "sameAs": null,
    "spouses": [
@@ -24537,6 +24565,12 @@
      "rule": "published county history",
      "from": "S377",
      "added": "2026-12-28"
+    },
+    {
+     "parent": "mary-woodward-sanford",
+     "rule": "Local history",
+     "from": "S420",
+     "added": "2026-12-29"
     }
    ]
   },
@@ -25874,15 +25908,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    96
+    96,
+    113
    ],
-   "parents": [],
+   "parents": [
+    "simon-huntington",
+    "margaret-baret-huntington"
+   ],
    "sameAs": null,
    "spouses": [
     "ruth-rockwell-huntington"
    ],
    "summary": "Christopher Huntington's father died of smallpox on the voyage from England in 1633. Christopher became one of the founders of Norwich.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "simon-huntington + margaret-baret-huntington",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S421",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "ruth-rockwell-huntington": {
    "id": "ruth-rockwell-huntington",
@@ -25932,7 +25977,7 @@
    "name": "Rev. John Lothrop",
    "branch": "other",
    "relation": "Samuel Lothrop's father",
-   "note": "d. 8 Nov 1653, Massachusetts",
+   "note": "bapt. 20 Dec 1584, Etton, Yorkshire · d. 8 Nov 1653, Barnstable, Massachusetts",
    "prob": false,
    "facts": [
     [
@@ -25944,13 +25989,24 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    96
+    96,
+    113
    ],
-   "parents": [],
+   "parents": [
+    "thomas-lowthroppe",
+    "mary-lowthroppe"
+   ],
    "sameAs": null,
    "spouses": [],
    "summary": "John Lothrop led a banned church in London and was jailed for two years. He was freed in 1634 and became the first minister of Scituate, Massachusetts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-lowthroppe + mary-lowthroppe",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S421",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "samuel-lothrop": {
    "id": "samuel-lothrop",
@@ -27099,7 +27155,7 @@
    "name": "Capt. Esbon Sanford",
    "branch": "other",
    "relation": "Benjamin Sanford's father",
-   "note": "of Newport, Rhode Island, 1700s",
+   "note": "b. 20 Oct 1693, Rhode Island · d. 1743, Newport",
    "prob": true,
    "facts": [
     [
@@ -27111,13 +27167,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    97
+    97,
+    113
    ],
-   "parents": [],
+   "parents": [
+    "samuel-sanford-1635",
+    "susanna-spatchurst-sanford"
+   ],
    "sameAs": null,
-   "spouses": [],
-   "summary": "Esbon Sanford was said to descend from John Sanford, an early president of the Rhode Island colony.",
-   "linkNotes": []
+   "spouses": [
+    "mary-woodward-sanford"
+   ],
+   "summary": "Captain Esbon Sanford of Newport, Rhode Island, was a grandson of John Sanford, who was President there in 1653.",
+   "linkNotes": [
+    {
+     "parent": "samuel-sanford-1635 + susanna-spatchurst-sanford",
+     "rule": "Named as a son in his father's will",
+     "from": "S420",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "charles-palmeter": {
    "id": "charles-palmeter",
@@ -32516,7 +32585,7 @@
    "kind": "prose",
    "name": "Richard Warren",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
    "note": "b. about 1580, England · Mayflower passenger, 1620 · d. 1628, Plymouth",
    "prob": false,
    "facts": [
@@ -32546,7 +32615,7 @@
    "kind": "prose",
    "name": "Elizabeth (Walker) Warren",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 7th-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
    "note": "bapt. Sep 1583, Baldock, Hertfordshire, England · m. 14 Apr 1610, Great Amwell · at Plymouth from 1623",
    "prob": false,
    "facts": [
@@ -32576,7 +32645,7 @@
    "kind": "prose",
    "name": "Robert Bartlett",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
    "note": "came on the Anne, 1623 · d. 1676, Plymouth",
    "prob": false,
    "facts": [],
@@ -32601,7 +32670,7 @@
    "kind": "prose",
    "name": "Mary (Warren) Bartlett",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
    "note": "b. about 1610, England · came on the Anne, 1623 · Plymouth",
    "prob": false,
    "facts": [],
@@ -32636,7 +32705,7 @@
    "kind": "prose",
    "name": "Lydia (Bartlett) Barnaby",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandmother",
    "note": "b. 1647 or 1648, Plymouth",
    "prob": false,
    "facts": [
@@ -32676,7 +32745,7 @@
    "kind": "prose",
    "name": "James Barnaby",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandfather",
    "note": "of Plymouth, Massachusetts · d. about 1677",
    "prob": false,
    "facts": [],
@@ -32701,7 +32770,7 @@
    "kind": "prose",
    "name": "George Morton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
    "note": "m. 1612, Leiden, Holland · came on the Anne, 1623",
    "prob": false,
    "facts": [],
@@ -32726,7 +32795,7 @@
    "kind": "prose",
    "name": "Juliana (Carpenter) Morton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 7th-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
    "note": "daughter of Alexander Carpenter · m. 1612, Leiden, Holland",
    "prob": false,
    "facts": [
@@ -32754,7 +32823,7 @@
    "kind": "prose",
    "name": "Ephraim Morton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
    "note": "b. 1623 · of Plymouth",
    "prob": false,
    "facts": [],
@@ -32787,7 +32856,7 @@
    "kind": "prose",
    "name": "Ann (Cooper) Morton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
    "note": "m. 1644, Plymouth",
    "prob": false,
    "facts": [],
@@ -32810,7 +32879,7 @@
    "kind": "prose",
    "name": "Ephraim Kempton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
    "note": "at Plymouth, 1643 · d. 1645",
    "prob": false,
    "facts": [],
@@ -32831,7 +32900,7 @@
    "kind": "prose",
    "name": "Ephraim Kempton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
    "note": "of Scituate, Massachusetts · m. 1646",
    "prob": false,
    "facts": [],
@@ -32863,7 +32932,7 @@
    "kind": "prose",
    "name": "Thomas Rawlins",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
    "note": "of Scituate, Massachusetts",
    "prob": false,
    "facts": [],
@@ -32884,7 +32953,7 @@
    "kind": "prose",
    "name": "Joanna (Rawlins) Kempton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
    "note": "m. 1646, Scituate, Massachusetts",
    "prob": false,
    "facts": [],
@@ -32916,7 +32985,7 @@
    "kind": "prose",
    "name": "George Morton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandfather",
    "note": "b. 1645, Plymouth · m. 1664",
    "prob": false,
    "facts": [],
@@ -32949,7 +33018,7 @@
    "kind": "prose",
    "name": "Joanna (Kempton) Morton",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandmother",
    "note": "b. 1647 · m. 1664",
    "prob": false,
    "facts": [],
@@ -32982,7 +33051,7 @@
    "kind": "prose",
    "name": "Ruth (Morton) Barnaby",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 4th-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's 3rd-great-grandmother",
    "note": "b. 1676, Plymouth · m. 1696 · d. by 1710",
    "prob": false,
    "facts": [],
@@ -33017,7 +33086,7 @@
    "kind": "prose",
    "name": "Stephen Barnaby",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 4th-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's 3rd-great-grandfather",
    "note": "of Plymouth, Massachusetts · m. 1696 and 1710",
    "prob": false,
    "facts": [
@@ -33055,7 +33124,7 @@
    "kind": "prose",
    "name": "Timothy Barnaby",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 3rd-great-grandfather",
+   "relation": "Pauline Rockwell Skerry's great-great-grandfather",
    "note": "b. 1706, Plymouth, Massachusetts · Provincetown by 1728",
    "prob": false,
    "facts": [
@@ -33095,7 +33164,7 @@
    "kind": "prose",
    "name": "Martha Barnaby",
    "branch": "other",
-   "relation": "Pauline Rockwell Skerry's 3rd-great-grandmother",
+   "relation": "Pauline Rockwell Skerry's great-great-grandmother",
    "note": "of Provincetown, Massachusetts, 1728",
    "prob": false,
    "facts": [
@@ -33114,6 +33183,606 @@
     "timothy-barnaby"
    ],
    "summary": "Martha was the wife of Timothy Barnaby. A daughter's church record in Nova Scotia also names them both.",
+   "linkNotes": []
+  },
+  "elder-john-white": {
+   "id": "elder-john-white",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elder John White",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "note": "came on the Lyon, 1632 · Cambridge, Hartford and Hadley",
+   "prob": false,
+   "facts": [
+    [
+     "Voyage (S418)",
+     "He reached Boston on 16 September 1632 after twelve weeks aboard."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    113
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John White came to Massachusetts in 1632 and was one of the first settlers of Hartford, Connecticut.",
+   "linkNotes": []
+  },
+  "nathaniel-white-1629": {
+   "id": "nathaniel-white-1629",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Captain Nathaniel White",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandfather",
+   "note": "b. about 1629, England · of Middletown, Connecticut · last elected 1710",
+   "prob": false,
+   "facts": [
+    [
+     "Legislator (S418)",
+     "Elected eighty-five times over fifty years, when elections came twice a year."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    113
+   ],
+   "parents": [
+    "elder-john-white"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Nathaniel White was one of the founders of Middletown, Connecticut. His neighbors sent him to the legislature eighty-five times.",
+   "linkNotes": [
+    {
+     "parent": "elder-john-white",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S418",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "jacob-white-1665": {
+   "id": "jacob-white-1665",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jacob White",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 3rd-great-grandfather",
+   "note": "b. 10 May 1665, Middletown, Connecticut · d. 29 Mar 1738",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "nathaniel-white-1629"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "deborah-shepard-white"
+   ],
+   "summary": "Jacob White was a constable and selectman at Middletown.",
+   "linkNotes": [
+    {
+     "parent": "nathaniel-white-1629",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S418",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "deborah-shepard-white": {
+   "id": "deborah-shepard-white",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deborah (Shepard) White",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 3rd-great-grandmother",
+   "note": "b. about 1670 · m. 4 Feb 1692 · d. 8 Feb 1721, Middletown, Connecticut",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jacob-white-1665"
+   ],
+   "summary": "Deborah Shepard married Jacob White in 1692 and had ten children.",
+   "linkNotes": []
+  },
+  "william-miller-glastonbury": {
+   "id": "william-miller-glastonbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Miller",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 3rd-great-grandfather",
+   "note": "of Glastonbury, Connecticut",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Miller of Glastonbury was the father of Sarah White.",
+   "linkNotes": []
+  },
+  "thomas-white-1701": {
+   "id": "thomas-white-1701",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas White",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's great-great-grandfather",
+   "note": "b. 14 Aug 1701, Middletown · Lebanon and Coventry, Connecticut · living 1773",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    113
+   ],
+   "parents": [
+    "jacob-white-1665",
+    "deborah-shepard-white"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "sarah-miller-white"
+   ],
+   "summary": "Thomas White farmed on both sides of the Hop River in Connecticut and had thirteen children by two wives.",
+   "linkNotes": [
+    {
+     "parent": "jacob-white-1665 + deborah-shepard-white",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S418",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "sarah-miller-white": {
+   "id": "sarah-miller-white",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Miller) White",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's great-great-grandmother",
+   "note": "b. about 1700 · m. 23 Dec 1725 · d. 10 Aug 1736",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-miller-glastonbury"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "thomas-white-1701"
+   ],
+   "summary": "Sarah Miller died at 36, when her daughter Deborah was four.",
+   "linkNotes": [
+    {
+     "parent": "william-miller-glastonbury",
+     "rule": "Named as father in an indexed Connecticut record",
+     "from": "S418",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "jonathan-bush-enfield": {
+   "id": "jonathan-bush-enfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jonathan Bush",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 3rd-great-grandfather",
+   "note": "of Enfield, Connecticut, by 1685",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Jonathan Bush was one of the early settlers of Enfield.",
+   "linkNotes": []
+  },
+  "john-bush-enfield": {
+   "id": "john-bush-enfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Bush",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's great-great-grandfather",
+   "note": "b. Nov, probably 1685, Enfield · of Somers, 1736",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S419)",
+     "Farmer; the deeds say 'husbandman'."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "jonathan-bush-enfield"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "hannah-bush-enfield"
+   ],
+   "summary": "John Bush farmed at Enfield and Somers, Connecticut.",
+   "linkNotes": [
+    {
+     "parent": "jonathan-bush-enfield",
+     "rule": "Named as father in the town book",
+     "from": "S419",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "hannah-bush-enfield": {
+   "id": "hannah-bush-enfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah Bush",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's great-great-grandmother",
+   "note": "of Enfield, Connecticut, 1717",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S419)",
+     "Not found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-bush-enfield"
+   ],
+   "summary": "Hannah was the wife of John Bush of Enfield.",
+   "linkNotes": []
+  },
+  "john-sanford-president": {
+   "id": "john-sanford-president",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Sanford",
+   "branch": "other",
+   "relation": "?",
+   "note": "in Boston, 1631 · d. 1653, Portsmouth, Rhode Island",
+   "prob": false,
+   "facts": [
+    [
+     "Founder (S420)",
+     "He signed the Portsmouth compact in 1638."
+    ],
+    [
+     "President (S420)",
+     "Of Portsmouth and Newport, 1653."
+    ],
+    [
+     "Second wife (S420)",
+     "Bridget Hutchinson, daughter of Anne Hutchinson."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    113
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-webb-sanford"
+   ],
+   "summary": "John Sanford kept the cannon at Boston, then left with Anne Hutchinson's followers to found Portsmouth, Rhode Island. He was its President when he died.",
+   "linkNotes": []
+  },
+  "elizabeth-webb-sanford": {
+   "id": "elizabeth-webb-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Webb) Sanford",
+   "branch": "other",
+   "relation": "?",
+   "note": "sister of Henry Webb of Boston · d. by about 1637",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-sanford-president"
+   ],
+   "summary": "Elizabeth Webb was John Sanford's first wife. Her brother Henry left fifty pounds to each of her sons.",
+   "linkNotes": []
+  },
+  "samuel-sanford-1635": {
+   "id": "samuel-sanford-1635",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Sanford",
+   "branch": "other",
+   "relation": "?",
+   "note": "b. 14 Jul 1635 · d. 18 Mar 1713, Portsmouth, Rhode Island",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-sanford-president",
+    "elizabeth-webb-sanford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "susanna-spatchurst-sanford"
+   ],
+   "summary": "Samuel Sanford of Portsmouth named a long list of children in his will of 1709.",
+   "linkNotes": [
+    {
+     "parent": "john-sanford-president + elizabeth-webb-sanford",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S420",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "william-spatchurst": {
+   "id": "william-spatchurst",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Spatchurst",
+   "branch": "other",
+   "relation": "?",
+   "note": "of Bermuda",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Spatchurst and his wife Elizabeth lived in Bermuda.",
+   "linkNotes": []
+  },
+  "susanna-spatchurst-sanford": {
+   "id": "susanna-spatchurst-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susanna (Spatchurst) Sanford",
+   "branch": "other",
+   "relation": "?",
+   "note": "from Bermuda · d. 13 Nov 1723, Rhode Island",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-spatchurst"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "samuel-sanford-1635"
+   ],
+   "summary": "Susanna Spatchurst came from a Bermuda family. Her sister had married Samuel Sanford's brother.",
+   "linkNotes": [
+    {
+     "parent": "william-spatchurst",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S420",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-woodward-sanford": {
+   "id": "mary-woodward-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Woodward) Sanford",
+   "branch": "other",
+   "relation": "?",
+   "note": "of Newport, Rhode Island",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "esbon-sanford"
+   ],
+   "summary": "Mary Woodward's sons Encome, Benjamin, Joshua and Joseph all took up land in Nova Scotia.",
+   "linkNotes": []
+  },
+  "simon-huntington": {
+   "id": "simon-huntington",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Simon Huntington",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "note": "d. 1633, at sea, of smallpox",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    113
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-baret-huntington"
+   ],
+   "summary": "Simon Huntington died of smallpox on the voyage to Massachusetts and was buried at sea.",
+   "linkNotes": []
+  },
+  "margaret-baret-huntington": {
+   "id": "margaret-baret-huntington",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret (Baret) Huntington",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
+   "note": "probably of Norwich, England · Roxbury, Massachusetts, 1633",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "simon-huntington"
+   ],
+   "summary": "Margaret Huntington landed in Massachusetts in 1633 a new widow with her sons beside her.",
+   "linkNotes": []
+  },
+  "robert-lowthroppe": {
+   "id": "robert-lowthroppe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Lowthroppe",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "note": "of Cherry Burton, Yorkshire, England",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Robert Lowthroppe lived at Cherry Burton in the East Riding of Yorkshire.",
+   "linkNotes": []
+  },
+  "thomas-lowthroppe": {
+   "id": "thomas-lowthroppe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Lowthroppe",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "note": "b. Cherry Burton · of Etton, Yorkshire · will 5 Oct 1606",
+   "prob": false,
+   "facts": [
+    [
+     "Family (S421)",
+     "Three wives and more than twenty children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    113
+   ],
+   "parents": [
+    "robert-lowthroppe"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-lowthroppe"
+   ],
+   "summary": "Thomas Lowthroppe of Etton in Yorkshire sent several sons to university.",
+   "linkNotes": [
+    {
+     "parent": "robert-lowthroppe",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S421",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-lowthroppe": {
+   "id": "mary-lowthroppe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Lowthroppe",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "note": "buried 6 Jan 1589, Etton, Yorkshire",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S421)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-lowthroppe"
+   ],
+   "summary": "Mary, Thomas Lowthroppe's second wife, died when her son John was four.",
    "linkNotes": []
   }
  },
@@ -40674,6 +41343,92 @@
    ],
    "url": null,
    "num": 417
+  },
+  "S418": {
+   "person": "Deborah White Eaton back to Elder John White of Hartford",
+   "relatedPerson": "Deborah White Eaton; Thomas White; Sarah Miller White; Jacob White; Nathaniel White; John White",
+   "clue": "The White genealogy lists Deborah, born 19 May 1732, who married David Eaton in October 1751, with their son Elijah, born 29 May 1760. Her father Thomas, a farmer, moved in 1731 from Middletown to the north part of Lebanon, Connecticut. He was the son of Jacob White and Deborah Shepard, and Jacob was a son of Captain Nathaniel White. Nathaniel was elected to the Connecticut legislature eighty-five times, the last time at 81. His father, Elder John White, sailed on the Lyon in June 1632 and helped found Hartford. Connecticut's indexed records give the same parents for Deborah and for Thomas.",
+   "type": "Published genealogy, checked against indexed town records",
+   "citation": "Allyn S. Kellogg, 'Memorials of Elder John White' (1860): https://archive.org/details/memorialsofelder00kellrich . Deborah's marriage and parents: https://www.familysearch.org/ark:/61903/1:1:QLMW-FD88 ; birth: https://www.familysearch.org/ark:/61903/1:1:QP7B-DD1H . Thomas's parents: https://www.familysearch.org/ark:/61903/1:1:QLMW-FG3X . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book calls Sarah Miller 'probably' the daughter of William Miller of Glastonbury; the indexed Connecticut record names William Miller as her father. It found no proof of John White's English home.",
+   "personRefs": [
+    "deborah-white-eaton",
+    "elder-john-white",
+    "nathaniel-white-1629",
+    "jacob-white-1665",
+    "deborah-shepard-white",
+    "william-miller-glastonbury",
+    "thomas-white-1701",
+    "sarah-miller-white"
+   ],
+   "url": null,
+   "num": 418
+  },
+  "S419": {
+   "person": "Margaret Rockwell was Margaret Bush of Somers, Connecticut",
+   "relatedPerson": "Margaret Bush Rockwell; Jonathan Rockwell; John Bush; Hannah Bush; Joseph Rockwell",
+   "clue": "The Nova Scotia history left Margaret Rockwell's maiden name blank. The town records of Somers, Connecticut, fill it in: on 5 November 1745 'Jonathan Rockwell of Windsor & Margaret Bush of Somars' were married. Their sons Jonathan, 25 August 1746, and David, 22 May 1748, are recorded there, and Joseph on 11 September 1751. Margaret, daughter of John and Hannah Bush, was born at Enfield, the parent town, on 8 February 1717. John Bush later lived at Somers. An early page of the Enfield book, partly torn, lists John as a son of Jonathan Bush.",
+   "type": "Printed town records and an indexed birth record",
+   "citation": "Francis O. Allen, 'The History of Enfield, Connecticut' (1900), vols. 2 and 3: https://archive.org/details/historyofenfield02alle and https://archive.org/details/historyofenfield03alle . Marriage, index: https://www.familysearch.org/ark:/61903/1:1:QP9X-ZHTF . Joseph's birth: https://www.familysearch.org/ark:/61903/1:1:F74R-6HQ . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The marriage is certain. That the bride was the Margaret born in 1717 is probable: she would have been 28, six years older than Jonathan, and no other Margaret Bush is in the books. Hannah's maiden name was not found.",
+   "personRefs": [
+    "margaret-rockwell-1723",
+    "jonathan-bush-enfield",
+    "john-bush-enfield",
+    "hannah-bush-enfield"
+   ],
+   "url": null,
+   "num": 419
+  },
+  "S420": {
+   "person": "Esbon Sanford and John Sanford, President in Rhode Island",
+   "relatedPerson": "Esbon Sanford; Samuel Sanford; John Sanford; Elizabeth Webb; Susanna Spatchurst",
+   "clue": "Austin's Rhode Island dictionary prints the will of Samuel Sanford of Portsmouth, dated 30 April 1709. It names sons Esbon, Endcome, Benjamin and Joshua among others, the same names Esbon gave his own sons. Samuel, born 14 July 1635, was the son of John Sanford and Elizabeth Webb. John was cannoneer of the fort at Boston, signed the compact that founded Portsmouth in 1638, and was President of Portsmouth and Newport in 1653. An indexed Newport record gives Benjamin's birth about 1733 with Esbon as father. The Avon River Heritage Society in Nova Scotia names Esbon and Mary Woodward as parents of four original grantees at Newport, Nova Scotia.",
+   "type": "Published genealogical dictionary, an indexed birth record and a local history page",
+   "citation": "John O. Austin, 'The Genealogical Dictionary of Rhode Island' (1887): https://archive.org/details/genealogicaldict00aust . Benjamin: https://www.familysearch.org/ark:/61903/1:1:4GHR-GT6Z . Heritage society: https://www.avonriverheritage.com/benjamin-sanford.html . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "John Sanford's second wife was Bridget Hutchinson, daughter of the banished preacher Anne Hutchinson. She was Samuel's stepmother, not his mother, so the family is linked to Anne Hutchinson by marriage and does not descend from her.",
+   "personRefs": [
+    "esbon-sanford",
+    "john-sanford-president",
+    "elizabeth-webb-sanford",
+    "samuel-sanford-1635",
+    "william-spatchurst",
+    "susanna-spatchurst-sanford",
+    "mary-woodward-sanford"
+   ],
+   "url": null,
+   "num": 420
+  },
+  "S421": {
+   "person": "The Huntington and Lothrop immigrants",
+   "relatedPerson": "Christopher Huntington; Simon Huntington; Margaret Baret; Rev. John Lothrop; Thomas Lowthroppe",
+   "clue": "The Huntington genealogy quotes the Roxbury church book: Margaret Huntington, a widow, came in 1633, and her husband had died of smallpox on the way. It calls her husband Simon and says he probably married Margaret Baret of Norwich, England. The Lothrop genealogy found Rev. John Lothrop's baptism at Etton, Yorkshire, on 20 December 1584, as a son of Thomas Lowthroppe, who left a will in 1606. John took his degrees at Cambridge, was curate at Egerton in Kent, and gave up his post in 1623 to lead an outlawed church in London. He died at Barnstable on 8 November 1653.",
+   "type": "Published genealogies quoting church registers and wills",
+   "citation": "E. B. Huntington, 'A Genealogical Memoir of the Huntington Family' (1863): https://archive.org/details/genealogicalmemo00hunt . E. B. Huntington, 'A Genealogical Memoir of the Lo-Lathrop Family' (1884): https://archive.org/details/genealogicalmemo1884hunt . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The name Simon rests on family tradition and Margaret's surname on the author's judgment. The author did not know the name of John Lothrop's first wife. His wife Anna, in the church book in 1635, was his second and not Samuel's mother.",
+   "personRefs": [
+    "christopher-huntington",
+    "john-lothrop-scituate",
+    "simon-huntington",
+    "margaret-baret-huntington",
+    "robert-lowthroppe",
+    "thomas-lowthroppe",
+    "mary-lowthroppe"
+   ],
+   "url": null,
+   "num": 421
   }
  },
  "businesses": {
@@ -43304,6 +44059,32 @@
     "george-morton-1623"
    ],
    "summary": "Clarence Skerry's side has its own Mayflower passenger. His mother Pauline Rockwell's grandmother was Lydia Barnaby, whose family left Plymouth for Provincetown, Connecticut and finally Nova Scotia. Published genealogies carry the Barnabys back to Richard Warren, who sailed in 1620 (S416). Clarence's wife, Marian Cook, very probably descends from three other passengers (S397). The Mortons and Kemptons of Plymouth join the tree too (S417)."
+  },
+  "113": {
+   "number": 113,
+   "date": "2026-12-29",
+   "title": "Pauline Rockwell's Connecticut and Rhode Island forebears",
+   "sourceRefs": [
+    "S418",
+    "S419",
+    "S420",
+    "S421"
+   ],
+   "personRefs": [
+    "pauline-skerry",
+    "margaret-rockwell-1723",
+    "deborah-white-eaton",
+    "thomas-white-1701",
+    "nathaniel-white-1629",
+    "elder-john-white",
+    "esbon-sanford",
+    "john-sanford-president",
+    "christopher-huntington",
+    "simon-huntington",
+    "john-lothrop-scituate",
+    "thomas-lowthroppe"
+   ],
+   "summary": "The families that moved to Nova Scotia about 1760 had deep New England roots. Margaret Rockwell's lost maiden name was Bush (S419). Deborah White's great-grandfather was elected to the Connecticut legislature eighty-five times (S418). The Sanfords go back to a President of the Rhode Island towns, who was Anne Hutchinson's son-in-law (S420). Simon Huntington died of smallpox at sea in 1633, and John Lothrop led an outlawed church in London (S421)."
   }
  }
 }
