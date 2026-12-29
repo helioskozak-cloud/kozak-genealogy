@@ -33486,7 +33486,7 @@
    "kind": "prose",
    "name": "John Sanford",
    "branch": "other",
-   "relation": "?",
+   "relation": "Benjamin Sanford's great-grandfather",
    "note": "in Boston, 1631 · d. 1653, Portsmouth, Rhode Island",
    "prob": false,
    "facts": [
@@ -33514,7 +33514,7 @@
    "spouses": [
     "elizabeth-webb-sanford"
    ],
-   "summary": "John Sanford kept the cannon at Boston, then left with Anne Hutchinson's followers to found Portsmouth, Rhode Island. He was its President when he died.",
+   "summary": "John Sanford kept the cannon at Boston, then helped found Portsmouth, Rhode Island, in 1638. He was its President when he died.",
    "linkNotes": []
   },
   "elizabeth-webb-sanford": {
@@ -33524,7 +33524,7 @@
    "kind": "prose",
    "name": "Elizabeth (Webb) Sanford",
    "branch": "other",
-   "relation": "?",
+   "relation": "Benjamin Sanford's great-grandmother",
    "note": "sister of Henry Webb of Boston · d. by about 1637",
    "prob": false,
    "facts": [],
@@ -33547,7 +33547,7 @@
    "kind": "prose",
    "name": "Samuel Sanford",
    "branch": "other",
-   "relation": "?",
+   "relation": "Benjamin Sanford's grandfather",
    "note": "b. 14 Jul 1635 · d. 18 Mar 1713, Portsmouth, Rhode Island",
    "prob": false,
    "facts": [],
@@ -33580,7 +33580,7 @@
    "kind": "prose",
    "name": "William Spatchurst",
    "branch": "other",
-   "relation": "?",
+   "relation": "Benjamin Sanford's great-grandfather",
    "note": "of Bermuda",
    "prob": false,
    "facts": [],
@@ -33601,7 +33601,7 @@
    "kind": "prose",
    "name": "Susanna (Spatchurst) Sanford",
    "branch": "other",
-   "relation": "?",
+   "relation": "Benjamin Sanford's grandmother",
    "note": "from Bermuda · d. 13 Nov 1723, Rhode Island",
    "prob": false,
    "facts": [],
@@ -33633,7 +33633,7 @@
    "kind": "prose",
    "name": "Mary (Woodward) Sanford",
    "branch": "other",
-   "relation": "?",
+   "relation": "Benjamin Sanford's mother",
    "note": "of Newport, Rhode Island",
    "prob": false,
    "facts": [],
@@ -44063,7 +44063,7 @@
   "113": {
    "number": 113,
    "date": "2026-12-29",
-   "title": "Pauline Rockwell's Connecticut and Rhode Island forebears",
+   "title": "Where the Nova Scotia families came from",
    "sourceRefs": [
     "S418",
     "S419",
@@ -44084,7 +44084,7 @@
     "john-lothrop-scituate",
     "thomas-lowthroppe"
    ],
-   "summary": "The families that moved to Nova Scotia about 1760 had deep New England roots. Margaret Rockwell's lost maiden name was Bush (S419). Deborah White's great-grandfather was elected to the Connecticut legislature eighty-five times (S418). The Sanfords go back to a President of the Rhode Island towns, who was Anne Hutchinson's son-in-law (S420). Simon Huntington died of smallpox at sea in 1633, and John Lothrop led an outlawed church in London (S421)."
+   "summary": "The families that moved to Nova Scotia about 1760 had deep New England roots. Three of Pauline Rockwell Skerry's lines went back further tonight. Margaret Rockwell's lost maiden name was Bush (S419). Deborah White's great-grandfather was elected to the Connecticut legislature eighty-five times (S418). Simon Huntington died of smallpox at sea in 1633, and John Lothrop led an outlawed church in London (S421). The Sanfords, forebears of Clarence Skerry's first wife, Lucy Bentley, go back to a President of the Rhode Island towns whose second wife was Anne Hutchinson's daughter (S420)."
   }
  }
 }
