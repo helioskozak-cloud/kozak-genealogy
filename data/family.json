@@ -678,8 +678,8 @@
      "FOUND. 'Nikola Kozak', 21, single, landed at Ellis Island on 22 April 1914 from Bremen on the S.S. Rhein. Home village and birthplace written 'Downary' (the same place as the 1917 draft card's 'Dogowzy'); nearest relative at home 'f[ather] Jan Kozak', Wilno; going to his uncle Majk (Mike) Woroniuk in Norwich, Conn. Read from the manifest image."
     ],
     [
-     "Village still to identify",
-     "'Downary' (manifest) / 'Dogowzy' (1917 draft card) / 'dovkary, Oshmiany' (another researcher's tree, unsourced, S250). An Oszmiana-district village is a lead, not a finding. Uncle Mike Woroniuk's own records may name the village."
+     "Spellings of the village",
+     "'Downary' on his 1914 manifest, 'Dewnary' on his father's in 1929, 'Dogowzy' on his Army record, and 'dovkary, Oshmiany' in another researcher's tree (S250)."
     ],
     [
      "Marriage, 26 November 1922, Norwich (S289)",
@@ -690,20 +690,24 @@
      "Nikola's 1914 manifest sends him to his 'uncle Majk Woroniuk, 386 ..., Norwich'. In February 1917 Michael Woroniuk, 36, lived at 386 North Main Street, Norwich: married, three dependents, a Russian subject who had served a year in the Russian infantry, working in the shipping room of a firearms factory. Same name, same street number: this is the uncle. His own arrival and village are not yet found. His own record is now separate: Michael (Majk) Woroniuk; a Norwich cluster of Woroniuk-like names is listed there, unproven as kin (S290)."
     ],
     [
-     "A village lead, unconfirmed",
-     "A Maria Woroniuk naturalized at Bridgeport gave her birthplace as 'Wies Devergi, Vilna' (village of Devergi, Wilno district), born 1903. 'Devergi' may be the same place Nikola wrote as 'Downary' and the Army wrote as 'Dogowzy'. Her link to Michael is not shown (FamilySearch 1:1:6RQ9-G9DX). Not adopted."
+     "The uncle's village, probable",
+     "Maria Woroniuk of Stratford came from 'Devergi, Vilna'. That is Dewergi, the village of the Woroniuks next to Downary (S440). No record yet names Michael's own birthplace."
     ],
     [
      "The village, confirmed twice (S248, S262)",
      "Nicholas wrote 'Downary' in 1914; his father Jan, emigrating in 1929, wrote 'Dewnary' as both birthplace and home. Two independent manifests 15 years apart name the same village in the Wilno region. Its modern name and location are not yet identified (another researcher's tree places it in Oszmiana district, S250, unsourced)."
     ],
     [
-     "Where Downary is, PROBABLE (S263, S264)",
-     "Nicholas's 'Downary' (1914) and his father's 'Dewnary' (1929) are very probably DOWNARY, a village now in the Bakshty village council of Ivye district, Grodno region, Belarus. Before 1918 it lay in Bakszty volost, Oszmiana district, Vilna province, which explains why every record says 'Wilno' and why another researcher's tree says 'Oshmiany, Vilna' (S263). A Connecticut Woroniuk, Alexander (b. 1882), was born in Bakszty itself (S264), so the uncle's family came from the same district. Probable: no record yet names Downary together with Bakszty or Oszmiana."
+     "The village found: Downary (S440, S441)",
+     "Downary, now in the Bakshty rural council, Ivye district, Grodno region, Belarus; before 1918 in the Oszmiana district of Vilna province. Church books show Kozak families living in this village from 1803 (S440). The next village, Dewergi, was full of Woroniuks, the surname of Nicholas's uncle. Neighbors at Norwich named both villages in their own papers (S441)."
     ],
     [
      "1930 census (S277)",
      "Arrival given as 1914 (his manifest is 22 April 1914, S248); Annie's as 1913."
+    ],
+    [
+     "A citizen witness, 1945 (S441)",
+     "On 17 August 1945 he signed as 'Mikolaj Kozak' of 103 Golden Street for Zygmunt Sajkowicz, whose wife Mary was a Woroniuk from Dewergi."
     ]
    ],
    "confirm": null,
@@ -713,7 +717,8 @@
     52,
     60,
     71,
-    101
+    101,
+    122
    ],
    "openQuestions": [
     {
@@ -740,7 +745,7 @@
     "john-kozak-wilno"
    ],
    "sameAs": null,
-   "summary": "Born 22 September 1893, recorded as Wilno (today's Vilnius, Lithuania). He was part of the Polish community around Divine Providence church in Norwich and died there on 8 March 1950. When and how he came to America has not been found. Drafted from 627 North Main Street, Greeneville, in 1917 as Mikolaj Kozak, he served in the U.S. Army at home until January 1919; his service record gives his birthplace as 'Dogowzy, Poland' and implies he was born in 1892. In 1920 he stood as a cousin of the bride at a Russian Orthodox wedding in Greeneville. His own 1942 draft card gives his birth as 22 September 1893 at Wilno, Poland, and the censuses of 1930 and 1940 show his widowed father, John Kozak, living with the family in Norwich.",
+   "summary": "Nicholas (Mikolaj) Kozak was born on 22 September 1893 at Downary, a village of Kozaks in the Wilno country, now in Belarus. He landed at New York in April 1914 and joined his uncle Michael Woroniuk in Norwich, Connecticut. He was drafted from Greeneville in 1917 and served in the U.S. Army at home until January 1919. He married Anna Byczkowska in 1922 and raised a family on Golden Street, where his widowed father John joined them in 1929. He belonged to the Polish community around Divine Providence church and died on 8 March 1950.",
    "altNames": [
     "Micholaj Kozak",
     "Mikolaj Kozak",
@@ -861,6 +866,10 @@
     [
      "Anna Byozkowska ruled out (S386)",
      "The Anna Byozkowska who married Joseph Majda in 1915 was a daughter of John and Petronella. She was a different woman and was not Amelia's sister."
+    ],
+    [
+     "Her surname near Nicholas's village (S440, S441)",
+     "Byczkowski men married Woroniuk women at Traby church in 1824, 1826 and 1827, and a Pawel Byczkowsky of New London came from 'Graboo', perhaps Grabowo near Bakszty. She may have come from the same few villages as Nicholas. No record yet names her birthplace."
     ]
    ],
    "confirm": null,
@@ -870,7 +879,8 @@
     52,
     60,
     71,
-    72
+    72,
+    122
    ],
    "parents": [],
    "sameAs": null,
@@ -11141,8 +11151,8 @@
      "His wife's name, and the proof of his death (a notice or register entry for 14 August 1941). His birth village is probably Downary (S263)."
     ],
     [
-     "Where Dewnary is, PROBABLE (S263)",
-     "Nicholas's 'Downary' (1914) and his father's 'Dewnary' (1929) are very probably DOWNARY, a village now in the Bakshty village council of Ivye district, Grodno region, Belarus. Before 1918 it lay in Bakszty volost, Oszmiana district, Vilna province, which explains why every record says 'Wilno' and why another researcher's tree says 'Oshmiany, Vilna' (S263). A Connecticut Woroniuk, Alexander (b. 1882), was born in Bakszty itself (S264), so the uncle's family came from the same district. Probable: no record yet names Downary together with Bakszty or Oszmiana."
+     "The village found: Downary (S440, S441)",
+     "Downary, now in the Bakshty rural council, Ivye district, Grodno region, Belarus; before 1918 in the Oszmiana district of Vilna province. Church books show Kozak families living in this village from 1803 (S440). The next village, Dewergi, was full of Woroniuks, the surname of Nicholas's uncle. Neighbors at Norwich named both villages in their own papers (S441)."
     ],
     [
      "No grave at St Nicholas (S295)",
@@ -11155,6 +11165,10 @@
     [
      "A lead to his wife's family (S385)",
      "Nicholas's uncle Michael Woroniuk was probably a son of Andrew and Catherine. If he was the brother of Nicholas's mother, she was a Woroniuk and they were her parents. The manifest does not say which kind of uncle he was, so this is only a lead."
+    ],
+    [
+     "Earlier Kozaks at Downary (S440)",
+     "Jozef Kozak and Marianna Woroniuk married in 1829 and had a son Jozef at Downary on 4 January 1836. They are of the right age and place to be John's grandparents or great-uncle and aunt, but the books for 1844 to 1914 have not been found, so his parents are unknown."
     ]
    ],
    "confirm": null,
@@ -11163,7 +11177,8 @@
    "partRefs": [
     71,
     72,
-    101
+    101,
+    122
    ],
    "parents": [],
    "sameAs": null,
@@ -12633,6 +12648,10 @@
     [
      "Probable marriage found (S385)",
      "Michael, 28, a mill hand, son of Andrew and Catherine, married Annie Rynkiewicz at Norwich on 22 February 1909. This replaces the earlier note that his wife had not been found. His age, trade and town all fit; no record yet states that he is the same man."
+    ],
+    [
+     "Probable home village (S440, S441)",
+     "Dewergi, beside Downary. About seventy Woroniuk babies were baptized from there between 1802 and 1837, and two Woroniuk women in Connecticut gave it as their birthplace."
     ]
    ],
    "confirm": null,
@@ -12641,7 +12660,8 @@
    "partRefs": [
     71,
     72,
-    101
+    101,
+    122
    ],
    "parents": [
     "andrew-woroniuk",
@@ -35754,6 +35774,78 @@
    ],
    "summary": "Mary Dobson is named with Agnes in the marriage record.",
    "linkNotes": []
+  },
+  "mary-woroniuk-sajkowicz": {
+   "id": "mary-woroniuk-sajkowicz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Woroniuk) Sajkowicz",
+   "branch": "kozak",
+   "relation": "Possible relative of Nicholas Kozak's uncle Michael",
+   "note": "b. 21 Feb 1896, Dewergi (now Belarus) · d. 8 Oct 1961, Norwich CT",
+   "prob": true,
+   "facts": [
+    [
+     "Village (S441)",
+     "'Dewargy, Poland' in her husband's citizenship papers: Dewergi, the Woroniuk village beside Downary."
+    ],
+    [
+     "Maiden name (S441)",
+     "Veronik and Veronick in two of her children's Social Security records; Voronuk on her memorial."
+    ],
+    [
+     "Burial",
+     "Divine Providence Cemetery, Norwich, the cemetery the Kozaks used."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    122
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "zygmunt-sajkowicz"
+   ],
+   "summary": "Mary Woroniuk came to America in 1913 from the village next to the Kozaks'. She married Zygmunt Sajkowicz at Seymour, Connecticut, in 1916 and settled in Norwich. Nicholas Kozak vouched for her husband when he became a citizen in 1945.",
+   "linkNotes": []
+  },
+  "zygmunt-sajkowicz": {
+   "id": "zygmunt-sajkowicz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Zygmunt Sajkowicz",
+   "branch": "kozak",
+   "relation": "Friend of Nicholas Kozak",
+   "note": "b. 25 Mar 1895, Zygmunciszki, Poland · d. 20 Mar 1976, Norwich CT",
+   "prob": false,
+   "facts": [
+    [
+     "Citizenship (S441)",
+     "He petitioned at Norwich in August 1945 with Nicholas Kozak as a witness and took the oath on 2 October 1945."
+    ],
+    [
+     "Birth date",
+     "25 March 1895 in his court papers; his memorial says 25 January 1897."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    122
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-woroniuk-sajkowicz"
+   ],
+   "summary": "Zygmunt Sajkowicz landed at New York in June 1913 on the Kaiserin Auguste Victoria. He was a weaver and factory worker at Norwich and Preston.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -43779,6 +43871,45 @@
    ],
    "url": null,
    "num": 439
+  },
+  "S440": {
+   "person": "Downary and Dewergi: the Kozak and Woroniuk villages in the parish books, 1802-1843",
+   "relatedPerson": "Nicholas Kozak; John (Jan) Kozak; Michael Woroniuk; Anna Byczkowska Kozak",
+   "clue": "The indexed church books of Traby and Bakszty show two neighboring villages with one main surname each. At Downary, where Nicholas and his father said they were born, Kozak babies were baptized from 1803 to 1837: children of Franciszek and Agata, of Jakub and Teresa, of Antoni and Marcela, of Jozef and Eufrozyna, and others. At Dewergi, also spelled Dowergi, there are about seventy Woroniuk baptisms from 1802 to 1837. The two families married: Jozef Kozak and Marianna Woroniuk in 1829, with a son Jozef born at Downary on 4 January 1836. Byczkowski men married Woroniuk women in the same church in 1824, 1826 and 1827. Other surnames in these books, such as Awizycz, Audziewicz, Bulko and Rynkiewicz, also turn up among the immigrants at Norwich, Connecticut.",
+   "type": "Church book index",
+   "citation": "Geneteka, Belarus section (22br), https://geneteka.genealodzy.pl/ : parishes Traby and Bakszty (Greek Catholic, later Orthodox), births, marriages and deaths for Kozak, Woroniuk and Byczkowski. Villages: https://radzima.net/en/miejsce/dewergi.html and https://www.radzima.net/pl/miejsce/downary_1.html , both now in the Bakshty rural council, Ivye district, Grodno region, Belarus. Read 2026-12-28 and 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "This is the volunteers' index, not the pages of the books. The books it covers stop for these families in 1843, about seventeen years before John Kozak was born, so no Kozak in them can yet be tied to him by name. They show where the family came from, not who John's parents were.",
+   "personRefs": [
+    "grant-12",
+    "john-kozak-wilno",
+    "michael-woroniuk",
+    "grant-13"
+   ],
+   "url": null,
+   "num": 440
+  },
+  "S441": {
+   "person": "Norwich neighbors from the same villages, in their citizenship papers, 1926-1945",
+   "relatedPerson": "Nicholas Kozak; Mary (Woroniuk) Sajkowicz; Zygmunt Sajkowicz; Michael Woroniuk; Anna Byczkowska Kozak",
+   "clue": "(1) On 17 August 1945 'Mikolaj Kozak' of 103 Golden Street, Norwich, swore as a citizen witness for Zygmunt Sajkowicz, whom he had known since 1940. Zygmunt's wife Mary was born at 'Dewargy, Poland' about 1897 and came in July 1913. They married at Seymour, Connecticut, on 25 January 1916. Social Security records of two of their children give her maiden name as Veronik and Veronick, and her grave says Voronuk: spellings of Woroniuk. (2) Joseph Stankewich of Norwich gave his wife's birthplace as 'Devergi, Bakszty, Poland'. This is the first record found that puts the village and Bakszty together. (3) Paul Baran of Norwich was born at 'Dewergi, Wilna' in the 1880s. (4) Stanislaw Lubszewicz of 12 White Street, Norwich, gave his wife Michalina's birthplace as 'Downary, Russia'. (5) Sergey Schemett of Norwich and his wife were both born at Bakszty. (6) Maria Woroniuk of Stratford was born in 1903 in the village of 'Devergi, Vilna'. (7) Pawel Byczkowsky of New London was born in 1878 at 'Graboo, Poland', which may be Grabowo, a district of Bakszty.",
+   "type": "Court naturalization files, computer transcripts; one file checked on the page image",
+   "citation": "New London County Superior Court, FamilySearch full-text images. (1) petition 8385: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMQ-K7C9-W and https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMQ-K7C9-Q (images read); Mary: https://www.familysearch.org/ark:/61903/1:1:6KMV-4VCL , https://www.familysearch.org/ark:/61903/1:1:6KMK-6NSQ , https://www.findagrave.com/memorial/11236749 . (2) https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM7-2S9M-W . (3) https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMQ-K2JJ . (4) https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMQ-2X9 . (5) https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMQ-K7HP-W . (6) Fairfield County, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-8W9M-H . (7) https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM7-L3MF . Bakszty's districts: https://kehilalinks.jewishgen.org/lida-District/bakshty.htm . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Mary's surname, village and closeness to Nicholas suggest she was kin to his uncle Michael Woroniuk. No record says how, and nearly everyone at Dewergi may have been a Woroniuk. She is not entered as a relative by blood. Nicholas's own citizenship file has not been found; the 1945 form says each witness was a citizen. Numbers 2 to 7 rest on computer transcripts.",
+   "personRefs": [
+    "grant-12",
+    "michael-woroniuk",
+    "grant-13",
+    "mary-woroniuk-sajkowicz",
+    "zygmunt-sajkowicz"
+   ],
+   "url": null,
+   "num": 441
   }
  },
  "businesses": {
@@ -46589,6 +46720,24 @@
     "michael-looney-1751"
    ],
    "summary": "A valley in southwest Virginia still carries the name of Absalom Looney, a probable ancestor of Jessica's. He hunted there around 1771 and hid in a cave (S439)."
+  },
+  "122": {
+   "number": 122,
+   "date": "2026-12-29",
+   "title": "The Kozak village, found",
+   "sourceRefs": [
+    "S440",
+    "S441"
+   ],
+   "personRefs": [
+    "grant-12",
+    "john-kozak-wilno",
+    "michael-woroniuk",
+    "grant-13",
+    "mary-woroniuk-sajkowicz",
+    "zygmunt-sajkowicz"
+   ],
+   "summary": "For years the family's home was a word spelled three ways on three forms. It is Downary, a village now in Belarus. Church books from 1803 show it was a village of Kozaks, and the next one, Dewergi, a village of Woroniuks, the surname of the uncle Nicholas came to join (S440). Norwich had a small colony from the same place. In 1945 Nicholas stood up in court for a friend whose wife was a Woroniuk from Dewergi (S441). The books for the years when Nicholas and his father were born have not been found."
   }
  }
 }
