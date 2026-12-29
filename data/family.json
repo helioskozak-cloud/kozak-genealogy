@@ -11493,7 +11493,8 @@
    "partRefs": [
     73,
     74,
-    85
+    85,
+    102
    ],
    "parents": [
     "robert-lindsey-ky",
@@ -12647,6 +12648,14 @@
     [
      "1850 census (S379)",
      "Aged 36 in Montgomery County, Kentucky, with Harriet and seven children."
+    ],
+    [
+     "Presses, debts and moves (S388)",
+     "He left Fayette County, Ohio, in May 1836 owing money on a printing press. He then lived at Cincinnati and Wilmington, Ohio, and at Mount Sterling, Kentucky. He mortgaged his press there in 1847."
+    ],
+    [
+     "His estate sale, 1852 (S388)",
+     "The newspaper, press, furniture and books were sold on 30 April 1852, seven weeks after he died. Harriet bought back much of the furniture."
     ]
    ],
    "confirm": null,
@@ -12654,14 +12663,15 @@
    "childGroupInfo": null,
    "partRefs": [
     74,
-    85
+    85,
+    102
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "harriette-dawson-lindsey"
    ],
-   "summary": "Robert Lindsey published newspapers in Wilmington, Ohio, and then in Mt. Sterling, Kentucky. He died at about 35, a month after his son William was born.",
+   "summary": "Robert Lindsey published newspapers in Ohio and then in Mount Sterling, Kentucky, usually in debt for the press. In 1836 he left one Ohio town with creditors after him. He died in 1852, a month after his son William was born, and his newspaper was sold with his furniture.",
    "linkNotes": []
   },
   "harriette-dawson-lindsey": {
@@ -12672,7 +12682,7 @@
    "name": "Harriet Claiborne (Dawson) Lindsey",
    "branch": "hort",
    "relation": "William Albert Lindsey's mother; Jessica's probable 4th-great-grandmother",
-   "note": "b. 1815 · of Ohio and Kentucky",
+   "note": "b. about June 1815, Virginia · of Ohio and Kentucky",
    "prob": true,
    "facts": [
     [
@@ -12682,6 +12692,10 @@
     [
      "Editor (S345)",
      "By her memorial, the Mt. Sterling Whig after 1852, the Kentucky Garland in 1854, and the Western Garland with her son Robert in 1856."
+    ],
+    [
+     "Parents proved (S387)",
+     "Her father's will names her as Harriet Claiborne. She and Robert sold her one-sixth share of his Ohio land in 1836. She was 12 years and 11 months old in May 1828, so she was born about June 1815."
     ]
    ],
    "confirm": null,
@@ -12689,7 +12703,8 @@
    "childGroupInfo": null,
    "partRefs": [
     74,
-    85
+    85,
+    102
    ],
    "parents": [
     "benjamin-dawson",
@@ -20577,13 +20592,18 @@
     [
      "Children (S346)",
      "Six daughters, born 1806 to about 1820."
+    ],
+    [
+     "His will (S387)",
+     "He left 1,000 acres in Logan County, Ohio, to his wife Ann and their six daughters. He was dead by October 1827. He also had older children, at least one from before this marriage."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    102
    ],
    "parents": [],
    "sameAs": null,
@@ -20601,19 +20621,24 @@
    "name": "Anne (Pope) Dawson",
    "branch": "hort",
    "relation": "Harriet Dawson Lindsey's mother",
-   "note": "b. about 1782, Virginia · d. Mar 1832, Fayette County, Ohio",
+   "note": "b. about 1782, Virginia · d. by about Mar 1832, Fayette County, Ohio",
    "prob": true,
    "facts": [
     [
      "Named in print (S346)",
      "On the title page of her father's 1792 book."
+    ],
+    [
+     "Widow in Ohio (S387)",
+     "She sold her 400 acres in Logan County in October 1827 while still in Virginia. Her will was proved in Fayette County, Ohio, in the February 1832 term."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    102
    ],
    "parents": [
     "john-pope-travel-writer",
@@ -34639,6 +34664,43 @@
    ],
    "url": null,
    "num": 386
+  },
+  "S387": {
+   "person": "Harriet Dawson's parents proved: Benjamin Dawson's will, two Ohio deeds and a partition suit",
+   "relatedPerson": "Harriet Claiborne Dawson; Robert R. Lindsey; Benjamin Dawson; Anne Pope Dawson",
+   "clue": "(1) Benjamin Dawson of Frederick County, Virginia, left his wife Ann 400 acres of her choice from a 1,000-acre survey in Logan County, Ohio. He left the rest to six daughters: Lucinda Ann, Eliza Pope, Caroline Amanda, Harriet Claiborne, Sarah Catharine and Maria Louisa. (2) Ann sold her 400 acres on 23 October 1827, and the deed cites his will. (3) On 1 August 1836 Robert R. Lindsey and his wife Harriet C., of Cincinnati, sold one sixth of the other 600 acres for $50. (4) In June 1836 a Fayette County court divided those 600 acres among the six sisters, and it names Robert R. Lindsey and his wife Harriet C. as holding one share. (5) In May 1828 Harriet was 12 years and 11 months old, so she was born about June 1815. (6) Ann's will was proved in Fayette County in the February 1832 term and names Harriet as one of two executors.",
+   "type": "Original will and deeds, read in FamilySearch's machine transcripts, and a compiler's court abstracts",
+   "citation": "Benjamin's will: Frederick County, Virginia, Will Book 17, page 250, https://www.familysearch.org/ark:/61903/3:1:3QS7-99P6-M3YQ . Ann's 1827 deed: Logan County, Ohio, deeds 1824-1828, page 474, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-TN1V . The Lindseys' 1836 deed: Logan County deeds 1834-1836, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CST8-895K . Court abstracts: 'Lindsey Dawson', pages 25-27, in a 1962 volume of McLean County, Illinois, records, https://www.familysearch.org/ark:/61903/3:1:3QHV-135R-LD and the next two images. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This proves what had rested on memorials (S345, S346). Items 4 to 6 come from the compiler's typed abstracts of the Fayette County books; the originals have not been read. The transcripts were made by a computer and garble some words ('Davison' for Dawson, 'Findley' for Lindsey), but the names of the daughters agree in the will, a published abstract of it and the court records. The compiler's page gives the 1828 guardianship as 1838, which cannot be right, because Harriet was married by 1836. Benjamin was dead by October 1827, though his will was not recorded until 1832 or 1833. Ann's memorial gives March 1832 for her death; the February court term suggests she died a little earlier. Benjamin also had older children: Amelia, who married Thomas Buck, John A., Mary S. Richardson and Benjamin A. P. Dawson. Amelia married in 1801, before Benjamin married Anne Pope, so she had a different mother. Benjamin's own parents are still not known.",
+   "personRefs": [
+    "harriette-dawson-lindsey",
+    "robert-lindsey-ky",
+    "benjamin-dawson",
+    "anne-pope-dawson",
+    "william-albert-lindsey"
+   ],
+   "url": null,
+   "num": 387
+  },
+  "S388": {
+   "person": "Robert R. Lindsey's printing presses, in court and deed books, 1835-1852",
+   "relatedPerson": "Robert R. Lindsey; Harriet Dawson Lindsey",
+   "clue": "(1) Fayette County, Ohio: Robert was already being sued in 1835. By 1 June 1836 creditors swore that he had 'absconded', and a complaint said he had 'gone to parts unknown'. An agent handed his printing press back to Samuel Lydy, who had sold it to him on credit. (2) By August 1836 he and Harriet were in Cincinnati. (3) Clinton County, Ohio: he was sued over notes in 1841 and bought 14 acres sold for taxes in 1844. (4) Mount Sterling, Kentucky: on 18 December 1847 he borrowed $246 against 'a certain printing press, types, stands and cases' used 'in printing a newspaper'. In September 1850 he pledged the household goods for a $100 note: six beds, five stoves, a lot of books, one cow, one sow and eight pigs. (5) After he died his estate was sold on 30 April 1852. The 'Kentucky Whig' newspaper and press went to John Scott. Harriet bought back much of the furniture. The books included Shakespeare and a life of Henry Clay.",
+   "type": "Original deeds, probate and court papers, read in FamilySearch's machine transcripts",
+   "citation": "Fayette County, Ohio, Common Pleas case files, 1835-1836: https://www.familysearch.org/ark:/61903/3:1:3QHK-NQZW-YQSF ; https://www.familysearch.org/ark:/61903/3:1:3QHK-NQZW-YQ1N ; https://www.familysearch.org/ark:/61903/3:1:3QHK-JQZW-Y78Q . Clinton County, Ohio: court record, https://www.familysearch.org/ark:/61903/3:1:3QHV-J3D4-SBHH ; deeds, page 330, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS4T-LS7L-X . Montgomery County, Kentucky: deeds, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-L97D-K and https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-L97F-2 ; estate sale, page 145, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DL-N9H1-C . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The transcripts were made by a computer and have not been checked word by word against the handwriting. A John Lindsey bought several things at the 1852 sale and may be a relative; nothing says how. An index entry shows the Cincinnati Type Foundry in a suit that was probably about type sold to him, but the page is a bare list, so it is not used here. The paper is called the Kentucky Whig here and the Mt. Sterling Whig in later accounts (S345). None of these papers names Robert's parents.",
+   "personRefs": [
+    "robert-lindsey-ky",
+    "harriette-dawson-lindsey"
+   ],
+   "url": null,
+   "num": 388
   }
  },
  "businesses": {
@@ -37019,6 +37081,23 @@
     "rosalie-woroniuk"
    ],
    "summary": "In 1914 Nicholas Kozak told the officers at Ellis Island that he was going to his uncle Michael Woroniuk in Norwich. Michael's marriage had never been found. The town's marriage book now shows a Michael of the right age and trade marrying Annie Rynkiewicz on 22 February 1909, and it names his parents: Andrew and Catherine (S385). The book's index had listed him under his father's first name. If Michael was the brother of Nicholas's mother, Andrew and Catherine would be Grant's great-great-great-grandparents. That last step is still unproven."
+  },
+  "102": {
+   "number": 102,
+   "date": "2026-12-28",
+   "title": "One sixth of six hundred acres",
+   "sourceRefs": [
+    "S387",
+    "S388"
+   ],
+   "personRefs": [
+    "harriette-dawson-lindsey",
+    "robert-lindsey-ky",
+    "benjamin-dawson",
+    "anne-pope-dawson",
+    "william-albert-lindsey"
+   ],
+   "summary": "Benjamin Dawson of Virginia left land in Ohio to his wife and six daughters. In 1836 his daughter Harriet and her husband Robert Lindsey sold her share, 'one sixth of six hundred' acres, for fifty dollars. That deed, the will and a court case prove that Harriet was Benjamin's daughter (S387). They needed the money: Robert was a newspaper publisher who had just left town owing for his printing press (S388). Harriet's family is the link from Jessica's probable Lindsey line to the Popes, DuVals and Claibornes of Virginia."
   }
  }
 }
