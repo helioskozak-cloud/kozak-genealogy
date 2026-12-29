@@ -36770,13 +36770,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "joseph-dorset-1681",
+    "elizabeth-poling-dorset"
+   ],
    "sameAs": null,
    "spouses": [
     "joseph-collins-middletown"
    ],
    "summary": "Rachel Dorset was the mother of Mary Collins Brittain.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "joseph-dorset-1681 + elizabeth-poling-dorset",
+     "rule": "published genealogy; her father's will",
+     "from": "S465",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "william-brittain-1723": {
    "id": "william-brittain-1723",
@@ -39768,6 +39778,101 @@
     "james-doughty-scituate"
    ],
    "summary": "Lydia Turner married James Doughty.",
+   "linkNotes": []
+  },
+  "james-dorset-bermuda": {
+   "id": "james-dorset-bermuda",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Dorset",
+   "branch": "other",
+   "relation": "Joseph Dorset's father",
+   "note": "from Bermuda · Middletown, New Jersey, 1677 · d. by 1721",
+   "prob": true,
+   "facts": [
+    [
+     "Rent, 1687 (S465)",
+     "'Received Nothing he is poor.'"
+    ],
+    [
+     "Office (S465)",
+     "Constable in 1688."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "James Dorset came from Bermuda and held more land than money.",
+   "linkNotes": []
+  },
+  "joseph-dorset-1681": {
+   "id": "joseph-dorset-1681",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Dorset",
+   "branch": "other",
+   "relation": "Rachel Dorset Collins's father",
+   "note": "b. 21 Apr 1681 · d. 12 Oct 1741, Middletown, New Jersey",
+   "prob": true,
+   "facts": [
+    [
+     "Will (S465)",
+     "Proved 29 October 1741. It leaves one son his long gun and another his cedar bedstead, and disposes of people he held in slavery."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "james-dorset-bermuda"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-poling-dorset"
+   ],
+   "summary": "Joseph Dorset farmed near Middletown and had seven children.",
+   "linkNotes": [
+    {
+     "parent": "james-dorset-bermuda",
+     "rule": "published genealogy; her father's will",
+     "from": "S465",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-poling-dorset": {
+   "id": "elizabeth-poling-dorset",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Poling) Dorset",
+   "branch": "other",
+   "relation": "Rachel Dorset Collins's mother",
+   "note": "b. 25 Oct 1679, Long Island, New York · d. 1759",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S465)",
+     "Joseph Dorset, July 1702."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joseph-dorset-1681"
+   ],
+   "summary": "Elizabeth Poling came from Long Island.",
    "linkNotes": []
   }
  },
@@ -48372,6 +48477,27 @@
    ],
    "url": null,
    "num": 464
+  },
+  "S465": {
+   "person": "The Dorsets of Middletown, New Jersey, came from Bermuda",
+   "relatedPerson": "Rachel (Dorset) Collins; Joseph Dorset; Elizabeth Poling; James Dorset; Joseph Collins",
+   "clue": "James Dorset came from Bermuda and was granted 202 acres near Middletown, New Jersey, in 1677. By 1690 he had more than 500 acres but little money: when rent was due in 1687, the collector wrote 'Received Nothing he is poor'. He was constable the next year and died by 1721. His eldest son Joseph (21 April 1681 to 12 October 1741) married Elizabeth Poling of Long Island in July 1702. Their daughter Rachel married Joseph Collins. Joseph Dorset's will, proved on 29 October 1741, names Rachel first among six children and shows that he held enslaved people.",
+   "type": "Published local genealogy printing wills and land records",
+   "citation": "John E. Stillwell, Historical and Genealogical Miscellany, vol. 3 (1914), Dorset of Monmouth County, pages 214 to 218, https://archive.org/details/historicalgeneal03instil . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book does not follow Rachel's own children. That Mary Collins, born 1724, was hers comes from the Brittain genealogy (S453).",
+   "personRefs": [
+    "rachel-dorset-collins",
+    "joseph-collins-middletown",
+    "mary-collins-brittain",
+    "james-dorset-bermuda",
+    "joseph-dorset-1681",
+    "elizabeth-poling-dorset"
+   ],
+   "url": null,
+   "num": 465
   }
  },
  "businesses": {
