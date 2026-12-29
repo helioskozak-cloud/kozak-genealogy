@@ -24658,21 +24658,36 @@
     [
      "Parents (S365)",
      "Norton and Rachel Claypoole, from his memorial."
+    ],
+    [
+     "Will (S378)",
+     "Made 10 December 1744, proved 9 May 1745. It names nine children, Elizabeth among them."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    93
+    93,
+    98
    ],
-   "parents": [],
+   "parents": [
+    "norton-claypoole",
+    "rachel-claypoole"
+   ],
    "sameAs": null,
    "spouses": [
     "sarah-shepheard-claypoole"
    ],
    "summary": "Jeremiah Claypoole was a justice of the peace in Sussex County, Delaware.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "norton-claypoole + rachel-claypoole",
+     "rule": "published genealogy; probable",
+     "from": "S378",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "sarah-shepheard-claypoole": {
    "id": "sarah-shepheard-claypoole",
@@ -24694,7 +24709,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    93
+    93,
+    98
    ],
    "parents": [],
    "sameAs": null,
@@ -24724,7 +24740,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    93
+    93,
+    98
    ],
    "parents": [],
    "sameAs": null,
@@ -24754,7 +24771,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    93
+    93,
+    98
    ],
    "parents": [
     "jeremiah-claypoole",
@@ -26790,6 +26808,206 @@
     "charles-palmeter"
    ],
    "summary": "Hannah's maiden name was Huntley.",
+   "linkNotes": []
+  },
+  "adam-claypoole": {
+   "id": "adam-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Claypoole",
+   "branch": "hort",
+   "relation": "Sir John Claypoole's father",
+   "note": "of Northborough, Northamptonshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S378)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    98
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "dorothy-wingfield-claypoole"
+   ],
+   "summary": "Adam Claypoole married into the Wingfields, a leading English family.",
+   "linkNotes": []
+  },
+  "dorothy-wingfield-claypoole": {
+   "id": "dorothy-wingfield-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Dorothy (Wingfield) Claypoole",
+   "branch": "hort",
+   "relation": "Sir John Claypoole's mother",
+   "note": "buried 7 Nov 1619, Northborough, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S378)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    98
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "adam-claypoole"
+   ],
+   "summary": "Dorothy was a niece of Lord Burghley, Queen Elizabeth I's chief minister, according to the Claypoole genealogy.",
+   "linkNotes": []
+  },
+  "sir-john-claypoole": {
+   "id": "sir-john-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sir John Claypoole",
+   "branch": "hort",
+   "relation": "Norton Claypoole's father",
+   "note": "bp. 13 Apr 1595 · d. about 1664, Northborough, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S378)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    98
+   ],
+   "parents": [
+    "adam-claypoole",
+    "dorothy-wingfield-claypoole"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-angell-claypoole"
+   ],
+   "summary": "John Claypoole sat in Parliament in the 1650s. His eldest son married Oliver Cromwell's daughter, and Cromwell knighted him.",
+   "linkNotes": [
+    {
+     "parent": "adam-claypoole + dorothy-wingfield-claypoole",
+     "rule": "published genealogy; probable",
+     "from": "S378",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "mary-angell-claypoole": {
+   "id": "mary-angell-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Angell) Claypoole",
+   "branch": "hort",
+   "relation": "Norton Claypoole's mother",
+   "note": "m. 1622 · of London",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S378)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    98
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sir-john-claypoole"
+   ],
+   "summary": "Mary was a daughter of William Angell of London. Three of her sons went to the American colonies.",
+   "linkNotes": []
+  },
+  "norton-claypoole": {
+   "id": "norton-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Norton Claypoole",
+   "branch": "hort",
+   "relation": "Jeremiah Claypoole's father",
+   "note": "came to Delaware 1678 · d. by Jun 1688, Sussex County, Delaware",
+   "prob": true,
+   "facts": [
+    [
+     "Land (S378)",
+     "In 1688 he bought the rights to 1,000 acres near Dover from a Native leader recorded as Christian."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    98
+   ],
+   "parents": [
+    "sir-john-claypoole",
+    "mary-angell-claypoole"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rachel-claypoole"
+   ],
+   "summary": "Norton Claypoole was a justice and one of three men chosen in 1683 to settle quarrels in his county. His brother John was Oliver Cromwell's son-in-law.",
+   "linkNotes": [
+    {
+     "parent": "sir-john-claypoole + mary-angell-claypoole",
+     "rule": "published genealogy; probable",
+     "from": "S378",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "rachel-claypoole": {
+   "id": "rachel-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rachel Claypoole",
+   "branch": "hort",
+   "relation": "Jeremiah Claypoole's mother",
+   "note": "came to Delaware 1681 · m. (2) Nehemiah Field, Dec 1689",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S378)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    98
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "norton-claypoole"
+   ],
+   "summary": "Rachel followed her husband from England with their son James. Her maiden name is not known.",
    "linkNotes": []
   }
  },
@@ -33460,6 +33678,31 @@
    ],
    "url": null,
    "num": 377
+  },
+  "S378": {
+   "person": "Jessica's Claypoole line and its tie to Oliver Cromwell",
+   "relatedPerson": "Elizabeth Claypoole Conwell; Jeremiah Claypoole; Norton Claypoole; Sir John Claypoole; Mary Angell; Adam Claypoole; Dorothy Wingfield; John Claypoole; Elizabeth Cromwell; James Claypoole",
+   "clue": "The Claypoole genealogy names Elizabeth, wife of Thomas Conwell and then Lewis Davidson of Fayette County, as a daughter of Jeremiah and granddaughter of Norton Claypoole. It prints Jeremiah's will, dated 10 December 1744, which leaves a bequest to his daughter Elizabeth, not yet married. Norton came to Delaware in 1678 and died by June 1688. He was a son of Sir John Claypoole of Northborough, England, and Mary Angell. Norton's brother John married Elizabeth Cromwell, a daughter of Oliver Cromwell. Another brother, James, settled in Philadelphia.",
+   "type": "Published genealogy quoting a will and court records, read directly",
+   "citation": "Evelyn Claypool Bracken, The Claypoole Family in America, volume 1, pages 5-12 and 252-255, Internet Archive claypoolefamilyi01brac, https://archive.org/details/claypoolefamilyi01brac . It cites Jeremiah's will as Sussex County, Delaware, Will Record A, no. 1, page 374, proved 9 May 1745. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "This supports the memorials in S365. Two of Elizabeth's sisters, Comfort and Rachel, also married Conwells. The book adds a chart taking the Claypooles back to English kings through Dorothy Wingfield. That chart has not been checked and is not in this tree. The link from the Conwells down to Jessica's family is probable.",
+   "personRefs": [
+    "elizabeth-claypoole-conwell",
+    "thomas-conwell-1727",
+    "jeremiah-claypoole",
+    "sarah-shepheard-claypoole",
+    "adam-claypoole",
+    "dorothy-wingfield-claypoole",
+    "sir-john-claypoole",
+    "mary-angell-claypoole",
+    "norton-claypoole",
+    "rachel-claypoole"
+   ],
+   "url": null,
+   "num": 378
   }
  },
  "businesses": {
@@ -35747,6 +35990,27 @@
     "waity-palmeter-sanford"
    ],
    "summary": "Freedom Strong, who married Benjamin Sanford Jr. in Nova Scotia, descends from Elder John Strong of Northampton, Massachusetts (S376). Her great-great-grandmother was Freedom Woodward, so the unusual first name had been in the family for more than a century.\n\nBenjamin Sanford's father was Capt. Esbon Sanford of Newport, Rhode Island. Waity Palmeter's parents were Charles Palmeter and Hannah Huntley (S377).\n\nThese are the ancestors of Lucy Bentley, who married a Clarence Skerry in 1895. If he is Susan Skerry Appel's father, Lucy was his first wife, and Susan was a daughter of his second. So the Appels do not descend from them."
+  },
+  "98": {
+   "number": 98,
+   "date": "2026-12-28",
+   "title": "A brother-in-law in Oliver Cromwell's family",
+   "sourceRefs": [
+    "S378"
+   ],
+   "personRefs": [
+    "elizabeth-claypoole-conwell",
+    "thomas-conwell-1727",
+    "jeremiah-claypoole",
+    "sarah-shepheard-claypoole",
+    "adam-claypoole",
+    "dorothy-wingfield-claypoole",
+    "sir-john-claypoole",
+    "mary-angell-claypoole",
+    "norton-claypoole",
+    "rachel-claypoole"
+   ],
+   "summary": "Jessica's probable ancestor Elizabeth Claypoole was a granddaughter of Norton Claypoole, who came to Delaware in 1678 (S378). Norton's older brother John married Elizabeth Cromwell, the daughter of Oliver Cromwell, who ruled England in the 1650s. Cromwell knighted their father.\n\nA will made in 1744 shows that Elizabeth was a daughter of Jeremiah Claypoole. The Claypoole book also draws a line back to English kings, but that has not been checked and is not used here."
   }
  }
 }
