@@ -848,6 +848,14 @@
     [
      "Other brides of the name, 1915-1916 (S294), leads",
      "Anna 'Byozkowska' married Joseph Majda (Feb 1915), Agafie 'Bychkovska' married Karille Laput (Nov 1915) and John 'Bichkovsky' married Mary Stankevich (June 1916), all at Norwich. Their register entries would name parents to compare with Konstanty."
+    ],
+    [
+     "Norwich Bitzkowskis: no link found (S298)",
+     "That family's father, Benjamin, was born in Poland about 1898 and came in 1905. His son's obituary gives the name as Byckala or Bykalo, so the surname may only look like Anna's. His own parents are still unknown."
+    ],
+    [
+     "Agafia Bychkovska was not a sister (S298)",
+     "Her marriage record names her parents as Daniel and Mary, not Konstanty and Michalina, the couple thought most likely to be Anna's parents."
     ]
    ],
    "confirm": null,
@@ -7125,6 +7133,10 @@
     [
      "1950 census image (S295)",
      "At 118 (apartment 1), widowed, 66, born Poland, retired, and marked as not naturalized, so no naturalization file from before April 1950 should be expected."
+    ],
+    [
+     "Possible relative in Chicago (S298)",
+     "John Ustasiewski, born 17 December 1877 at Miastkowo, near Łomża, was also the son of a Paul. He died in Chicago in 1945. His mother is not named, so nothing yet shows he was Frank's brother."
     ]
    ],
    "confirm": null,
@@ -10691,6 +10703,10 @@
     [
      "No grave at St Nicholas (S295)",
      "Find a Grave has no Kozak memorial at Saint Nicholas Orthodox Cemetery, Norwich. His burial place is still unknown."
+    ],
+    [
+     "Bakshty church film checked (S298)",
+     "The FamilySearch film for this church covers 1843 only, too early for John or Nicholas."
     ]
    ],
    "confirm": null,
@@ -17003,6 +17019,17 @@
    "confidenceClass": "cp",
    "confidence": "Negative result",
    "notes": "The name index is machine-read and often wrong, so a miss does not show that a person was not enumerated there."
+  },
+  "S298": {
+   "person": "FamilySearch lookups of 2026-12-28 (signed in): the Norwich Bitzkowskis and Agafia Bychkovska set apart from Anna Kozak; a Miastkowo-born Ustasiewski in Chicago; the Bakshty church film",
+   "relatedPerson": "Anna (Byczkowska) Kozak; Frank Ustaseski; Nicholas and John Kozak",
+   "clue": "(1) The parents of the Norwich Bitzkowski children are Benjamin Bitzkowski, born Poland about 1898, arrived 1905, and Mary, born Poland about 1891 (1930, 1940 and 1950 censuses). Son Charles's 2004 obituary index calls the parents 'Benjamin Byckala' and 'Mary Bielekiewicz Byckala Bitzkowski', and Charles himself 'Bykalo', so Bitzkowski may not be the family's original name. (2) Connecticut marriage record index, Agafia Bychkovska, 21, and Karille Laput: her parents are Daniel and Mary. (3) John Ustasiewski, born 17 December 1877 at 'Miastkows' / 'Miastkowo', Poland, died Chicago 18 January 1945; father Paul. (4) FamilySearch catalogue entry 1010462 (Bakshty Pokrovskaya church) holds the 1843 book only.",
+   "type": "Census, vital-record and obituary indexes; library catalogue (indexes read, not images)",
+   "citation": "https://www.familysearch.org : records XM5T-435, KWM4-LD9, 6FMN-F4RV, QK7B-L64K, F7PR-KP8, N3C7-Y27, Q2M8-PJQV; https://www.familysearch.org/en/search/catalog/1010462 (film 2085451 item 4, image group 4222752). Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "Negative searches the same day: no Franciszek Ustaszewski born 1884 near Lomza with parents Pawel and Adolfa (also tried Ostaszewski and Ustasiewski); no Kozak indexed at Downary, Bakshty or Oshmiany for 1855-1895 (the Kozak births returned are from Grodno province); no Amelia Bartoszewicz in Rhode Island (the Providence family is Nicholas and Sophie's); no parents found for Anna Byozkowska x Joseph Majda or John Bichkovsky x Mary Stankevich. A blank result in these indexes does not prove absence. Geneteka lists a Pawel Ustaszewski x Marianna Ustaszewska marriage at Miastkowo in 1868, which could be John's parents; Frank's mother was Adolpha, so John is at most a possible relative."
   }
  },
  "businesses": {
