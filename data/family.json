@@ -7883,6 +7883,10 @@
     [
      "A discrepancy, recorded not resolved",
      "Marion's 1911 application calls her William's 1st wife; her sister's 1946 application calls her his 2nd. The DAR ancestor record lists her as his only recorded spouse. John Spaulding was born 29 December 1760, thirteen months after the marriage, so she is his mother either way."
+    ],
+    [
+     "Third cousin of a president (S348)",
+     "She and President John Adams were both great-great-grandchildren of Henry Adams of Braintree."
     ]
    ],
    "confirm": null,
@@ -7890,7 +7894,8 @@
    "childGroupInfo": null,
    "partRefs": [
     56,
-    79
+    79,
+    86
    ],
    "parents": [
     "joseph-dutton-1711",
@@ -15913,10 +15918,10 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Joseph Adams",
+   "name": "Capt. Joseph Adams",
    "branch": "other",
    "relation": "Rebecca Adams Dutton's father",
-   "note": "of Chelmsford, Massachusetts",
+   "note": "b. 27 Nov 1672, Chelmsford · d. 22 Jan 1717, Chelmsford, Massachusetts",
    "prob": false,
    "facts": [
     [
@@ -15928,25 +15933,36 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    86
    ],
-   "parents": [],
+   "parents": [
+    "samuel-adams-chelmsford",
+    "esther-sparhawk-adams"
+   ],
    "sameAs": null,
    "spouses": [
     "mary-adams-chelmsford"
    ],
    "summary": "Joseph Adams lived at Chelmsford, Massachusetts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "samuel-adams-chelmsford + esther-sparhawk-adams",
+     "rule": "Adams genealogies",
+     "from": "S349",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "mary-adams-chelmsford": {
    "id": "mary-adams-chelmsford",
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Mary Adams",
+   "name": "Mary (Jones) Adams",
    "branch": "other",
    "relation": "Rebecca Adams Dutton's mother",
-   "note": "of Chelmsford, Massachusetts",
+   "note": "b. 29 May 1676, Concord · d. 18 May 1751, Chelmsford, Massachusetts",
    "prob": false,
    "facts": [
     [
@@ -15958,15 +15974,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    86
    ],
-   "parents": [],
+   "parents": [
+    "ephraim-jones-concord",
+    "ruth-wheeler-jones"
+   ],
    "sameAs": null,
    "spouses": [
     "joseph-adams-chelmsford"
    ],
    "summary": "Mary was the wife of Joseph Adams of Chelmsford.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "ephraim-jones-concord + ruth-wheeler-jones",
+     "rule": "linked memorial; probable",
+     "from": "S349",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "joseph-dutton-1711": {
    "id": "joseph-dutton-1711",
@@ -16022,13 +16049,18 @@
     [
      "Named as mother (S321)",
      "On Esther's 1738 Westford birth record."
+    ],
+    [
+     "The Adams family (S348)",
+     "A great-granddaughter of Henry Adams of Braintree. President John Adams was her second cousin once removed; her daughter Esther was his third cousin."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    86
    ],
    "parents": [
     "joseph-adams-chelmsford",
@@ -20174,6 +20206,336 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "john-adams-barton": {
+   "id": "john-adams-barton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Adams",
+   "branch": "other",
+   "relation": "Henry Adams's father",
+   "note": "of Barton St. David, Somerset, England · d. about 1604",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S349)",
+     "Henry was an executor of it in 1604."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "agnes-stone-adams"
+   ],
+   "summary": "John Adams lived in the Somerset village his family had held land in for generations.",
+   "linkNotes": []
+  },
+  "agnes-stone-adams": {
+   "id": "agnes-stone-adams",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Agnes (Stone) Adams",
+   "branch": "other",
+   "relation": "Henry Adams's mother",
+   "note": "of Barton St. David, Somerset, England",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S349)",
+     "In Bartlett's genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-adams-barton"
+   ],
+   "summary": "Agnes Stone married John Adams of Barton St. David.",
+   "linkNotes": []
+  },
+  "henry-adams-braintree": {
+   "id": "henry-adams-braintree",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Adams",
+   "branch": "other",
+   "relation": "Immigrant ancestor of the Adams family of Braintree",
+   "note": "b. about 1583, Barton St. David, England · d. 1646, Braintree, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Came to America (S349)",
+     "In 1638, with his wife and children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [
+    "john-adams-barton",
+    "agnes-stone-adams"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "edith-squire-adams"
+   ],
+   "summary": "Henry Adams left Somerset for Massachusetts in 1638. Two presidents, John Adams and John Quincy Adams, descend from him.",
+   "linkNotes": [
+    {
+     "parent": "john-adams-barton + agnes-stone-adams",
+     "rule": "Adams genealogies",
+     "from": "S349",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "edith-squire-adams": {
+   "id": "edith-squire-adams",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edith (Squire) Adams",
+   "branch": "other",
+   "relation": "Henry Adams's wife",
+   "note": "b. 1587, England · d. 1673, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Father (S349)",
+     "Henry Squire, a farmer and blacksmith of Charlton Mackrell."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-adams-braintree"
+   ],
+   "summary": "Edith Squire married Henry Adams in 1609 and crossed the ocean with him.",
+   "linkNotes": []
+  },
+  "nathaniel-sparhawk": {
+   "id": "nathaniel-sparhawk",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Nathaniel Sparhawk",
+   "branch": "other",
+   "relation": "Esther Sparhawk Adams's father",
+   "note": "b. 1598, England · d. 1647, Cambridge, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Church (S349)",
+     "A deacon at Cambridge."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-angier-sparhawk"
+   ],
+   "summary": "Nathaniel Sparhawk came from England and settled at Cambridge, Massachusetts.",
+   "linkNotes": []
+  },
+  "mary-angier-sparhawk": {
+   "id": "mary-angier-sparhawk",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Angier) Sparhawk",
+   "branch": "other",
+   "relation": "Esther Sparhawk Adams's mother",
+   "note": "b. 1603, England · d. 1644, Cambridge, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S349)",
+     "In Bartlett's genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-sparhawk"
+   ],
+   "summary": "Mary Angier married Nathaniel Sparhawk.",
+   "linkNotes": []
+  },
+  "samuel-adams-chelmsford": {
+   "id": "samuel-adams-chelmsford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Capt. Samuel Adams",
+   "branch": "other",
+   "relation": "Joseph Adams's father",
+   "note": "b. about 1617, Barton St. David, England · d. 24 Jan 1688, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Mills (S349)",
+     "The town granted him 450 acres in 1656 and the sole right to run a sawmill."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [
+    "henry-adams-braintree",
+    "edith-squire-adams"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "esther-sparhawk-adams"
+   ],
+   "summary": "Samuel Adams helped settle Chelmsford, ran its mills and captained its militia.",
+   "linkNotes": [
+    {
+     "parent": "henry-adams-braintree + edith-squire-adams",
+     "rule": "Adams genealogies",
+     "from": "S349",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "esther-sparhawk-adams": {
+   "id": "esther-sparhawk-adams",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Esther (Sparhawk) Adams",
+   "branch": "other",
+   "relation": "Joseph Adams's mother",
+   "note": "b. 1630s, England · d. 1692, Chelmsford, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S349)",
+     "7 May 1668, as Samuel's third wife."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [
+    "nathaniel-sparhawk",
+    "mary-angier-sparhawk"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "samuel-adams-chelmsford"
+   ],
+   "summary": "Esther Sparhawk married Capt. Samuel Adams and had four children.",
+   "linkNotes": [
+    {
+     "parent": "nathaniel-sparhawk + mary-angier-sparhawk",
+     "rule": "Adams genealogies",
+     "from": "S349",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "ephraim-jones-concord": {
+   "id": "ephraim-jones-concord",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ephraim Jones",
+   "branch": "other",
+   "relation": "Mary Jones Adams's father",
+   "note": "b. 1650 · d. 1677, Concord, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Dates (S349)",
+     "From his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ruth-wheeler-jones"
+   ],
+   "summary": "Ephraim Jones died in the year after his daughter Mary was born.",
+   "linkNotes": []
+  },
+  "ruth-wheeler-jones": {
+   "id": "ruth-wheeler-jones",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ruth (Wheeler) Jones",
+   "branch": "other",
+   "relation": "Mary Jones Adams's mother",
+   "note": "b. 1650 · d. 1740, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Later marriages (S349)",
+     "To men named Brown and Prescott."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    86
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ephraim-jones-concord"
+   ],
+   "summary": "Ruth Wheeler was widowed young and lived to about 90.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -26122,6 +26484,52 @@
    ],
    "url": null,
    "num": 347
+  },
+  "S348": {
+   "person": "Rebecca Adams Dutton in the Adams genealogy: a great-granddaughter of Henry Adams of Braintree",
+   "relatedPerson": "Rebecca (Adams) Dutton; Capt. Joseph Adams; Capt. Samuel Adams; Henry Adams of Braintree; Esther Sparhawk; President John Adams",
+   "clue": "Andrew N. Adams's genealogy lists Rebecca, born at Chelmsford on 28 November 1709, who married Joseph Dutton of Westford on 6 November 1735. She was a daughter of Capt. Joseph Adams (1672-1717), whose will names a daughter Rebecca. Joseph was a son of Capt. Samuel Adams of Chelmsford (about 1617 to 1688) and Esther Sparhawk. Samuel was a son of Henry Adams of Braintree, the immigrant ancestor of Presidents John Adams and John Quincy Adams.",
+   "type": "Published genealogy, read directly",
+   "citation": "Andrew N. Adams, A Genealogical History of Henry Adams, of Braintree, Mass., and His Descendants (Rutland, Vermont, 1898), section on Captain Samuel, pages 253-255, Internet Archive genealogicalhist00byuadam, https://archive.org/details/genealogicalhist00byuadam . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Rebecca's birth date and marriage date match the town records already used for her (S320 to S322), so this is the same woman. The book's account of Henry Adams's origins is out of date; see the next source.",
+   "personRefs": [
+    "rebecca-adams-dutton",
+    "joseph-adams-chelmsford",
+    "mary-adams-chelmsford",
+    "esther-dutton-spalding"
+   ],
+   "url": null,
+   "num": 348
+  },
+  "S349": {
+   "person": "Henry Adams of Barton St. David, Somerset, and Braintree, Massachusetts",
+   "relatedPerson": "Henry Adams; Edith Squire; Samuel Adams; Esther Sparhawk; Nathaniel Sparhawk; Mary Angier",
+   "clue": "Henry Adams was born at Barton St. David, Somerset, about 1583, son of John and Agnes (Stone) Adams, and married Edith Squire on 19 October 1609. She was a daughter of Henry Squire of Charlton Mackrell. They came to Massachusetts in 1638. Their son Samuel married three times; his third wife, on 7 May 1668, was Esther Sparhawk, daughter of Deacon Nathaniel Sparhawk of Cambridge and Mary Angier.",
+   "type": "Published genealogy, read directly, with linked memorials",
+   "citation": "J. Gardner Bartlett, Henry Adams of Somersetshire, England, and Braintree, Mass. (New York, 1927), pages 47-49 and 77-78, Internet Archive henryadamsofsome00bart, https://archive.org/details/henryadamsofsome00bart ; Samuel https://www.findagrave.com/memorial/25943969 ; Esther https://www.findagrave.com/memorial/170195141 ; Joseph https://www.findagrave.com/memorial/18167849 ; Mary Jones https://www.findagrave.com/memorial/85651387 ; Henry https://www.findagrave.com/memorial/11014343 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Bartlett worked from English parish and court records and corrected older books. Joseph's wife appears only as Mary in the 1898 genealogy; her surname, Jones, and their marriage at Concord on 26 September 1696 come from her memorial and are probable.",
+   "personRefs": [
+    "joseph-adams-chelmsford",
+    "mary-adams-chelmsford",
+    "john-adams-barton",
+    "agnes-stone-adams",
+    "henry-adams-braintree",
+    "edith-squire-adams",
+    "nathaniel-sparhawk",
+    "mary-angier-sparhawk",
+    "samuel-adams-chelmsford",
+    "esther-sparhawk-adams",
+    "ephraim-jones-concord",
+    "ruth-wheeler-jones"
+   ],
+   "url": null,
+   "num": 349
   }
  },
  "businesses": {
@@ -27996,6 +28404,32 @@
     "william-albert-lindsey"
    ],
    "summary": "William Albert Lindsey's parents ran newspapers. Robert R. Lindsey published the Clinton Republican at Wilmington, Ohio, and died in Kentucky in 1852, when William was a month old. Harriet is said to have carried on his paper and then edited her own (S345).\n\nHarriet's family leads back to Virginia, probably through her mother Anne Pope, whose father John wrote a book of frontier travels in 1792 (S346). John P. Weinsheimer's death and burial were also found (S347)."
+  },
+  "86": {
+   "number": 86,
+   "date": "2026-12-28",
+   "title": "The Adams family of Braintree",
+   "sourceRefs": [
+    "S348",
+    "S349"
+   ],
+   "personRefs": [
+    "agnes-stone-adams",
+    "edith-squire-adams",
+    "ephraim-jones-concord",
+    "esther-dutton-spalding",
+    "esther-sparhawk-adams",
+    "henry-adams-braintree",
+    "john-adams-barton",
+    "joseph-adams-chelmsford",
+    "mary-adams-chelmsford",
+    "mary-angier-sparhawk",
+    "nathaniel-sparhawk",
+    "rebecca-adams-dutton",
+    "ruth-wheeler-jones",
+    "samuel-adams-chelmsford"
+   ],
+   "summary": "Rebecca Adams, who married Joseph Dutton in 1735, appears by name in the published genealogy of Henry Adams of Braintree, with the same birth and marriage dates found in the town records (S348). Henry came from Barton St. David in Somerset in 1638 and was the immigrant ancestor of two presidents (S349).\n\nHow the cousins line up: Henry Adams was the great-great-grandfather of both President John Adams and Esther Dutton, who married William Spalding of Cavendish, Vermont. That made them third cousins. The line to the family runs through the Spauldings, Addie Cook and the Skerrys."
   }
  }
 }
