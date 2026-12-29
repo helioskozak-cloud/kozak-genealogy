@@ -9060,7 +9060,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    87
    ],
    "parents": [],
    "sameAs": null,
@@ -9077,7 +9078,7 @@
    "name": "Polly (Allen) Cook",
    "branch": "other",
    "relation": "Silas Cook's wife — part of the same lead",
-   "note": "b.1781 · d.1852 · Union Cemetery, Brome, Québec",
+   "note": "b. 5 Dec 1781, Brookfield, Massachusetts · d. 1 Dec 1852 · Union Cemetery, Brome, Québec",
    "prob": true,
    "facts": [
     [
@@ -9101,14 +9102,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    87
    ],
-   "parents": [],
+   "parents": [
+    "william-allen-1752",
+    "zilpha-gilbert-allen"
+   ],
    "sameAs": null,
    "spouses": [
     "silas-cook"
    ],
-   "summary": "Silas Cook's wife, Polly Allen, who married him in 1799. She lived from 1781 to 1852 and is buried at Union Cemetery in Brome, Québec. Her link to Grant's family depends on the unproven Silas Cook lead."
+   "summary": "Silas Cook's wife, Polly Allen, who married him in 1799. She lived from 1781 to 1852 and is buried at Union Cemetery in Brome, Québec. Her link to Grant's family depends on the unproven Silas Cook lead.",
+   "linkNotes": [
+    {
+     "parent": "william-allen-1752 + zilpha-gilbert-allen",
+     "rule": "linked memorials and the shared name Achsah; probable",
+     "from": "S350",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "polly-cook-shufelt": {
    "id": "polly-cook-shufelt",
@@ -20536,6 +20549,1017 @@
    ],
    "summary": "Ruth Wheeler was widowed young and lived to about 90.",
    "linkNotes": []
+  },
+  "samuel-gilbert-1689": {
+   "id": "samuel-gilbert-1689",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Gilbert",
+   "branch": "other",
+   "relation": "Othniel Gilbert's father",
+   "note": "b. 7 Aug 1689, Springfield, Massachusetts · d. 16 Apr 1778, Brookfield, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Militia (S350)",
+     "Sentinel in 1725 and later ensign, by his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "lydia-barnes-gilbert"
+   ],
+   "summary": "Samuel Gilbert farmed at Brookfield and served as a sentinel there in 1725.",
+   "linkNotes": []
+  },
+  "lydia-barnes-gilbert": {
+   "id": "lydia-barnes-gilbert",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lydia (Barnes) Gilbert",
+   "branch": "other",
+   "relation": "Othniel Gilbert's mother",
+   "note": "b. 9 Oct 1692, Marlborough, Massachusetts · d. 23 Apr 1778, Brookfield, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S350)",
+     "Eleven, by the memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "samuel-gilbert-1689"
+   ],
+   "summary": "Lydia Barnes and Samuel Gilbert died a week apart in 1778.",
+   "linkNotes": []
+  },
+  "moses-abbott-1699": {
+   "id": "moses-abbott-1699",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Moses Abbott",
+   "branch": "other",
+   "relation": "Rachel Abbott Gilbert's father",
+   "note": "b. 14 Feb 1699, Andover, Massachusetts · d. 1791",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S350)",
+     "Bathsheba Gilbert, 5 February 1725, by his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "bathsheba-gilbert-abbott"
+   ],
+   "summary": "Moses Abbott moved from Andover to Brookfield.",
+   "linkNotes": []
+  },
+  "bathsheba-gilbert-abbott": {
+   "id": "bathsheba-gilbert-abbott",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Bathsheba (Gilbert) Abbott",
+   "branch": "other",
+   "relation": "Rachel Abbott Gilbert's mother",
+   "note": "b. 5 Feb 1708, Brookfield, Massachusetts · d. about 1748",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S350)",
+     "The Brookfield records list children of Moses and Bathsheba."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "moses-abbott-1699"
+   ],
+   "summary": "Bathsheba Gilbert married Moses Abbott in 1725.",
+   "linkNotes": []
+  },
+  "othniel-gilbert": {
+   "id": "othniel-gilbert",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Othniel Gilbert",
+   "branch": "other",
+   "relation": "Zilpha Gilbert Allen's father",
+   "note": "b. 30 Oct 1728 · d. 6 Feb 1795, Brookfield, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Last marriage (S350)",
+     "To Susanna, widow of William Allen, 11 September 1793."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "samuel-gilbert-1689",
+    "lydia-barnes-gilbert"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rachel-abbott-gilbert"
+   ],
+   "summary": "Othniel Gilbert was a deacon at Brookfield. Late in life he married his daughter's mother-in-law, Susanna.",
+   "linkNotes": [
+    {
+     "parent": "samuel-gilbert-1689 + lydia-barnes-gilbert",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S350",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "rachel-abbott-gilbert": {
+   "id": "rachel-abbott-gilbert",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rachel (Abbott) Gilbert",
+   "branch": "other",
+   "relation": "Zilpha Gilbert Allen's mother",
+   "note": "b. 26 Oct 1727 · d. Oct 1773, Brookfield, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S350)",
+     "Born at Brookfield from 1750."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "moses-abbott-1699",
+    "bathsheba-gilbert-abbott"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "othniel-gilbert"
+   ],
+   "summary": "Rachel Abbott married Othniel Gilbert about 1748.",
+   "linkNotes": [
+    {
+     "parent": "moses-abbott-1699 + bathsheba-gilbert-abbott",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S350",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "samuel-allen-braintree": {
+   "id": "samuel-allen-braintree",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Allen",
+   "branch": "other",
+   "relation": "Deacon Samuel Allen's father",
+   "note": "b. about 1601, England · d. 1669, Braintree, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Will (S351)",
+     "1669, naming six children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-allen-braintree"
+   ],
+   "summary": "Samuel Allen was an early settler of Braintree.",
+   "linkNotes": []
+  },
+  "ann-allen-braintree": {
+   "id": "ann-allen-braintree",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann Allen",
+   "branch": "other",
+   "relation": "Deacon Samuel Allen's mother",
+   "note": "d. 1641, Braintree, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Died (S351)",
+     "1641."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "samuel-allen-braintree"
+   ],
+   "summary": "Ann was Samuel Allen's first wife. Her maiden name is given as Whitmore on her memorial, without proof.",
+   "linkNotes": []
+  },
+  "george-partridge": {
+   "id": "george-partridge",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Partridge",
+   "branch": "other",
+   "relation": "Sarah Partridge Allen's father",
+   "note": "b. about 1617, England · d. 10 Oct 1695, Duxbury, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "Sarah Tracy, 1638, by his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-tracy-partridge"
+   ],
+   "summary": "George Partridge, a tailor, was one of the original owners of Bridgewater.",
+   "linkNotes": []
+  },
+  "sarah-tracy-partridge": {
+   "id": "sarah-tracy-partridge",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Tracy) Partridge",
+   "branch": "other",
+   "relation": "Sarah Partridge Allen's mother",
+   "note": "b. about 1623, England · d. 1708, Duxbury, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, by her memorial (S351)",
+     "Stephen Tracy and Tryphosa Lee."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-partridge"
+   ],
+   "summary": "Sarah Tracy came to Plymouth as a baby on the Ann in 1623, by her memorial.",
+   "linkNotes": []
+  },
+  "deacon-samuel-allen": {
+   "id": "deacon-samuel-allen",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Samuel Allen",
+   "branch": "other",
+   "relation": "Josiah Allen's father",
+   "note": "b. 1632 · d. about 1705, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Town clerk (S351)",
+     "Praised in the town history for how completely he kept the records."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "samuel-allen-braintree",
+    "ann-allen-braintree"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "sarah-partridge-allen"
+   ],
+   "summary": "Samuel Allen settled at Bridgewater by 1660 and kept the town's records as its second clerk.",
+   "linkNotes": [
+    {
+     "parent": "samuel-allen-braintree + ann-allen-braintree",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "sarah-partridge-allen": {
+   "id": "sarah-partridge-allen",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Partridge) Allen",
+   "branch": "other",
+   "relation": "Josiah Allen's mother",
+   "note": "b. 1639, Duxbury, Massachusetts · d. 7 Aug 1722, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Died (S351)",
+     "7 August 1722, by her memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "george-partridge",
+    "sarah-tracy-partridge"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "deacon-samuel-allen"
+   ],
+   "summary": "Sarah Partridge married Samuel Allen and had ten or eleven children.",
+   "linkNotes": [
+    {
+     "parent": "george-partridge + sarah-tracy-partridge",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "josiah-allen-1677": {
+   "id": "josiah-allen-1677",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Josiah Allen",
+   "branch": "other",
+   "relation": "William Allen's father",
+   "note": "b. 1677 · d. by 1736, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "Mary Read, 25 December 1707."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "deacon-samuel-allen",
+    "sarah-partridge-allen"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-read-allen"
+   ],
+   "summary": "Josiah Allen was a son of the Bridgewater town clerk.",
+   "linkNotes": [
+    {
+     "parent": "deacon-samuel-allen + sarah-partridge-allen",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "mary-read-allen": {
+   "id": "mary-read-allen",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Read) Allen",
+   "branch": "other",
+   "relation": "William Allen's mother",
+   "note": "d. 1759, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Will (S351)",
+     "Written 1751, proved 1759."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "josiah-allen-1677"
+   ],
+   "summary": "Mary Read was widowed by 1736 and wrote her own will in 1751.",
+   "linkNotes": []
+  },
+  "experience-mitchell": {
+   "id": "experience-mitchell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Experience Mitchell",
+   "branch": "other",
+   "relation": "Jacob Mitchell's father",
+   "note": "b. about 1602-1609 · d. 1689, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Crossing (S351)",
+     "The Ann, 1623."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Experience Mitchell lived among the Pilgrims at Leiden and reached Plymouth on the Ann in 1623.",
+   "linkNotes": []
+  },
+  "thomas-pope-plymouth": {
+   "id": "thomas-pope-plymouth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Pope",
+   "branch": "other",
+   "relation": "Susanna Pope Mitchell's father",
+   "note": "b. about 1608 · d. 1683, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S351)",
+     "As Susanna's father in the Bridgewater history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Pope lived at Plymouth. A son and a daughter were killed in King Philip's War.",
+   "linkNotes": []
+  },
+  "jacob-mitchell": {
+   "id": "jacob-mitchell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ensign Jacob Mitchell",
+   "branch": "other",
+   "relation": "Thomas Mitchell's father",
+   "note": "b. about 1643 · d. 1675, Dartmouth, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S351)",
+     "Raised at Bridgewater by their uncle Edward."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "experience-mitchell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "susanna-pope-mitchell"
+   ],
+   "summary": "Jacob Mitchell, a carpenter, was killed with his wife at the start of King Philip's War. They had sent their children to safety the afternoon before.",
+   "linkNotes": [
+    {
+     "parent": "experience-mitchell",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "susanna-pope-mitchell": {
+   "id": "susanna-pope-mitchell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susanna (Pope) Mitchell",
+   "branch": "other",
+   "relation": "Thomas Mitchell's mother",
+   "note": "b. 1649, Plymouth, Massachusetts · d. 1675, Dartmouth, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "1666."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "thomas-pope-plymouth"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jacob-mitchell"
+   ],
+   "summary": "Susanna Pope was killed with her husband Jacob in 1675, leaving three small children.",
+   "linkNotes": [
+    {
+     "parent": "thomas-pope-plymouth",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "thomas-mitchell-1668": {
+   "id": "thomas-mitchell-1668",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Mitchell",
+   "branch": "other",
+   "relation": "Susanna Mitchell Packard's father",
+   "note": "b. about 1668 · d. 1 Sep 1727, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "Elizabeth Kingman, 1 January 1695/96."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "jacob-mitchell",
+    "susanna-pope-mitchell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-kingman-mitchell"
+   ],
+   "summary": "Thomas Mitchell was orphaned in King Philip's War. He, his brother and his sister all married Kingmans at the same time.",
+   "linkNotes": [
+    {
+     "parent": "jacob-mitchell + susanna-pope-mitchell",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-kingman-mitchell": {
+   "id": "elizabeth-kingman-mitchell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Kingman) Mitchell",
+   "branch": "other",
+   "relation": "Susanna Mitchell Packard's mother",
+   "note": "d. 1733, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Father (S351)",
+     "John Kingman."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-mitchell-1668"
+   ],
+   "summary": "Elizabeth was a daughter of John Kingman.",
+   "linkNotes": []
+  },
+  "samuel-packard": {
+   "id": "samuel-packard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Packard",
+   "branch": "other",
+   "relation": "John Packard's father",
+   "note": "b. about 1612, England · d. 1684, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Crossing (S351)",
+     "The Diligent of Ipswich, 1638."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Samuel Packard came on the Diligent in 1638 with his wife and a child, and later kept a tavern at Bridgewater.",
+   "linkNotes": []
+  },
+  "john-packard": {
+   "id": "john-packard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Packard",
+   "branch": "other",
+   "relation": "Joseph Packard's father",
+   "note": "b. 1655 · d. 1741, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Estate (S351)",
+     "Settled in 1741 by his son Joseph."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "samuel-packard"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "judith-winslow-packard"
+   ],
+   "summary": "John Packard lived by the bridge at Bridgewater that was called Packard's bridge.",
+   "linkNotes": [
+    {
+     "parent": "samuel-packard",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "judith-winslow-packard": {
+   "id": "judith-winslow-packard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Judith (Winslow) Packard",
+   "branch": "other",
+   "relation": "Joseph Packard's mother",
+   "note": "b. about 1671 · d. 19 Jun 1761, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "12 April 1688, by her memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-packard"
+   ],
+   "summary": "Judith's gravestone says she died in her 90th year.",
+   "linkNotes": []
+  },
+  "joseph-packard": {
+   "id": "joseph-packard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Packard",
+   "branch": "other",
+   "relation": "Susanna Packard Allen's father",
+   "note": "b. about 1697 · d. 1760, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "Susanna Mitchell, 31 December 1724."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "john-packard",
+    "judith-winslow-packard"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "susanna-mitchell-packard"
+   ],
+   "summary": "Joseph Packard's sons John and Joseph moved to Brookfield, as his daughter Susanna did.",
+   "linkNotes": [
+    {
+     "parent": "john-packard + judith-winslow-packard",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "susanna-mitchell-packard": {
+   "id": "susanna-mitchell-packard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susanna (Mitchell) Packard",
+   "branch": "other",
+   "relation": "Susanna Packard Allen's mother",
+   "note": "b. 1703 · d. 1756, Bridgewater, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "31 December 1724."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "thomas-mitchell-1668",
+    "elizabeth-kingman-mitchell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joseph-packard"
+   ],
+   "summary": "Susanna Mitchell was a great-granddaughter of Experience Mitchell of the Ann.",
+   "linkNotes": [
+    {
+     "parent": "thomas-mitchell-1668 + elizabeth-kingman-mitchell",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "william-allen-1726": {
+   "id": "william-allen-1726",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Allen",
+   "branch": "other",
+   "relation": "William Allen's father",
+   "note": "b. 1726, Bridgewater, Massachusetts · d. 24 Mar 1785, Brookfield, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "Susanna Packard, 28 December 1748."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "josiah-allen-1677",
+    "mary-read-allen"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "susanna-packard-allen"
+   ],
+   "summary": "William Allen moved his family from Bridgewater to Brookfield.",
+   "linkNotes": [
+    {
+     "parent": "josiah-allen-1677 + mary-read-allen",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "susanna-packard-allen": {
+   "id": "susanna-packard-allen",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susanna (Packard) Allen",
+   "branch": "other",
+   "relation": "William Allen's mother",
+   "note": "b. about 1731, Bridgewater, Massachusetts · d. 1818",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S351)",
+     "1748, 1788 and 1793."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "joseph-packard",
+    "susanna-mitchell-packard"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "william-allen-1726"
+   ],
+   "summary": "Susanna Packard married three times: William Allen, Isaac Allen and Deacon Othniel Gilbert.",
+   "linkNotes": [
+    {
+     "parent": "joseph-packard + susanna-mitchell-packard",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S351",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "william-allen-1752": {
+   "id": "william-allen-1752",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Allen",
+   "branch": "other",
+   "relation": "Polly Allen Cook's father",
+   "note": "b. May 1752, Bridgewater, Massachusetts · d. 21 Nov 1839, Craftsbury, Vermont",
+   "prob": true,
+   "facts": [
+    [
+     "Death notice (S350)",
+     "St. Johnsbury Caledonian, 10 December 1839: aged 87."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "william-allen-1726",
+    "susanna-packard-allen"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "zilpha-gilbert-allen"
+   ],
+   "summary": "William Allen and Zilpha Gilbert raised a very large family and moved north to Vermont.",
+   "linkNotes": [
+    {
+     "parent": "william-allen-1726 + susanna-packard-allen",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S350",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "zilpha-gilbert-allen": {
+   "id": "zilpha-gilbert-allen",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Zilpha (Gilbert) Allen",
+   "branch": "other",
+   "relation": "Polly Allen Cook's mother",
+   "note": "b. 12 Apr 1755, Brookfield, Massachusetts · d. 12 Oct 1836",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S350)",
+     "18 August 1773, Brookfield."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    87
+   ],
+   "parents": [
+    "othniel-gilbert",
+    "rachel-abbott-gilbert"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "william-allen-1752"
+   ],
+   "summary": "Zilpha Gilbert had sixteen children between 1774 and 1804, by the memorials.",
+   "linkNotes": [
+    {
+     "parent": "othniel-gilbert + rachel-abbott-gilbert",
+     "rule": "town records, local history and linked memorials; probable for this family",
+     "from": "S350",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -26530,6 +27554,68 @@
    ],
    "url": null,
    "num": 349
+  },
+  "S350": {
+   "person": "Polly Allen Cook's parents: William Allen and Zilpha Gilbert of Brookfield, Massachusetts",
+   "relatedPerson": "Polly (Allen) Cook; William Allen; Zilpha Gilbert; Othniel Gilbert; Rachel Abbott; Silas Cook",
+   "clue": "Polly's memorial in Quebec says she was born at Brookfield, Massachusetts, on 5 December 1781 and links her to William Allen and Zilpha Gilbert, who moved to Craftsbury, Vermont. William's memorial lists sixteen children, including Polly (1781) and Achsah (1786). Polly and Silas Cook named a daughter Achsah Allen Cook. The Brookfield town records give Zilpha's birth on 12 April 1755 to Othniel Gilbert, Othniel's own birth on 30 October 1728 to Samuel and Lydia, and the marriage of William Allen Jr. and Zilpha Gilbert on 18 August 1773.",
+   "type": "Published town records, read directly, and linked memorials",
+   "citation": "Vital Records of Brookfield, Massachusetts, to the End of the Year 1849, Internet Archive vitalrecordsofbr00broo, https://archive.org/details/vitalrecordsofbr00broo ; Polly https://www.findagrave.com/memorial/120040590 ; William https://www.findagrave.com/memorial/72255491 ; Zilpha https://www.findagrave.com/memorial/72255561 ; Othniel https://www.findagrave.com/memorial/97819504 ; Rachel https://www.findagrave.com/memorial/97841686 ; Samuel Gilbert https://www.findagrave.com/memorial/114958560 ; Lydia https://www.findagrave.com/memorial/114959060 ; Moses Abbott https://www.findagrave.com/memorial/105033628 ; Bathsheba https://www.findagrave.com/memorial/114967506 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The town records do not list the births of William and Zilpha's children, so the step from Polly in Quebec to this couple rests on the memorials and the shared name Achsah. It is probable, not proved. The memorials give the marriage month as October; the town record says August.",
+   "personRefs": [
+    "polly-allen-cook",
+    "silas-cook",
+    "samuel-gilbert-1689",
+    "lydia-barnes-gilbert",
+    "moses-abbott-1699",
+    "bathsheba-gilbert-abbott",
+    "othniel-gilbert",
+    "rachel-abbott-gilbert",
+    "william-allen-1752",
+    "zilpha-gilbert-allen"
+   ],
+   "url": null,
+   "num": 350
+  },
+  "S351": {
+   "person": "The Allen, Packard and Mitchell families of Bridgewater, Massachusetts",
+   "relatedPerson": "William Allen; Susanna Packard; Josiah Allen; Mary Read; Samuel Allen; Sarah Partridge; Joseph Packard; Susanna Mitchell; Jacob Mitchell; Experience Mitchell",
+   "clue": "Nahum Mitchell's history of Bridgewater gives each step. Samuel Allen of Braintree had Samuel (1632), a deacon and town clerk, who married Sarah Partridge. Their son Josiah married Mary Read in 1707 and had William in 1726. On the other side, Experience Mitchell came to Plymouth on the Ann in 1623. His son Jacob and Jacob's wife Susanna Pope were killed at Dartmouth in 1675 during King Philip's War. Their son Thomas had Susanna (1703), who married Joseph Packard in 1724. The Packards' daughter Susanna married William Allen in 1748, and later Deacon Othniel Gilbert of Brookfield. The Bridgewater town records confirm the marriages of 1707, 1724 and 1748.",
+   "type": "Published local history and town records, read directly, with linked memorials",
+   "citation": "Nahum Mitchell, History of the Early Settlement of Bridgewater (1840; reprinted 1897), family register, Allen, Mitchell and Packard sections, Internet Archive historyofearlyset00mitcch, https://archive.org/details/historyofearlyset00mitcch ; Vital Records of Bridgewater, Massachusetts, to the Year 1850, volume 2, Marriages, Internet Archive vitalrecordsofbr02bost ; William https://www.findagrave.com/memorial/56343667 ; Susanna https://www.findagrave.com/memorial/56343804 ; Josiah https://www.findagrave.com/memorial/56348044 ; Samuel Allen https://www.findagrave.com/memorial/74639304 ; Sarah Partridge https://www.findagrave.com/memorial/48126369 ; Joseph Packard https://www.findagrave.com/memorial/22157399 ; John Packard https://www.findagrave.com/memorial/22158690 ; Samuel Packard https://www.findagrave.com/memorial/42083351 ; Thomas Mitchell https://www.findagrave.com/memorial/21954501 ; Jacob Mitchell https://www.findagrave.com/memorial/113513092 ; Susanna Pope https://www.findagrave.com/memorial/162906540 ; George Partridge https://www.findagrave.com/memorial/21945422 ; Stephen Tracy's daughter https://www.findagrave.com/memorial/37443529 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The Bridgewater families are well documented. The book supposes that Experience Mitchell's first wife was Jane, daughter of Francis Cooke of the Mayflower; Jacob's memorial names a later wife, Mary, as his mother. Which wife was Jacob's mother is not settled here, so no Mayflower descent is claimed.",
+   "personRefs": [
+    "polly-allen-cook",
+    "samuel-allen-braintree",
+    "ann-allen-braintree",
+    "george-partridge",
+    "sarah-tracy-partridge",
+    "deacon-samuel-allen",
+    "sarah-partridge-allen",
+    "josiah-allen-1677",
+    "mary-read-allen",
+    "experience-mitchell",
+    "thomas-pope-plymouth",
+    "jacob-mitchell",
+    "susanna-pope-mitchell",
+    "thomas-mitchell-1668",
+    "elizabeth-kingman-mitchell",
+    "samuel-packard",
+    "john-packard",
+    "judith-winslow-packard",
+    "joseph-packard",
+    "susanna-mitchell-packard",
+    "william-allen-1726",
+    "susanna-packard-allen"
+   ],
+   "url": null,
+   "num": 351
   }
  },
  "businesses": {
@@ -28430,6 +29516,49 @@
     "samuel-adams-chelmsford"
    ],
    "summary": "Rebecca Adams, who married Joseph Dutton in 1735, appears by name in the published genealogy of Henry Adams of Braintree, with the same birth and marriage dates found in the town records (S348). Henry came from Barton St. David in Somerset in 1638 and was the immigrant ancestor of two presidents (S349).\n\nHow the cousins line up: Henry Adams was the great-great-grandfather of both President John Adams and Esther Dutton, who married William Spalding of Cavendish, Vermont. That made them third cousins. The line to the family runs through the Spauldings, Addie Cook and the Skerrys."
+  },
+  "87": {
+   "number": 87,
+   "date": "2026-12-28",
+   "title": "Polly Allen's family: Brookfield, Bridgewater and the ship Ann",
+   "sourceRefs": [
+    "S350",
+    "S351"
+   ],
+   "personRefs": [
+    "ann-allen-braintree",
+    "bathsheba-gilbert-abbott",
+    "deacon-samuel-allen",
+    "elizabeth-kingman-mitchell",
+    "experience-mitchell",
+    "george-partridge",
+    "jacob-mitchell",
+    "john-packard",
+    "joseph-packard",
+    "josiah-allen-1677",
+    "judith-winslow-packard",
+    "lydia-barnes-gilbert",
+    "mary-read-allen",
+    "moses-abbott-1699",
+    "othniel-gilbert",
+    "polly-allen-cook",
+    "rachel-abbott-gilbert",
+    "samuel-allen-braintree",
+    "samuel-gilbert-1689",
+    "samuel-packard",
+    "sarah-partridge-allen",
+    "sarah-tracy-partridge",
+    "silas-cook",
+    "susanna-mitchell-packard",
+    "susanna-packard-allen",
+    "susanna-pope-mitchell",
+    "thomas-mitchell-1668",
+    "thomas-pope-plymouth",
+    "william-allen-1726",
+    "william-allen-1752",
+    "zilpha-gilbert-allen"
+   ],
+   "summary": "Polly Allen, who married Silas Cook and lived in Brome, Quebec, was probably a daughter of William Allen and Zilpha Gilbert of Brookfield, Massachusetts. Polly named a daughter Achsah Allen Cook, and the Brookfield Polly had a sister named Achsah Allen (S350).\n\nIf that is right, her family goes back to the Pilgrims at Plymouth. Experience Mitchell came on the Ann in 1623. His son Jacob and Jacob's wife Susanna Pope were killed in 1675 in King Philip's War, the day after sending their children to safety (S351)."
   }
  }
 }
