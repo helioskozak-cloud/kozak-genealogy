@@ -35721,7 +35721,9 @@
    "partRefs": [],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "medcalfe-claypoole"
+   ],
    "summary": "John Claypoole of King's Cliffe is the first of the family the genealogy can place.",
    "linkNotes": []
   },
@@ -35748,7 +35750,8 @@
     116
    ],
    "parents": [
-    "john-claypoole-kingscliffe"
+    "john-claypoole-kingscliffe",
+    "medcalfe-claypoole"
    ],
    "sameAs": null,
    "spouses": [
@@ -35760,6 +35763,12 @@
      "parent": "john-claypoole-kingscliffe",
      "rule": "Named as parents in a published genealogy",
      "from": "S427",
+     "added": "2026-12-29"
+    },
+    {
+     "parent": "medcalfe-claypoole",
+     "rule": "published genealogy; probable",
+     "from": "S476",
      "added": "2026-12-29"
     }
    ]
@@ -35774,7 +35783,12 @@
    "relation": "Adam Claypoole's mother",
    "note": "m. before 1560 · of Northborough, England",
    "prob": true,
-   "facts": [],
+   "facts": [
+    [
+     "Buried (S476)",
+     "14 November 1598, Northborough."
+    ]
+   ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
@@ -40365,7 +40379,7 @@
    "name": "Henry Hollingsworth",
    "branch": "hort",
    "relation": "Valentine Hollingsworth's father",
-   "note": "of Seagoe parish, County Armagh, Ireland, 1632",
+   "note": "of Balleniskcrannel, Seagoe parish, County Armagh, Ireland, 1632",
    "prob": true,
    "facts": [
     [
@@ -40687,6 +40701,69 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Richard's third son, David, left the Welsh border and founded the Cecil fortunes.",
+   "linkNotes": []
+  },
+  "medcalfe-claypoole": {
+   "id": "medcalfe-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "(Medcalfe) Claypoole, first name unknown",
+   "branch": "hort",
+   "relation": "John Claypoole's wife",
+   "note": "of Northamptonshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S476)",
+     "Daughter of Thomas Medcalfe."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-medcalfe"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-claypoole-kingscliffe"
+   ],
+   "summary": "Her first name has not survived. Her son James bought the manor of Northborough.",
+   "linkNotes": [
+    {
+     "parent": "thomas-medcalfe",
+     "rule": "published genealogy; probable",
+     "from": "S476",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "thomas-medcalfe": {
+   "id": "thomas-medcalfe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Medcalfe",
+   "branch": "hort",
+   "relation": "John Claypoole's father-in-law",
+   "note": "of Northamptonshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S476)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Medcalfe lived in Northamptonshire in the early 1500s.",
    "linkNotes": []
   }
  },
@@ -49497,6 +49574,46 @@
    ],
    "url": null,
    "num": 474
+  },
+  "S475": {
+   "person": "Valentine Hollingsworth's 1632 birth in the Quaker records",
+   "relatedPerson": "Valentine Hollingsworth; Henry Hollingsworth; Katheran Hollingsworth; Ann Ree; Nicholas Ree",
+   "clue": "The Lurgan Friends' book, as printed, says Henry Hollingsworth of Balleniskcrannel in Seagoe parish and Katheran his wife 'had Vallentine Hollingsworth' there 'about the sixth month in the year 1632.' It dates his marriage to Ann Ree, daughter of Nicholas Ree of Tandergee, to 7 April 1655. She was born about 1628 and died on 1 April 1671.",
+   "type": "Published family history quoting Quaker records",
+   "citation": "Hollingsworth Family and Collateral Lines (Jamar, 1944), quoting Lurgan Monthly Meeting, Historical Society of Pennsylvania, https://archive.org/details/hollingsworthfam00jama . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The Quaker book was copied by the author, not seen here. Older entries give Ann's death as 1 February 1671; old-style month numbers cause that kind of difference.",
+   "personRefs": [
+    "valentine-hollingsworth",
+    "ann-ree-hollingsworth",
+    "henry-hollingsworth-seagoe",
+    "katheran-hollingsworth",
+    "nicholas-ree"
+   ],
+   "url": null,
+   "num": 475
+  },
+  "S476": {
+   "person": "John Claypoole's wife was a Medcalfe",
+   "relatedPerson": "John Claypoole; Thomas Medcalfe; James Claypoole; Joan Henson",
+   "clue": "John Claypoole of King's Cliffe married a daughter of Thomas Medcalfe of the same county, Northamptonshire. Their son James received a coat of arms on 17 June 1588. James's wife, Joan Henson, was buried on 14 November 1598, and James on 16 October 1599.",
+   "type": "Published genealogy",
+   "citation": "Rebecca Irwin Graff, Genealogy of the Claypoole Family of Philadelphia, 1588-1893 (1893), pages 9-10, https://archive.org/details/genealogyofclayp00graf . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The book does not give Miss Medcalfe's first name or her father's village. A later typed history gives the year of the arms as 1583.",
+   "personRefs": [
+    "john-claypoole-kingscliffe",
+    "james-claypoole-1599",
+    "joan-henson-claypoole",
+    "medcalfe-claypoole",
+    "thomas-medcalfe"
+   ],
+   "url": null,
+   "num": 476
   }
  },
  "businesses": {
