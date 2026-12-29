@@ -7426,6 +7426,10 @@
     [
      "Parents found (S359)",
      "Noah Rockwell and Deborah Eaton. The county history lists her as Paulina, born 1837, married 1866 to David Skerry."
+    ],
+    [
+     "A famous cousin (S372)",
+     "President Ulysses S. Grant was her fourth cousin. Their great-great-grandmothers were sisters."
     ]
    ],
    "confirm": null,
@@ -7434,7 +7438,8 @@
    "partRefs": [
     53,
     57,
-    91
+    91,
+    96
    ],
    "parents": [
     "noah-rockwell",
@@ -20935,15 +20940,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    87
+    87,
+    96
    ],
-   "parents": [],
+   "parents": [
+    "henry-gilbert-1661",
+    "elizabeth-gilbert-1735"
+   ],
    "sameAs": null,
    "spouses": [
     "lydia-barnes-gilbert"
    ],
    "summary": "Samuel Gilbert farmed at Brookfield and served as a sentinel there in 1725.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "henry-gilbert-1661 + elizabeth-gilbert-1735",
+     "rule": "published genealogy",
+     "from": "S373",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "lydia-barnes-gilbert": {
    "id": "lydia-barnes-gilbert",
@@ -20965,15 +20981,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    87
+    87,
+    96
    ],
-   "parents": [],
+   "parents": [
+    "thomas-barnes-1662",
+    "mary-howe-barnes"
+   ],
    "sameAs": null,
    "spouses": [
     "samuel-gilbert-1689"
    ],
    "summary": "Lydia Barnes and Samuel Gilbert died a week apart in 1778.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-barnes-1662 + mary-howe-barnes",
+     "rule": "published genealogy",
+     "from": "S373",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "moses-abbott-1699": {
    "id": "moses-abbott-1699",
@@ -20995,15 +21022,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    87
+    87,
+    96
    ],
-   "parents": [],
+   "parents": [
+    "george-abbott-1659",
+    "elizabeth-ballard-abbott"
+   ],
    "sameAs": null,
    "spouses": [
     "bathsheba-gilbert-abbott"
    ],
    "summary": "Moses Abbott moved from Andover to Brookfield.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "george-abbott-1659 + elizabeth-ballard-abbott",
+     "rule": "linked memorials; probable",
+     "from": "S374",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "bathsheba-gilbert-abbott": {
    "id": "bathsheba-gilbert-abbott",
@@ -21025,15 +21063,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    87
+    87,
+    96
    ],
-   "parents": [],
+   "parents": [
+    "thomas-gilbert-1659",
+    "martha-barnes-gilbert"
+   ],
    "sameAs": null,
    "spouses": [
     "moses-abbott-1699"
    ],
    "summary": "Bathsheba Gilbert married Moses Abbott in 1725.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-gilbert-1659 + martha-barnes-gilbert",
+     "rule": "published genealogy",
+     "from": "S373",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "othniel-gilbert": {
    "id": "othniel-gilbert",
@@ -21567,7 +21616,7 @@
    "name": "Elizabeth (Kingman) Mitchell",
    "branch": "other",
    "relation": "Susanna Mitchell Packard's mother",
-   "note": "d. 1733, Bridgewater, Massachusetts",
+   "note": "b. 9 Jul 1673, Weymouth, Massachusetts · d. 1733, Bridgewater",
    "prob": true,
    "facts": [
     [
@@ -21579,15 +21628,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    87
+    87,
+    96
    ],
-   "parents": [],
+   "parents": [
+    "john-kingman-1633",
+    "elizabeth-kingman-wife"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-mitchell-1668"
    ],
    "summary": "Elizabeth was a daughter of John Kingman.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-kingman-1633 + elizabeth-kingman-wife",
+     "rule": "published genealogy",
+     "from": "S375",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "samuel-packard": {
    "id": "samuel-packard",
@@ -23371,15 +23431,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    96
    ],
-   "parents": [],
+   "parents": [
+    "joseph-rockwell-1746",
+    "hannah-huntington-rockwell"
+   ],
    "sameAs": null,
    "spouses": [
     "margaret-rockwell-1723"
    ],
    "summary": "Jonathan Rockwell brought his family from Connecticut to Nova Scotia, where the government was giving land to New Englanders.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "joseph-rockwell-1746 + hannah-huntington-rockwell",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "margaret-rockwell-1723": {
    "id": "margaret-rockwell-1723",
@@ -23401,7 +23472,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    96
    ],
    "parents": [],
    "sameAs": null,
@@ -23431,7 +23503,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    96
    ],
    "parents": [
     "jonathan-rockwell",
@@ -23571,7 +23644,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    96
    ],
    "parents": [
     "joseph-rockwell-1751",
@@ -25128,6 +25202,1133 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "william-rockwell-dorchester": {
+   "id": "william-rockwell-dorchester",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon William Rockwell",
+   "branch": "other",
+   "relation": "Immigrant ancestor of the Rockwells",
+   "note": "m. 14 Apr 1624, Dorchester, England · d. 15 May 1640, Windsor, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "susanna-capen-rockwell"
+   ],
+   "summary": "William Rockwell came to New England in 1630 and was one of the first three selectmen of Dorchester, Massachusetts. He then moved to Windsor.",
+   "linkNotes": []
+  },
+  "susanna-capen-rockwell": {
+   "id": "susanna-capen-rockwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susanna (Capen) Rockwell Grant",
+   "branch": "other",
+   "relation": "Deacon William Rockwell's wife",
+   "note": "b. Apr 1602, England · d. Nov 1666, Windsor, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Second marriage (S372)",
+     "Matthew Grant, 29 May 1645."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-rockwell-dorchester"
+   ],
+   "summary": "Susanna Capen was widowed in 1640 and married Matthew Grant, the founder of President Grant's family.",
+   "linkNotes": []
+  },
+  "samuel-rockwell-1631": {
+   "id": "samuel-rockwell-1631",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Rockwell",
+   "branch": "other",
+   "relation": "Joseph Rockwell (1670-1733)'s father",
+   "note": "b. 28 Mar 1631, Dorchester, Massachusetts · d. 1711, East Windsor, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "william-rockwell-dorchester",
+    "susanna-capen-rockwell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-norton-rockwell"
+   ],
+   "summary": "Samuel Rockwell was one of the first settlers of East Windsor.",
+   "linkNotes": [
+    {
+     "parent": "william-rockwell-dorchester + susanna-capen-rockwell",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "mary-norton-rockwell": {
+   "id": "mary-norton-rockwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Norton) Rockwell",
+   "branch": "other",
+   "relation": "Joseph Rockwell (1670-1733)'s mother",
+   "note": "of Guilford, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "samuel-rockwell-1631"
+   ],
+   "summary": "Mary was a daughter of Thomas and Grace Norton of Guilford.",
+   "linkNotes": []
+  },
+  "joseph-rockwell-1670": {
+   "id": "joseph-rockwell-1670",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Rockwell",
+   "branch": "other",
+   "relation": "Joseph Rockwell (d. 1746)'s father",
+   "note": "b. 22 May 1670 · d. 26 Jun 1733, East Windsor, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "samuel-rockwell-1631",
+    "mary-norton-rockwell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-drake-rockwell"
+   ],
+   "summary": "Sergeant Joseph Rockwell had six children.",
+   "linkNotes": [
+    {
+     "parent": "samuel-rockwell-1631 + mary-norton-rockwell",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-drake-rockwell": {
+   "id": "elizabeth-drake-rockwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Drake) Rockwell",
+   "branch": "other",
+   "relation": "Joseph Rockwell (d. 1746)'s mother",
+   "note": "of Windsor, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joseph-rockwell-1670"
+   ],
+   "summary": "Elizabeth was a daughter of Job Drake and Elizabeth Alvord.",
+   "linkNotes": []
+  },
+  "joseph-rockwell-1746": {
+   "id": "joseph-rockwell-1746",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Rockwell",
+   "branch": "other",
+   "relation": "Jonathan Rockwell's father",
+   "note": "d. 16 Oct 1746, East Windsor, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "joseph-rockwell-1670",
+    "elizabeth-drake-rockwell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "hannah-huntington-rockwell"
+   ],
+   "summary": "Joseph Rockwell and his wife Hannah were second cousins.",
+   "linkNotes": [
+    {
+     "parent": "joseph-rockwell-1670 + elizabeth-drake-rockwell",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "christopher-huntington": {
+   "id": "christopher-huntington",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Christopher Huntington",
+   "branch": "other",
+   "relation": "John Huntington's father",
+   "note": "b. England · d. 1691, Norwich, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ruth-rockwell-huntington"
+   ],
+   "summary": "Christopher Huntington's father died of smallpox on the voyage from England in 1633. Christopher became one of the founders of Norwich.",
+   "linkNotes": []
+  },
+  "ruth-rockwell-huntington": {
+   "id": "ruth-rockwell-huntington",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ruth (Rockwell) Huntington",
+   "branch": "other",
+   "relation": "John Huntington's mother",
+   "note": "b. Aug 1633, Dorchester, Massachusetts · m. 7 Oct 1652",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "william-rockwell-dorchester",
+    "susanna-capen-rockwell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "christopher-huntington"
+   ],
+   "summary": "Ruth moved with her family from Dorchester to Windsor, Saybrook and finally Norwich.",
+   "linkNotes": [
+    {
+     "parent": "william-rockwell-dorchester + susanna-capen-rockwell",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-lothrop-scituate": {
+   "id": "john-lothrop-scituate",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rev. John Lothrop",
+   "branch": "other",
+   "relation": "Samuel Lothrop's father",
+   "note": "d. 8 Nov 1653, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Lothrop led a banned church in London and was jailed for two years. He was freed in 1634 and became the first minister of Scituate, Massachusetts.",
+   "linkNotes": []
+  },
+  "samuel-lothrop": {
+   "id": "samuel-lothrop",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Lothrop",
+   "branch": "other",
+   "relation": "Abigail Lathrop Huntington's father",
+   "note": "d. 1700, Norwich, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "john-lothrop-scituate"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-scudder-lothrop"
+   ],
+   "summary": "Samuel Lothrop came to New England as a boy with his father and settled at New London and Norwich.",
+   "linkNotes": [
+    {
+     "parent": "john-lothrop-scituate",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-scudder-lothrop": {
+   "id": "elizabeth-scudder-lothrop",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Scudder) Lothrop",
+   "branch": "other",
+   "relation": "Abigail Lathrop Huntington's mother",
+   "note": "m. 28 Nov 1644, Barnstable, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "samuel-lothrop"
+   ],
+   "summary": "Elizabeth Scudder married Samuel Lothrop on Cape Cod.",
+   "linkNotes": []
+  },
+  "john-huntington-1666": {
+   "id": "john-huntington-1666",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Huntington",
+   "branch": "other",
+   "relation": "Hannah Huntington Rockwell's father",
+   "note": "b. 15 Mar 1666, Norwich, Connecticut · d. between 1695 and 1703",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "christopher-huntington",
+    "ruth-rockwell-huntington"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abigail-lathrop-huntington"
+   ],
+   "summary": "John Huntington was a constable in Norwich and died young.",
+   "linkNotes": [
+    {
+     "parent": "christopher-huntington + ruth-rockwell-huntington",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "abigail-lathrop-huntington": {
+   "id": "abigail-lathrop-huntington",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Lathrop) Huntington",
+   "branch": "other",
+   "relation": "Hannah Huntington Rockwell's mother",
+   "note": "b. May 1667, Norwich, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "samuel-lothrop",
+    "elizabeth-scudder-lothrop"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-huntington-1666"
+   ],
+   "summary": "Abigail Lathrop had daughters Hannah and Martha. Pauline Rockwell descends from Hannah, and President Grant from Martha.",
+   "linkNotes": [
+    {
+     "parent": "samuel-lothrop + elizabeth-scudder-lothrop",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "hannah-huntington-rockwell": {
+   "id": "hannah-huntington-rockwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Huntington) Rockwell",
+   "branch": "other",
+   "relation": "Jonathan Rockwell's mother",
+   "note": "b. 25 Mar 1694, Norwich, Connecticut · d. 18 Jan 1761, East Windsor",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S372)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "john-huntington-1666",
+    "abigail-lathrop-huntington"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joseph-rockwell-1746"
+   ],
+   "summary": "Hannah Huntington died of smallpox at 67. Her sister Martha was President Grant's great-great-grandmother.",
+   "linkNotes": [
+    {
+     "parent": "john-huntington-1666 + abigail-lathrop-huntington",
+     "rule": "published genealogy",
+     "from": "S372",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "thomas-gilbert-springfield": {
+   "id": "thomas-gilbert-springfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Gilbert",
+   "branch": "other",
+   "relation": "Father of Henry and Capt. Thomas Gilbert",
+   "note": "of Windsor, Connecticut, and Springfield, Massachusetts, 1600s",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "catherine-chapin-gilbert"
+   ],
+   "summary": "Both of Thomas's sons helped resettle Brookfield after it was burned in King Philip's War.",
+   "linkNotes": []
+  },
+  "catherine-chapin-gilbert": {
+   "id": "catherine-chapin-gilbert",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Catherine (Chapin) Bliss Gilbert",
+   "branch": "other",
+   "relation": "Mother of Henry and Capt. Thomas Gilbert",
+   "note": "of Springfield, Massachusetts, 1600s",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-gilbert-springfield"
+   ],
+   "summary": "Catherine Chapin was the widow of a Mr. Bliss when she married Thomas Gilbert.",
+   "linkNotes": []
+  },
+  "henry-gilbert-1661": {
+   "id": "henry-gilbert-1661",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Henry Gilbert",
+   "branch": "other",
+   "relation": "Samuel Gilbert's father",
+   "note": "b. 1661 · d. 17 Aug 1740, Brookfield, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "thomas-gilbert-springfield",
+    "catherine-chapin-gilbert"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-gilbert-1735"
+   ],
+   "summary": "Henry Gilbert was sent to Brookfield in 1688 in charge of soldiers building a fort, and stayed.",
+   "linkNotes": [
+    {
+     "parent": "thomas-gilbert-springfield + catherine-chapin-gilbert",
+     "rule": "published genealogy",
+     "from": "S373",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-gilbert-1735": {
+   "id": "elizabeth-gilbert-1735",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Gilbert",
+   "branch": "other",
+   "relation": "Samuel Gilbert's mother",
+   "note": "d. 27 Apr 1735, Brookfield, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-gilbert-1661"
+   ],
+   "summary": "Elizabeth's maiden name is not known.",
+   "linkNotes": []
+  },
+  "thomas-gilbert-1659": {
+   "id": "thomas-gilbert-1659",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Capt. Thomas Gilbert",
+   "branch": "other",
+   "relation": "Bathsheba Gilbert Abbott's father",
+   "note": "b. 1659, Springfield, Massachusetts · d. 22 May 1753, Brookfield",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "thomas-gilbert-springfield",
+    "catherine-chapin-gilbert"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "martha-barnes-gilbert"
+   ],
+   "summary": "Thomas Gilbert settled in Brookfield about 1690 and was town clerk until he died in his nineties.",
+   "linkNotes": [
+    {
+     "parent": "thomas-gilbert-springfield + catherine-chapin-gilbert",
+     "rule": "published genealogy",
+     "from": "S373",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "thomas-barnes-1636": {
+   "id": "thomas-barnes-1636",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Barnes",
+   "branch": "other",
+   "relation": "Thomas Barnes (1662)'s father",
+   "note": "b. about 1636, England · d. 1679, Marlborough, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "abigail-goodnow-barnes"
+   ],
+   "summary": "Thomas Barnes arrived on the Speedwell in 1656, aged 20.",
+   "linkNotes": []
+  },
+  "abigail-goodnow-barnes": {
+   "id": "abigail-goodnow-barnes",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Goodnow) Barnes",
+   "branch": "other",
+   "relation": "Thomas Barnes (1662)'s mother",
+   "note": "b. 11 Mar 1642, Sudbury, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S373)",
+     "Thomas and Jane Goodnow of Sudbury."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-barnes-1636"
+   ],
+   "summary": "Abigail's father, Thomas Goodnow, was one of the founders of Marlborough.",
+   "linkNotes": []
+  },
+  "thomas-barnes-1662": {
+   "id": "thomas-barnes-1662",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Barnes",
+   "branch": "other",
+   "relation": "Father of Lydia Barnes Gilbert and Martha Barnes Gilbert",
+   "note": "b. 23 Mar 1662, Marlborough, Massachusetts · of Brookfield",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "thomas-barnes-1636",
+    "abigail-goodnow-barnes"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-howe-barnes"
+   ],
+   "summary": "Thomas Barnes was one of the leaders in resettling Brookfield. He helped build its first sawmill.",
+   "linkNotes": [
+    {
+     "parent": "thomas-barnes-1636 + abigail-goodnow-barnes",
+     "rule": "published genealogy",
+     "from": "S373",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "mary-howe-barnes": {
+   "id": "mary-howe-barnes",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Howe) Barnes",
+   "branch": "other",
+   "relation": "Mother of Lydia Barnes Gilbert and Martha Barnes Gilbert",
+   "note": "m. 1685, Marlborough, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-barnes-1662"
+   ],
+   "summary": "Two of Mary's daughters married into the Gilbert family.",
+   "linkNotes": []
+  },
+  "martha-barnes-gilbert": {
+   "id": "martha-barnes-gilbert",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Martha (Barnes) Gilbert",
+   "branch": "other",
+   "relation": "Bathsheba Gilbert Abbott's mother",
+   "note": "d. 18 Nov 1740, Brookfield, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S373)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "thomas-barnes-1662",
+    "mary-howe-barnes"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "thomas-gilbert-1659"
+   ],
+   "summary": "Martha Barnes had thirteen children.",
+   "linkNotes": [
+    {
+     "parent": "thomas-barnes-1662 + mary-howe-barnes",
+     "rule": "published genealogy",
+     "from": "S373",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "george-abbott-1627": {
+   "id": "george-abbott-1627",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Abbott",
+   "branch": "other",
+   "relation": "George Abbott (1659)'s father",
+   "note": "b. 1627 · d. 1689, Andover, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S374)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-farnum-abbott"
+   ],
+   "summary": "George Abbott farmed in Andover.",
+   "linkNotes": []
+  },
+  "sarah-farnum-abbott": {
+   "id": "sarah-farnum-abbott",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Farnum) Abbott",
+   "branch": "other",
+   "relation": "George Abbott (1659)'s mother",
+   "note": "b. 1638 · d. 1728, Andover, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S374)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-abbott-1627"
+   ],
+   "summary": "Sarah Farnum lived to about 90.",
+   "linkNotes": []
+  },
+  "george-abbott-1659": {
+   "id": "george-abbott-1659",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Abbott",
+   "branch": "other",
+   "relation": "Moses Abbott's probable father",
+   "note": "b. 28 Jan 1659 · d. 23 Nov 1724, Andover, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S374)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "george-abbott-1627",
+    "sarah-farnum-abbott"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-ballard-abbott"
+   ],
+   "summary": "George Abbott built a house in Andover next to his father's.",
+   "linkNotes": [
+    {
+     "parent": "george-abbott-1627 + sarah-farnum-abbott",
+     "rule": "linked memorials; probable",
+     "from": "S374",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-ballard-abbott": {
+   "id": "elizabeth-ballard-abbott",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Ballard) Abbott",
+   "branch": "other",
+   "relation": "Moses Abbott's probable mother",
+   "note": "b. 1666 · d. 6 May 1706, Andover, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S374)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-abbott-1659"
+   ],
+   "summary": "Elizabeth was a daughter of Joseph Ballard and Elizabeth Phelps.",
+   "linkNotes": []
+  },
+  "henry-kingman": {
+   "id": "henry-kingman",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Kingman",
+   "branch": "other",
+   "relation": "John Kingman's father",
+   "note": "b. England, about 1592 · d. about 1666, Weymouth, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S375)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joanna-kingman"
+   ],
+   "summary": "Henry Kingman brought his family to Weymouth in 1635 and served in the colony's assembly.",
+   "linkNotes": []
+  },
+  "joanna-kingman": {
+   "id": "joanna-kingman",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joanna Kingman",
+   "branch": "other",
+   "relation": "John Kingman's mother",
+   "note": "d. 1659, Weymouth, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S375)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-kingman"
+   ],
+   "summary": "Joanna's maiden name is not known.",
+   "linkNotes": []
+  },
+  "john-kingman-1633": {
+   "id": "john-kingman-1633",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Kingman",
+   "branch": "other",
+   "relation": "Elizabeth Kingman Mitchell's father",
+   "note": "b. about 1633, England · d. 1690, Bridgewater, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S375)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [
+    "henry-kingman",
+    "joanna-kingman"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-kingman-wife"
+   ],
+   "summary": "John Kingman bought a farm in Bridgewater in 1685.",
+   "linkNotes": [
+    {
+     "parent": "henry-kingman + joanna-kingman",
+     "rule": "published genealogy",
+     "from": "S375",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-kingman-wife": {
+   "id": "elizabeth-kingman-wife",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Kingman",
+   "branch": "other",
+   "relation": "Elizabeth Kingman Mitchell's mother",
+   "note": "of Weymouth and Bridgewater, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S375)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    96
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-kingman-1633"
+   ],
+   "summary": "Three of Elizabeth's children married three Mitchells on one day.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -31644,6 +32845,110 @@
    ],
    "url": null,
    "num": 371
+  },
+  "S372": {
+   "person": "Pauline Rockwell Skerry and President Ulysses S. Grant were fourth cousins",
+   "relatedPerson": "Pauline Rockwell Skerry; Jonathan Rockwell; Joseph Rockwell; Hannah Huntington; Martha Huntington Grant; John Huntington; Abigail Lathrop; William Rockwell; Susanna Capen; John Lothrop; Ulysses S. Grant",
+   "clue": "The Windsor, Connecticut, genealogies list Jonathan Rockwell, born 2 May 1723, who moved to Cornwallis, Nova Scotia, about 1763. He was a son of Joseph Rockwell and Hannah Huntington. Hannah's sister Martha married Noah Grant of Tolland in 1717 and was an ancestor of President Ulysses S. Grant. Hannah's parents were John Huntington and Abigail Lathrop. Both she and her husband were great-grandchildren of Deacon William Rockwell, who came to Dorchester, Massachusetts, in 1630.",
+   "type": "Published genealogies, read directly",
+   "citation": "Henry R. Stiles, The History and Genealogies of Ancient Windsor, Connecticut (Hartford, 1892), volume 2, Rockwell pages 647-650 and Grant, Internet Archive historygenealogi02stil, https://archive.org/details/historygenealogi02stil ; The Huntington Family in America (Hartford, 1915), pages 77 and 352-353, Internet Archive huntingtonfamily1915hunt ; Arthur Hastings Grant, The Grant Family (Poughkeepsie, 1898), numbers 1104 on, Internet Archive grantfamilygenea00gran. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Four books and one deed agree. In a deed of 24 March 1714/5, Joseph Rockwell and his wife Hannah, Martha Huntington and Abigail Hall sold their rights in the land of their late father, John Huntington of Norwich. The two lines run Hannah, Jonathan, Joseph, Noah, Pauline; and Martha, Noah Grant, Noah Grant, Jesse Grant, Ulysses. The Huntington book first guessed that Hannah had married John Huit, then printed the deed that corrects it. Stiles prints Joseph and Hannah's marriage as 1693/4, which must be 1713/4, since Joseph was born in the late 1690s. The Kings County history gives 1761 for the grant. This is certain for Pauline. It reaches the Skerrys of this tree through her son Clarence, whose identification is marked probable.",
+   "personRefs": [
+    "jonathan-rockwell",
+    "margaret-rockwell-1723",
+    "pauline-skerry",
+    "noah-rockwell",
+    "joseph-rockwell-1751",
+    "william-rockwell-dorchester",
+    "susanna-capen-rockwell",
+    "samuel-rockwell-1631",
+    "mary-norton-rockwell",
+    "joseph-rockwell-1670",
+    "elizabeth-drake-rockwell",
+    "joseph-rockwell-1746",
+    "christopher-huntington",
+    "ruth-rockwell-huntington",
+    "john-lothrop-scituate",
+    "samuel-lothrop",
+    "elizabeth-scudder-lothrop",
+    "john-huntington-1666",
+    "abigail-lathrop-huntington",
+    "hannah-huntington-rockwell"
+   ],
+   "url": null,
+   "num": 372
+  },
+  "S373": {
+   "person": "The Gilbert and Barnes families of Brookfield, Massachusetts",
+   "relatedPerson": "Samuel Gilbert; Lydia Barnes; Bathsheba Gilbert; Thomas Gilbert; Martha Barnes; Henry Gilbert; Thomas Barnes; Mary Howe; Abigail Goodnow; Catherine Chapin",
+   "clue": "The North Brookfield genealogical register gives both couples. Samuel Gilbert, who married Lydia Barnes, was a son of Deacon Henry Gilbert. Bathsheba Gilbert, who married Moses Abbott, was a daughter of Henry's brother, Capt. Thomas Gilbert, and Martha Barnes. Lydia and Martha were both daughters of Thomas Barnes. The Gilbert brothers' parents were Thomas Gilbert of Windsor and Springfield and Catherine (Chapin) Bliss. The Barnes sisters' grandfather, Thomas Barnes, came on the Speedwell in 1656 and married Abigail Goodnow.",
+   "type": "Published town histories with genealogical registers, read directly",
+   "citation": "J. H. Temple, History of North Brookfield, Massachusetts (North Brookfield, 1887), pages 505 on and 596-597, Internet Archive historyofnorthbr00temp, https://archive.org/details/historyofnorthbr00temp ; Charles Hudson, History of the Town of Marlborough (Boston, 1862), Barnes and Goodenow families, Internet Archive historyoftownofm00huds ; Mary Howe Barnes https://www.findagrave.com/memorial/114960642 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Confirms the couples in S350. Marlborough records Lydia's birth on 9 October 1692. Mary Howe's own parents come only from linked memorials and are left out for now.",
+   "personRefs": [
+    "samuel-gilbert-1689",
+    "lydia-barnes-gilbert",
+    "bathsheba-gilbert-abbott",
+    "moses-abbott-1699",
+    "thomas-gilbert-springfield",
+    "catherine-chapin-gilbert",
+    "henry-gilbert-1661",
+    "elizabeth-gilbert-1735",
+    "thomas-gilbert-1659",
+    "thomas-barnes-1636",
+    "abigail-goodnow-barnes",
+    "thomas-barnes-1662",
+    "mary-howe-barnes",
+    "martha-barnes-gilbert"
+   ],
+   "url": null,
+   "num": 373
+  },
+  "S374": {
+   "person": "Moses Abbott's probable parents, George Abbott and Elizabeth Ballard of Andover",
+   "relatedPerson": "Moses Abbott; George Abbott; Elizabeth Ballard; Sarah Farnum",
+   "clue": "Linked memorials give Moses's parents as George Abbott (1659 to 1724) and Elizabeth Ballard, who married in Andover on 13 September 1689. George was a son of George Abbott and Sarah Farnum.",
+   "type": "Linked grave memorials",
+   "citation": "Moses https://www.findagrave.com/memorial/105033628 ; George https://www.findagrave.com/memorial/62148777 ; Elizabeth https://www.findagrave.com/memorial/64227842 ; the elder George https://www.findagrave.com/memorial/36813819 ; Sarah https://www.findagrave.com/memorial/36845421 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The printed register of the Andover Abbots was searched, but its scan is poor and Moses was not found in it. Probable.",
+   "personRefs": [
+    "moses-abbott-1699",
+    "george-abbott-1627",
+    "sarah-farnum-abbott",
+    "george-abbott-1659",
+    "elizabeth-ballard-abbott"
+   ],
+   "url": null,
+   "num": 374
+  },
+  "S375": {
+   "person": "Elizabeth Kingman Mitchell's parents",
+   "relatedPerson": "Elizabeth Kingman; Thomas Mitchell; John Kingman; Henry Kingman; Joanna Kingman",
+   "clue": "The Kingman genealogy lists Elizabeth, born in Weymouth on 9 July 1673, daughter of John and Elizabeth Kingman, who married Thomas Mitchell on 1 January 1696. Her sister Deliverance and brother Samuel also married Mitchells that day. John was born in England about 1633 and came to Weymouth in 1635 with his parents, Henry and Joanna.",
+   "type": "Published genealogies, read directly",
+   "citation": "Descendants of Henry Kingman: Some Early Generations of the Kingman Family (Boston, 1912), pages 28-30, Internet Archive descendantsofhen00king, https://archive.org/details/descendantsofhen00king ; Nahum Mitchell, History of the Early Settlement of Bridgewater (1840), Kingman family, pages 225-226. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The two books agree.",
+   "personRefs": [
+    "elizabeth-kingman-mitchell",
+    "henry-kingman",
+    "joanna-kingman",
+    "john-kingman-1633",
+    "elizabeth-kingman-wife"
+   ],
+   "url": null,
+   "num": 375
   }
  },
  "businesses": {
@@ -33844,6 +35149,63 @@
     "william-dickey-1683"
    ],
    "summary": "Betsey Hall Putnam's parents were John Hall and Jane Patten of Derryfield, now Manchester, New Hampshire (S370). John was a Revolutionary soldier. His parents both came from the north of Ireland as young people, and the family story is that they fell in love on the ship.\n\nThis is the first Ulster line found on the Skerry and Spaulding side. The book follows the family all the way to Addie Spaulding Cook, and adds a sister of hers nobody had listed, Anna Emma, born in 1862. It also proves that Timothy Putnam of Ludlow, Vermont, was the Timothy of Charlestown."
+  },
+  "96": {
+   "number": 96,
+   "date": "2026-12-28",
+   "title": "President Grant was Pauline Rockwell's fourth cousin",
+   "sourceRefs": [
+    "S372",
+    "S373",
+    "S374",
+    "S375"
+   ],
+   "personRefs": [
+    "abigail-goodnow-barnes",
+    "abigail-lathrop-huntington",
+    "bathsheba-gilbert-abbott",
+    "catherine-chapin-gilbert",
+    "christopher-huntington",
+    "elizabeth-ballard-abbott",
+    "elizabeth-drake-rockwell",
+    "elizabeth-gilbert-1735",
+    "elizabeth-kingman-mitchell",
+    "elizabeth-kingman-wife",
+    "elizabeth-scudder-lothrop",
+    "george-abbott-1627",
+    "george-abbott-1659",
+    "hannah-huntington-rockwell",
+    "henry-gilbert-1661",
+    "henry-kingman",
+    "joanna-kingman",
+    "john-huntington-1666",
+    "john-kingman-1633",
+    "john-lothrop-scituate",
+    "jonathan-rockwell",
+    "joseph-rockwell-1670",
+    "joseph-rockwell-1746",
+    "joseph-rockwell-1751",
+    "lydia-barnes-gilbert",
+    "margaret-rockwell-1723",
+    "martha-barnes-gilbert",
+    "mary-howe-barnes",
+    "mary-norton-rockwell",
+    "moses-abbott-1699",
+    "noah-rockwell",
+    "pauline-skerry",
+    "ruth-rockwell-huntington",
+    "samuel-gilbert-1689",
+    "samuel-lothrop",
+    "samuel-rockwell-1631",
+    "sarah-farnum-abbott",
+    "susanna-capen-rockwell",
+    "thomas-barnes-1636",
+    "thomas-barnes-1662",
+    "thomas-gilbert-1659",
+    "thomas-gilbert-springfield",
+    "william-rockwell-dorchester"
+   ],
+   "summary": "Pauline Rockwell Skerry's great-great-grandmother was Hannah Huntington of Norwich, Connecticut. Hannah's sister Martha married Noah Grant, and President Ulysses S. Grant descended from them. That makes Pauline and the President fourth cousins (S372). A 1715 deed signed by both sisters proves they had the same father.\n\nThe family also goes back to Rev. John Lothrop, who was jailed in London for leading a banned church, and to Deacon William Rockwell, who came to Massachusetts in 1630.\n\nOn the Allen side, two Barnes sisters married a Gilbert uncle and nephew who helped rebuild Brookfield, Massachusetts, after King Philip's War (S373). Moses Abbott's probable parents were found in Andover (S374), and the Kingmans go back to Weymouth in 1635 (S375)."
   }
  }
 }
