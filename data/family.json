@@ -7759,6 +7759,10 @@
     [
      "HER HUSBAND IS MISSING",
      "No spouse is recorded for her anywhere on Find a Grave, and she is the ONLY Cook buried at Greenbrier. See S174 — this is a real gap, not an oversight."
+    ],
+    [
+     "One Cook ruled out (S391)",
+     "Silas Cook of Brome, who married Anna Townsend, was not her husband. His three children were William, Achsah and Edward."
     ]
    ],
    "confirm": null,
@@ -7766,7 +7770,8 @@
    "childGroupInfo": null,
    "partRefs": [
     53,
-    58
+    58,
+    103
    ],
    "parents": [
     "john-shufelt",
@@ -8356,7 +8361,8 @@
    "childGroupInfo": null,
    "partRefs": [
     58,
-    82
+    82,
+    103
    ],
    "parents": [
     "hix-salls",
@@ -9103,7 +9109,8 @@
    "childGroupInfo": null,
    "partRefs": [
     58,
-    87
+    87,
+    103
    ],
    "parents": [],
    "sameAs": null,
@@ -18414,21 +18421,40 @@
     [
      "Buried (S335)",
      "Saint George's Anglican Cemetery, Clarenceville."
+    ],
+    [
+     "Arrived about 1784 (S389)",
+     "He had been living at or near Albany, New York, with his wife and children. He took farm number 14 in Noyan, next to his parents' new settlement."
+    ],
+    [
+     "His farm (S390)",
+     "In 1825 or 1826 he and Mary gave property to their son Enoch. He was called Esquire by then."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    82
+    82,
+    103
    ],
-   "parents": [],
+   "parents": [
+    "isaac-salls",
+    "hannah-hawley-salls"
+   ],
    "sameAs": null,
    "spouses": [
     "mary-briggs-salls"
    ],
-   "summary": "Hix Salls was born in New York and died in Quebec, just over the border.",
-   "linkNotes": []
+   "summary": "Hix Salls followed his Loyalist parents from New York to Quebec about 1784 and farmed at Noyan, just over the border from Vermont. He died there in 1826.",
+   "linkNotes": [
+    {
+     "parent": "isaac-salls + hannah-hawley-salls",
+     "rule": "Named in a grandson's account written down in 1850",
+     "from": "S389",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "mary-briggs-salls": {
    "id": "mary-briggs-salls",
@@ -18444,20 +18470,25 @@
     [
      "Buried (S335)",
      "Beside Hix at Clarenceville."
+    ],
+    [
+     "As a widow (S390)",
+     "In 1828 she agreed to the transfer of the family farm, which came with a promise to house and feed her. She signed with a mark."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    82
+    82,
+    103
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "hix-salls"
    ],
-   "summary": "Mary Briggs married Hix Salls.",
+   "summary": "Mary Briggs moved with her husband Hix Salls and their children from the Albany area to Quebec about 1784. After he died, a deed promised her food, firewood and a home for life.",
    "linkNotes": []
   },
   "william-brittain-1754": {
@@ -27802,6 +27833,70 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "isaac-salls": {
+   "id": "isaac-salls",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Isaac Salls",
+   "branch": "other",
+   "relation": "Jane Salls Shufelt’s grandfather, probably",
+   "note": "of Long Island, New York, and Clarenceville, Quebec · there in 1782",
+   "prob": true,
+   "facts": [
+    [
+     "The journey (S389)",
+     "A Loyalist, he lost his farm on Long Island in 1781. He reached Canada by the Hudson River and Lake Champlain on 1 June 1782."
+    ],
+    [
+     "Sons (S389)",
+     "Jacob, Hix and Abraham."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    103
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hannah-hawley-salls"
+   ],
+   "summary": "Isaac Salls was a farmer on Long Island who sided with Britain in the Revolution and lost his farm for it. In 1782 he led his family north, and the clearing he made became the village of Clarenceville, Quebec.",
+   "linkNotes": []
+  },
+  "hannah-hawley-salls": {
+   "id": "hannah-hawley-salls",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Hawley) Salls",
+   "branch": "other",
+   "relation": "Jane Salls Shufelt’s grandmother, probably",
+   "note": "of Long Island, New York, and Clarenceville, Quebec",
+   "prob": true,
+   "facts": [
+    [
+     "Name (S389)",
+     "The 1850 account mentions Isaac's wife without naming her. The name Hannah Hawley comes from a descendant."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    103
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "isaac-salls"
+   ],
+   "summary": "Hannah Hawley was probably the wife of Isaac Salls who made the journey from Long Island to Quebec in 1781 and 1782.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -34701,6 +34796,58 @@
    ],
    "url": null,
    "num": 388
+  },
+  "S389": {
+   "person": "Hix Salls's parents: Isaac Salls and Hannah Hawley, Loyalists from Long Island",
+   "relatedPerson": "Hix Salls; Isaac Salls; Hannah Hawley Salls",
+   "clue": "On 30 March 1850 the Rev. M. Townsend wrote down what George Salls, aged 79, remembered of the founding of Clarenceville, Quebec. George's grandfather Isaac Salls of Long Island was 'a loyalist' who was 'forced to leave his home' in 1781, when the American authorities took his farm. Isaac went up the Hudson and Lake Champlain with his wife, his son Jacob and Jacob's family. They landed on 1 June 1782, and Indians led them five miles inland to the place that became Clarenceville. About 1784 two more sons, Hix and Abraham, came from Albany with their families. Hix took farm number 14 in Noyan. A descendant gives the name of Isaac's wife as Hannah Hawley.",
+   "type": "Family memory written down in 1850, as quoted on a genealogy forum",
+   "citation": "Genealogy Quebec forum, topic 'Research - Salls Family', posts of 29 and 30 June 2020, https://www.genealogiequebec.com/FORUM-EN/Posts/t77-Research , quoting 'Memorandum of the First settlement of Clarenceville village and vicinity'. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "George was Isaac's grandson and was a baby on the journey, so he was repeating what older relatives told him. The researcher who posted the memorandum points out mistakes in it, for example about who owned the land. The original memorandum has not been seen. Hannah's surname rests on a descendant's post only. Some online trees make her the Hannah Hawley born at Middletown, Connecticut, in 1725; another researcher in the same topic says that Hannah married Samuel Spencer in 1751, so she is not used here. A search for Isaac in FamilySearch's transcribed papers for 1760-1815 found nothing.",
+   "personRefs": [
+    "hix-salls",
+    "jane-salls-shufelt",
+    "pemlia-shufelt-cook"
+   ],
+   "url": null,
+   "num": 389
+  },
+  "S390": {
+   "person": "Hix Salls, Mary Briggs and their son Enoch, in Quebec notaries' papers",
+   "relatedPerson": "Hix Salls; Mary Briggs Salls",
+   "clue": "(1) In 1825 or 1826 Hix Salls, Esquire, of Noyan, and Mary Briggs his wife gave property to 'Enoch Salls their son' out of 'parental affection'. (2) On 13 March 1828 Enoch and his wife Rebecca passed the farm to a man named Hix Salls of Caldwell's Manor. In return he was to pay the debts of Enoch's late father, Hix, and to supply yearly food, hay, firewood and lodging to Enoch, his wife and his mother. (3) On 31 May 1828 'Mary Briggs, widow of the late Hix Salls, in his lifetime of Noyan, Esquire' agreed to it and signed with a mark. (4) In 1802 Hix was called a laborer of Noyan. An undated list of town lots shows him with land in Alburgh, Vermont, just over the border.",
+   "type": "Original notaries' papers and town records, read in FamilySearch's machine transcripts",
+   "citation": "Gift to Enoch: Montreal district notarial records, September 1825 to March 1826, https://www.familysearch.org/ark:/61903/3:1:3QHK-TQ8R-M92S . 1828 deed: Iberville notarial records, notary J. E. Faribault, https://www.familysearch.org/ark:/61903/3:1:3QHV-L3JK-F9ZM-G and the pages after it; Mary's consent, https://www.familysearch.org/ark:/61903/3:1:3QHV-L3JK-F9DF-N . 1802: Montreal notarial records, https://www.familysearch.org/ark:/61903/3:1:3QHV-R32M-M93B-9 . Alburgh lots: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ML-XFN1 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The transcripts were made by a computer from difficult handwriting, and the terms of the 1828 deed are read only in outline. The Hix who took the farm in 1828 is probably a son or grandson; the deed was not clear enough to say. These papers do not mention Jane Salls Shufelt, whose link to this couple still rests on her memorial (S335).",
+   "personRefs": [
+    "hix-salls",
+    "mary-briggs-salls"
+   ],
+   "url": null,
+   "num": 390
+  },
+  "S391": {
+   "person": "Another Silas Cook of Brome, ruled out as Merrill Cook's father",
+   "relatedPerson": "Pemlia Shufelt Cook; Silas Cook",
+   "clue": "On 6 March 1866 Edward Benjamin Cook of Brome told a notary that he was the last of the three children of the late Silas Cook of Brome and his late wife Anna Townsend. His brother William A. and his sister Achsah had died without children. Anna's will was dated 18 May 1855.",
+   "type": "Original notary's paper, read in FamilySearch's machine transcript",
+   "citation": "Bedford district notarial records, 1866, number 815, https://www.familysearch.org/ark:/61903/3:1:3QHV-V36G-K8YX and the next pages. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This Silas had three children with Anna Townsend, and none of them match the seven children of Pemlia Shufelt Cook. He was not her husband. He may be a son of the older Silas Cook (1771-1839), but the paper does not say so. Pemlia's husband is still unknown.",
+   "personRefs": [
+    "pemlia-shufelt-cook",
+    "silas-cook"
+   ],
+   "url": null,
+   "num": 391
   }
  },
  "businesses": {
@@ -37098,6 +37245,26 @@
     "william-albert-lindsey"
    ],
    "summary": "Benjamin Dawson of Virginia left land in Ohio to his wife and six daughters. In 1836 his daughter Harriet and her husband Robert Lindsey sold her share, 'one sixth of six hundred' acres, for fifty dollars. That deed, the will and a court case prove that Harriet was Benjamin's daughter (S387). They needed the money: Robert was a newspaper publisher who had just left town owing for his printing press (S388). Harriet's family is the link from Jessica's probable Lindsey line to the Popes, DuVals and Claibornes of Virginia."
+  },
+  "103": {
+   "number": 103,
+   "date": "2026-12-28",
+   "title": "The Loyalists who founded Clarenceville",
+   "sourceRefs": [
+    "S389",
+    "S390",
+    "S391"
+   ],
+   "personRefs": [
+    "isaac-salls",
+    "hannah-hawley-salls",
+    "hix-salls",
+    "mary-briggs-salls",
+    "jane-salls-shufelt",
+    "pemlia-shufelt-cook",
+    "silas-cook"
+   ],
+   "summary": "Merrill Cook's mother descends, probably, from Isaac Salls of Long Island. He backed the British in the Revolution, lost his farm, and in 1782 took his family by river and lake to Quebec. A grandson told the story in 1850 (S389). Isaac's son Hix, whose wife was Mary Briggs, followed from Albany two years later. Notaries' papers show Hix and Mary handing their farm to their son Enoch (S390). A Silas Cook of Brome was also ruled out as Merrill's father (S391)."
   }
  }
 }
