@@ -15109,7 +15109,8 @@
     81
    ],
    "parents": [
-    "thomas-gilmore-1758"
+    "thomas-gilmore-1758",
+    "rachel-young-gilmore"
    ],
    "sameAs": null,
    "spouses": [
@@ -15122,6 +15123,12 @@
      "rule": "linked memorials; probable",
      "from": "S332",
      "added": "2026-12-28"
+    },
+    {
+     "parent": "rachel-young-gilmore",
+     "rule": "probable: wife of Thomas in the years Elizabeth was born",
+     "from": "S456",
+     "added": "2026-12-29"
     }
    ]
   },
@@ -15884,7 +15891,7 @@
    "name": "George Bentley",
    "branch": "other",
    "relation": "Asahel Bentley's father",
-   "note": "of Kings County, Nova Scotia",
+   "note": "b. 29 Jun 1788, Cornwallis, Nova Scotia · d. 14 Apr 1816, Halifax",
    "prob": false,
    "facts": [
     [
@@ -15898,28 +15905,42 @@
    "partRefs": [
     78
    ],
-   "parents": [],
+   "parents": [
+    "asahel-bentley-1755",
+    "lucy-clark-bentley"
+   ],
    "sameAs": null,
    "spouses": [
     "jane-bentley"
    ],
-   "summary": "George Bentley was the father of Asahel Bentley of Kings County.",
-   "linkNotes": []
+   "summary": "George Bentley died at 27, leaving two small sons.",
+   "linkNotes": [
+    {
+     "parent": "asahel-bentley-1755 + lucy-clark-bentley",
+     "rule": "Named as parents in Eaton's county history",
+     "from": "S455",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "jane-bentley": {
    "id": "jane-bentley",
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Jane Bentley",
+   "name": "Jane (Robertson) Bentley",
    "branch": "other",
    "relation": "Asahel Bentley's mother",
    "note": "of Kings County, Nova Scotia",
    "prob": false,
    "facts": [
     [
-     "Maiden name (S318)",
-     "Not found."
+     "Maiden name (S455)",
+     "Robertson. Her parents are not known."
+    ],
+    [
+     "Married again (S455)",
+     "John Mayhew Bill, 3 January 1828."
     ]
    ],
    "confirm": null,
@@ -15933,7 +15954,7 @@
    "spouses": [
     "george-bentley"
    ],
-   "summary": "Jane was the mother of Asahel Bentley.",
+   "summary": "Jane Robertson was widowed in 1816 with two small sons.",
    "linkNotes": []
   },
   "charles-sanford": {
@@ -16026,12 +16047,16 @@
    "name": "Asahel Bentley",
    "branch": "other",
    "relation": "Lucy Bentley Skerry's father",
-   "note": "Farmer, Canning, Kings County, Nova Scotia",
+   "note": "b. 10 Nov 1814 (or 1813), Cornwallis · d. 21 Feb 1900 · farmer, Canning, Nova Scotia",
    "prob": true,
    "facts": [
     [
-     "Age unsettled (S318)",
-     "Born about 1835 by his marriage record, about 1816 by the 1881 census."
+     "Age settled (S455)",
+     "Born in November 1814, or 1813 by Eaton. The 1881 census was close; his 1874 marriage record made him about 20 years too young."
+    ],
+    [
+     "First marriage (S455)",
+     "Elizabeth Caroline Gesner, 14 March 1838. She died on 27 March 1871, leaving a grown family."
     ]
    ],
    "confirm": null,
@@ -18401,7 +18426,7 @@
    "facts": [
     [
      "Soldier (S332)",
-     "His memorial calls him a soldier of the Revolution in a New Hampshire regiment; not yet checked."
+     "His memorial calls him a soldier of the Revolution in a New Hampshire regiment; a lineage society lists the same service (S456)."
     ]
    ],
    "confirm": null,
@@ -18412,7 +18437,9 @@
    ],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "rachel-young-gilmore"
+   ],
    "summary": "Thomas Gilmore came from Belfast and settled at Easton, Pennsylvania.",
    "linkNotes": []
   },
@@ -36670,6 +36697,296 @@
      "added": "2026-12-29"
     }
    ]
+  },
+  "john-hopson-1707": {
+   "id": "john-hopson-1707",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Captain John Hopson",
+   "branch": "other",
+   "relation": "Sarah Hopson Clark's father",
+   "note": "b. 12 Nov 1707, Colchester, Connecticut · d. 6 Aug 1751",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S455)",
+     "Lydia Kellogg, 28 May 1730."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "lydia-kellogg-hopson"
+   ],
+   "summary": "John Hopson was a captain at Colchester, Connecticut.",
+   "linkNotes": []
+  },
+  "lydia-kellogg-hopson": {
+   "id": "lydia-kellogg-hopson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lydia (Kellogg) Hopson",
+   "branch": "other",
+   "relation": "Sarah Hopson Clark's mother",
+   "note": "b. 29 May 1710, Colchester, Connecticut · d. 31 Mar 1761",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S455)",
+     "Nathaniel and Margaret Kellogg."
+    ],
+    [
+     "Married again (S455)",
+     "Henry Bliss of Lebanon, Connecticut."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-hopson-1707"
+   ],
+   "summary": "Lydia Kellogg of Colchester was married twice.",
+   "linkNotes": []
+  },
+  "asa-clark": {
+   "id": "asa-clark",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Asa Clark",
+   "branch": "other",
+   "relation": "Lucy Clark Bentley's father",
+   "note": "of Colchester, Connecticut · d. 19 May 1819, Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S455)",
+     "Noah Clark and Sarah Taintor, married 10 June 1719."
+    ],
+    [
+     "Land (S455)",
+     "Granted land at Cornwallis on 31 December 1764."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-hopson-clark"
+   ],
+   "summary": "Asa Clark left Connecticut for Nova Scotia and died on his homestead at Cornwallis in 1819.",
+   "linkNotes": []
+  },
+  "sarah-hopson-clark": {
+   "id": "sarah-hopson-clark",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Hopson) Clark",
+   "branch": "other",
+   "relation": "Lucy Clark Bentley's mother",
+   "note": "b. 29 Jan 1737, Colchester, Connecticut · d. 1823",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S455)",
+     "In Eaton's county history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-hopson-1707",
+    "lydia-kellogg-hopson"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "asa-clark"
+   ],
+   "summary": "Sarah Hopson married Asa Clark before July 1757.",
+   "linkNotes": [
+    {
+     "parent": "john-hopson-1707 + lydia-kellogg-hopson",
+     "rule": "Named as parents in Eaton's county history",
+     "from": "S455",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "david-bentley-planter": {
+   "id": "david-bentley-planter",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "David Bentley",
+   "branch": "other",
+   "relation": "Asahel Bentley the elder's father",
+   "note": "b. about 1725, Connecticut · d. 13 Jun 1792, Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Planter (S455)",
+     "Came to Nova Scotia in 1760 and was granted land at Cornwallis in 1761."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-baldwin-bentley"
+   ],
+   "summary": "David Bentley was one of the New England Planters who took up former Acadian land at Cornwallis.",
+   "linkNotes": []
+  },
+  "ann-baldwin-bentley": {
+   "id": "ann-baldwin-bentley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Baldwin) Bentley",
+   "branch": "other",
+   "relation": "Asahel Bentley the elder's mother",
+   "note": "m. 1 Dec 1748, Norwich, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name, probable (S455)",
+     "Baldwin, from the family website. It names her parents as Thomas Baldwin and Ann Bingham."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "david-bentley-planter"
+   ],
+   "summary": "Ann married David Bentley at Norwich, Connecticut, and had ten children.",
+   "linkNotes": []
+  },
+  "asahel-bentley-1755": {
+   "id": "asahel-bentley-1755",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Asahel Bentley the elder",
+   "branch": "other",
+   "relation": "George Bentley's father",
+   "note": "b. 8 Mar 1755, Connecticut · d. 22 Nov 1825, Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S455)",
+     "Lucy Clark, 26 May 1778, Cornwallis."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "david-bentley-planter",
+    "ann-baldwin-bentley"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "lucy-clark-bentley"
+   ],
+   "summary": "Asahel Bentley came to Nova Scotia as a small boy with his parents.",
+   "linkNotes": [
+    {
+     "parent": "david-bentley-planter + ann-baldwin-bentley",
+     "rule": "Named as parents in Eaton's county history",
+     "from": "S455",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "lucy-clark-bentley": {
+   "id": "lucy-clark-bentley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lucy (Clark) Bentley",
+   "branch": "other",
+   "relation": "George Bentley's mother",
+   "note": "b. 15 Mar 1760",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S455)",
+     "Asahel Bentley, 26 May 1778."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "asa-clark",
+    "sarah-hopson-clark"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "asahel-bentley-1755"
+   ],
+   "summary": "Lucy Clark's name came down to her great-granddaughter Lucy Bentley Skerry.",
+   "linkNotes": [
+    {
+     "parent": "asa-clark + sarah-hopson-clark",
+     "rule": "Named as parents in Eaton's county history",
+     "from": "S455",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "rachel-young-gilmore": {
+   "id": "rachel-young-gilmore",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rachel (Young) Gilmore",
+   "branch": "other",
+   "relation": "Elizabeth Gilmore Apple's probable mother",
+   "note": "1765-1800",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S456)",
+     "As Thomas Gilmore's wife in a lineage society database."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-gilmore-1758"
+   ],
+   "summary": "Rachel Young was probably the wife of Thomas Gilmore of Easton.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -44987,6 +45304,52 @@
    ],
    "url": null,
    "num": 454
+  },
+  "S455": {
+   "person": "Lucy Bentley Skerry's family: Connecticut Planters at Cornwallis, 1760",
+   "relatedPerson": "Lucy A. Bentley; Asahel Bentley; George Bentley; Jane Robertson; David Bentley; Ann Baldwin; Asa Clark; Sarah Hopson",
+   "clue": "(1) A Bentley family history traces Asahel Bentley, born 10 November 1814, married second to Roxanna Sanford on 2 February 1874, back to George Bentley (29 June 1788 to 14 April 1816) and Jane Robertson; to Asahel Bentley (8 March 1755 to 22 November 1825) and Lucy Clark, married 26 May 1778; and to David Bentley and Ann Baldwin, married at Norwich, Connecticut, on 1 December 1748, who came to Nova Scotia in 1760. It lists Lucy Annabelle, born 31 January 1877, as the wife of Clarence E. 'Sherry'. (2) Eaton's county history gives the same family from David down to Asahel, with the same birth and marriage dates for George and for Asahel and Lucy Clark. It says Asahel was born in 1813. (3) Eaton gives Lucy Clark, born 15 March 1760, as daughter of Asa Clark and Sarah Hopson of Colchester, Connecticut, and Sarah, born 29 January 1737, as daughter of Captain John Hopson and Lydia Kellogg.",
+   "type": "Family history website checked against a published county history",
+   "citation": "(1) The Bentley Family, https://bentley.familyheritage.ca/ . (2) and (3) A. W. H. Eaton, The History of Kings County, Nova Scotia, Bentley and Clark family sketches, https://archive.org/details/cu31924028897936 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This settles Asahel's age: he was 59, not about 39, when he married Roxanna, and 62 when Lucy was born. Eaton did not know Ann's maiden name; Baldwin comes from the family website alone. He also derives David from William Bentley of Narragansett, Rhode Island, but gives no proof, so that step is not added.",
+   "personRefs": [
+    "lucy-bentley-skerry",
+    "asahel-bentley",
+    "george-bentley",
+    "jane-bentley",
+    "roxanna-sanford-bentley",
+    "asahel-bentley-1755",
+    "lucy-clark-bentley",
+    "david-bentley-planter",
+    "ann-baldwin-bentley",
+    "asa-clark",
+    "sarah-hopson-clark",
+    "john-hopson-1707",
+    "lydia-kellogg-hopson"
+   ],
+   "url": null,
+   "num": 455
+  },
+  "S456": {
+   "person": "Thomas Gilmore's probable wife, Rachel Young",
+   "relatedPerson": "Thomas Gilmore; Rachel Young; Elizabeth (Gilmore) Apple",
+   "clue": "A web search listing of the Sons of the American Revolution patriot database shows Thomas Gilmore, a private in New Hampshire service, born at Belfast, Ireland, died 16 March 1823 at Easton, Pennsylvania, with a wife Rachel Young (1765-1800), married in 1779. One of the listed members descended from him is a Joseph Henry Apple.",
+   "type": "Lineage society database, seen in search results only",
+   "citation": "Sons of the American Revolution, patriot P-166620 and member application 173953. The site does not allow automated reading, so its pages were not opened. Seen 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Elizabeth was born in 1787, inside Rachel's married years, so Rachel is probably her mother. The society itself warns that these pages are compiled and are not proof. Its birth year for Thomas is 1758 in one place and 1759 in another.",
+   "personRefs": [
+    "thomas-gilmore-1758",
+    "elizabeth-gilmore-apple",
+    "rachel-young-gilmore"
+   ],
+   "url": null,
+   "num": 456
   }
  },
  "businesses": {
