@@ -13471,7 +13471,7 @@
    "name": "Gustave Hjalmar Ohlsson",
    "branch": "hort",
    "relation": "Alma Ohlsson's father; Jessica's probable 3rd-great-grandfather",
-   "note": "b. Nov 1865, Genarp, Sweden · d. 28 May 1931, St. Paul, Minnesota",
+   "note": "b. 3 Nov 1865, Gödelöv, Sweden · d. 28 May 1931, St. Paul, Minnesota",
    "prob": true,
    "facts": [
     [
@@ -13493,6 +13493,14 @@
     [
      "Work (S448)",
      "A salesman, of 1517 Portland Avenue, St. Paul."
+    ],
+    [
+     "Described in 1918 (S466)",
+     "5 feet 7 inches, 170 pounds, gray hair, blue eyes; a traveling salesman living at 407 Hope Street, St. Paul."
+    ],
+    [
+     "Born (S466)",
+     "3 November 1865 at Gödelöv, a village near Genarp and Lund."
     ]
    ],
    "confirm": null,
@@ -13502,15 +13510,26 @@
     74,
     84,
     92,
-    125
+    125,
+    129
    ],
-   "parents": [],
+   "parents": [
+    "hans-peter-olsson",
+    "maria-nojman-olsson"
+   ],
    "sameAs": null,
    "spouses": [
     "cora-staus-ohlsson"
    ],
-   "summary": "Gustave Ohlsson came from Sweden in the 1880s, settled in St. Paul and died there in May 1931, eight days after his wife Cora.",
-   "linkNotes": []
+   "summary": "Gustave Ohlsson grew up at Genarp and Lund in southern Sweden, sailed at 21, and became a traveling salesman in St. Paul. He died there in May 1931, eight days after his wife Cora.",
+   "linkNotes": [
+    {
+     "parent": "hans-peter-olsson + maria-nojman-olsson",
+     "rule": "church household books; same full name, exact birth date, Genarp and Lund",
+     "from": "S466",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "john-staus": {
    "id": "john-staus",
@@ -13577,6 +13596,10 @@
     [
      "Born (S448)",
      "August 1867, on her husband's petition."
+    ],
+    [
+     "Birthplace (S466)",
+     "St. Paul, by her husband's 1918 declaration."
     ]
    ],
    "confirm": null,
@@ -39874,6 +39897,66 @@
    ],
    "summary": "Elizabeth Poling came from Long Island.",
    "linkNotes": []
+  },
+  "hans-peter-olsson": {
+   "id": "hans-peter-olsson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hans Peter Olsson",
+   "branch": "hort",
+   "relation": "Gustave Ohlsson's father",
+   "note": "b. 16 Dec 1835, Hunneberga, Sweden · d. 9 Feb 1912, Lund, Sweden",
+   "prob": true,
+   "facts": [
+    [
+     "Homes (S466)",
+     "Gödelöv in the 1860s, Genarp in the 1870s, then Lund."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    129
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "maria-nojman-olsson"
+   ],
+   "summary": "Hans Peter Olsson moved his family from the villages of southern Sweden into the city of Lund.",
+   "linkNotes": []
+  },
+  "maria-nojman-olsson": {
+   "id": "maria-nojman-olsson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maria (Nöjman) Olsson",
+   "branch": "hort",
+   "relation": "Gustave Ohlsson's mother",
+   "note": "b. 1 Mar 1834, Harlösa, Sweden · d. 7 Mar 1907, Lund, Sweden",
+   "prob": true,
+   "facts": [
+    [
+     "Her name (S466)",
+     "Nöjman, also written Näjman and Nejman. Her younger son Karl Julius used it as his surname."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    129
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hans-peter-olsson"
+   ],
+   "summary": "Maria Nöjman raised two sons in southern Sweden. The elder, Gustave, left for America at 21.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -48498,6 +48581,26 @@
    ],
    "url": null,
    "num": 465
+  },
+  "S466": {
+   "person": "Gustave Ohlsson's birth date and his parents in Sweden: Hans Peter Olsson and Maria Nöjman of Lund",
+   "relatedPerson": "Gustave Hjalmar Ohlsson; Hans Peter Olsson; Maria Nöjman; Karl Julius Nöjman; Cora Staus Ohlsson",
+   "clue": "(1) On 20 April 1918, in St. Paul, Gustave Hjalmar Ohlsson signed his declaration of intention to become a citizen: a traveling salesman of 407 Hope Street, 5 feet 7 inches, 170 pounds, gray hair, blue eyes, born on 3 November 1865 and last living at Lund, Sweden. He reached Port Huron, Michigan, on about 7 May 1887. His wife Cora was born at St. Paul. (2) The household books of the Swedish church list a Gustaf Hjalmar born on 3 November 1865 at Gödelöv. In the late 1870s he was at Genarp, the birthplace on his 1920 petition, and then at Lund. He lived with his father, Hans Peter Olsson, his mother, Maria Nöjman, and his brother Karl Julius, born 12 April 1870. (3) Hans Peter was born on 16 December 1835 at Hunneberga and died on 9 February 1912. Maria was born on 1 March 1834 at Harlösa and died on 7 March 1907. Both spent their last years in Lund.",
+   "type": "Naturalization record, read as an image, and Swedish church household books, read as index entries",
+   "citation": "(1) Ramsey County District Court, Declarations of Intention, March to April 1918, no. 10974, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3G-1T5R ; (2) Sweden, Household Examination Books, 1874-1931: Lund 1887-1892, https://www.familysearch.org/ark:/61903/1:1:QLP3-2QJH ; Genarp 1876-1880, https://www.familysearch.org/ark:/61903/1:1:QLPN-SS2Q ; (3) Lund 1908-1914, https://www.familysearch.org/ark:/61903/1:1:QLP4-HJK4 ; Lund 1902-1908, https://www.familysearch.org/ark:/61903/1:1:QLP7-V6WH . Free FamilySearch sign-in. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The match rests on the full name, the exact date, and both Genarp and Lund. He gave Lund as his birthplace in 1918 and Genarp in 1920; the church books say Gödelöv, a village near both. They kept listing him with his parents into the 1890s, after he had left. His brother used their mother's surname, and early entries give it to Gustaf too.",
+   "personRefs": [
+    "gustave-h-ohlsson",
+    "cora-staus-ohlsson",
+    "alma-luella-ohlsson",
+    "hans-peter-olsson",
+    "maria-nojman-olsson"
+   ],
+   "url": null,
+   "num": 466
   }
  },
  "businesses": {
@@ -51427,6 +51530,20 @@
     "marion-anna-cook-skerry"
    ],
    "summary": "Clarence Skerry and Marian Cook, who married far from Massachusetts, both descend from William Randall and Elizabeth Carver of Scituate: he through their son Job, a shipwright, and she, probably, through their daughter Elizabeth (S460)."
+  },
+  "129": {
+   "number": 129,
+   "date": "2026-12-29",
+   "title": "Jessica's Swedish family, found",
+   "sourceRefs": [
+    "S466"
+   ],
+   "personRefs": [
+    "gustave-h-ohlsson",
+    "hans-peter-olsson",
+    "maria-nojman-olsson"
+   ],
+   "summary": "Gustave Ohlsson, Alma Bernard's father, was born on 3 November 1865 at Gödelöv in southern Sweden, the elder son of Hans Peter Olsson and Maria Nöjman. His parents ended their days in the city of Lund (S466)."
   }
  }
 }
