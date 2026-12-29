@@ -13772,7 +13772,7 @@
    "name": "Ruth (Whipple) Putnam",
    "branch": "other",
    "relation": "Timothy Putnam (1732-1817)'s mother",
-   "note": "of Billerica, Massachusetts and Charlestown, New Hampshire",
+   "note": "b. 27 Oct 1692, Massachusetts · d. 1 Feb 1785, Charlestown, New Hampshire",
    "prob": false,
    "facts": [
     [
@@ -13784,15 +13784,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    81
    ],
-   "parents": [],
+   "parents": [
+    "joseph-whipple-1640",
+    "sarah-fairchild-whipple"
+   ],
    "sameAs": null,
    "spouses": [
     "seth-putnam-1695"
    ],
    "summary": "Ruth Whipple married Seth Putnam and had her children at Billerica between 1719 and 1732.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "joseph-whipple-1640 + sarah-fairchild-whipple",
+     "rule": "linked memorials; probable",
+     "from": "S333",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "timothy-putnam-1732": {
    "id": "timothy-putnam-1732",
@@ -13858,15 +13869,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    81
    ],
-   "parents": [],
+   "parents": [
+    "benjamin-badger",
+    "susannah-putnam-badger"
+   ],
    "sameAs": null,
    "spouses": [
     "timothy-putnam-1732"
    ],
    "summary": "Susanna Badger married Timothy Putnam and had at least seven children at Charlestown, New Hampshire.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "benjamin-badger + susannah-putnam-badger",
+     "rule": "linked memorials; probable",
+     "from": "S333",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "timothy-putnam-1760": {
    "id": "timothy-putnam-1760",
@@ -14131,6 +14153,10 @@
     [
      "Parents (S311)",
      "Asa and Hannah Marble, in the Stow birth record."
+    ],
+    [
+     "Drowned (S333)",
+     "Find a Grave says he drowned in 1825, aged 69, and was a twin of Jabez."
     ]
    ],
    "confirm": null,
@@ -14138,7 +14164,8 @@
    "childGroupInfo": null,
    "partRefs": [
     77,
-    80
+    80,
+    81
    ],
    "parents": [
     "asa-marble-stow",
@@ -14317,7 +14344,7 @@
    "name": "Andrew Apple",
    "branch": "other",
    "relation": "Rev. Thomas Gilmore Apple's father",
-   "note": "of Easton, Pennsylvania",
+   "note": "b. 1786 · d. 3 Jul 1866 · buried Saegertown, Pennsylvania",
    "prob": false,
    "facts": [
     [
@@ -14329,15 +14356,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    81
    ],
-   "parents": [],
+   "parents": [
+    "andreas-appel",
+    "catharine-nusbickel-appel"
+   ],
    "sameAs": null,
    "spouses": [
     "elizabeth-gilmore-apple"
    ],
    "summary": "Andrew Apple, also written Appel, raised a large family at Easton, Pennsylvania.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "andreas-appel + catharine-nusbickel-appel",
+     "rule": "linked memorials; probable",
+     "from": "S332",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "elizabeth-gilmore-apple": {
    "id": "elizabeth-gilmore-apple",
@@ -14347,7 +14385,7 @@
    "name": "Elizabeth (Gilmore) Apple",
    "branch": "other",
    "relation": "Rev. Thomas Gilmore Apple's mother",
-   "note": "of Easton, Pennsylvania",
+   "note": "b. 1787 · d. 17 Mar 1858 · buried Saegertown, Pennsylvania",
    "prob": false,
    "facts": [
     [
@@ -14359,15 +14397,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    81
    ],
-   "parents": [],
+   "parents": [
+    "thomas-gilmore-1758"
+   ],
    "sameAs": null,
    "spouses": [
     "andrew-apple-easton"
    ],
    "summary": "Elizabeth Gilmore married Andrew Apple of Easton. Her maiden name passed down as a middle name for generations.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-gilmore-1758",
+     "rule": "linked memorials; probable",
+     "from": "S332",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "thomas-gilmore-apple": {
    "id": "thomas-gilmore-apple",
@@ -14394,7 +14442,8 @@
    "childGroupInfo": null,
    "partRefs": [
     78,
-    80
+    80,
+    81
    ],
    "parents": [
     "andrew-apple-easton",
@@ -14464,15 +14513,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    81
    ],
-   "parents": [],
+   "parents": [
+    "anthony-ellmaker",
+    "mary-lightner-ellmaker"
+   ],
    "sameAs": null,
    "spouses": [
     "john-roberts-chester"
    ],
    "summary": "Mary Ellmaker was the mother of Congressman Anthony Ellmaker Roberts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "anthony-ellmaker + mary-lightner-ellmaker",
+     "rule": "her gravestone names them",
+     "from": "S331",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "anthony-ellmaker-roberts": {
    "id": "anthony-ellmaker-roberts",
@@ -14526,7 +14586,7 @@
    "name": "Emma (Bushong) Roberts",
    "branch": "other",
    "relation": "Ella Roberts Appel's mother",
-   "note": "b. about 1822, Pennsylvania",
+   "note": "b. 30 Jul 1821, Pennsylvania · d. 15 Dec 1904, Philadelphia",
    "prob": false,
    "facts": [
     [
@@ -14542,15 +14602,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    81
    ],
-   "parents": [],
+   "parents": [
+    "andrew-g-bushong",
+    "sarah-steinmetz-bushong"
+   ],
    "sameAs": null,
    "spouses": [
     "anthony-ellmaker-roberts"
    ],
    "summary": "Emma Bushong married Anthony Ellmaker Roberts of Lancaster.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "andrew-g-bushong + sarah-steinmetz-bushong",
+     "rule": "linked memorials; probable",
+     "from": "S331",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "john-wilberforce-appel": {
    "id": "john-wilberforce-appel",
@@ -14644,11 +14715,11 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Sarah Hubley",
+   "name": "Sarah (Young) Hubley",
    "branch": "other",
-   "relation": "Rosina Hubley Herr's probable mother",
+   "relation": "Rosina Hubley Herr's mother",
    "note": "b. Oct 1817, Pennsylvania · d. 1 Oct 1901, Lancaster",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Lancaster (S316)",
@@ -14657,6 +14728,10 @@
     [
      "Born and died (S326)",
      "October 1817 by the 1900 census; died at Lancaster on 1 October 1901."
+    ],
+    [
+     "Maiden name (S330)",
+     "Young. A Sophia Young, 76, lived with her in 1870 and may be her mother."
     ]
    ],
    "confirm": null,
@@ -14664,12 +14739,15 @@
    "childGroupInfo": null,
    "partRefs": [
     78,
-    80
+    80,
+    81
    ],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
-   "summary": "Sarah Hubley kept house in Lancaster with Rosina, probably her daughter.",
+   "spouses": [
+    "john-a-hubley"
+   ],
+   "summary": "Sarah Young married John A. Hubley. She kept house in Lancaster with her daughter Rosina and lived to almost 84.",
    "linkNotes": []
   },
   "martin-light-herr": {
@@ -14690,6 +14768,10 @@
     [
      "Second wife (S326)",
      "Elizabeth Hager Herr, listed with him on an 1894 passport application."
+    ],
+    [
+     "Father, and both wives (S330)",
+     "Son of Christian B. Herr. He married Rosina E. Hubley in September 1870 and Elizabeth H. Hager on 15 March 1894."
     ]
    ],
    "confirm": null,
@@ -14697,10 +14779,12 @@
    "childGroupInfo": null,
    "partRefs": [
     78,
-    80
+    80,
+    81
    ],
    "parents": [
-    "maria-light-herr"
+    "maria-light-herr",
+    "christian-b-herr"
    ],
    "sameAs": null,
    "spouses": [
@@ -14712,6 +14796,12 @@
      "parent": "maria-light-herr",
      "rule": "shared homes in 1850 and 1870, and his middle name; probable",
      "from": "S326",
+     "added": "2026-12-28"
+    },
+    {
+     "parent": "christian-b-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
      "added": "2026-12-28"
     }
    ]
@@ -14736,10 +14826,12 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    81
    ],
    "parents": [
-    "sarah-hubley"
+    "sarah-hubley",
+    "john-a-hubley"
    ],
    "sameAs": null,
    "spouses": [
@@ -14751,6 +14843,12 @@
      "parent": "sarah-hubley",
      "rule": "1860 and 1870 households; 1889 death notice; probable",
      "from": "S316",
+     "added": "2026-12-28"
+    },
+    {
+     "parent": "john-a-hubley",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
      "added": "2026-12-28"
     }
    ]
@@ -14813,13 +14911,18 @@
     [
      "Children (S313)",
      "Elizabeth, Richard, Eleanor and William, born 1914 to 1920."
+    ],
+    [
+     "In the Herr book (S330)",
+     "No. 5272. She descends from Rev. Hans Herr, born in 1639, through several of his children."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    81
    ],
    "parents": [
     "martin-light-herr",
@@ -15910,7 +16013,7 @@
    "branch": "other",
    "relation": "Dr. Martin Light Herr's probable mother",
    "note": "b. 9 Aug 1815 · d. 29 Oct 1898, Lancaster, Pennsylvania",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Children (S326)",
@@ -15921,23 +16024,36 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    80
+    80,
+    81
    ],
-   "parents": [],
+   "parents": [
+    "martin-light",
+    "anna-herr-light"
+   ],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "christian-b-herr"
+   ],
    "summary": "Maria Light raised her children in Lancaster County and lived with her son the doctor in 1870.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "martin-light + anna-herr-light",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "emma-miller-apple": {
    "id": "emma-miller-apple",
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Emma (Miller) Apple",
+   "name": "Emma Matilda (Miller) Apple",
    "branch": "other",
    "relation": "John Wilberforce Appel's mother",
-   "note": "b. about 1827, Pennsylvania",
+   "note": "b. 4 Jan 1827, Easton, Pennsylvania · d. 9 Oct 1921, Baltimore",
    "prob": false,
    "facts": [
     [
@@ -15949,7 +16065,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    80
+    80,
+    81
    ],
    "parents": [],
    "sameAs": null,
@@ -16018,6 +16135,1484 @@
    ],
    "summary": "Hannah Wheeler married Asa Marble of Stow.",
    "linkNotes": []
+  },
+  "hans-herr": {
+   "id": "hans-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rev. Hans Herr",
+   "branch": "other",
+   "relation": "Immigrant ancestor of the Herrs of Lancaster",
+   "note": "b. 17 Sep 1639 · d. 1725, Lampeter, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 1. Married Elizabeth Kendig in 1660."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-kendig-herr"
+   ],
+   "summary": "Hans Herr was a Mennonite minister who led one of the first settlements in Lancaster County, Pennsylvania.",
+   "linkNotes": []
+  },
+  "elizabeth-kendig-herr": {
+   "id": "elizabeth-kendig-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Kendig) Herr",
+   "branch": "other",
+   "relation": "Rev. Hans Herr's wife",
+   "note": "b. 1644 · d. 1730",
+   "prob": false,
+   "facts": [
+    [
+     "Parents, by the book (S330)",
+     "John Kendig and Jane Mylin."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hans-herr"
+   ],
+   "summary": "Elizabeth Kendig married Hans Herr and came with him to Pennsylvania.",
+   "linkNotes": []
+  },
+  "christian-herr-rev": {
+   "id": "christian-herr-rev",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rev. Christian Herr",
+   "branch": "other",
+   "relation": "A son of Rev. Hans Herr",
+   "note": "of Willow Street, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 3."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "hans-herr",
+    "elizabeth-kendig-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "anna-herr-rev-wife"
+   ],
+   "summary": "Christian Herr, a minister like his father, lived at Willow Street in Lancaster County.",
+   "linkNotes": [
+    {
+     "parent": "hans-herr + elizabeth-kendig-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "anna-herr-rev-wife": {
+   "id": "anna-herr-rev-wife",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Herr",
+   "branch": "other",
+   "relation": "Rev. Christian Herr's wife",
+   "note": "of Willow Street, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S330)",
+     "Left blank in the book."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "christian-herr-rev"
+   ],
+   "summary": "Anna was the wife of the Rev. Christian Herr.",
+   "linkNotes": []
+  },
+  "john-herr-1685": {
+   "id": "john-herr-1685",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Herr",
+   "branch": "other",
+   "relation": "A son of Rev. Hans Herr",
+   "note": "b. 1685 · d. 1765, Lampeter, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 4."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "hans-herr",
+    "elizabeth-kendig-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "frances-herr-1685-wife"
+   ],
+   "summary": "John Herr was one of Hans Herr's sons.",
+   "linkNotes": [
+    {
+     "parent": "hans-herr + elizabeth-kendig-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "frances-herr-1685-wife": {
+   "id": "frances-herr-1685-wife",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Frances Herr",
+   "branch": "other",
+   "relation": "John Herr (1685-1765)'s wife",
+   "note": "of Lampeter, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S330)",
+     "Left blank in the book."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-herr-1685"
+   ],
+   "summary": "Frances was the wife of John Herr.",
+   "linkNotes": []
+  },
+  "emanuel-herr-1689": {
+   "id": "emanuel-herr-1689",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Emanuel Herr",
+   "branch": "other",
+   "relation": "A son of Rev. Hans Herr",
+   "note": "b. 1689 · d. 1740, Wheatland Mills, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 6."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "hans-herr",
+    "elizabeth-kendig-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "maudlin-brackbill-herr"
+   ],
+   "summary": "Emanuel Herr was a son of Hans Herr. He married his sister's daughter, Maudlin Brackbill.",
+   "linkNotes": [
+    {
+     "parent": "hans-herr + elizabeth-kendig-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "maria-herr-brackbill": {
+   "id": "maria-herr-brackbill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maria (Herr) Brackbill",
+   "branch": "other",
+   "relation": "A daughter of Rev. Hans Herr",
+   "note": "d. 1 Dec 1725, Strasburg, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 8. Married in 1701."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "hans-herr",
+    "elizabeth-kendig-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "benedict-brackbill"
+   ],
+   "summary": "Maria Herr was a daughter of Hans Herr.",
+   "linkNotes": [
+    {
+     "parent": "hans-herr + elizabeth-kendig-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "benedict-brackbill": {
+   "id": "benedict-brackbill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rev. Benedict Brackbill",
+   "branch": "other",
+   "relation": "Maria Herr's husband",
+   "note": "d. 27 Apr 1720",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S330)",
+     "Maria Herr, 1701."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "maria-herr-brackbill"
+   ],
+   "summary": "Benedict Brackbill was a minister among the early Mennonite settlers.",
+   "linkNotes": []
+  },
+  "maudlin-brackbill-herr": {
+   "id": "maudlin-brackbill-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maudlin (Brackbill) Herr",
+   "branch": "other",
+   "relation": "Emanuel Herr's wife",
+   "note": "b. 1702, of Strasburg, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 40. Married Emanuel Herr in 1720."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "benedict-brackbill",
+    "maria-herr-brackbill"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "emanuel-herr-1689"
+   ],
+   "summary": "Maudlin Brackbill was a granddaughter of Hans Herr and married his son Emanuel.",
+   "linkNotes": [
+    {
+     "parent": "benedict-brackbill + maria-herr-brackbill",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-herr-1720": {
+   "id": "john-herr-1720",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rev. John Herr",
+   "branch": "other",
+   "relation": "Adam Herr's father",
+   "note": "b. about 1720 · d. 1797, Lampeter, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 33. Married Esther Neff in 1744, then Esther Shenk."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "emanuel-herr-1689",
+    "maudlin-brackbill-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "esther-shenk-herr"
+   ],
+   "summary": "The Rev. John Herr of Lampeter married twice.",
+   "linkNotes": [
+    {
+     "parent": "emanuel-herr-1689 + maudlin-brackbill-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "esther-shenk-herr": {
+   "id": "esther-shenk-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Esther (Shenk) Herr",
+   "branch": "other",
+   "relation": "Adam Herr's mother",
+   "note": "of Strasburg, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Father, by the book (S330)",
+     "Henry Shenk."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-herr-1720"
+   ],
+   "summary": "Esther Shenk was the second wife of the Rev. John Herr.",
+   "linkNotes": []
+  },
+  "adam-herr-1768": {
+   "id": "adam-herr-1768",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Herr",
+   "branch": "other",
+   "relation": "Christian B. Herr's father",
+   "note": "b. 16 Sep 1768 · d. 27 Sep 1847, Strasburg, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 145. Married Betsey Herr on 15 March 1800."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "john-herr-1720",
+    "esther-shenk-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "betsey-herr-herr"
+   ],
+   "summary": "Adam Herr lived at Strasburg, Pennsylvania.",
+   "linkNotes": [
+    {
+     "parent": "john-herr-1720 + esther-shenk-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-herr-1773": {
+   "id": "john-herr-1773",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Herr",
+   "branch": "other",
+   "relation": "Father of Christian and David Herr of Willow Street",
+   "note": "d. 1773, Willow Street, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 16."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "christian-herr-rev",
+    "anna-herr-rev-wife"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "anna-herr-1773-wife"
+   ],
+   "summary": "John Herr was a grandson of Hans Herr.",
+   "linkNotes": [
+    {
+     "parent": "christian-herr-rev + anna-herr-rev-wife",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "anna-herr-1773-wife": {
+   "id": "anna-herr-1773-wife",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Annie Herr",
+   "branch": "other",
+   "relation": "John Herr (d. 1773)'s wife",
+   "note": "of Willow Street, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S330)",
+     "Left blank in the book."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-herr-1773"
+   ],
+   "summary": "Annie was the wife of John Herr of Willow Street.",
+   "linkNotes": []
+  },
+  "david-herr-1752": {
+   "id": "david-herr-1752",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "David Herr",
+   "branch": "other",
+   "relation": "Betsey Herr's father",
+   "note": "b. 6 Jul 1752 · d. 30 Jun 1835, Willow Street, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 85."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "john-herr-1773",
+    "anna-herr-1773-wife"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "eve-barr-herr"
+   ],
+   "summary": "David Herr lived at Willow Street, Pennsylvania.",
+   "linkNotes": [
+    {
+     "parent": "john-herr-1773 + anna-herr-1773-wife",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "eve-barr-herr": {
+   "id": "eve-barr-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Eve (Barr) Herr",
+   "branch": "other",
+   "relation": "Betsey Herr's mother",
+   "note": "of Willow Street, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "David Herr's first wife."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "david-herr-1752"
+   ],
+   "summary": "Eve Barr was David Herr's first wife.",
+   "linkNotes": []
+  },
+  "betsey-herr-herr": {
+   "id": "betsey-herr-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth \"Betsey\" (Herr) Herr",
+   "branch": "other",
+   "relation": "Christian B. Herr's mother",
+   "note": "b. 12 Sep 1780 · d. 13 Feb 1845, Strasburg, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 324."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "david-herr-1752",
+    "eve-barr-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "adam-herr-1768"
+   ],
+   "summary": "Betsey Herr married a distant cousin, Adam Herr, in 1800.",
+   "linkNotes": [
+    {
+     "parent": "david-herr-1752 + eve-barr-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-herr-barr": {
+   "id": "elizabeth-herr-barr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Herr) Barr",
+   "branch": "other",
+   "relation": "Ann Barr Herr's mother",
+   "note": "of Strasburg, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 29."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "john-herr-1685",
+    "frances-herr-1685-wife"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "martin-barr"
+   ],
+   "summary": "Elizabeth Herr was a granddaughter of Hans Herr.",
+   "linkNotes": [
+    {
+     "parent": "john-herr-1685 + frances-herr-1685-wife",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "martin-barr": {
+   "id": "martin-barr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Martin Barr",
+   "branch": "other",
+   "relation": "Ann Barr Herr's father",
+   "note": "of Strasburg, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Father, by the book (S330)",
+     "The Rev. John Barr."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-herr-barr"
+   ],
+   "summary": "Martin Barr married Elizabeth Herr.",
+   "linkNotes": []
+  },
+  "christian-herr-willow": {
+   "id": "christian-herr-willow",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Christian Herr",
+   "branch": "other",
+   "relation": "Anna Herr Light's father",
+   "note": "of Willow Street, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 84."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "john-herr-1773",
+    "anna-herr-1773-wife"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ann-barr-herr"
+   ],
+   "summary": "Christian Herr lived at Willow Street, Pennsylvania.",
+   "linkNotes": [
+    {
+     "parent": "john-herr-1773 + anna-herr-1773-wife",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "ann-barr-herr": {
+   "id": "ann-barr-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Barr) Herr",
+   "branch": "other",
+   "relation": "Anna Herr Light's mother",
+   "note": "of Willow Street, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 124."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "martin-barr",
+    "elizabeth-herr-barr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "christian-herr-willow"
+   ],
+   "summary": "Ann Barr married Christian Herr of Willow Street.",
+   "linkNotes": [
+    {
+     "parent": "martin-barr + elizabeth-herr-barr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "anna-herr-light": {
+   "id": "anna-herr-light",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna (Herr) Light",
+   "branch": "other",
+   "relation": "Maria Light Herr's mother",
+   "note": "b. 1772 · d. 1821, Lancaster County, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 319."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "christian-herr-willow",
+    "ann-barr-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "martin-light"
+   ],
+   "summary": "Anna Herr married Martin Light.",
+   "linkNotes": [
+    {
+     "parent": "christian-herr-willow + ann-barr-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "martin-light": {
+   "id": "martin-light",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Martin Light",
+   "branch": "other",
+   "relation": "Maria Light Herr's father",
+   "note": "b. 1768 · d. June 1829, Lancaster Township, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Dates (S330)",
+     "From Find a Grave memorial 219138176; his will was proved 8 July 1829."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-herr-light"
+   ],
+   "summary": "Martin Light lived near Lancaster, Pennsylvania.",
+   "linkNotes": []
+  },
+  "christian-b-herr": {
+   "id": "christian-b-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Christian B. Herr",
+   "branch": "other",
+   "relation": "Dr. Martin Light Herr's father",
+   "note": "b. 18 May 1808 · d. Apr 1847, Lancaster, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "No. 533. Married Maria Light on 16 November 1837."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "adam-herr-1768",
+    "betsey-herr-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "maria-light-herr"
+   ],
+   "summary": "Christian B. Herr died at 38, leaving Maria with young children, two of whom became doctors.",
+   "linkNotes": [
+    {
+     "parent": "adam-herr-1768 + betsey-herr-herr",
+     "rule": "Hans Herr genealogy",
+     "from": "S330",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-a-hubley": {
+   "id": "john-a-hubley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John A. Hubley",
+   "branch": "other",
+   "relation": "Rosina Hubley Herr's father",
+   "note": "of Lancaster, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "In the book (S330)",
+     "Named as Rosina's father."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-hubley"
+   ],
+   "summary": "John A. Hubley married Sarah Young; he was gone from the household by 1860.",
+   "linkNotes": []
+  },
+  "jacob-bushong-1767": {
+   "id": "jacob-bushong-1767",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jacob Bushong",
+   "branch": "other",
+   "relation": "Andrew G. Bushong's father",
+   "note": "b. about 1767 · d. 26 Oct 1828, Lancaster County, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S331)",
+     "Anna Elizabeth Rutter, about 1794."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-rutter-bushong"
+   ],
+   "summary": "Jacob Bushong lived at Lebanon, Pennsylvania.",
+   "linkNotes": []
+  },
+  "elizabeth-rutter-bushong": {
+   "id": "elizabeth-rutter-bushong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Rutter) Bushong",
+   "branch": "other",
+   "relation": "Andrew G. Bushong's mother",
+   "note": "b. Jan 1774 · d. 21 Feb 1852, Reading, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Baptized (S331)",
+     "20 February 1774, Christ Lutheran Church, York."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jacob-bushong-1767"
+   ],
+   "summary": "Elizabeth Rutter married Jacob Bushong.",
+   "linkNotes": []
+  },
+  "charles-steinmetz": {
+   "id": "charles-steinmetz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Charles Steinmetz",
+   "branch": "other",
+   "relation": "Sarah Steinmetz Bushong's father",
+   "note": "b. 7 Mar 1756, Germany · d. 25 Nov 1832, Cocalico, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Dates (S331)",
+     "From his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaretta-beaver-steinmetz"
+   ],
+   "summary": "Charles Steinmetz came from Germany and settled in Lancaster County.",
+   "linkNotes": []
+  },
+  "margaretta-beaver-steinmetz": {
+   "id": "margaretta-beaver-steinmetz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaretta (Beaver) Steinmetz",
+   "branch": "other",
+   "relation": "Sarah Steinmetz Bushong's mother",
+   "note": "b. 3 Sep 1762 · d. 9 Dec 1854",
+   "prob": true,
+   "facts": [
+    [
+     "Dates (S331)",
+     "From her memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "charles-steinmetz"
+   ],
+   "summary": "Margaretta Beaver lived to 92.",
+   "linkNotes": []
+  },
+  "andrew-g-bushong": {
+   "id": "andrew-g-bushong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Andrew G. Bushong",
+   "branch": "other",
+   "relation": "Emma Bushong Roberts's father",
+   "note": "b. about 1795 · d. 4 Jul 1849, Ephrata, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S331)",
+     "Built and ran a distillery near Reamstown."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "jacob-bushong-1767",
+    "elizabeth-rutter-bushong"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "sarah-steinmetz-bushong"
+   ],
+   "summary": "Andrew Bushong was a distiller in Lancaster County.",
+   "linkNotes": [
+    {
+     "parent": "jacob-bushong-1767 + elizabeth-rutter-bushong",
+     "rule": "linked memorials; probable",
+     "from": "S331",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "sarah-steinmetz-bushong": {
+   "id": "sarah-steinmetz-bushong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Steinmetz) Bushong",
+   "branch": "other",
+   "relation": "Emma Bushong Roberts's mother",
+   "note": "b. 3 Dec 1795 · d. 16 Aug 1887, Philadelphia",
+   "prob": true,
+   "facts": [
+    [
+     "Later life (S331)",
+     "Lived with her daughter Emma from 1850 or before."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "charles-steinmetz",
+    "margaretta-beaver-steinmetz"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "andrew-g-bushong"
+   ],
+   "summary": "Sarah Steinmetz lived to 91, for many years in her daughter Emma's home.",
+   "linkNotes": [
+    {
+     "parent": "charles-steinmetz + margaretta-beaver-steinmetz",
+     "rule": "linked memorials; probable",
+     "from": "S331",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "anthony-ellmaker": {
+   "id": "anthony-ellmaker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anthony Ellmaker",
+   "branch": "other",
+   "relation": "Mary Ellmaker Roberts's father",
+   "note": "b. 13 Apr 1729 · d. 21 Apr 1817, Earl Township, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Death notice (S331)",
+     "Lancaster Intelligencer, 26 April 1817: in his 89th year."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-lightner-ellmaker"
+   ],
+   "summary": "Anthony Ellmaker lived to 88 in Earl Township, Lancaster County. His grandson the congressman carried his name.",
+   "linkNotes": []
+  },
+  "mary-lightner-ellmaker": {
+   "id": "mary-lightner-ellmaker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Elizabeth (Lightner) Ellmaker",
+   "branch": "other",
+   "relation": "Mary Ellmaker Roberts's mother",
+   "note": "d. 12 Oct 1812, Earl Township, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S331)",
+     "Eight."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anthony-ellmaker"
+   ],
+   "summary": "Mary Elizabeth Lightner married Anthony Ellmaker.",
+   "linkNotes": []
+  },
+  "johannes-appel": {
+   "id": "johannes-appel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Johannes Appel",
+   "branch": "other",
+   "relation": "Andreas Appel's father",
+   "note": "b. 18 May 1726, Pfungstadt, Germany · d. 1 Sep 1805, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S332)",
+     "Anna Maria Boger, 14 January 1752."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-maria-boger-appel"
+   ],
+   "summary": "Johannes Appel came from Pfungstadt in Hesse to Pennsylvania.",
+   "linkNotes": []
+  },
+  "anna-maria-boger-appel": {
+   "id": "anna-maria-boger-appel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Maria (Boger) Appel",
+   "branch": "other",
+   "relation": "Andreas Appel's mother",
+   "note": "b. 1735 · d. 1784, Northampton County, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Father, by her memorial (S332)",
+     "Martin Boger."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "johannes-appel"
+   ],
+   "summary": "Anna Maria Boger married Johannes Appel in 1752.",
+   "linkNotes": []
+  },
+  "andreas-appel": {
+   "id": "andreas-appel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Andreas Appel",
+   "branch": "other",
+   "relation": "Andrew Apple's father",
+   "note": "b. 9 May 1764 · d. 18 Apr 1849, Lower Saucon, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Death notice (S332)",
+     "Lehigh Register, 17 May 1849."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "johannes-appel",
+    "anna-maria-boger-appel"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "catharine-nusbickel-appel"
+   ],
+   "summary": "Andreas Appel lived in the Saucon Valley of Pennsylvania.",
+   "linkNotes": [
+    {
+     "parent": "johannes-appel + anna-maria-boger-appel",
+     "rule": "linked memorials; probable",
+     "from": "S332",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "catharine-nusbickel-appel": {
+   "id": "catharine-nusbickel-appel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Catharine (Nusbickel) Appel",
+   "branch": "other",
+   "relation": "Andrew Apple's mother",
+   "note": "b. 16 Sep 1762 · d. 8 Sep 1842, Northampton County, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, by her memorial (S332)",
+     "Ludwig and Anna Nusbickel. Ludwig arrived in 1752."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "andreas-appel"
+   ],
+   "summary": "Catharine Nusbickel married Andreas Appel.",
+   "linkNotes": []
+  },
+  "thomas-gilmore-1758": {
+   "id": "thomas-gilmore-1758",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Gilmore",
+   "branch": "other",
+   "relation": "Elizabeth Gilmore Apple's father",
+   "note": "b. 31 Mar 1758, Belfast, Ireland · d. 16 Mar 1823, Easton, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Soldier (S332)",
+     "His memorial calls him a soldier of the Revolution in a New Hampshire regiment; not yet checked."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Gilmore came from Belfast and settled at Easton, Pennsylvania.",
+   "linkNotes": []
+  },
+  "joseph-whipple-1640": {
+   "id": "joseph-whipple-1640",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Whipple",
+   "branch": "other",
+   "relation": "Ruth Whipple Putnam's father",
+   "note": "b. 1640 · d. 1708, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Dates (S333)",
+     "From his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-fairchild-whipple"
+   ],
+   "summary": "Joseph Whipple lived in Essex County, Massachusetts.",
+   "linkNotes": []
+  },
+  "sarah-fairchild-whipple": {
+   "id": "sarah-fairchild-whipple",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Fairchild) Whipple",
+   "branch": "other",
+   "relation": "Ruth Whipple Putnam's mother",
+   "note": "of Essex County, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Dates (S333)",
+     "None on her memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joseph-whipple-1640"
+   ],
+   "summary": "Sarah Fairchild married Joseph Whipple.",
+   "linkNotes": []
+  },
+  "benjamin-badger": {
+   "id": "benjamin-badger",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benjamin Badger",
+   "branch": "other",
+   "relation": "Susanna Badger Putnam's father",
+   "note": "b. 1700 · d. 1757",
+   "prob": true,
+   "facts": [
+    [
+     "Dates (S333)",
+     "From his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "susannah-putnam-badger"
+   ],
+   "summary": "Benjamin Badger married Susannah Putnam of Salem Village.",
+   "linkNotes": []
+  },
+  "susannah-putnam-badger": {
+   "id": "susannah-putnam-badger",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susannah (Putnam) Badger",
+   "branch": "other",
+   "relation": "Susanna Badger Putnam's mother",
+   "note": "b. 1693 · d. 1741",
+   "prob": true,
+   "facts": [
+    [
+     "Her brother (S333)",
+     "Seth Putnam, father of her daughter's husband."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    81
+   ],
+   "parents": [
+    "thomas-putnam-salem",
+    "ann-carr-putnam"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "benjamin-badger"
+   ],
+   "summary": "Susannah Putnam was a daughter of Sgt. Thomas Putnam and Ann Carr of Salem Village.",
+   "linkNotes": [
+    {
+     "parent": "thomas-putnam-salem + ann-carr-putnam",
+     "rule": "linked memorials; probable",
+     "from": "S333",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -21533,6 +23128,123 @@
    "personRefs": [],
    "url": null,
    "num": 329
+  },
+  "S330": {
+   "person": "Genealogical Record of Reverend Hans Herr and His Direct Lineal Descendants, on Dr. Martin Light Herr's family",
+   "relatedPerson": "Dr. Martin Light Herr; Anna Elizabeth (Herr) Appel; Christian B. Herr; Maria Light; Rev. Hans Herr; John A. Hubley; Sarah Young",
+   "clue": "Theodore W. Herr's book numbers each descendant of Hans Herr. Anna Elizabeth, born 17 July 1880, is no. 5272, daughter of Dr. Martin Light Herr (1898) and Rosina E. Hubley, who was the daughter of John A. Hubley and Sarah Young. Martin was the son of Christian B. Herr (533) and Maria Light (1133), married 16 November 1837. Christian's parents were Adam Herr (145) and Betsey Herr (324). Maria's were Martin Light and Anna Herr (319). The line runs back to Rev. Hans Herr (1), born 17 September 1639, died 1725, by several of his children, because cousins often married.",
+   "type": "Published genealogy, read directly",
+   "citation": "Theodore W. Herr, Genealogical Record of Reverend Hans Herr and His Direct Lineal Descendants (Lancaster, Pennsylvania, 1908). Internet Archive cu31924029842204, https://archive.org/details/cu31924029842204 , entries 1 to 41, 81 to 86, 123 to 145, 317 to 324, 530 to 536, 1126 to 1135, 1898 to 1901 and 5269 to 5273. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "A compiled book, strong for the people its author could ask and weaker for the 1600s. It gives Rosina's death as 2 April 1889, against 2 February in the newspaper notice, and Maria's as 2 April 1898, against 29 October on her grave. The book lists Anna Elizabeth by exact birth date, so the match is certain.",
+   "personRefs": [
+    "hans-herr",
+    "elizabeth-kendig-herr",
+    "christian-herr-rev",
+    "anna-herr-rev-wife",
+    "john-herr-1685",
+    "frances-herr-1685-wife",
+    "emanuel-herr-1689",
+    "maria-herr-brackbill",
+    "benedict-brackbill",
+    "maudlin-brackbill-herr",
+    "john-herr-1720",
+    "esther-shenk-herr",
+    "adam-herr-1768",
+    "john-herr-1773",
+    "anna-herr-1773-wife",
+    "david-herr-1752",
+    "eve-barr-herr",
+    "betsey-herr-herr",
+    "elizabeth-herr-barr",
+    "martin-barr",
+    "christian-herr-willow",
+    "ann-barr-herr",
+    "anna-herr-light",
+    "martin-light",
+    "christian-b-herr",
+    "john-a-hubley",
+    "martin-light-herr",
+    "maria-light-herr",
+    "rosina-hubley-herr",
+    "sarah-hubley",
+    "anna-herr-appel"
+   ],
+   "url": null,
+   "num": 330
+  },
+  "S331": {
+   "person": "Emma Bushong's parents and the Ellmaker family, from linked Lancaster County graves",
+   "relatedPerson": "Emma (Bushong) Roberts; Andrew G. Bushong; Sarah Steinmetz; Mary (Ellmaker) Roberts; Anthony Ellmaker; Mary Elizabeth Lightner",
+   "clue": "Emma Bushong was born 30 July 1821 and died in Philadelphia on 15 December 1904. Her parents are given as Andrew G. Bushong, a distiller near Reamstown who died in 1849, and Sarah Steinmetz, who was living with Emma in 1850 and died in 1887. Mary Ellmaker Roberts's gravestone calls her a daughter of Anthony and Mary Elizabeth Ellmaker. Anthony's 1817 death notice says he was in his 89th year.",
+   "type": "Find a Grave memorials with biographies",
+   "citation": "Emma https://www.findagrave.com/memorial/15004536 ; Andrew https://www.findagrave.com/memorial/19553218 ; Sarah https://www.findagrave.com/memorial/19553276 ; Jacob Bushong https://www.findagrave.com/memorial/19552988 ; Elizabeth Rutter https://www.findagrave.com/memorial/19553063 ; Charles Steinmetz https://www.findagrave.com/memorial/21033774 ; Margaretta Beaver https://www.findagrave.com/memorial/21033858 ; Mary Ellmaker https://www.findagrave.com/memorial/16725483 ; Anthony https://www.findagrave.com/memorial/32143244 ; Mary Elizabeth Lightner https://www.findagrave.com/memorial/32143265 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Contributor-linked, so probable. John Roberts's parents are also linked there, as Thomas Roberts and Mary Fox, but the memorial's own keeper says there is no documented proof, so they are not added.",
+   "personRefs": [
+    "jacob-bushong-1767",
+    "elizabeth-rutter-bushong",
+    "charles-steinmetz",
+    "margaretta-beaver-steinmetz",
+    "andrew-g-bushong",
+    "sarah-steinmetz-bushong",
+    "anthony-ellmaker",
+    "mary-lightner-ellmaker",
+    "emma-bushong-roberts",
+    "mary-ellmaker-roberts"
+   ],
+   "url": null,
+   "num": 331
+  },
+  "S332": {
+   "person": "The Appel and Gilmore families behind the Rev. Thomas Gilmore Apple, from linked graves",
+   "relatedPerson": "Rev. Thomas Gilmore Apple; Emma Matilda (Miller) Apple; Andrew Apple; Elizabeth Gilmore; Andreas Appel; Catharine Nusbickel; Thomas Gilmore",
+   "clue": "Thomas Gilmore Apple's memorial links his parents, Andrew S. Apple (1786-1866) and Elizabeth Gilmore (1787-1858), both buried at Saegertown, Pennsylvania, and his wife Emma Matilda Miller (1827-1921). Andrew's parents were Andreas Appel (1764-1849) and Catharine Nusbickel (1762-1842) of Lower Saucon; the Lehigh Register reported Andreas's death. Elizabeth's father, Thomas Gilmore, born in Belfast in 1758, is described as a Revolutionary soldier who died at Easton in 1823. The surname was Appel before it was Apple.",
+   "type": "Find a Grave memorials with linked families",
+   "citation": "Thomas https://www.findagrave.com/memorial/35284814 ; Emma https://www.findagrave.com/memorial/35284848 ; Andrew https://www.findagrave.com/memorial/60263166 ; Elizabeth https://www.findagrave.com/memorial/60263183 ; Andreas https://www.findagrave.com/memorial/25829045 ; Catharine https://www.findagrave.com/memorial/25829077 ; Johannes https://www.findagrave.com/memorial/83489770 ; Anna Maria https://www.findagrave.com/memorial/83489794 ; Thomas Gilmore https://www.findagrave.com/memorial/8141854 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Contributor-linked, so probable. The link from Johannes Appel to parents named Hipple does not fit the surname and is left out. Thomas Gilmore's list of battles comes from a contributor and has not been checked against service records.",
+   "personRefs": [
+    "johannes-appel",
+    "anna-maria-boger-appel",
+    "andreas-appel",
+    "catharine-nusbickel-appel",
+    "thomas-gilmore-1758",
+    "thomas-gilmore-apple",
+    "andrew-apple-easton",
+    "elizabeth-gilmore-apple",
+    "emma-miller-apple"
+   ],
+   "url": null,
+   "num": 332
+  },
+  "S333": {
+   "person": "Ruth Whipple's and Susanna Badger's parents, from linked graves",
+   "relatedPerson": "Ruth (Whipple) Putnam; Joseph Whipple; Sarah Fairchild; Susanna (Badger) Putnam; Benjamin Badger; Susannah Putnam",
+   "clue": "Ruth Whipple, wife of Seth Putnam, was born 27 October 1692 and died at Charlestown, New Hampshire on 1 February 1785. Her parents are linked as Joseph Whipple (1640-1708) and Sarah Fairchild. Susanna Badger, wife of Timothy Putnam, was born at Newbury on 5 December 1731 to Benjamin Badger and Susannah Putnam. That Susannah is linked as Seth Putnam's sister, so Timothy and Susanna were first cousins. Oliver Marble's memorial says he drowned, was a twin of Jabez, and names his parents as Asa and Hannah (Wheeler) Marble.",
+   "type": "Find a Grave memorials with linked families",
+   "citation": "Ruth https://www.findagrave.com/memorial/94133116 ; Joseph Whipple https://www.findagrave.com/memorial/56831033 ; Sarah https://www.findagrave.com/memorial/328285893 ; Susanna https://www.findagrave.com/memorial/176822389 ; Benjamin Badger https://www.findagrave.com/memorial/176902754 ; Susannah https://www.findagrave.com/memorial/176902815 ; Seth https://www.findagrave.com/memorial/94133323 ; Oliver Marble https://www.findagrave.com/memorial/213938115 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Contributor-linked, so probable. Ruth's birth date is also in the Massachusetts town record index, without parents.",
+   "personRefs": [
+    "joseph-whipple-1640",
+    "sarah-fairchild-whipple",
+    "benjamin-badger",
+    "susannah-putnam-badger",
+    "ruth-whipple-putnam",
+    "susanna-badger-putnam",
+    "oliver-marble-stow"
+   ],
+   "url": null,
+   "num": 333
   }
  },
  "businesses": {
@@ -23177,6 +24889,77 @@
     "hannah-wheeler-marble"
    ],
    "summary": "Mabel McNamara Relihan's parents are Thomas J. McNamara and Sarah M. Ryan of Bridgeport (S324). Her husband John's parents, James J. Relihan and Frances Byrne, are now in the tree (S325); that Relihan family is still not tied to Maurice's.\n\nOn the Appel side, Dr. Martin Light Herr's mother was probably Maria Light (S326), the Rev. Thomas Gilmore Apple's wife was Emma Miller (S327), and Oliver Marble's parents were Asa Marble and Hannah Wheeler (S328). Searches that found nothing are listed in S329."
+  },
+  "81": {
+   "number": 81,
+   "date": "2026-12-28",
+   "title": "The Herrs of Lancaster, back to 1639",
+   "sourceRefs": [
+    "S330",
+    "S331",
+    "S332",
+    "S333"
+   ],
+   "personRefs": [
+    "hans-herr",
+    "elizabeth-kendig-herr",
+    "christian-herr-rev",
+    "anna-herr-rev-wife",
+    "john-herr-1685",
+    "frances-herr-1685-wife",
+    "emanuel-herr-1689",
+    "maria-herr-brackbill",
+    "benedict-brackbill",
+    "maudlin-brackbill-herr",
+    "john-herr-1720",
+    "esther-shenk-herr",
+    "adam-herr-1768",
+    "john-herr-1773",
+    "anna-herr-1773-wife",
+    "david-herr-1752",
+    "eve-barr-herr",
+    "betsey-herr-herr",
+    "elizabeth-herr-barr",
+    "martin-barr",
+    "christian-herr-willow",
+    "ann-barr-herr",
+    "anna-herr-light",
+    "martin-light",
+    "christian-b-herr",
+    "john-a-hubley",
+    "martin-light-herr",
+    "maria-light-herr",
+    "rosina-hubley-herr",
+    "sarah-hubley",
+    "anna-herr-appel",
+    "jacob-bushong-1767",
+    "elizabeth-rutter-bushong",
+    "charles-steinmetz",
+    "margaretta-beaver-steinmetz",
+    "andrew-g-bushong",
+    "sarah-steinmetz-bushong",
+    "anthony-ellmaker",
+    "mary-lightner-ellmaker",
+    "emma-bushong-roberts",
+    "mary-ellmaker-roberts",
+    "johannes-appel",
+    "anna-maria-boger-appel",
+    "andreas-appel",
+    "catharine-nusbickel-appel",
+    "thomas-gilmore-1758",
+    "thomas-gilmore-apple",
+    "andrew-apple-easton",
+    "elizabeth-gilmore-apple",
+    "emma-miller-apple",
+    "joseph-whipple-1640",
+    "sarah-fairchild-whipple",
+    "benjamin-badger",
+    "susannah-putnam-badger",
+    "ruth-whipple-putnam",
+    "susanna-badger-putnam",
+    "oliver-marble-stow"
+   ],
+   "summary": "A published genealogy names Anna Elizabeth Herr, Richard Appel's wife, as no. 5272 in the descendants of Rev. Hans Herr, the Mennonite minister who settled near Lancaster, Pennsylvania in the early 1700s (S330). It supplies her father's whole line, and her mother's parents, John A. Hubley and Sarah Young. The Herrs often married cousins, so she descends from Hans in several ways.\n\nLinked graves add parents for Emma Bushong and Mary Ellmaker (S331), for Andrew Apple and Elizabeth Gilmore (S332), and for Ruth Whipple and Susanna Badger (S333). Those are probable until a record from the time confirms each one."
   }
  }
 }
