@@ -17533,15 +17533,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    93
    ],
-   "parents": [],
+   "parents": [
+    "casper-steinmetz",
+    "ann-catharine-steinmetz"
+   ],
    "sameAs": null,
    "spouses": [
     "margaretta-beaver-steinmetz"
    ],
    "summary": "Charles Steinmetz came from Germany and settled in Lancaster County.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "casper-steinmetz + ann-catharine-steinmetz",
+     "rule": "published genealogy",
+     "from": "S363",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "margaretta-beaver-steinmetz": {
    "id": "margaretta-beaver-steinmetz",
@@ -17563,15 +17574,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    93
    ],
-   "parents": [],
+   "parents": [
+    "john-beaver-1722",
+    "margaret-steinbrenner-beaver"
+   ],
    "sameAs": null,
    "spouses": [
     "charles-steinmetz"
    ],
    "summary": "Margaretta Beaver lived to 92.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-beaver-1722 + margaret-steinbrenner-beaver",
+     "rule": "published genealogy",
+     "from": "S363",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "andrew-g-bushong": {
    "id": "andrew-g-bushong",
@@ -17593,7 +17615,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    93
    ],
    "parents": [
     "jacob-bushong-1767",
@@ -17633,7 +17656,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    93
    ],
    "parents": [
     "charles-steinmetz",
@@ -19341,15 +19365,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    93
    ],
-   "parents": [],
+   "parents": [
+    "thomas-conwell-1727",
+    "elizabeth-claypoole-conwell"
+   ],
    "sameAs": null,
    "spouses": [
     "comfort-coulter-conwell"
    ],
    "summary": "William Conwell settled on the Pennsylvania frontier in 1767.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-conwell-1727 + elizabeth-claypoole-conwell",
+     "rule": "linked memorials; probable",
+     "from": "S365",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "comfort-coulter-conwell": {
    "id": "comfort-coulter-conwell",
@@ -20033,13 +20068,18 @@
     [
      "Wives (S343)",
      "Margaret Miller and Catherine Carson are both named; which was Jane's mother is disputed."
+    ],
+    [
+     "Cooper County (S364)",
+     "One of the first settlers at New Lebanon, Missouri. Father of the Rev. Robert Sloan."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    93
    ],
    "parents": [],
    "sameAs": null,
@@ -20061,13 +20101,18 @@
     [
      "Dates (S343)",
      "From his memorial."
+    ],
+    [
+     "Cooper County (S364)",
+     "Settled his farm in 1827 and is called a man of some note."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    93
    ],
    "parents": [],
    "sameAs": null,
@@ -20097,7 +20142,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    93
    ],
    "parents": [
     "alexander-sloan-1765"
@@ -24203,6 +24249,326 @@
      "parent": "john-staus + elizabeth-olson-staus",
      "rule": "death certificate as quoted on a memorial; probable",
      "from": "S362",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "george-bieber-1698": {
+   "id": "george-bieber-1698",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Bieber",
+   "branch": "other",
+   "relation": "John Beaver's father",
+   "note": "b. Oct 1698 · d. June 1775 · buried Dryville, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S363)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-bieber-1698"
+   ],
+   "summary": "George Bieber came to Pennsylvania from the German-speaking lands and bought farmland in Berks County.",
+   "linkNotes": []
+  },
+  "margaret-bieber-1698": {
+   "id": "margaret-bieber-1698",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret Bieber",
+   "branch": "other",
+   "relation": "John Beaver's mother",
+   "note": "buried Dryville, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S363)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-bieber-1698"
+   ],
+   "summary": "Margaret's maiden name is not known.",
+   "linkNotes": []
+  },
+  "john-beaver-1722": {
+   "id": "john-beaver-1722",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Beaver (Bieber)",
+   "branch": "other",
+   "relation": "Margaretta Beaver Steinmetz's father",
+   "note": "b. 1722 · d. 15 Dec 1777 · buried Strafford, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Escape (S363)",
+     "He told officers at Peekskill on 30 November 1776 what he had seen in New York: cannon on the wharves, transports in the harbor and troops marching past."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [
+    "george-bieber-1698",
+    "margaret-bieber-1698"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "margaret-steinbrenner-beaver"
+   ],
+   "summary": "John Beaver fought for Washington's army at 54. The British captured him at Fort Washington in November 1776, and he escaped from New York six days later. He died of camp fever a year after that.",
+   "linkNotes": [
+    {
+     "parent": "george-bieber-1698 + margaret-bieber-1698",
+     "rule": "published genealogy",
+     "from": "S363",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "margaret-steinbrenner-beaver": {
+   "id": "margaret-steinbrenner-beaver",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret Barbara (Steinbrenner) Beaver",
+   "branch": "other",
+   "relation": "Margaretta Beaver Steinmetz's mother",
+   "note": "b. 1725 · d. 9 Mar 1816, aged 90 · buried Strafford, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S363)",
+     "Maria Catherine, John, Devault, Christina, Margaret, Magdalena and one more."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-beaver-1722"
+   ],
+   "summary": "Margaret lived near Valley Forge and is said to have fed and nursed soldiers there. She outlived her husband by 38 years.",
+   "linkNotes": []
+  },
+  "casper-steinmetz": {
+   "id": "casper-steinmetz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Casper Steinmetz",
+   "branch": "other",
+   "relation": "Charles Steinmetz's father",
+   "note": "1700s",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S363)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-catharine-steinmetz"
+   ],
+   "summary": "Casper Steinmetz is known only as Charles's father.",
+   "linkNotes": []
+  },
+  "ann-catharine-steinmetz": {
+   "id": "ann-catharine-steinmetz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann Catharine Steinmetz",
+   "branch": "other",
+   "relation": "Charles Steinmetz's mother",
+   "note": "1700s",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S363)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "casper-steinmetz"
+   ],
+   "summary": "Ann Catharine's maiden name is not known.",
+   "linkNotes": []
+  },
+  "jeremiah-claypoole": {
+   "id": "jeremiah-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jeremiah Claypoole",
+   "branch": "hort",
+   "relation": "Elizabeth Claypoole Conwell's father",
+   "note": "b. 1685, Delaware · d. 1745 · buried Lewes, Delaware",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S365)",
+     "Norton and Rachel Claypoole, from his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-shepheard-claypoole"
+   ],
+   "summary": "Jeremiah Claypoole was a justice of the peace in Sussex County, Delaware.",
+   "linkNotes": []
+  },
+  "sarah-shepheard-claypoole": {
+   "id": "sarah-shepheard-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Shepheard) Claypoole",
+   "branch": "hort",
+   "relation": "Elizabeth Claypoole Conwell's mother",
+   "note": "m. 10 Mar 1710, Delaware",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S365)",
+     "Hercules Shepheard and Mary Avery, from her husband's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jeremiah-claypoole"
+   ],
+   "summary": "Sarah was a daughter of Hercules Shepheard and Mary Avery.",
+   "linkNotes": []
+  },
+  "thomas-conwell-1727": {
+   "id": "thomas-conwell-1727",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Conwell",
+   "branch": "hort",
+   "relation": "Capt. William Conwell's probable father",
+   "note": "b. about 1727, Delaware · d. before 1755",
+   "prob": true,
+   "facts": [
+    [
+     "Dates (S365)",
+     "From his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-claypoole-conwell"
+   ],
+   "summary": "Thomas Conwell died before he was 30.",
+   "linkNotes": []
+  },
+  "elizabeth-claypoole-conwell": {
+   "id": "elizabeth-claypoole-conwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Claypoole) Conwell Davidson",
+   "branch": "hort",
+   "relation": "Capt. William Conwell's probable mother",
+   "note": "b. 1725, Delaware · d. 24 Apr 1794, Fayette County, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Second husband (S365)",
+     "Lewis Davidson."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    93
+   ],
+   "parents": [
+    "jeremiah-claypoole",
+    "sarah-shepheard-claypoole"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "thomas-conwell-1727"
+   ],
+   "summary": "Elizabeth was widowed young, married Lewis Davidson, and moved west to Pennsylvania with her family.",
+   "linkNotes": [
+    {
+     "parent": "jeremiah-claypoole + sarah-shepheard-claypoole",
+     "rule": "linked memorials; probable",
+     "from": "S365",
      "added": "2026-12-28"
     }
    ]
@@ -30536,6 +30902,69 @@
    ],
    "url": null,
    "num": 362
+  },
+  "S363": {
+   "person": "Margaretta Beaver Steinmetz's parents: John Beaver (Bieber), Revolutionary soldier, and Margaret Barbara Steinbrenner",
+   "relatedPerson": "Margaretta (Beaver) Steinmetz; Charles Steinmetz; John Beaver; Margaret Barbara Steinbrenner; George Bieber; Casper Steinmetz",
+   "clue": "The Bieber genealogy lists Margaret Beaver, born 3 September 1762, died 9 December 1854, wife of Charles Steinmetz, son of Casper and Ann Catharine. Their daughter Sarah, born in December 1795, married Andrew Bushong. Margaret's father was John Beaver, or Bieber (1722 to 15 December 1777), a private in the 3rd Pennsylvania Battalion. He was captured at Fort Washington on 16 November 1776 and escaped from New York six days later. His parents, George and Margaret Bieber, are buried at Dryville, Berks County.",
+   "type": "Published genealogy, read directly",
+   "citation": "I. M. Beaver, History and Genealogy of the Bieber, Beaver, Biever, Beeber Family (Reading, Pennsylvania, 1939), Internet Archive historygenealogy00beav, https://archive.org/details/historygenealogy00beav ; John https://www.findagrave.com/memorial/6889314 ; Margaret Barbara https://www.findagrave.com/memorial/6889317 ; George https://www.findagrave.com/memorial/50321459 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Margaret's dates match her memorial to the day (S331). The book prints a statement dated Peekskill, 30 November 1776, in which John Beaver and William Doning tell of their capture and escape. It says John died of camp fever at Valley Forge with General Washington at his bedside. That is a family story: he died four days before the army marched into Valley Forge, though he lived close by. The book gives Sarah's birth as 31 December 1795, her memorial as 3 December. It does not say where the Biebers came from with certainty; Alsace-Lorraine is the author's belief.",
+   "personRefs": [
+    "margaretta-beaver-steinmetz",
+    "charles-steinmetz",
+    "sarah-steinmetz-bushong",
+    "andrew-g-bushong",
+    "george-bieber-1698",
+    "margaret-bieber-1698",
+    "john-beaver-1722",
+    "margaret-steinbrenner-beaver",
+    "casper-steinmetz",
+    "ann-catharine-steinmetz"
+   ],
+   "url": null,
+   "num": 363
+  },
+  "S364": {
+   "person": "James Burney and Alexander Sloan in Cooper County, Missouri",
+   "relatedPerson": "James Cunningham Burney; Jane Sloan; Alexander Sloan; Rev. Robert Sloan; William Sloan",
+   "clue": "The Cooper County history says James Birney married a daughter of Alexander Sloan of New Lebanon, and settled his farm in 1827. It calls him a man of some note. Alexander came from Kentucky and was one of the first settlers at New Lebanon. His sons were William and the Rev. Robert Sloan, a Cumberland Presbyterian minister who married a daughter of the Rev. Finis Ewing, a founder of that church.",
+   "type": "Published county histories, read directly",
+   "citation": "History of Cooper County, Missouri (1876), pages 160-166, Internet Archive historyofcooperc00leve ; History of Howard and Cooper Counties, Missouri (1883), pages 696-702, Internet Archive historyofhowardc00nati, https://archive.org/details/historyofhowardc00nati . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book spells the name Birney and does not give the daughter's first name. Husband, father-in-law and county match the graves (S343). It calls James a Kentuckian; his memorial says he was born in North Carolina.",
+   "personRefs": [
+    "james-cunningham-burney",
+    "jane-sloan-burney",
+    "alexander-sloan-1765"
+   ],
+   "url": null,
+   "num": 364
+  },
+  "S365": {
+   "person": "Capt. William Conwell's probable parents, Thomas Conwell and Elizabeth Claypoole",
+   "relatedPerson": "William Conwell; Thomas Conwell; Elizabeth Claypoole; Jeremiah Claypoole; Sarah Shepheard; Norton Claypoole",
+   "clue": "Linked grave memorials give William's parents as Thomas Conwell, who died young, and Elizabeth Claypoole (1725 to 1794). Elizabeth married again, to Lewis Davidson, and is buried in Fayette County, Pennsylvania, where William also settled. Her father was Jeremiah Claypoole of Lewes, Delaware.",
+   "type": "Linked grave memorials",
+   "citation": "Thomas https://www.findagrave.com/memorial/6129334 ; Elizabeth https://www.findagrave.com/memorial/7409066 ; Jeremiah https://www.findagrave.com/memorial/27720661 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Memorial links are made by contributors, and no record naming William's parents has been read. Probable.",
+   "personRefs": [
+    "william-conwell",
+    "jeremiah-claypoole",
+    "sarah-shepheard-claypoole",
+    "thomas-conwell-1727",
+    "elizabeth-claypoole-conwell"
+   ],
+   "url": null,
+   "num": 365
   }
  },
  "businesses": {
@@ -32646,6 +33075,37 @@
     "julia-staus-pigott"
    ],
    "summary": "Cora Staus's father John was probably the John Staus who served in Company G of the 6th Minnesota Infantry from 1862 to 1865. His stone at Watertown, Minnesota, names the company, and Cora died in the same township. Another daughter's death certificate names the mother: Elizabeth Olson (S362)."
+  },
+  "93": {
+   "number": 93,
+   "date": "2026-12-28",
+   "title": "A soldier who escaped from the British: John Beaver",
+   "sourceRefs": [
+    "S363",
+    "S364",
+    "S365"
+   ],
+   "personRefs": [
+    "alexander-sloan-1765",
+    "andrew-g-bushong",
+    "ann-catharine-steinmetz",
+    "casper-steinmetz",
+    "charles-steinmetz",
+    "elizabeth-claypoole-conwell",
+    "george-bieber-1698",
+    "james-cunningham-burney",
+    "jane-sloan-burney",
+    "jeremiah-claypoole",
+    "john-beaver-1722",
+    "margaret-bieber-1698",
+    "margaret-steinbrenner-beaver",
+    "margaretta-beaver-steinmetz",
+    "sarah-shepheard-claypoole",
+    "sarah-steinmetz-bushong",
+    "thomas-conwell-1727",
+    "william-conwell"
+   ],
+   "summary": "Emma Bushong Roberts's great-grandfather was John Beaver, or Bieber, a Pennsylvania farmer. He joined Washington's army in 1776, was captured at Fort Washington, and escaped from New York six days later. His statement to the officers at Peekskill survives in print (S363). He died on 15 December 1777.\n\nThe family story puts Washington at his bedside at Valley Forge. The army arrived there four days after he died, so that part is probably legend.\n\nOn Jessica's side, two county histories confirm that James Burney married a daughter of Alexander Sloan (S364). Capt. William Conwell's parents are probably Thomas Conwell and Elizabeth Claypoole of Delaware (S365)."
   }
  }
 }
