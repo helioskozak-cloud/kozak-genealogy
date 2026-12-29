@@ -28211,6 +28211,14 @@
     [
      "Named (S382)",
      "In the family history or linked memorials."
+    ],
+    [
+     "Her brother (S482)",
+     "Daniel Lisson, or Sisson, interpreter and neighbor of the Washingtons. Another brother of his, Robert, was a butcher in Bristol, England."
+    ],
+    [
+     "Four husbands (S482)",
+     "Nathaniel Pope, a Mr. Bridges, Lewis Nicholas and David Whitliffe. She had children by three of them."
     ]
    ],
    "confirm": null,
@@ -40340,6 +40348,10 @@
     [
      "Named (S468)",
      "His will names his wife and four children."
+    ],
+    [
+     "Carpenter (S482)",
+     "In about 1683 he made the coffins for his neighbor Jane Lisson and her two sons. In 1681 the court had named him one of three men to divide the Lisson children's estate."
     ]
    ],
    "confirm": null,
@@ -49801,6 +49813,23 @@
    ],
    "url": null,
    "num": 481
+  },
+  "S482": {
+   "person": "Mary (Sisson or Lisson) Pope: her brother the interpreter, and her four husbands",
+   "relatedPerson": "Mary (Sisson) Pope; Daniel Lisson",
+   "clue": "(1) A 1903 study of the Popes says Mary was the sister of Daniel Sisson, an interpreter for the Indians. After Nathaniel Pope died without a will, she married a Mr. Bridges, then Lewis Nicholas, then David Whitliffe. She had a son Lewis Nicholas, and David, Robert and Deborah Whitliffe. Her only Pope son was called 'Nathaniel Pope, alias Bridges'. She gave him land by deed as Mary Bridges on 25 August 1676 and as Mary Nicholas on 20 February 1677. (2) A 2023 National Park Service history, written from the county court books, spells the name Lisson. Daniel lived on the west side of Bridges Creek as a neighbor of John Washington, George Washington's great-grandfather, and interpreted for him in the 1675 trouble with the Susquehannocks. Daniel's 1679 will named his brother Robert, a butcher in Bristol, England. (3) Daniel's widow Jane and their two sons died in about 1683 and were buried in coffins made by Original Brown, a carpenter. The orphan daughter Frances was put in the care of Lawrence Washington, George Washington's grandfather, in 1685.",
+   "type": "A 1903 journal article and a National Park Service history",
+   "citation": "(1) William and Mary College Quarterly, volume 12 (1903-1904), pages 193-194, https://archive.org/details/williammarycolle12tyle . (2) and (3) George Washington Birthplace National Monument, Historic Resource Study (2023), pages 183-188, https://www.nps.gov/gewa/learn/historyculture/upload/GEWA-HRS-2023-508-2.pdf . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The brother in Bristol suggests that the family came from that city. That is an inference. Neither work names Mary's parents. Several family trees say Thomas Sisson, but only as a presumption, so he is not added.",
+   "personRefs": [
+    "mary-sisson-pope",
+    "original-brown"
+   ],
+   "url": null,
+   "num": 482
   }
  },
  "businesses": {
