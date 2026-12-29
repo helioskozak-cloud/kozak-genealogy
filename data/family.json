@@ -3246,7 +3246,7 @@
     {
      "id": "sq-mcn-patriarch",
      "title": "Search Queue: John J. Relihan Sr. (McNamara branch) — death date lead",
-     "status": "closed",
+     "status": "resolved",
      "priority": null,
      "origin": "search-queue",
      "summary": "Found lead: JOHN RELIHAN d.Jul 31 1957 Bridgeport CT is the only unattributed of three Bridgeport John Relihan deaths in the full CT Death Index sweep, and is the probable McNamara-branch patriarch (consistent with Mabel McNamara Relihan's 30-year widowhood to 1987). Needs archive: Bridgeport Post microfilm ~Aug 1-7 1957. If his obituary names Maurice Relihan + Mary Dolan as parents, it would be the single most important document remaining in the entire research project — definitively connecting both Bridgeport Relihan branches to Maurice's line.",
@@ -14594,7 +14594,7 @@
     {
      "parent": "emma-miller-apple",
      "rule": "1870 census and biography of his brother Henry",
-     "from": "S314",
+     "from": "S327",
      "added": "2026-12-28"
     }
    ]
