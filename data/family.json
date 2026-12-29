@@ -30218,20 +30218,32 @@
    "name": "Lydia (Chamberlain) Proctor",
    "branch": "other",
    "relation": "Addie Spaulding Cook's 3rd-great-grandmother",
-   "note": "Chelmsford, Massachusetts",
+   "note": "probably b. 8 Aug 1706, Chelmsford, Massachusetts · m. 1728",
    "prob": true,
    "facts": [],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    111
+   ],
+   "parents": [
+    "samuel-chamberlain-1645",
+    "elizabeth-chamberlain-1722"
+   ],
    "sameAs": null,
    "spouses": [
     "benjamin-proctor-1704"
    ],
    "summary": "Lydia Chamberlain was the wife of Benjamin Proctor of Chelmsford.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "samuel-chamberlain-1645 + elizabeth-chamberlain-1722",
+     "rule": "The only one of the right age in the town's records",
+     "from": "S415",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "benjamin-proctor-1738": {
    "id": "benjamin-proctor-1738",
@@ -30285,20 +30297,32 @@
    "name": "Rachel (Pierce) Proctor",
    "branch": "other",
    "relation": "Addie Spaulding Cook's 2nd-great-grandmother",
-   "note": "m. 15 Nov 1757 · d. 1823, Reading, Vermont",
+   "note": "probably b. 31 Oct 1735, Chelmsford · m. 1757 · d. 1823, Reading, Vermont",
    "prob": true,
    "facts": [],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    111
+   ],
+   "parents": [
+    "joseph-pearce-chelmsford",
+    "barbary-pearce"
+   ],
    "sameAs": null,
    "spouses": [
     "benjamin-proctor-1738"
    ],
    "summary": "Rachel Pierce married Benjamin Proctor in 1757 and had ten children.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "joseph-pearce-chelmsford + barbary-pearce",
+     "rule": "The only one of the right age in the town's records",
+     "from": "S415",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "john-swift-1779": {
    "id": "john-swift-1779",
@@ -32281,6 +32305,187 @@
    "sameAs": null,
    "spouses": [],
    "summary": "William Randall farmed at Scituate and was often in court. He and his wife would not pay the minister's tax.",
+   "linkNotes": []
+  },
+  "thomas-chamberlain-woburn": {
+   "id": "thomas-chamberlain-woburn",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Chamberlain",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 5th-great-grandfather",
+   "note": "at Woburn, Massachusetts, by 1645 · Chelmsford · d. by 1700",
+   "prob": true,
+   "facts": [
+    [
+     "Founder (S415)",
+     "One of the first company that settled Chelmsford."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    111
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-chamberlain-woburn"
+   ],
+   "summary": "Thomas Chamberlain lived at Woburn and was one of the first settlers of Chelmsford, Massachusetts.",
+   "linkNotes": []
+  },
+  "mary-chamberlain-woburn": {
+   "id": "mary-chamberlain-woburn",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Chamberlain",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 5th-great-grandmother",
+   "note": "of Woburn and Chelmsford · probably d. 20 Dec 1669",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S415)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    111
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-chamberlain-woburn"
+   ],
+   "summary": "Mary was the first wife of Thomas Chamberlain.",
+   "linkNotes": []
+  },
+  "samuel-chamberlain-1645": {
+   "id": "samuel-chamberlain-1645",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Chamberlain",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 4th-great-grandfather",
+   "note": "b. 7 Oct 1645, Woburn · d. 8 Feb 1722, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "A famous in-law (S415)",
+     "His great-great-granddaughter Grace Fletcher was the first wife of Daniel Webster, the statesman."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    111
+   ],
+   "parents": [
+    "thomas-chamberlain-woburn",
+    "mary-chamberlain-woburn"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-chamberlain-1722"
+   ],
+   "summary": "Samuel Chamberlain farmed at Chelmsford and had at least eight children.",
+   "linkNotes": [
+    {
+     "parent": "thomas-chamberlain-woburn + mary-chamberlain-woburn",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S415",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-chamberlain-1722": {
+   "id": "elizabeth-chamberlain-1722",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Chamberlain",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 4th-great-grandmother",
+   "note": "d. 18 Jul 1722, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S415)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    111
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "samuel-chamberlain-1645"
+   ],
+   "summary": "Elizabeth was the wife of Samuel Chamberlain of Chelmsford and had two sets of twins.",
+   "linkNotes": []
+  },
+  "joseph-pearce-chelmsford": {
+   "id": "joseph-pearce-chelmsford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Pearce",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 3rd-great-grandfather",
+   "note": "of Chelmsford, Massachusetts, 1735",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "barbary-pearce"
+   ],
+   "summary": "Joseph Pearce and his wife Barbary had a daughter Rachel at Chelmsford in 1735.",
+   "linkNotes": []
+  },
+  "barbary-pearce": {
+   "id": "barbary-pearce",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Barbary Pearce",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 3rd-great-grandmother",
+   "note": "of Chelmsford, Massachusetts, 1735",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S415)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joseph-pearce-chelmsford"
+   ],
+   "summary": "Barbary was the wife of Joseph Pearce of Chelmsford.",
    "linkNotes": []
   }
  },
@@ -39764,6 +39969,29 @@
    ],
    "url": null,
    "num": 414
+  },
+  "S415": {
+   "person": "Two Proctor wives of Chelmsford: Lydia Chamberlain and Rachel Pierce",
+   "relatedPerson": "Lydia Chamberlain Proctor; Rachel Pierce Proctor; Samuel Chamberlain; Thomas Chamberlain; Joseph Pearce; Barbary Pearce",
+   "clue": "The Chamberlain genealogy lists Lydia, born at Chelmsford on 8 August 1706, as a daughter of Samuel and Elizabeth. She was 21 when Lydia Chamberlain and Benjamin Proctor gave notice of marriage there in February 1728. Samuel was born at Woburn in 1645, son of Thomas Chamberlain, one of the first settlers of Chelmsford. Rachel Pierce married Benjamin Proctor Jr. in November 1757. The town's birth book has one Rachel of the right age: the daughter of Joseph and Barbary Pearce, born 31 October 1735.",
+   "type": "Published genealogy and printed town records",
+   "citation": "George W. Chamberlain, 'One Branch of the Descendants of Thomas Chamberlain of Woburn' (1897): https://archive.org/details/onebranchofdesce00cham . Printed Vital Records of Chelmsford, read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No record names either bride's father. Both matches rest on name, age and town, with no rival found in the Chelmsford books. The birth book prints the mother's name as 'Earbary', read here as Barbary. The genealogy's author warns that he had not studied the family in full.",
+   "personRefs": [
+    "lydia-chamberlain-proctor",
+    "rachel-pierce-proctor",
+    "thomas-chamberlain-woburn",
+    "mary-chamberlain-woburn",
+    "samuel-chamberlain-1645",
+    "elizabeth-chamberlain-1722",
+    "joseph-pearce-chelmsford",
+    "barbary-pearce"
+   ],
+   "url": null,
+   "num": 415
   }
  },
  "businesses": {
@@ -42352,6 +42580,23 @@
     "mary-mayhew-rand"
    ],
    "summary": "More of the oldest lines filled in. William Randall of Scituate was fined for poking a neighbor with a hoe-pole (S414). Caleb Rand's Charlestown family were bakers, barrel makers, tailors and a carver of shoe lasts (S411). Agnes Bent sailed to join her son at Sudbury and died just outside Boston Harbor (S413). A deed shows Silas Cook buying land in the New Hampshire town where his probable parents had farmed (S410). Mary Mayhew's parents are still not found (S412)."
+  },
+  "111": {
+   "number": 111,
+   "date": "2026-12-29",
+   "title": "A thread to Daniel Webster",
+   "sourceRefs": [
+    "S415"
+   ],
+   "personRefs": [
+    "lydia-chamberlain-proctor",
+    "rachel-pierce-proctor",
+    "thomas-chamberlain-woburn",
+    "mary-chamberlain-woburn",
+    "samuel-chamberlain-1645",
+    "elizabeth-chamberlain-1722"
+   ],
+   "summary": "Two of the Proctor wives of Chelmsford now have probable parents (S415). Lydia Chamberlain's brother Samuel was the great-grandfather of Grace Fletcher, who married Daniel Webster in 1808."
   }
  }
 }
