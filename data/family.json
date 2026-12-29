@@ -4893,7 +4893,7 @@
    "name": "Mary (O'Connell) Relihan",
    "branch": null,
    "relation": "Wife of James T. Relihan; mother of James M. Relihan + Joseph R. Relihan",
-   "note": "m.Apr 21 1926 Ansonia CT · d.Nov 2 1972 Derby CT (S78; S89)",
+   "note": "b. about 1898 · m. Apr 21 1926 Ansonia CT · widowed 1946 · death not found",
    "prob": false,
    "facts": [
     [
@@ -4901,8 +4901,8 @@
      "James T. Relihan, Apr 21 1926, Ansonia CT (S78)"
     ],
     [
-     "Died",
-     "Nov 2 1972, Derby CT (S89)"
+     "Death: earlier entry withdrawn (S307)",
+     "The death of 2 November 1972 at Derby, shown here before, belongs to another woman: Mary E. O'Connell of Ansonia, 62, whose husband's name began 'Fran'. Mary Relihan was about 74 that year and used her married name. Her own death has not been found."
     ],
     [
      "Children",
@@ -4917,14 +4917,15 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    73
+    73,
+    76
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "tpr-cg0-3"
    ],
-   "summary": "Mary O'Connell married James T. Relihan, Maurice Relihan's son, in Ansonia on 21 April 1926. They had two sons, James and Joseph. She died in Derby on 2 November 1972."
+   "summary": "Mary O'Connell married James T. Relihan, Maurice Relihan's son, in Ansonia on 21 April 1926. They had two sons, James and Joseph. She was widowed in 1946 and living in Derby in 1950."
   },
   "john-wl-walshe": {
    "id": "john-wl-walshe",
@@ -11928,25 +11929,37 @@
     ],
     [
      "Died",
-     "1958 (S281)"
+     "30 August 1958, Bridgeport (S281; Connecticut Death Index)"
     ],
     [
-     "Father, a lead",
-     "Possibly Frank Oliver Lang (b. 24 Apr 1881, buried Green-Wood, Brooklyn), wife Agnes. Not shown."
+     "Parents (S306), probable",
+     "Frank Oliver Lang (1881-1933) and Agnes Weinsheimer of Manhattan; in their household in 1910 and 1920."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    66
+    66,
+    76
    ],
-   "parents": [],
+   "parents": [
+    "frank-oliver-lang-1881",
+    "agnes-weinsheimer-lang"
+   ],
    "sameAs": null,
    "spouses": [
     "cecelia-eagan-lang"
    ],
-   "summary": "Born in New York City in 1906, he married Cecelia Eagan at Stamford in 1927 and raised Jean and Frank Jr. in Bridgeport. He died in 1958."
+   "summary": "Born in New York City in 1906, he married Cecelia Eagan at Stamford in 1927 and raised Jean and Frank Jr. in Bridgeport. He died in 1958.",
+   "linkNotes": [
+    {
+     "parent": "frank-oliver-lang-1881 + agnes-weinsheimer-lang",
+     "rule": "1910 and 1920 households, rare full name, probable, 2026-12-28",
+     "from": "S306",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "cecelia-eagan-lang": {
    "id": "cecelia-eagan-lang",
@@ -13278,6 +13291,218 @@
      "parent": "mathias-bator + marianna-ciombor-bator",
      "rule": "death record and baptism agree on date and parents, 2026-12-28",
      "from": "S305",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "william-lang": {
+   "id": "william-lang",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Lang",
+   "branch": "rel",
+   "relation": "Frank Oliver Lang (1881-1933)'s father",
+   "note": "New York State",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S306)",
+     "On his son Frank's New York City marriage record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    76
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "maria-hughes-lang"
+   ],
+   "summary": "William Lang and Maria Hughes were the parents of Frank Oliver Lang, born at East Syracuse, New York in 1881.",
+   "linkNotes": []
+  },
+  "maria-hughes-lang": {
+   "id": "maria-hughes-lang",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maria (Hughes) Lang",
+   "branch": "rel",
+   "relation": "Frank Oliver Lang (1881-1933)'s mother",
+   "note": "New York State",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S306)",
+     "On her son Frank's New York City marriage record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    76
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-lang"
+   ],
+   "summary": "Maria Hughes was the mother of Frank Oliver Lang, born at East Syracuse, New York in 1881.",
+   "linkNotes": []
+  },
+  "john-p-weinsheimer": {
+   "id": "john-p-weinsheimer",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John P. Weinsheimer",
+   "branch": "rel",
+   "relation": "Agnes Weinsheimer Lang's father",
+   "note": "New York City",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S306)",
+     "On Agnes's marriage record; Phillipp on her 1884 birth record. The censuses say both her parents were born in Germany."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    76
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "frederika-bessner-weinsheimer"
+   ],
+   "summary": "John P. Weinsheimer, born in Germany, lived in New York City, where his daughter Agnes was born in 1884.",
+   "linkNotes": []
+  },
+  "frederika-bessner-weinsheimer": {
+   "id": "frederika-bessner-weinsheimer",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Frederika (Bessner) Weinsheimer",
+   "branch": "rel",
+   "relation": "Agnes Weinsheimer Lang's mother",
+   "note": "New York City",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S306)",
+     "On Agnes's marriage record. In 1900 she was in Manhattan with Agnes and Amelia."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    76
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-p-weinsheimer"
+   ],
+   "summary": "Frederika Bessner, born in Germany, was the mother of Agnes Weinsheimer.",
+   "linkNotes": []
+  },
+  "frank-oliver-lang-1881": {
+   "id": "frank-oliver-lang-1881",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Frank Oliver Lang",
+   "branch": "rel",
+   "relation": "Frank Oliver Lang Sr.'s father",
+   "note": "b. 24 Apr 1881, East Syracuse, New York · d. 10 Aug 1933 · buried Green-Wood, Brooklyn",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S306)",
+     "Agnes Weinsheimer, New York City, about 1901-1902."
+    ],
+    [
+     "Manhattan (S306)",
+     "Counted there in 1910, 1915 and 1920 with his daughter Olvera and son Frank."
+    ],
+    [
+     "Died (S306)",
+     "10 August 1933; buried at Green-Wood Cemetery, Brooklyn."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    76
+   ],
+   "parents": [
+    "william-lang",
+    "maria-hughes-lang"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "agnes-weinsheimer-lang"
+   ],
+   "summary": "The first of four Frank Oliver Langs, born at East Syracuse in 1881. He raised his family in Manhattan and is buried at Green-Wood in Brooklyn.",
+   "linkNotes": [
+    {
+     "parent": "william-lang + maria-hughes-lang",
+     "rule": "named on their 1901-02 New York City marriage record",
+     "from": "S306",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "agnes-weinsheimer-lang": {
+   "id": "agnes-weinsheimer-lang",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Agnes (Weinsheimer) Lang",
+   "branch": "rel",
+   "relation": "Frank Oliver Lang Sr.'s mother",
+   "note": "b. 26 May 1884, Manhattan · d. 22 Jun 1921 · buried Green-Wood, Brooklyn",
+   "prob": true,
+   "facts": [
+    [
+     "Born (S306)",
+     "26 May 1884, Manhattan, as Agnes Friedericke."
+    ],
+    [
+     "Died (S306)",
+     "22 June 1921, when her son Frank was fifteen."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    76
+   ],
+   "parents": [
+    "john-p-weinsheimer",
+    "frederika-bessner-weinsheimer"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "frank-oliver-lang-1881"
+   ],
+   "summary": "Agnes Weinsheimer was born in Manhattan in 1884 to German parents, married Frank Oliver Lang and died in 1921.",
+   "linkNotes": [
+    {
+     "parent": "john-p-weinsheimer + frederika-bessner-weinsheimer",
+     "rule": "named on their 1901-02 New York City marriage record",
+     "from": "S306",
      "added": "2026-12-28"
     }
    ]
@@ -15291,7 +15516,7 @@
    "date": "Queried Jul 3 2026",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "James T. Relihan marriage already in S78 (Apr 21 1926 Ansonia CT). New death dates: James d.Sep 10 1946 Derby (age ~51, born ~1895), wife Mary O'Connell d.Nov 2 1972 Derby (survived 26 years). Helen McGivney: born Jan 12 1894, died May 5 1955 Shelton CT, age 61. Shelton is where Maurice Relihan died in 1921 — Helen may have maintained family ties there. Peter George McGivney: born 1891 County Cavan, died Mar 25 1973 Derby CT, age ~82 — 18 years widower. Derby McGivney family (Peter d.1898 patriarch → Bernard married 1925 + Peter George married 1921 as probable sons) is a separate CT immigrant family from Cavan, distinct from Blessed Michael's Waterbury family (Patrick McGivney Sr. from Drumkilly, Crosserlough Parish, Cavan). MCGIVNEY marriages in CT confirmed: groom_surname/bride_surname are the correct CT Marriage Index API field names (not \"lastname\").",
+   "notes": "James T. Relihan marriage already in S78 (Apr 21 1926 Ansonia CT). New death dates: James d.Sep 10 1946 Derby (age ~51, born ~1895), wife Mary O'Connell d.Nov 2 1972 Derby (survived 26 years). Helen McGivney: born Jan 12 1894, died May 5 1955 Shelton CT, age 61. Shelton is where Maurice Relihan died in 1921 — Helen may have maintained family ties there. Peter George McGivney: born 1891 County Cavan, died Mar 25 1973 Derby CT, age ~82 — 18 years widower. Derby McGivney family (Peter d.1898 patriarch → Bernard married 1925 + Peter George married 1921 as probable sons) is a separate CT immigrant family from Cavan, distinct from Blessed Michael's Waterbury family (Patrick McGivney Sr. from Drumkilly, Crosserlough Parish, Cavan). MCGIVNEY marriages in CT confirmed: groom_surname/bride_surname are the correct CT Marriage Index API field names (not \"lastname\"). CORRECTION 2026-12-28 (S307): the Mary O'Connell who died 2 Nov 1972 was a different woman, not James T. Relihan's wife.",
    "dataQuirk": null,
    "personRefs": [
     "tpr-cg0-3",
@@ -18332,6 +18557,44 @@
    ],
    "url": null,
    "num": 305
+  },
+  "S306": {
+   "person": "Frank Oliver Lang (1881-1933) and Agnes Weinsheimer of Manhattan, parents of Frank Oliver Lang Sr. of Bridgeport",
+   "relatedPerson": "Frank Oliver Lang Sr.; Frank Oliver Lang (1881-1933); Agnes (Weinsheimer) Lang; William Lang; Maria Hughes; John P. Weinsheimer; Frederika Bessner",
+   "clue": "In 1910 Frank O. Lang, 28, and Agnes, 25, were in Manhattan with Alvina, 7, and Frank O., 3; in 1920 the son is 13. That boy fits Frank Oliver Lang Sr. of Bridgeport, born in New York City on 13 May 1906, whose own son and grandson were also Frank Oliver. The father's World War I draft card gives his birth as 24 April 1881 and his wife as Agnes; he died on 10 August 1933 and is buried at Green-Wood, Brooklyn, with Agnes Weinsheimer Lang (born 26 May 1884, died 22 June 1921). Their New York City marriage record names his parents, William Lang and Maria Hughes, and hers, John P. Weinsheimer and Frederika Bessner; he was born at East Syracuse, New York. Their daughter Olvera's later Virginia marriage names her parents as Frank Oliver Lang and Agnes Von Weinsheimer.",
+   "type": "New York City marriage and birth records, censuses, draft card, Find a Grave index (indexes read)",
+   "citation": "1910 census https://www.familysearch.org/ark:/61903/1:1:M59M-3BH ; 1920 census https://www.familysearch.org/ark:/61903/1:1:MJBN-XQQ ; marriage https://www.familysearch.org/ark:/61903/1:1:24SL-7K1 ; draft card https://www.familysearch.org/ark:/61903/1:1:7VZJ-ZCPZ ; graves https://www.familysearch.org/ark:/61903/1:1:Q24S-SL1P and https://www.familysearch.org/ark:/61903/1:1:Q24S-SPPH ; Agnes's birth https://www.familysearch.org/ark:/61903/1:1:27YH-7NR ; Olvera's marriage https://www.familysearch.org/ark:/61903/1:1:QV1M-9K9D . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Settles the lead in S281 as probable. The link between the Manhattan boy and the Bridgeport man rests on the rare full name, birthplace and age; no single record names both. The 1910 census calls Frank Sr.'s father born in New York.",
+   "personRefs": [
+    "frank-oliver-lang-sr",
+    "frank-oliver-lang-1881",
+    "agnes-weinsheimer-lang",
+    "william-lang",
+    "maria-hughes-lang",
+    "john-p-weinsheimer",
+    "frederika-bessner-weinsheimer"
+   ],
+   "url": null,
+   "num": 306
+  },
+  "S307": {
+   "person": "Correction: the Mary O'Connell who died at Derby on 2 November 1972 is not Mary (O'Connell) Relihan",
+   "relatedPerson": "Mary (O'Connell) Relihan",
+   "clue": "The full index entry for the 1972 death reads Mary E. O'Connell, age 62, widowed, of Ansonia, spouse 'FRAN'. Mary (O'Connell) Relihan was 52 in the 1950 census (S297), so about 74 in 1972, and her husband was James. She was matched in S89 on maiden name and town alone.",
+   "type": "Connecticut Death Index 1949-2001 (index read)",
+   "citation": "FamilySearch https://www.familysearch.org/ark:/61903/1:1:VZPQ-8P9 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Corrects S89 for this one person. No death of a Mary Relihan fitting her was found in the Connecticut index searched the same day.",
+   "personRefs": [
+    "mary-oconnell-relihan"
+   ],
+   "url": null,
+   "num": 307
   }
  },
  "businesses": {
@@ -18668,7 +18931,7 @@
     "tpr-cg0-2",
     "mcgivney_family-1"
    ],
-   "summary": "S89 — CT Death Index targeted queries: JAMES RELIHAN d.Sep 10 1946 DERBY CT = James T. Relihan Sr. (Maurice's son, father of James M. and Joseph R.), died ~age 51. MARY OCONNELL d.Nov 2 1972 DERBY CT = his wife, survived him 26 years. HELEN MCGIVNEY d.May 5 1955 SHELTON CT = Helen R. Relihan McGivney (Maurice's daughter) — died in the same town where her father Maurice died in 1921. PETER MCGIVNEY d.Mar 25 1973 DERBY CT = probable Peter George McGivney, died at ~age 82, 18 years after Helen, no children confirmed. Derby McGivney cluster fully enumerated: 17 McGivney deaths in Derby CT 1898-1992 plus 2 in Bridgeport (including John J. McGivney, Msgr., Fr. Michael's brother, pastor St. Charles Borromeo Bridgeport 1928-1939) plus 1 in Shelton (Helen). CT Marriage Index exhausted for MCGIVNEY-RELIHAN marriages: full query of 36 groom + 32 bride McGivney marriages 1897-2001 found ZERO Relihan-McGivney marriages — the 1921 Helen-Peter marriage is not in the CT Marriage Index (data gap or different registration form)."
+   "summary": "S89 — CT Death Index targeted queries: JAMES RELIHAN d.Sep 10 1946 DERBY CT = James T. Relihan Sr. (Maurice's son, father of James M. and Joseph R.), died ~age 51. MARY OCONNELL d.Nov 2 1972 DERBY CT = his wife, survived him 26 years. HELEN MCGIVNEY d.May 5 1955 SHELTON CT = Helen R. Relihan McGivney (Maurice's daughter) — died in the same town where her father Maurice died in 1921. PETER MCGIVNEY d.Mar 25 1973 DERBY CT = probable Peter George McGivney, died at ~age 82, 18 years after Helen, no children confirmed. Derby McGivney cluster fully enumerated: 17 McGivney deaths in Derby CT 1898-1992 plus 2 in Bridgeport (including John J. McGivney, Msgr., Fr. Michael's brother, pastor St. Charles Borromeo Bridgeport 1928-1939) plus 1 in Shelton (Helen). CT Marriage Index exhausted for MCGIVNEY-RELIHAN marriages: full query of 36 groom + 32 bride McGivney marriages 1897-2001 found ZERO Relihan-McGivney marriages — the 1921 Helen-Peter marriage is not in the CT Marriage Index (data gap or different registration form). CORRECTION 2026-12-28 (S307): the Mary O'Connell who died 2 Nov 1972 was a different woman."
   },
   "11": {
    "number": 11,
@@ -19805,6 +20068,26 @@
     "anna-wajda-ciombor"
    ],
    "summary": "Estelle Orwat's mother Emily came from Bagienica, a village near Dabrowa Tarnowska in southern Poland. The proof runs through Emily's sister Sophie: Emily's 1975 death notice names her, Sophie's 1993 death record names their parents, and the parish register at Bagienica has both girls' baptisms with the same parents, Mathias Bator and Marianna Ciombor. The registers go back one more generation, to Adam Bator and Marianna Chrzaszcz and to Walenty Ciombor and Anna Wajda (S305).\n\nEstelle's father George was born Wojciech Orwat. The 1920 census has his father Frank living with him in Cicero, and the 1900 census shows the family in Chicago with his mother Anna, who died in 1902 (S304).\n\nStill open: Anna Orwat's maiden name and the Orwats' own village."
+  },
+  "76": {
+   "number": 76,
+   "date": "2026-12-28",
+   "title": "The Lang line goes back two generations; one death corrected",
+   "sourceRefs": [
+    "S306",
+    "S307"
+   ],
+   "personRefs": [
+    "frank-oliver-lang-sr",
+    "frank-oliver-lang-1881",
+    "agnes-weinsheimer-lang",
+    "william-lang",
+    "maria-hughes-lang",
+    "john-p-weinsheimer",
+    "frederika-bessner-weinsheimer",
+    "mary-oconnell-relihan"
+   ],
+   "summary": "Frank Oliver Lang Sr. of Bridgeport was very probably the son of another Frank Oliver Lang (1881-1933) and Agnes Weinsheimer (1884-1921) of Manhattan. Their marriage record names their parents: William Lang and Maria Hughes, and John P. Weinsheimer and Frederika Bessner (S306).\n\nA correction: the death of 2 November 1972 shown for Mary (O'Connell) Relihan belongs to another woman of the same maiden name, so it has been taken off her card (S307)."
   }
  }
 }
