@@ -11319,12 +11319,18 @@
     [
      "Why probable",
      "The link to Dianne rests on the 1950 census (right name, age, birthplace, city). Dianne's California birth index entry or her marriage record would confirm it."
+    ],
+    [
+     "Probable fifth cousin (S436)",
+     "The astronaut Neil Armstrong, if every step of the line holds."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    119
+   ],
    "parents": [
     "george-morrison-lindsey",
     "helen-marie-chandler"
@@ -19770,27 +19776,50 @@
    "name": "Abraham Armstrong",
    "branch": "hort",
    "relation": "Alice Armstrong Chandler's father",
-   "note": "m. 11 Jan 1795",
+   "note": "b. about 1772, Muddy Creek, Greene County, Pennsylvania · d. 1848, Cumberland Township, Greene County",
    "prob": true,
    "facts": [
     [
      "Children (S342)",
      "Eight, by his wife's memorial."
+    ],
+    [
+     "Portrait (S434)",
+     "Made about 1840 and kept by his brother William's family."
+    ],
+    [
+     "Birth year (S433)",
+     "1772 by a family biography, 1770 by the museum catalog."
+    ],
+    [
+     "Estate (S433)",
+     "75 acres on the Monongahela, divided among eight children's families."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    119
    ],
-   "parents": [],
+   "parents": [
+    "john-armstrong-muddy-creek",
+    "mary-kennedy-armstrong"
+   ],
    "sameAs": null,
    "spouses": [
     "ruth-conwell-armstrong"
    ],
-   "summary": "Abraham Armstrong married Ruth Conwell in 1795.",
-   "linkNotes": []
+   "summary": "Abraham Armstrong is said to have been the first European child born on Muddy Creek. His portrait survives, and his father was also an ancestor of the astronaut Neil Armstrong.",
+   "linkNotes": [
+    {
+     "parent": "john-armstrong-muddy-creek + mary-kennedy-armstrong",
+     "rule": "Named by the museum catalog; bought and lived on part of John's land",
+     "from": "S434",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "ruth-conwell-armstrong": {
    "id": "ruth-conwell-armstrong",
@@ -19806,13 +19835,18 @@
     [
      "Descendants (S342)",
      "Eight children, 62 grandchildren and 100 great-grandchildren, by her memorial."
+    ],
+    [
+     "Portrait (S434)",
+     "Made about 1840, a pair with her husband's."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    119
    ],
    "parents": [
     "william-conwell",
@@ -19886,11 +19920,15 @@
    "branch": "hort",
    "relation": "William James Chandler's mother",
    "note": "b. 11 Jul 1799, Greene County, Pennsylvania · d. 31 Jan 1855, Belmont County, Ohio",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Buried (S342)",
      "Rock Hill Baptist Church Cemetery."
+    ],
+    [
+     "Named as heir (S433)",
+     "The 1848 court petition names her as wife of Isaac Chandler of Belmont County, Ohio."
     ]
    ],
    "confirm": null,
@@ -19898,7 +19936,8 @@
    "childGroupInfo": null,
    "partRefs": [
     84,
-    89
+    89,
+    119
    ],
    "parents": [
     "abraham-armstrong",
@@ -19912,8 +19951,8 @@
    "linkNotes": [
     {
      "parent": "abraham-armstrong + ruth-conwell-armstrong",
-     "rule": "linked memorials; probable",
-     "from": "S342",
+     "rule": "Named as a daughter and heir in the 1848 court petition",
+     "from": "S342, S433",
      "added": "2026-12-28"
     }
    ]
@@ -35404,6 +35443,187 @@
    ],
    "summary": "Alice Cole married William Cross. By one account their son William was a drummer boy in the Revolution.",
    "linkNotes": []
+  },
+  "john-armstrong-muddy-creek": {
+   "id": "john-armstrong-muddy-creek",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Armstrong",
+   "branch": "hort",
+   "relation": "Abraham Armstrong's father",
+   "note": "b. about 1736 · d. Jul 1822, Cumberland Township, Greene County, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Fort Armstrong (S435)",
+     "A two-room log cabin on Muddy Creek, by 1766."
+    ],
+    [
+     "Famous descendant (S436)",
+     "Neil Armstrong, through his son John."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    119
+   ],
+   "parents": [
+    "adam-abraham-armstrong"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-kennedy-armstrong"
+   ],
+   "summary": "John Armstrong was among the first settlers on Muddy Creek. The first person to walk on the moon descends from his son John.",
+   "linkNotes": [
+    {
+     "parent": "adam-abraham-armstrong",
+     "rule": "Named as father in a published biography",
+     "from": "S436",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-kennedy-armstrong": {
+   "id": "mary-kennedy-armstrong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Kennedy) Armstrong",
+   "branch": "hort",
+   "relation": "Abraham Armstrong's mother",
+   "note": "b. about 1740 · d. 22 Apr 1814, Greene County, Pennsylvania",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    119
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-armstrong-muddy-creek"
+   ],
+   "summary": "Mary Kennedy raised nine children on the Pennsylvania frontier.",
+   "linkNotes": []
+  },
+  "adam-abraham-armstrong": {
+   "id": "adam-abraham-armstrong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Abraham Armstrong",
+   "branch": "hort",
+   "relation": "Abraham Armstrong's grandfather",
+   "note": "b. about 1715 · d. 1779, Conococheague, Pennsylvania",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    119
+   ],
+   "parents": [
+    "adam-armstrong-1685",
+    "mary-forster-armstrong"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Adam Abraham Armstrong came to Pennsylvania as a young man with his father.",
+   "linkNotes": [
+    {
+     "parent": "adam-armstrong-1685 + mary-forster-armstrong",
+     "rule": "Named as parents in a published biography",
+     "from": "S436",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "adam-armstrong-1685": {
+   "id": "adam-armstrong-1685",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Armstrong",
+   "branch": "hort",
+   "relation": "Abraham Armstrong's great-grandfather",
+   "note": "b. 1685, Cumbria, England",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    119
+   ],
+   "parents": [
+    "adam-armstrong-1638"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-forster-armstrong"
+   ],
+   "summary": "Adam Armstrong crossed to Pennsylvania in the 1730s with his son.",
+   "linkNotes": [
+    {
+     "parent": "adam-armstrong-1638",
+     "rule": "Named as father in a published biography",
+     "from": "S436",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-forster-armstrong": {
+   "id": "mary-forster-armstrong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Forster) Armstrong",
+   "branch": "hort",
+   "relation": "Abraham Armstrong's great-grandmother",
+   "note": "of Cumbria, England",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "adam-armstrong-1685"
+   ],
+   "summary": "Mary Forster married Adam Armstrong in the border country of England.",
+   "linkNotes": []
+  },
+  "adam-armstrong-1638": {
+   "id": "adam-armstrong-1638",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Armstrong",
+   "branch": "hort",
+   "relation": "Abraham Armstrong's great-great-grandfather",
+   "note": "b. 1638 · d. 1696, English and Scottish border",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    119
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "This Adam is the earliest Armstrong that Neil Armstrong's biographer could name.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -43289,6 +43509,87 @@
    ],
    "url": null,
    "num": 432
+  },
+  "S433": {
+   "person": "Court papers naming Abraham Armstrong's children",
+   "relatedPerson": "Abraham Armstrong; Ruth Conwell; Alice Armstrong Chandler; Isaac Chandler; William Armstrong; Lydia Davidson; Elizabeth Miller; Comfort Ripley; Mary Porter; John Armstrong; Sarah Jane Rinehart",
+   "clue": "Abraham Armstrong died without a will. On 18 November 1848 his son-in-law David Porter asked the Greene County court to divide his 75 acres on the Monongahela among the heirs. The petition names William; Lydia, wife of Thomas Davidson; Alice, wife of Isaac Chandler of Belmont County, Ohio; the children of Elizabeth Miller; Comfort, wife of David Ripley; Mary Porter; John; and Sarah Jane. In 1853 Alice and Isaac Chandler signed for a share of $26.85. A Fayette County biography of 1900 gives the same eight children with their birth dates, Alice's being 11 July 1799, and says Abraham was born in Greene County on 23 July 1772 and married Ruth Conwell, daughter of Captain William and Comfort (Coulter) Conwell.",
+   "type": "Court record and a published biography",
+   "citation": "Greene County, Pennsylvania, Orphans' Court 1847-1854: petition https://www.familysearch.org/ark:/61903/3:1:3QS7-899B-T8Z4 and settlement https://www.familysearch.org/ark:/61903/3:1:3QS7-8991-ZXKX . Administration, 22 August 1848: https://www.familysearch.org/ark:/61903/3:1:3QS7-L991-ZQ4D . Nelson's Biographical Dictionary, Fayette County (1900), Joseph Davidson Armstrong: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9B-95W1 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The clerk or the page reader wrote Alice as 'Hilse', but the husband and county are right, and her birth date matches her gravestone. The biography says Abraham died in 1846 and married on 3 February 1795; his wife's memorial says 11 January. The estate papers of August 1848 fit a death that year.",
+   "personRefs": [
+    "abraham-armstrong",
+    "ruth-conwell-armstrong",
+    "alice-armstrong-chandler",
+    "isaac-hollingsworth-chandler",
+    "william-conwell",
+    "comfort-coulter-conwell"
+   ],
+   "url": null,
+   "num": 433
+  },
+  "S434": {
+   "person": "Portraits of Abraham and Ruth Armstrong",
+   "relatedPerson": "Abraham Armstrong; Ruth Conwell Armstrong; John Armstrong; Mary Kennedy; William Armstrong",
+   "clue": "The Greene County archives project holds copies of two portraits made about 1840, one of Abraham Armstrong and one of his wife Ruth Conwell. The catalog reports that he was the first European born on Muddy Creek, and calls him a son of John Armstrong and Mary Kennedy. The originals passed down through the family of his brother William.",
+   "type": "Museum catalog",
+   "citation": "Greene Connections Archives Project, Rhoda Frances (Crago) Brady Collection, ARMS0001 and ARMS0002: https://hub.catalogit.app/4150/folder/entry/b173dfa0-248a-11eb-873e-dd7c1bb6fdb2 and https://hub.catalogit.app/4150/folder/entry/b18c70b0-248a-11eb-873e-dd7c1bb6fdb2 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The catalog gives his years as 1770 to 1848; the 1900 biography says born in 1772. The pictures can be seen at the links.",
+   "personRefs": [
+    "abraham-armstrong",
+    "ruth-conwell-armstrong",
+    "john-armstrong-muddy-creek",
+    "mary-kennedy-armstrong"
+   ],
+   "url": null,
+   "num": 434
+  },
+  "S435": {
+   "person": "John Armstrong of Fort Armstrong, Muddy Creek",
+   "relatedPerson": "John Armstrong; Mary Kennedy; Adam Armstrong; Abraham Armstrong; William Crawford",
+   "clue": "A family history says John Armstrong reached Muddy Creek, in what is now Greene County, Pennsylvania, in 1766 and built a two-room log cabin called Fort Armstrong. He held 361 acres called Mill Tract, built boats and distilled whiskey, and held church services at home. He married Mary Kennedy about 1758 and they had nine children. In 1782 he and his brother Abraham served in the militia under William Crawford. Gravestones read in 1950 give his death as July 1822 at 86 and Mary's as 22 April 1814 at 74. On 9 July 1814 John sold Abraham Armstrong 75 and a half acres of Mill Tract on the river, beside William Armstrong. Abraham's estate in 1848 was 75 acres on the river, beside William Armstrong.",
+   "type": "Family history, gravestone readings and a deed",
+   "citation": "J. Gilbert Curton, Armstrong genealogy, Guernsey County, Ohio: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTZ-99HZ-C . Deed: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXB-GYT1 . Gravestones from Howard L. Leckey, 'The Tenmile Country and Its Pioneer Families', quoted at https://www.findagrave.com/memorial/69733091 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The deed does not call Abraham his son, but the same small farm beside his brother William, with the museum catalog's statement, makes the link strong. John's will, said to be dated 10 November 1814 and to leave his land to his sons, has not been found yet. An older Abraham Armstrong nearby, who made his will on 13 March 1813, was John's brother.",
+   "personRefs": [
+    "abraham-armstrong",
+    "john-armstrong-muddy-creek",
+    "mary-kennedy-armstrong"
+   ],
+   "url": null,
+   "num": 435
+  },
+  "S436": {
+   "person": "Neil Armstrong's line from Muddy Creek",
+   "relatedPerson": "John Armstrong; Mary Kennedy; Adam Abraham Armstrong; Adam Armstrong; Mary Forster; Neil Armstrong",
+   "clue": "James Hansen's biography of Neil Armstrong starts the astronaut's line with an Adam Armstrong, 1638 to 1696, of the English and Scottish border. His son Adam, born in Cumbria in 1685, came to America in the 1730s with his own son, Adam Abraham, who settled on the Conococheague in Pennsylvania and died in 1779. Adam Abraham's son John surveyed land at Muddy Creek, where he and his wife Mary raised nine children. Their second son John, born in 1773, went down the Ohio by flatboat in 1799, and Neil descends from him. Another author names John's wife as Mary Kennedy, daughter of David Kennedy, and calls John the astronaut's fourth great-grandfather.",
+   "type": "Published biographies, read in excerpts",
+   "citation": "James R. Hansen, 'First Man: The Life of Neil A. Armstrong', as summarized at https://scottishinventions.com/diaspora/neil-armstrong and in search excerpts. Raymond C. Wilson, 'Neil Armstrong: American Pioneer': https://everand.com/book/678810828/Neil-Armstrong-American-Pioneer . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Only excerpts of both books were read. Abraham Armstrong and the John born in 1773 were brothers, so Robert Morrison Lindsey and Neil Armstrong would be fifth cousins. This depends on every step of Jessica's probable Lindsey and Chandler line being right. Wilson also claims that David Kennedy's wife was a daughter of a Seneca chief; no evidence for that was seen and it is not entered.",
+   "personRefs": [
+    "abraham-armstrong",
+    "robert-morrison-lindsey",
+    "john-armstrong-muddy-creek",
+    "mary-kennedy-armstrong",
+    "adam-abraham-armstrong",
+    "adam-armstrong-1685",
+    "mary-forster-armstrong",
+    "adam-armstrong-1638"
+   ],
+   "url": null,
+   "num": 436
   }
  },
  "businesses": {
@@ -46042,6 +46343,29 @@
     "elizabeth-cunningham-burney"
    ],
    "summary": "A great-granddaughter of James Cunningham Burney wrote to Alabama in 1950 asking about her family. Her letter names his parents, Adam Burney and Elizabeth Cunningham, the same couple the grandfather's will had pointed to (S432)."
+  },
+  "119": {
+   "number": 119,
+   "date": "2026-12-29",
+   "title": "Cousins of the first man on the moon",
+   "sourceRefs": [
+    "S433",
+    "S434",
+    "S435",
+    "S436"
+   ],
+   "personRefs": [
+    "abraham-armstrong",
+    "ruth-conwell-armstrong",
+    "alice-armstrong-chandler",
+    "john-armstrong-muddy-creek",
+    "mary-kennedy-armstrong",
+    "adam-abraham-armstrong",
+    "adam-armstrong-1685",
+    "adam-armstrong-1638",
+    "robert-morrison-lindsey"
+   ],
+   "summary": "Jessica's probable ancestor Abraham Armstrong was born on Muddy Creek, Pennsylvania, when it was still wilderness. Court papers of 1848 name his daughter Alice and her husband Isaac Chandler (S433), and portraits of Abraham and his wife survive (S434). His parents, John Armstrong and Mary Kennedy, lived in a log cabin called Fort Armstrong (S435). They were also Neil Armstrong's ancestors, through Abraham's brother John (S436). That would make Jessica's great-grandfather Robert Lindsey and the astronaut fifth cousins."
   }
  }
 }
