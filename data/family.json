@@ -879,8 +879,8 @@
      "The Anna Byozkowska who married Joseph Majda in 1915 was a daughter of John and Petronella. She was a different woman and was not Amelia's sister."
     ],
     [
-     "Her surname near Nicholas's village (S440, S441)",
-     "Byczkowski men married Woroniuk women at Traby church in 1824, 1826 and 1827, and a Pawel Byczkowsky of New London came from 'Graboo', perhaps Grabowo near Bakszty. She may have come from the same few villages as Nicholas. No record yet names her birthplace."
+     "Her surname in Nicholas's own village (S447, S440)",
+     "Byczkowski families lived at Downary, Nicholas's village, in 1815, 1823 and 1827, and at Hrabowo and Pacewicze near by. Pawel Byczkowsky of New London came from Hrabowo ('Graboo'). Anna probably came from the same few miles. No record yet names her birthplace."
     ]
    ],
    "confirm": null,
@@ -891,7 +891,8 @@
     60,
     71,
     72,
-    122
+    122,
+    125
    ],
    "parents": [],
    "sameAs": null,
@@ -2689,6 +2690,14 @@
     [
      "Parents not in the Connecticut censuses 1860-1880 (S292)",
      "Searched 2026-12-24 under eight spellings and by his first name: no Maurice or Morris, and no James-and-Mary Relihan household, in Connecticut in 1860, 1870 or 1880. The family is probably indexed under another spelling, or lived outside Connecticut until about 1886."
+    ],
+    [
+     "A Morris Relihan ruled out",
+     "The Hartford estate of Mary (Relihan) Stack, who died in 1914, names heirs of a brother Morris Relihan, already dead. Maurice lived until 1921, so he was not that Morris. Her other kin lived at Tarbert, County Kerry (https://www.familysearch.org/ark:/61903/3:1:3QS7-892T-Z9FY-5)."
+    ],
+    [
+     "Executor of a neighbor's will, 1910",
+     "The Derby probate court has him as executor of a will in June 1910 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L92T-ZZJM)."
     ]
    ],
    "confirm": null,
@@ -7849,6 +7858,10 @@
     [
      "Naturalized 1927 (S323)",
      "At New Haven. He gave his birth as 20 March 1889 at 'Golchella', Poland. His wife was Frances, from Częstochowa."
+    ],
+    [
+     "Came in 1923",
+     "His declaration at New Haven, 25 July 1927, gives his arrival as 1923 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-B9JD-R)."
     ]
    ],
    "confirm": null,
@@ -11828,6 +11841,14 @@
     [
      "Died 14 May 1899, PROBABLE (S260)",
      "The city's death return, read from the image: Andrew Dooley, 29, married, a laborer born in Ireland, of 1915 Seigel Street in the 36th Ward, died 14 May 1899 and was buried at Holy Cross Cemetery on the 16th. Same age as his wife, same ward as the family in 1900 and 1910, and the only Andrew Dooley death in the city 1899-1912. The 1900 census still called Mary 'married', but she was a widow by 1910. Kept Probable because the return does not name his wife."
+    ],
+    [
+     "His own words, 1893 (S449)",
+     "A grocer of 1826 Wharton Street, born in Ireland in May 1870, not married before."
+    ],
+    [
+     "Dead before 1925 (S449)",
+     "His daughter Rose wrote 'dead' for him on her marriage application, which supports the 1899 death."
     ]
    ],
    "summary": "Andrew Dooley was the father of Ann Relihan, Thomas Relihan's mother. Born in Ireland about 1870, he married Mary McGivney in Philadelphia in 1893 and worked as a laborer. He very probably died at 29 on 14 May 1899, when Ann was four, and was buried at Holy Cross Cemetery."
@@ -11872,6 +11893,10 @@
     [
      "Searched 2026-12-23, not found",
      "No death of a Mary Dooley born in Ireland about 1865-1877 turns up in the Philadelphia death indexes searched for 1920-1960, and no matching widow in the 1930 or 1940 censuses. She may have remarried (a new surname) or died outside the indexed years."
+    ],
+    [
+     "At her marriage, 1893 (S449)",
+     "24, a domestic living at 2049 Chestnut Street, Philadelphia, born in Ireland."
     ]
    ],
    "summary": "Mary McGivney, born in Ireland about 1869, came to America in 1889 and married Andrew Dooley in Philadelphia in 1893. Widowed young, she raised her daughters Ann and Rose in South Philadelphia's 36th Ward, where they were still living together in 1920."
@@ -11902,7 +11927,7 @@
    "id": "rose-f-dooley",
    "name": "Rose F. (Dooley) O'Keefe",
    "relation": "Ann (Dooley) Relihan's younger sister; Grant's great-great-grandaunt",
-   "note": "b. about 1898 Philadelphia · m. 15 Oct 1925 Philadelphia (S259)",
+   "note": "b. 14 Oct 1897, Philadelphia · m. 15 Oct 1925 Philadelphia (S259)",
    "spouses": [],
    "facts": [
     [
@@ -11916,6 +11941,10 @@
     [
      "Searched 2026-12-23, not found",
      "No household of David and Rose O'Keefe turns up in the FamilySearch indexes of Philadelphia for 1930, 1940 or 1950. Several Rose O'Keefes of her age exist (one in 1930 with a Frank, others in Pittsburgh); none is shown to be her. Not a finding: the next step is the 1925 marriage image for David's age and address."
+    ],
+    [
+     "Born (S449)",
+     "14 October 1897, on her own marriage application. She married the day after her 28th birthday."
     ]
    ],
    "summary": "Rose was Ann Relihan's younger sister, born in Philadelphia about 1898. She lost her father as a baby, grew up with her mother and sister in South Philadelphia, and married David A. O'Keefe there in 1925.",
@@ -12613,6 +12642,10 @@
     [
      "Died",
      "1927; buried in Southington (Find a Grave, S285)."
+    ],
+    [
+     "A candidate baptism, 1886",
+     "The indexed church books have many Cikacz families near Makow Mazowiecki, but only one Piotr of about his age: 1886, act 99, at Golymin, son of Andrzej Cikacz and Balbina Dymecka. Peter gave his birth as 26 June 1887 at Makow, so this is only a candidate."
     ]
    ],
    "confirm": null,
@@ -13352,6 +13385,14 @@
     [
      "Birthplace (S344)",
      "Färlöv, near Kristianstad, by his memorial."
+    ],
+    [
+     "Married Hilda Julin (S450)",
+     "22 July 1887, at St. Paul."
+    ],
+    [
+     "In court in 1944 (S450)",
+     "Aged about 83, he swore as a citizenship witness for a neighbor."
     ]
    ],
    "confirm": null,
@@ -13395,6 +13436,10 @@
     [
      "Birthplace (S344)",
      "Stockholm, by her memorial."
+    ],
+    [
+     "Married (S450)",
+     "Swen Bernard, 22 July 1887, at St. Paul."
     ]
    ],
    "confirm": null,
@@ -13417,10 +13462,10 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Gustave H. Ohlsson",
+   "name": "Gustave Hjalmar Ohlsson",
    "branch": "hort",
    "relation": "Alma Ohlsson's father; Jessica's probable 3rd-great-grandfather",
-   "note": "b. about 1865, Sweden · d. 28 May 1931, St. Paul, Minnesota",
+   "note": "b. Nov 1865, Genarp, Sweden · d. 28 May 1931, St. Paul, Minnesota",
    "prob": true,
    "facts": [
     [
@@ -13434,6 +13479,14 @@
     [
      "Died (S303)",
      "28 May 1931, eight days after his wife."
+    ],
+    [
+     "Birthplace and crossing (S448)",
+     "Genarp, in the far south of Sweden, November 1865. He left by way of Copenhagen in April 1887 and entered at Port Huron, Michigan, in May."
+    ],
+    [
+     "Work (S448)",
+     "A salesman, of 1517 Portland Avenue, St. Paul."
     ]
    ],
    "confirm": null,
@@ -13442,7 +13495,8 @@
    "partRefs": [
     74,
     84,
-    92
+    92,
+    125
    ],
    "parents": [],
    "sameAs": null,
@@ -13513,6 +13567,10 @@
     [
      "Mother, probably (S362)",
      "Elizabeth Olson, from Norway."
+    ],
+    [
+     "Born (S448)",
+     "August 1867, on her husband's petition."
     ]
    ],
    "confirm": null,
@@ -18537,6 +18595,10 @@
     [
      "Maiden name (S334)",
      "Not found."
+    ],
+    [
+     "Hartford death register, read",
+     "Her entry for 24 February 1888 says married and born in Ireland, but the line for a maiden name shows none in the transcript (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSZC-J2C9). A 'Margaret Leamy Relihan' at Mount Saint Benedict cemetery is among burials of about 1929, so she is someone else."
     ]
    ],
    "confirm": null,
@@ -44339,6 +44401,75 @@
    ],
    "url": null,
    "num": 446
+  },
+  "S447": {
+   "person": "The Byczkowski villages beside the Kozaks: Hrabowo, Pacewicze and Downary, 1812-1846",
+   "relatedPerson": "Anna (Byczkowska) Kozak; Pawel Byczkowsky of New London",
+   "clue": "The church books of Bakszty and Traby show Byczkowski families at Pacewicze, Hrabowo and Zabrzez, all in the Bakszty church, from 1812, and at Downary itself. Jozef, son of Jan, was born at Downary in 1815, Andrzej, son of Mikolaj, in 1823, and Anna, daughter of Jakub, in 1827. Kozaks were being baptized at Downary in the same years. Hrabowo explains the birthplace 'Graboo' that Pawel Byczkowsky of New London gave in his citizenship papers (S441): the local H is often written G.",
+   "type": "Geneteka volunteers' index of parish registers (read)",
+   "citation": "Geneteka, region 22br, surname Byczkowski: 81 births, 52 marriages and 43 deaths, https://geneteka.genealodzy.pl . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Anna Byczkowska married Nicholas Kozak of Downary at Norwich in 1922. Her surname was at home in his village a century earlier, so she probably came from the same few miles. That is an inference, because no record read gives her birthplace. The books indexed there stop for this family in 1847, long before her birth in 1894.",
+   "personRefs": [
+    "grant-13"
+   ],
+   "url": null,
+   "num": 447
+  },
+  "S448": {
+   "person": "Gustave Ohlsson's petition for citizenship, St. Paul, 1920: born at Genarp, Sweden",
+   "relatedPerson": "Gustave H. Ohlsson; Cora (Staus) Ohlsson; Alma and Edna Ohlsson",
+   "clue": "Gustave Hjalmar Ohlsson, a salesman of 1517 Portland Avenue, St. Paul, said he was born at Genarp, Sweden, in November 1865. He left from Copenhagen at the end of April 1887 and reached the United States at Port Huron in May. His wife Cora was born in August 1867. Their daughters were Alma, born 4 April 1893, and Edna, born February 1897, who had died. He was 52 when he first declared his intention in 1918.",
+   "type": "Naturalization petition (transcript and page image)",
+   "citation": "Ramsey County District Court, petition filed 1920, FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3B-KDVM . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Genarp is a parish in Skane, in the far south of Sweden, near Lund. The petition turns the initial H. into Hjalmar. With a parish and a month, his Swedish baptism can be looked for; it would name his parents.",
+   "personRefs": [
+    "gustave-h-ohlsson",
+    "cora-staus-ohlsson",
+    "alma-luella-ohlsson"
+   ],
+   "url": null,
+   "num": 448
+  },
+  "S449": {
+   "person": "Two Philadelphia marriage papers of the Dooleys, 1893 and 1925",
+   "relatedPerson": "Andrew Dooley; Mary (McGivney) Dooley; Rose (Dooley) O'Keefe",
+   "clue": "In August 1893 Andrew Dooley, a grocer of 1826 Wharton Street, Philadelphia, asked for a license to marry Mary McGivney of 2049 Chestnut Street, a domestic. He said he was born in Ireland in May 1870; she was 24, also born in Ireland. Neither had been married before. When their daughter Rose, born 14 October 1897, applied to marry David A. O'Keefe in 1925, she wrote that her father was dead.",
+   "type": "Marriage license applications (transcripts read)",
+   "citation": "FamilySearch: 1893 license https://www.familysearch.org/ark:/61903/3:1:S3HT-DZ4S-MBL ; 1925 application https://www.familysearch.org/ark:/61903/3:1:S3HT-62VZ-CMH . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The transcript reads her name both 'Morneyand' and 'McGirney', and the clerk's date as 1895; the marriage index says 23 August 1893 (S258). Neither paper gives an Irish county or the couple's own parents.",
+   "personRefs": [
+    "andrew-dooley",
+    "may-gisley-dooley",
+    "rose-f-dooley"
+   ],
+   "url": null,
+   "num": 449
+  },
+  "S450": {
+   "person": "Swen Bernard and Hilda Julin's marriage, St. Paul, 1887",
+   "relatedPerson": "Swen Bernard; Hilda (Julin) Bernard",
+   "clue": "Swen Bernard and Hilda Julin took out a license in Ramsey County, Minnesota, in July 1887 and were married at St. Paul on 22 July. In February 1944, retired and in his eighties, Swen of 914 Arkwright Street went to the St. Paul courthouse as a citizenship witness for Millie Ackerson.",
+   "type": "Marriage license and naturalization witness statement (transcripts read)",
+   "citation": "FamilySearch: marriage https://www.familysearch.org/ark:/61903/3:1:33SQ-GBXS-S3D ; 1944 witness statement https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMR-Q915-G . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The license form does not ask for parents. The second transcript writes the petitioner's name as Nillie and Blackersol, so her first name is a best reading.",
+   "personRefs": [
+    "swen-bernard",
+    "hilda-julin-bernard"
+   ],
+   "url": null,
+   "num": 450
   }
  },
  "businesses": {
@@ -47203,6 +47334,20 @@
     "susanna-petrik"
    ],
    "summary": "Michael Shomsky's parents were only probable until now. In January 1915 his widowed mother Katie went to the Bridgeport probate court and listed the six children her husband William had left: Susie, John, Mary, Katie, Mike and Frank (S444). Michael's own death record gives the same mother's maiden name. William's baptism at Kyjov in 1876 then leads to his parents and six brothers and sisters (S445)."
+  },
+  "125": {
+   "number": 125,
+   "date": "2026-12-29",
+   "title": "Graboo was Hrabowo",
+   "sourceRefs": [
+    "S447",
+    "S448"
+   ],
+   "personRefs": [
+    "grant-13",
+    "gustave-h-ohlsson"
+   ],
+   "summary": "Pawel Byczkowsky of New London told a clerk that he came from 'Graboo'. The church books of Bakszty show Byczkowski families at Hrabowo, and others at Downary, the village where Nicholas Kozak was born (S447). Nicholas's wife Anna was a Byczkowska, so the two probably came from the same few miles of what is now Belarus. The same night's reading put Gustave Ohlsson's birth at Genarp in the south of Sweden (S448)."
   }
  }
 }
