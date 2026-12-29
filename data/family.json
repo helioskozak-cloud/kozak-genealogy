@@ -12670,10 +12670,10 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "William J. Chandler",
+   "name": "William James Chandler",
    "branch": "hort",
    "relation": "Elbert Chandler's father; Jessica's probable 4th-great-grandfather",
-   "note": "b. about 1836, Ohio · d. 1870-1880, Missouri",
+   "note": "b. 2 Nov 1835, Ohio · d. 16 Aug 1872, Pleasant Hill, Missouri",
    "prob": true,
    "facts": [
     [
@@ -12689,15 +12689,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
-   "parents": [],
+   "parents": [
+    "isaac-hollingsworth-chandler",
+    "alice-armstrong-chandler"
+   ],
    "sameAs": null,
    "spouses": [
     "elizabeth-brown-chandler"
    ],
    "summary": "William J. Chandler, born in Ohio about 1836, settled at Pleasant Hill, Missouri, and died between 1870 and 1880.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "isaac-hollingsworth-chandler + alice-armstrong-chandler",
+     "rule": "linked memorials; probable",
+     "from": "S342",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "elizabeth-brown-chandler": {
    "id": "elizabeth-brown-chandler",
@@ -12707,7 +12718,7 @@
    "name": "Elizabeth (Brown) Chandler",
    "branch": "hort",
    "relation": "Elbert Chandler's mother; Jessica's probable 4th-great-grandmother",
-   "note": "b. about 1839 · widowed by 1880, Pleasant Hill, Missouri",
+   "note": "b. 17 Nov 1839 · d. 11 Jun 1899, Pleasant Hill, Missouri",
    "prob": true,
    "facts": [
     [
@@ -12723,15 +12734,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
-   "parents": [],
+   "parents": [
+    "josiah-brown-md",
+    "mary-hollingsworth-brown"
+   ],
    "sameAs": null,
    "spouses": [
     "william-j-chandler"
    ],
    "summary": "Elizabeth Brown was widowed in the 1870s and raised three sons at Pleasant Hill, Missouri.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "josiah-brown-md + mary-hollingsworth-brown",
+     "rule": "linked memorials; probable",
+     "from": "S342",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "john-ingrum": {
    "id": "john-ingrum",
@@ -12741,7 +12763,7 @@
    "name": "John Ingrum",
    "branch": "hort",
    "relation": "Minnie Ingrum's father; Jessica's probable 4th-great-grandfather",
-   "note": "b. about 1839 · farmer, Cass County, Missouri",
+   "note": "b. 14 Jan 1839, Missouri · d. 18 Sep 1909, Belton, Missouri",
    "prob": true,
    "facts": [
     [
@@ -12757,25 +12779,36 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
-   "parents": [],
+   "parents": [
+    "john-ingrum-1795",
+    "prudence-rice-ingrum"
+   ],
    "sameAs": null,
    "spouses": [
     "phoebe-burney-ingrum"
    ],
    "summary": "John Ingrum farmed in Cass County, Missouri, where he and Phoebe Burney raised a large family in the 1860s and 1870s.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-ingrum-1795 + prudence-rice-ingrum",
+     "rule": "linked memorials; probable",
+     "from": "S343",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "phoebe-burney-ingrum": {
    "id": "phoebe-burney-ingrum",
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Phoebe Adeline (Burney) Ingrum",
+   "name": "Phebe Adeline (Burney) Ingrum",
    "branch": "hort",
    "relation": "Minnie Ingrum's mother; Jessica's probable 4th-great-grandmother",
-   "note": "b. about 1837, Missouri",
+   "note": "b. 29 Aug 1836, Missouri · d. 3 Jan 1905 · buried Belton, Missouri",
    "prob": true,
    "facts": [
     [
@@ -12795,15 +12828,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
-   "parents": [],
+   "parents": [
+    "james-cunningham-burney",
+    "jane-sloan-burney"
+   ],
    "sameAs": null,
    "spouses": [
     "john-ingrum"
    ],
    "summary": "Phoebe Adeline Burney, born in Missouri about 1837, raised a large family with John Ingrum in Cass County. Her grandson Burney Chandler carried her family's name.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "james-cunningham-burney + jane-sloan-burney",
+     "rule": "linked memorials; probable",
+     "from": "S343",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "elbert-edwin-chandler": {
    "id": "elbert-edwin-chandler",
@@ -12837,7 +12881,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
    "parents": [
     "william-j-chandler",
@@ -12889,7 +12934,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
    "parents": [
     "john-ingrum",
@@ -12917,7 +12963,7 @@
    "name": "Swen Bernard",
    "branch": "hort",
    "relation": "Edgar Bernard's father; Jessica's probable 3rd-great-grandfather",
-   "note": "b. May 1861, Sweden · arr. about 1880 · d. 22 Nov 1954, St. Paul, Minnesota",
+   "note": "b. 21 May 1860, Färlöv, Sweden · arr. about 1880 · d. 22 Nov 1954, St. Paul, Minnesota",
    "prob": true,
    "facts": [
     [
@@ -12931,13 +12977,18 @@
     [
      "Long life (S302)",
      "In St. Paul in every census from 1885 to 1950; died there on 22 November 1954, aged 94 on the record."
+    ],
+    [
+     "Birthplace (S344)",
+     "Färlöv, near Kristianstad, by his memorial."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
    "parents": [],
    "sameAs": null,
@@ -12955,7 +13006,7 @@
    "name": "Hilda Maria (Julin) Bernard",
    "branch": "hort",
    "relation": "Edgar Bernard's mother; Jessica's probable 3rd-great-grandmother",
-   "note": "b. 5 Sep 1864, Sweden · d. 23 Mar 1896, St. Paul, Minnesota",
+   "note": "b. 5 Sep 1864, Stockholm, Sweden · d. 23 Mar 1896, St. Paul, Minnesota",
    "prob": true,
    "facts": [
     [
@@ -12969,13 +13020,18 @@
     [
      "A son lost in 1918 (S302)",
      "Her elder son Arold (Aron in 1900), born 1890, died at Coleraine, Minnesota on 21 October 1918 (https://www.familysearch.org/ark:/61903/1:1:CNN4-VVPZ)."
+    ],
+    [
+     "Birthplace (S344)",
+     "Stockholm, by her memorial."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
    "parents": [],
    "sameAs": null,
@@ -13013,7 +13069,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    84
    ],
    "parents": [],
    "sameAs": null,
@@ -18876,6 +18933,913 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "isaac-chandler-1732": {
+   "id": "isaac-chandler-1732",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Isaac Chandler",
+   "branch": "hort",
+   "relation": "George Chandler's father",
+   "note": "b. 30 Oct 1732, Chester County, Pennsylvania · d. 9 Apr 1802, Delaware",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, by his memorial (S342)",
+     "George Chandler and Esther Taylor."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "esther-chandler-chandler"
+   ],
+   "summary": "Isaac Chandler was a Quaker. The DAR lists him as a patriot for paying a supply tax.",
+   "linkNotes": []
+  },
+  "esther-chandler-chandler": {
+   "id": "esther-chandler-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Esther (Chandler) Chandler",
+   "branch": "hort",
+   "relation": "George Chandler's mother",
+   "note": "b. 1740 · d. 1818",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S342)",
+     "Isaac Chandler, 1758."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "isaac-chandler-1732"
+   ],
+   "summary": "Esther Chandler shared her husband's surname before they married.",
+   "linkNotes": []
+  },
+  "george-chandler-1764": {
+   "id": "george-chandler-1764",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Chandler",
+   "branch": "hort",
+   "relation": "Isaac Hollingsworth Chandler's father",
+   "note": "b. 21 Oct 1764, Delaware · d. 9 Sep 1823, Belmont County, Ohio",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S342)",
+     "Flushing Friends Cemetery, a Quaker ground."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "isaac-chandler-1732",
+    "esther-chandler-chandler"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-hollingsworth-chandler"
+   ],
+   "summary": "George Chandler moved west from Delaware through Pennsylvania to Ohio.",
+   "linkNotes": [
+    {
+     "parent": "isaac-chandler-1732 + esther-chandler-chandler",
+     "rule": "linked memorials; probable",
+     "from": "S342",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "mary-hollingsworth-chandler": {
+   "id": "mary-hollingsworth-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Hollingsworth) Chandler",
+   "branch": "hort",
+   "relation": "Isaac Hollingsworth Chandler's mother",
+   "note": "b. 29 Aug 1760, Delaware · d. 21 Feb 1855, Belmont County, Ohio",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S342)",
+     "Flushing Friends Cemetery."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-chandler-1764"
+   ],
+   "summary": "Mary Hollingsworth lived to 94. Her surname became her son's middle name.",
+   "linkNotes": []
+  },
+  "william-conwell": {
+   "id": "william-conwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Capt. William Conwell",
+   "branch": "hort",
+   "relation": "Ruth Conwell Armstrong's father",
+   "note": "b. 27 May 1746, Sussex County, Delaware · d. 1820, Fayette County, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Fort Conwell (S342)",
+     "By his memorial, he and his brother Jehu built it on Dunlap Creek in 1774."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "comfort-coulter-conwell"
+   ],
+   "summary": "William Conwell settled on the Pennsylvania frontier in 1767.",
+   "linkNotes": []
+  },
+  "comfort-coulter-conwell": {
+   "id": "comfort-coulter-conwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Comfort (Coulter) Conwell",
+   "branch": "hort",
+   "relation": "Ruth Conwell Armstrong's mother",
+   "note": "b. 25 Nov 1748, Delaware · d. 27 Jan 1827, Fayette County, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S342)",
+     "24 February 1768."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-conwell"
+   ],
+   "summary": "Comfort Coulter married William Conwell and moved to the Pennsylvania frontier.",
+   "linkNotes": []
+  },
+  "abraham-armstrong": {
+   "id": "abraham-armstrong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abraham Armstrong",
+   "branch": "hort",
+   "relation": "Alice Armstrong Chandler's father",
+   "note": "m. 11 Jan 1795",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S342)",
+     "Eight, by his wife's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ruth-conwell-armstrong"
+   ],
+   "summary": "Abraham Armstrong married Ruth Conwell in 1795.",
+   "linkNotes": []
+  },
+  "ruth-conwell-armstrong": {
+   "id": "ruth-conwell-armstrong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ruth (Conwell) Armstrong",
+   "branch": "hort",
+   "relation": "Alice Armstrong Chandler's mother",
+   "note": "b. 7 Jun 1774 · d. 22 Apr 1866",
+   "prob": true,
+   "facts": [
+    [
+     "Descendants (S342)",
+     "Eight children, 62 grandchildren and 100 great-grandchildren, by her memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "william-conwell",
+    "comfort-coulter-conwell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abraham-armstrong"
+   ],
+   "summary": "Ruth Conwell lived to 91 and saw her great-grandchildren.",
+   "linkNotes": [
+    {
+     "parent": "william-conwell + comfort-coulter-conwell",
+     "rule": "linked memorials; probable",
+     "from": "S342",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "isaac-hollingsworth-chandler": {
+   "id": "isaac-hollingsworth-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Isaac Hollingsworth Chandler",
+   "branch": "hort",
+   "relation": "William James Chandler's father",
+   "note": "b. 11 Jan 1794, Fayette County, Pennsylvania · d. 14 Apr 1856, Belmont County, Ohio",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S342)",
+     "1824."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "george-chandler-1764",
+    "mary-hollingsworth-chandler"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "alice-armstrong-chandler"
+   ],
+   "summary": "Isaac Chandler lived in Flushing Township, Belmont County, Ohio.",
+   "linkNotes": [
+    {
+     "parent": "george-chandler-1764 + mary-hollingsworth-chandler",
+     "rule": "linked memorials; probable",
+     "from": "S342",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "alice-armstrong-chandler": {
+   "id": "alice-armstrong-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alice (Armstrong) Chandler",
+   "branch": "hort",
+   "relation": "William James Chandler's mother",
+   "note": "b. 11 Jul 1799, Greene County, Pennsylvania · d. 31 Jan 1855, Belmont County, Ohio",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S342)",
+     "Rock Hill Baptist Church Cemetery."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "abraham-armstrong",
+    "ruth-conwell-armstrong"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "isaac-hollingsworth-chandler"
+   ],
+   "summary": "Alice Armstrong married Isaac Chandler in 1824.",
+   "linkNotes": [
+    {
+     "parent": "abraham-armstrong + ruth-conwell-armstrong",
+     "rule": "linked memorials; probable",
+     "from": "S342",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "robert-t-hollingsworth": {
+   "id": "robert-t-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert T. Hollingsworth",
+   "branch": "hort",
+   "relation": "Mary Rebecca Hollingsworth Brown's father",
+   "note": "of Maryland",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S342)",
+     "In his daughter's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-west-hollingsworth"
+   ],
+   "summary": "Robert Hollingsworth lived in Maryland.",
+   "linkNotes": []
+  },
+  "elizabeth-west-hollingsworth": {
+   "id": "elizabeth-west-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (West) Hollingsworth",
+   "branch": "hort",
+   "relation": "Mary Rebecca Hollingsworth Brown's mother",
+   "note": "of Maryland",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S342)",
+     "In her daughter's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-t-hollingsworth"
+   ],
+   "summary": "Elizabeth West married Robert Hollingsworth.",
+   "linkNotes": []
+  },
+  "josiah-brown-md": {
+   "id": "josiah-brown-md",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Josiah Brown",
+   "branch": "hort",
+   "relation": "Elizabeth Brown Chandler's father",
+   "note": "of Maryland · m. 6 Jan 1831",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S342)",
+     "Eight."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-hollingsworth-brown"
+   ],
+   "summary": "Josiah Brown married Mary Rebecca Hollingsworth in Maryland.",
+   "linkNotes": []
+  },
+  "mary-hollingsworth-brown": {
+   "id": "mary-hollingsworth-brown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Rebecca (Hollingsworth) Brown",
+   "branch": "hort",
+   "relation": "Elizabeth Brown Chandler's mother",
+   "note": "b. 8 Sep 1810, Maryland · d. 27 Jul 1871, Cass County, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S342)",
+     "Eight, born 1833 to 1852."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "robert-t-hollingsworth",
+    "elizabeth-west-hollingsworth"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "josiah-brown-md"
+   ],
+   "summary": "Mary Rebecca Hollingsworth moved from Maryland to Missouri, where she is buried.",
+   "linkNotes": [
+    {
+     "parent": "robert-t-hollingsworth + elizabeth-west-hollingsworth",
+     "rule": "linked memorials; probable",
+     "from": "S342",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-rice-1740": {
+   "id": "john-rice-1740",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Rice",
+   "branch": "hort",
+   "relation": "Dangerfield Rice's father",
+   "note": "b. about 1740 · d. Sep 1811, Hawkins County, Tennessee",
+   "prob": true,
+   "facts": [
+    [
+     "Will (S343)",
+     "Left in Hawkins County."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-elsbury-rice"
+   ],
+   "summary": "John Rice moved from Virginia to Hawkins County, Tennessee.",
+   "linkNotes": []
+  },
+  "elizabeth-elsbury-rice": {
+   "id": "elizabeth-elsbury-rice",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Elsbury) Rice",
+   "branch": "hort",
+   "relation": "Dangerfield Rice's mother",
+   "note": "b. about 1743, Virginia · d. about 1795, Tennessee",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S343)",
+     "1760, Virginia."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-rice-1740"
+   ],
+   "summary": "Elizabeth Elsbury married John Rice in Virginia.",
+   "linkNotes": []
+  },
+  "dangerfield-rice": {
+   "id": "dangerfield-rice",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Dangerfield Rice",
+   "branch": "hort",
+   "relation": "Prudence Rice Ingrum's father",
+   "note": "b. 8 Mar 1775, Virginia · d. 15 Jun 1827, Lexington, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Married twice (S343)",
+     "Margaret Looney in 1796, then Nancy Brown in 1808."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "john-rice-1740",
+    "elizabeth-elsbury-rice"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "margaret-looney-rice"
+   ],
+   "summary": "Dangerfield Rice went from Virginia to Tennessee and then to early Missouri.",
+   "linkNotes": [
+    {
+     "parent": "john-rice-1740 + elizabeth-elsbury-rice",
+     "rule": "linked memorials; probable",
+     "from": "S343",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "absalom-looney": {
+   "id": "absalom-looney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Absalom Looney",
+   "branch": "hort",
+   "relation": "Michael Looney's father",
+   "note": "b. about 1729, Pennsylvania · d. 1796, Botetourt County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, by his memorial (S343)",
+     "Robert Looney and Elizabeth Llewellyn."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-moore-looney"
+   ],
+   "summary": "Absalom Looney lived on the Virginia frontier.",
+   "linkNotes": []
+  },
+  "margaret-moore-looney": {
+   "id": "margaret-moore-looney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret \"Peggy\" (Moore) Looney",
+   "branch": "hort",
+   "relation": "Michael Looney's mother",
+   "note": "b. about 1729, Virginia · d. 28 Sep 1791",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S343)",
+     "1750."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "absalom-looney"
+   ],
+   "summary": "Peggy Moore married Absalom Looney in 1750.",
+   "linkNotes": []
+  },
+  "michael-looney-1751": {
+   "id": "michael-looney-1751",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael Looney",
+   "branch": "hort",
+   "relation": "Margaret Looney Rice's father",
+   "note": "b. 1751, Augusta County, Virginia · d. 1839, Hawkins County, Tennessee",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S343)",
+     "1776, Botetourt County, Virginia."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "absalom-looney",
+    "margaret-moore-looney"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "temperance-cross-looney"
+   ],
+   "summary": "Michael Looney settled at Surgoinsville, Tennessee.",
+   "linkNotes": [
+    {
+     "parent": "absalom-looney + margaret-moore-looney",
+     "rule": "linked memorials; probable",
+     "from": "S343",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "temperance-cross-looney": {
+   "id": "temperance-cross-looney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Temperance (Cross) Looney",
+   "branch": "hort",
+   "relation": "Margaret Looney Rice's mother",
+   "note": "b. 1755, Baltimore, Maryland · d. 1830, Hawkins County, Tennessee",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, by her memorial (S343)",
+     "William Cross and Alice Cole, married in Baltimore County in 1753."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "michael-looney-1751"
+   ],
+   "summary": "Temperance Cross married Michael Looney in 1776.",
+   "linkNotes": []
+  },
+  "margaret-looney-rice": {
+   "id": "margaret-looney-rice",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret (Looney) Rice",
+   "branch": "hort",
+   "relation": "Prudence Rice Ingrum's mother",
+   "note": "b. about 1777, Tennessee · d. 1806, Tennessee",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S343)",
+     "1796, Hawkins County."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "michael-looney-1751",
+    "temperance-cross-looney"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "dangerfield-rice"
+   ],
+   "summary": "Margaret Looney died before she was 30, when Prudence was about five.",
+   "linkNotes": [
+    {
+     "parent": "michael-looney-1751 + temperance-cross-looney",
+     "rule": "linked memorials; probable",
+     "from": "S343",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-ingrum-1795": {
+   "id": "john-ingrum-1795",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Ingrum",
+   "branch": "hort",
+   "relation": "John Ingrum's father",
+   "note": "b. 1795 · d. 1846, Lexington, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S343)",
+     "Machpelah Cemetery, Lexington."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "prudence-rice-ingrum"
+   ],
+   "summary": "John Ingrum was an early settler of Lafayette County, Missouri.",
+   "linkNotes": []
+  },
+  "prudence-rice-ingrum": {
+   "id": "prudence-rice-ingrum",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Prudence \"Prudie\" (Rice) Ingrum",
+   "branch": "hort",
+   "relation": "John Ingrum's mother",
+   "note": "b. 1801, Tennessee · d. 5 Mar 1888, Lafayette County, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Newspaper (S343)",
+     "The Lexington Intelligencer called her well known and highly respected."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "dangerfield-rice",
+    "margaret-looney-rice"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-ingrum-1795"
+   ],
+   "summary": "Prudence Rice was born in Tennessee and outlived her husband by 42 years.",
+   "linkNotes": [
+    {
+     "parent": "dangerfield-rice + margaret-looney-rice",
+     "rule": "linked memorials; probable",
+     "from": "S343",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "alexander-sloan-1765": {
+   "id": "alexander-sloan-1765",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alexander Sloan",
+   "branch": "hort",
+   "relation": "Jane Sloan Burney's father",
+   "note": "b. 13 Mar 1765, Pennsylvania · d. 13 Dec 1846, Lafayette County, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Wives (S343)",
+     "Margaret Miller and Catherine Carson are both named; which was Jane's mother is disputed."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Alexander Sloan was born in Pennsylvania and died in Missouri at 81.",
+   "linkNotes": []
+  },
+  "james-cunningham-burney": {
+   "id": "james-cunningham-burney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Cunningham Burney",
+   "branch": "hort",
+   "relation": "Phebe Burney Ingrum's father",
+   "note": "b. 1791, Guilford County, North Carolina · d. 1848, Cooper County, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Dates (S343)",
+     "From his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-sloan-burney"
+   ],
+   "summary": "James Burney moved from North Carolina to Missouri.",
+   "linkNotes": []
+  },
+  "jane-sloan-burney": {
+   "id": "jane-sloan-burney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Sloan) Burney",
+   "branch": "hort",
+   "relation": "Phebe Burney Ingrum's mother",
+   "note": "b. 3 Mar 1792, Tennessee · d. 12 Feb 1853, Cass County, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S343)",
+     "Freeman Cemetery."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    84
+   ],
+   "parents": [
+    "alexander-sloan-1765"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "james-cunningham-burney"
+   ],
+   "summary": "Jane Sloan was born in Tennessee and died in Missouri.",
+   "linkNotes": [
+    {
+     "parent": "alexander-sloan-1765",
+     "rule": "linked memorials; probable",
+     "from": "S343",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -24683,6 +25647,87 @@
    ],
    "url": null,
    "num": 341
+  },
+  "S342": {
+   "person": "William James Chandler and Elizabeth Brown of Pleasant Hill, Missouri, and their parents, from linked graves",
+   "relatedPerson": "William James Chandler; Elizabeth (Brown) Chandler; Isaac Hollingsworth Chandler; Alice Armstrong; Josiah Brown; Mary Rebecca Hollingsworth",
+   "clue": "William James Chandler (2 November 1835 to 16 August 1872) and Elizabeth Brown (17 November 1839 to 11 June 1899) are buried at Pleasant Hill. Their linked sons are Charles (1866) and William (1867). William's parents are linked as Isaac Hollingsworth Chandler and Alice Armstrong, married 1824, of Belmont County, Ohio. Elizabeth's mother, Mary Rebecca Hollingsworth, was a daughter of Robert T. Hollingsworth and Elizabeth West, and married Josiah Brown in Maryland on 6 January 1831. The older Chandlers were Quakers.",
+   "type": "Find a Grave memorials with linked families",
+   "citation": "William https://www.findagrave.com/memorial/60208453 ; Elizabeth https://www.findagrave.com/memorial/60208326 ; Mary Rebecca https://www.findagrave.com/memorial/66556482 ; Isaac H. https://www.findagrave.com/memorial/220587103 ; Alice https://www.findagrave.com/memorial/220587178 ; George https://www.findagrave.com/memorial/220589077 ; Mary https://www.findagrave.com/memorial/220588917 ; Isaac 1732 https://www.findagrave.com/memorial/15592006 ; Ruth Conwell https://www.findagrave.com/memorial/206493568 ; William Conwell https://www.findagrave.com/memorial/6129335 ; Comfort Coulter https://www.findagrave.com/memorial/6129255. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The couple is a strong match: the 1870 and 1880 censuses at Pleasant Hill show the same names, the same sons and Elizabeth widowed by 1880 (S301), and Elbert's death record names both. The earlier generations rest on contributors' links, so they are probable. The memorial of Isaac (1732-1802) cites a DAR record for patriotic service.",
+   "personRefs": [
+    "william-j-chandler",
+    "elizabeth-brown-chandler",
+    "elbert-edwin-chandler",
+    "isaac-chandler-1732",
+    "esther-chandler-chandler",
+    "george-chandler-1764",
+    "mary-hollingsworth-chandler",
+    "william-conwell",
+    "comfort-coulter-conwell",
+    "abraham-armstrong",
+    "ruth-conwell-armstrong",
+    "isaac-hollingsworth-chandler",
+    "alice-armstrong-chandler",
+    "robert-t-hollingsworth",
+    "elizabeth-west-hollingsworth",
+    "josiah-brown-md",
+    "mary-hollingsworth-brown"
+   ],
+   "url": null,
+   "num": 342
+  },
+  "S343": {
+   "person": "John Ingrum and Phebe Adeline Burney of Belton, Missouri, and their parents, from linked graves",
+   "relatedPerson": "John Ingrum; Phebe Adeline Burney; Prudence Rice; James Cunningham Burney; Jane Sloan; Dangerfield Rice; Margaret Looney",
+   "clue": "John Ingrum (14 January 1839 to 18 September 1909) and Phebe Adeline Burney (29 August 1836 to 3 January 1905) are buried at Belton, Cass County. John's parents are linked as John Ingrum (1795-1846) and Prudence Rice (1801-1888) of Lexington, Missouri. Phebe's are James Cunningham Burney (1791-1848) and Jane Sloan (1792-1853). Prudence's father, Dangerfield Rice, married Margaret Looney in Hawkins County, Tennessee in 1796. Prudence's death was reported in the Lexington Intelligencer on 10 March 1888.",
+   "type": "Find a Grave memorials with linked families",
+   "citation": "John https://www.findagrave.com/memorial/29957126 ; Phebe https://www.findagrave.com/memorial/29957138 ; John 1795 https://www.findagrave.com/memorial/73345136 ; Prudence https://www.findagrave.com/memorial/73345166 ; James Burney https://www.findagrave.com/memorial/94210275 ; Jane Sloan https://www.findagrave.com/memorial/14610773 ; Alexander Sloan https://www.findagrave.com/memorial/183754671 ; Dangerfield Rice https://www.findagrave.com/memorial/92253408 ; Margaret Looney https://www.findagrave.com/memorial/303697134 ; John Rice https://www.findagrave.com/memorial/92259387 ; Elizabeth Elsbury https://www.findagrave.com/memorial/92259736 ; Michael Looney https://www.findagrave.com/memorial/43358558 ; Temperance Cross https://www.findagrave.com/memorial/35205840 ; Absalom Looney https://www.findagrave.com/memorial/33862979 ; Peggy Moore https://www.findagrave.com/memorial/43358867. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Phebe's unusual full name matches a daughter's marriage record, so the couple is a strong match, though Minnie is not among the linked children. The 1880 census says John's parents were born in Tennessee, and Prudence was. Earlier generations rest on contributors' links and are probable. Which wife of Alexander Sloan was Jane's mother is disputed.",
+   "personRefs": [
+    "john-ingrum",
+    "phoebe-burney-ingrum",
+    "minnie-ingrum-chandler",
+    "john-rice-1740",
+    "elizabeth-elsbury-rice",
+    "dangerfield-rice",
+    "absalom-looney",
+    "margaret-moore-looney",
+    "michael-looney-1751",
+    "temperance-cross-looney",
+    "margaret-looney-rice",
+    "john-ingrum-1795",
+    "prudence-rice-ingrum",
+    "alexander-sloan-1765",
+    "james-cunningham-burney",
+    "jane-sloan-burney"
+   ],
+   "url": null,
+   "num": 343
+  },
+  "S344": {
+   "person": "Swen and Hilda Bernard: birthplaces in Sweden",
+   "relatedPerson": "Swen Bernard; Hilda Maria Julin",
+   "clue": "Their memorials give birthplaces the censuses do not: Swen at Färlöv, Kristianstad, on 21 May 1860, and Hilda in Stockholm on 5 September 1864. They married in 1887. Gustave Ohlsson's 1931 death certificate index lists both of his parents as unknown.",
+   "type": "Find a Grave memorials and Minnesota death indexes",
+   "citation": "Swen https://www.findagrave.com/memorial/146686872 ; Hilda https://www.findagrave.com/memorial/146686868 ; Swen's death https://www.familysearch.org/ark:/61903/1:1:WGQF-686Z ; Gustave's https://www.familysearch.org/ark:/61903/1:1:DDG8-FVW2 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The birthplaces come from a contributor and need the Swedish parish books, which would name parents. A first search for Hilda in the Swedish indexes found no match.",
+   "personRefs": [
+    "swen-bernard",
+    "hilda-julin-bernard",
+    "gustave-h-ohlsson"
+   ],
+   "url": null,
+   "num": 344
   }
  },
  "businesses": {
@@ -26481,6 +27526,55 @@
     "wanda-cikatz-laribee"
    ],
    "summary": "Ship lists name Helen Kosch's father, Mihal, and give an unclear first name for George Demchak's father (S338). Anna Cikatz's maiden name, Ostroski, is now confirmed, and her daughter Wanda joins the tree (S339).\n\nA gravestone at Norfolk, Connecticut names the parish of Duagh, where Maurice Relihan's family probably came from (S340). Two possible families for Mary O'Connell are noted (S341)."
+  },
+  "84": {
+   "number": 84,
+   "date": "2026-12-28",
+   "title": "Jessica's Missouri families: Chandler, Brown, Ingrum and Burney",
+   "sourceRefs": [
+    "S342",
+    "S343",
+    "S344"
+   ],
+   "personRefs": [
+    "abraham-armstrong",
+    "absalom-looney",
+    "alexander-sloan-1765",
+    "alice-armstrong-chandler",
+    "comfort-coulter-conwell",
+    "dangerfield-rice",
+    "elbert-edwin-chandler",
+    "elizabeth-brown-chandler",
+    "elizabeth-elsbury-rice",
+    "elizabeth-west-hollingsworth",
+    "esther-chandler-chandler",
+    "george-chandler-1764",
+    "gustave-h-ohlsson",
+    "hilda-julin-bernard",
+    "isaac-chandler-1732",
+    "isaac-hollingsworth-chandler",
+    "james-cunningham-burney",
+    "jane-sloan-burney",
+    "john-ingrum",
+    "john-ingrum-1795",
+    "john-rice-1740",
+    "josiah-brown-md",
+    "margaret-looney-rice",
+    "margaret-moore-looney",
+    "mary-hollingsworth-brown",
+    "mary-hollingsworth-chandler",
+    "michael-looney-1751",
+    "minnie-ingrum-chandler",
+    "phoebe-burney-ingrum",
+    "prudence-rice-ingrum",
+    "robert-t-hollingsworth",
+    "ruth-conwell-armstrong",
+    "swen-bernard",
+    "temperance-cross-looney",
+    "william-conwell",
+    "william-j-chandler"
+   ],
+   "summary": "William Chandler and Elizabeth Brown are buried at Pleasant Hill, Missouri, and the names, sons and dates fit the censuses (S342). William came from an Ohio family that had been Quakers in Delaware and Pennsylvania. Elizabeth's mother was a Hollingsworth from Maryland.\n\nJohn Ingrum and Phebe Burney are buried at Belton, a few miles away (S343). Their parents were early Missouri settlers from Tennessee and North Carolina. Swen and Hilda Bernard now have birthplaces in Sweden to search (S344).\n\nThe two couples are strong matches. The generations before them come from family links on Find a Grave and are marked probable."
   }
  }
 }
