@@ -2838,6 +2838,10 @@
     [
      "Possible kin in Connecticut (S340)",
      "Relihans from Duagh settled at Norfolk, Connecticut before 1871. How they were related is not known."
+    ],
+    [
+     "Another clue from Norfolk (S381)",
+     "John Relihan of Norfolk named his first son James, which would fit if James was his father. Not proved."
     ]
    ],
    "confirm": null,
@@ -12607,6 +12611,10 @@
     [
      "Newspapers (S345)",
      "The Clinton Republican (by 1839 to 1846) and the People's Press (1847), at Wilmington, Ohio; then the Mt. Sterling Whig in Kentucky."
+    ],
+    [
+     "1850 census (S379)",
+     "Aged 36 in Montgomery County, Kentucky, with Harriet and seven children."
     ]
    ],
    "confirm": null,
@@ -27009,6 +27017,42 @@
    ],
    "summary": "Rachel followed her husband from England with their son James. Her maiden name is not known.",
    "linkNotes": []
+  },
+  "edward-j-relihan-1879": {
+   "id": "edward-j-relihan-1879",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward J. Relihan",
+   "branch": "rel",
+   "relation": "Son of James J. Relihan and Frances Byrne (McNamara branch)",
+   "note": "b. 8 Jun 1879, Hartford, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Birth (S380)",
+     "Connecticut birth index."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "james-j-relihan-1856",
+    "frances-byrne-relihan"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Edward was born in Hartford before his parents moved west.",
+   "linkNotes": [
+    {
+     "parent": "james-j-relihan-1856 + frances-byrne-relihan",
+     "rule": "birth record",
+     "from": "S380",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -33703,6 +33747,59 @@
    ],
    "url": null,
    "num": 378
+  },
+  "S379": {
+   "person": "Robert and Harriette Lindsey in the 1850 census",
+   "relatedPerson": "Robert R. Lindsey; Harriette Dawson Lindsey; Alexander Lindsey; Rebecca Lindsey",
+   "clue": "In 1850 Robert R. Lindsey, 36, born in Pennsylvania, was in Montgomery County, Kentucky, with Harriet C., 32, born in Virginia. Their children were Robert, 13, and Samuel D., 11, born in Indiana; Louisa, 9, Samantha, 7, Edward W., 5, and Henry H., 3, born in Ohio; and Cassandra H., 1, born in Kentucky.",
+   "type": "Federal census index",
+   "citation": "1850 census, Montgomery County, Kentucky: Robert R. Lindsey https://www.familysearch.org/ark:/61903/1:1:M65F-DZ2 ; Alexander Lindsey https://www.familysearch.org/ark:/61903/1:1:M65F-DZ8 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The birthplaces fit the family's move from Ohio to Kentucky after 1847 (S345) and show they lived in Indiana first, about 1837 to 1839. An Alexander Lindsey, 41, born in Virginia, was in the same county, with a Rebecca Lindsey, 80, born in Maryland. They may be relatives; nothing read so far says so. Only the index was read, not the page image.",
+   "personRefs": [
+    "robert-lindsey-ky",
+    "harriette-dawson-lindsey"
+   ],
+   "url": null,
+   "num": 379
+  },
+  "S380": {
+   "person": "James J. Relihan and Frances Byrne in Hartford, 1879",
+   "relatedPerson": "James J. Relihan; Frances Byrne; Edward J. Relihan; Edward Relihan",
+   "clue": "Edward J. Relihan was born in Hartford on 8 June 1879, son of James Relihan and Frances Byrne. So the couple was together in Hartford before the family went to California and Illinois.",
+   "type": "Connecticut birth index",
+   "citation": "https://www.familysearch.org/ark:/61903/1:1:F7QC-4JR . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The son's name fits Edward Relihan, the Hartford stone mason, as James's father, but a name is not proof. James was not found with Edward in the 1870 census index, and Edward was not found in the 1860 index. No marriage record for James and Frances was found, and Frances was not found as a girl in Hartford in 1870.",
+   "personRefs": [
+    "james-j-relihan-1856",
+    "frances-byrne-relihan",
+    "edward-relihan-hartford",
+    "edward-j-relihan-1879"
+   ],
+   "url": null,
+   "num": 380
+  },
+  "S381": {
+   "person": "More on the Relihans of Norfolk, Connecticut",
+   "relatedPerson": "John Relihan; Mary Cahill; John Cahill; Catherine Dillon; James Relihan; Mary O'Connor",
+   "clue": "Mary Cahill Relihan died in Norfolk on 30 December 1912, aged 67; her parents were John Cahill and Cathryn Dillon. In 1870 she and John had two sons, James, 3, and John, a baby.",
+   "type": "Connecticut death index and federal census index",
+   "citation": "Mary's death https://www.familysearch.org/ark:/61903/1:1:F7K5-F2V ; 1870 census https://www.familysearch.org/ark:/61903/1:1:MN76-9C5 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "Irish families often named the first son after the father's father. That would make John's father a James, which fits James Relihan and Mary O'Connor, Maurice's parents, better than the other Duagh couple in S340. It is only a clue. John's 1922 death is not in the state index, and no baptism for him with those parents was found.",
+   "personRefs": [
+    "tpr-6",
+    "tpr-4"
+   ],
+   "url": null,
+   "num": 381
   }
  },
  "businesses": {
