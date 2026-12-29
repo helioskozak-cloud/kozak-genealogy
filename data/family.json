@@ -18860,21 +18860,36 @@
     [
      "Married (S336)",
      "Christianna Moody, 1776."
+    ],
+    [
+     "Died together (S453)",
+     "He and Christianna died within hours of each other of pleurisy, at the end of March 1813."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    82
+    82,
+    126
    ],
-   "parents": [],
+   "parents": [
+    "william-brittain-1723",
+    "mary-collins-brittain"
+   ],
    "sameAs": null,
    "spouses": [
     "christianna-moody-brittain"
    ],
    "summary": "William Brittain left New Jersey for New Brunswick, where he died.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-brittain-1723 + mary-collins-brittain",
+     "rule": "Probable: birth date, wife and New Brunswick home agree with the published genealogy",
+     "from": "S453",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "christianna-moody-brittain": {
    "id": "christianna-moody-brittain",
@@ -36350,6 +36365,311 @@
      "added": "2026-12-29"
     }
    ]
+  },
+  "nicholas-stillwell": {
+   "id": "nicholas-stillwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nicholas Stillwell",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 6th-great-grandfather",
+   "note": "of Gravesend, Long Island, and Staten Island · d. 1671",
+   "prob": true,
+   "facts": [
+    [
+     "Daughter (S454)",
+     "Ann, widow of Nathaniel Britton, by the Stillwell Genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Nicholas Stillwell was the first of the Stillwell family in New York.",
+   "linkNotes": []
+  },
+  "anne-stillwell-britton": {
+   "id": "anne-stillwell-britton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anne (Stillwell) Britton",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 5th-great-grandmother",
+   "note": "of Staten Island, New York · widowed 1684",
+   "prob": true,
+   "facts": [
+    [
+     "In the will (S454)",
+     "Named as wife in 1683. She probably married John Morgan afterwards."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    126
+   ],
+   "parents": [
+    "nicholas-stillwell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-britton-elder"
+   ],
+   "summary": "Anne Stillwell married Nathaniel Britton of Staten Island and was left a widow with five children in 1684.",
+   "linkNotes": [
+    {
+     "parent": "nicholas-stillwell",
+     "rule": "Named as his daughter in the Stillwell Genealogy",
+     "from": "S454",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "nathaniel-britton-elder": {
+   "id": "nathaniel-britton-elder",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nathaniel Britton the elder",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 5th-great-grandfather",
+   "note": "of Staten Island, New York · will proved 4 Mar 1684",
+   "prob": true,
+   "facts": [
+    [
+     "Will (S454)",
+     "Dated 30 November 1683. Leaves a third to his wife Anne, should she remarry, and the rest to five children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anne-stillwell-britton"
+   ],
+   "summary": "Nathaniel Britton came from England and was settled in New York by 1663.",
+   "linkNotes": []
+  },
+  "nathaniel-britton-judge": {
+   "id": "nathaniel-britton-judge",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nathaniel Britton",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 4th-great-grandfather",
+   "note": "of Staten Island, New York · will 1 Jun 1729",
+   "prob": true,
+   "facts": [
+    [
+     "Justice (S454)",
+     "Sat on the Staten Island court on 1 April 1703 beside his uncle Thomas Stillwell."
+    ],
+    [
+     "Children (S453)",
+     "Eight or more with a first wife, whose name is lost, and six with Elizabeth Gerritsen."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    126
+   ],
+   "parents": [
+    "nathaniel-britton-elder",
+    "anne-stillwell-britton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-gerritsen-britton"
+   ],
+   "summary": "Nathaniel Britton was a justice on Staten Island in the early 1700s.",
+   "linkNotes": [
+    {
+     "parent": "nathaniel-britton-elder + anne-stillwell-britton",
+     "rule": "Eldest son in the 1683 will; nephew of Thomas Stillwell",
+     "from": "S454",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-gerritsen-britton": {
+   "id": "elizabeth-gerritsen-britton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Gerritsen) Britton",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 4th-great-grandmother",
+   "note": "b. in the 1680s · of Staten Island, later Brooklyn",
+   "prob": true,
+   "facts": [
+    [
+     "Married again (S453)",
+     "Abraham Brouwer, a Brooklyn miller, about 1732. In a marriage agreement he promised her 200 pounds a year as his widow."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-britton-judge"
+   ],
+   "summary": "Elizabeth Gerritsen came from a Dutch family on Staten Island. Sources disagree on her birth year.",
+   "linkNotes": []
+  },
+  "joseph-collins-middletown": {
+   "id": "joseph-collins-middletown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Collins",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 4th-great-grandfather",
+   "note": "of Middletown, New Jersey",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S453)",
+     "As Mary's father, from Van Name's genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "rachel-dorset-collins"
+   ],
+   "summary": "Joseph Collins was the father of Mary Collins Brittain.",
+   "linkNotes": []
+  },
+  "rachel-dorset-collins": {
+   "id": "rachel-dorset-collins",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rachel (Dorset) Collins",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 4th-great-grandmother",
+   "note": "of Middletown, New Jersey",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S453)",
+     "As Mary's mother, from Van Name's genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joseph-collins-middletown"
+   ],
+   "summary": "Rachel Dorset was the mother of Mary Collins Brittain.",
+   "linkNotes": []
+  },
+  "william-brittain-1723": {
+   "id": "william-brittain-1723",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Brittain the elder",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 3rd-great-grandfather",
+   "note": "b. about Jan 1723, Staten Island · d. 15 Mar 1804",
+   "prob": true,
+   "facts": [
+    [
+     "A house divided (S453)",
+     "His three eldest sons served the American side and his three youngest fought for the King. He himself sided with the King."
+    ],
+    [
+     "Son-in-law (S453)",
+     "James Moody, the Loyalist spy, by most accounts."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    126
+   ],
+   "parents": [
+    "nathaniel-britton-judge",
+    "elizabeth-gerritsen-britton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-collins-brittain"
+   ],
+   "summary": "William Brittain moved from Staten Island to New Jersey and raised ten children. The Revolution split them down the middle.",
+   "linkNotes": [
+    {
+     "parent": "nathaniel-britton-judge + elizabeth-gerritsen-britton",
+     "rule": "Published Britton genealogy, as quoted on memorials",
+     "from": "S453",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-collins-brittain": {
+   "id": "mary-collins-brittain",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Collins) Brittain",
+   "branch": "other",
+   "relation": "Clifford Brittain's probable 3rd-great-grandmother",
+   "note": "b. 1724, Middletown, New Jersey · d. 13 Aug 1805",
+   "prob": true,
+   "facts": [
+    [
+     "Her side (S453)",
+     "Family tradition says she favored the American cause, against her husband."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    126
+   ],
+   "parents": [
+    "joseph-collins-middletown",
+    "rachel-dorset-collins"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "william-brittain-1723"
+   ],
+   "summary": "Mary Collins married William Brittain on 30 November 1743. By family tradition they took opposite sides in the Revolution.",
+   "linkNotes": [
+    {
+     "parent": "joseph-collins-middletown + rachel-dorset-collins",
+     "rule": "Published Britton genealogy, as quoted on memorials",
+     "from": "S453",
+     "added": "2026-12-29"
+    }
+   ]
   }
  },
  "sources": {
@@ -44625,6 +44945,48 @@
    ],
    "url": null,
    "num": 452
+  },
+  "S453": {
+   "person": "William Brittain's parents and a family divided by the Revolution",
+   "relatedPerson": "William Brittain; Christianna Moody; William Brittain the elder; Mary Collins; Nathaniel Britton; Elizabeth Gerritsen; James Moody",
+   "clue": "(1) Contributors quoting Elmer Van Name's Britton Genealogy (1970) list William, born 15 October 1754, a Loyalist who went to New Brunswick and married Christianna Moody, among the ten children of William Britton (born about January 1723 on Staten Island, died 15 March 1804) and Mary Collins (1724 to 13 August 1805), who married on 30 November 1743. (2) Nathaniel, Zeboeth and Samuel, the three eldest sons, served on the American side; James, William and Joseph fought for the King in the New Jersey Volunteers and settled in New Brunswick. (3) William's memorial says he and Christianna died within hours of each other of pleurisy at Greenwich, New Brunswick, at the end of March 1813. (4) Van Name gives the elder William's parents as Nathaniel Britton, a judge on Staten Island, and Elizabeth Gerritsen, and Mary's as Joseph Collins and Rachel Dorset of Middletown, New Jersey.",
+   "type": "Grave memorial biographies citing a published genealogy",
+   "citation": "https://www.findagrave.com/memorial/84100702 ; https://www.findagrave.com/memorial/177575631 ; https://www.findagrave.com/memorial/177575937 ; https://www.findagrave.com/memorial/79570079 ; https://www.findagrave.com/memorial/48527786 ; https://www.findagrave.com/memorial/48527910 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Van Name's book itself was not seen, only what contributors quote from it, so the links are probable. Sister Elizabeth is a conflict: Van Name has her marrying Peter White, while other accounts make her the first wife of James Moody, the Loyalist spy. Moody had a father-in-law William Brittain with exactly this divided family. Whether Christianna Moody was the spy's sister has not been shown. The younger William is said by one account to have served in DeLancey's Brigade and by another in the New Jersey Volunteers.",
+   "personRefs": [
+    "william-brittain-1754",
+    "christianna-moody-brittain",
+    "william-brittain-1723",
+    "mary-collins-brittain",
+    "nathaniel-britton-judge",
+    "elizabeth-gerritsen-britton",
+    "joseph-collins-middletown",
+    "rachel-dorset-collins"
+   ],
+   "url": null,
+   "num": 453
+  },
+  "S454": {
+   "person": "The Brittons and Stillwells of Staten Island in the 1600s",
+   "relatedPerson": "Nathaniel Britton the elder; Anne Stillwell; Nicholas Stillwell; Nathaniel Britton the judge",
+   "clue": "(1) The Stillwell Genealogy says John Morgan of Staten Island probably married Ann, daughter of the first Nicholas Stillwell and widow of Nathaniel Britton, because he took the widow's third of Britton's estate when it was settled in 1693. (2) It lists the justices at the Staten Island court of 1 April 1703 as Thomas Stillwell, a brother-in-law, and his nephews John Stillwell and Nathaniel Britton. (3) The elder Nathaniel's will, dated 30 November 1683 and proved 4 March 1684, names his wife Anne and his children Nathaniel, Sarah, Rebecca, Richard and Abigail.",
+   "type": "Published family genealogy; will as quoted on a grave memorial",
+   "citation": "(1) and (2) Stillwell Genealogy, vol. 3, appendix, https://archive.org/details/stillwellgenealo03stil . (3) https://www.findagrave.com/memorial/48527786 , citing Van Name, p. 5. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The genealogy and the will agree on this family. The first volume of the Stillwell Genealogy, which covers Nicholas himself, was not available to read.",
+   "personRefs": [
+    "nathaniel-britton-elder",
+    "anne-stillwell-britton",
+    "nicholas-stillwell",
+    "nathaniel-britton-judge"
+   ],
+   "url": null,
+   "num": 454
   }
  },
  "businesses": {
@@ -47503,6 +47865,23 @@
     "gustave-h-ohlsson"
    ],
    "summary": "Pawel Byczkowsky of New London told a clerk that he came from 'Graboo'. The church books of Bakszty show Byczkowski families at Hrabowo, and others at Downary, the village where Nicholas Kozak was born (S447). Nicholas's wife Anna was a Byczkowska, so the two probably came from the same few miles of what is now Belarus. The same night's reading put Gustave Ohlsson's birth at Genarp in the south of Sweden (S448)."
+  },
+  "126": {
+   "number": 126,
+   "date": "2026-12-29",
+   "title": "The Brittains take both sides",
+   "sourceRefs": [
+    "S453",
+    "S454"
+   ],
+   "personRefs": [
+    "william-brittain-1754",
+    "william-brittain-1723",
+    "mary-collins-brittain",
+    "nathaniel-britton-judge",
+    "anne-stillwell-britton"
+   ],
+   "summary": "Clifford Brittain's ancestor William went to New Brunswick as a Loyalist. Three of his brothers fought against him, and his sister probably married James Moody, the Loyalist spy who escaped from George Washington's camp (S453). The family had come from Staten Island, where a Britton was a justice in 1703 (S454)."
   }
  }
 }
