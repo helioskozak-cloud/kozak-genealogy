@@ -444,7 +444,7 @@
    "name": "Michael Shomsky",
    "branch": "shom",
    "relation": "Dorothy Shomsky's father",
-   "note": "b.1909/1910 · d.1989 · Bridgeport/Shelton CT · Saint John the Baptist Orthodox Cemetery, Stratford CT (Find a Grave cemetery 103638)",
+   "note": "b. 18 Sep 1909, Bridgeport · d. 8 Jan 1989, Shelton CT · Saint John the Baptist Orthodox Cemetery, Stratford CT (Find a Grave cemetery 103638)",
    "prob": false,
    "facts": [
     [
@@ -453,7 +453,7 @@
     ],
     [
      "Born",
-     "1909 or 1910 — his gravestone reads 1910, his daughter's memorial bio says 1909. Recorded as both rather than picked between (S194)."
+     "18 September 1909, Bridgeport, on his 1940 draft card and in Social Security's records (S444). His gravestone says 1910 and the state death index says 1911."
     ],
     [
      "Died",
@@ -464,8 +464,8 @@
      "Saint John the Baptist Orthodox Cemetery, Stratford CT (Find a Grave cemetery 103638) — the family plot"
     ],
     [
-     "His parents are NOT established",
-     "Basilius 'Wasko' Somszky (1876-1914) of Kyjov, Slovakia and Catharina Mlynarczyk, married 1899, are a good fit and are NOT linked to him. See S196 — recorded as Possible and deliberately not attached."
+     "His parents, settled (S444)",
+     "William Shomsky and Katie Mlynarczyk. The probate court listed him as 'Mike', 6, among William's heirs in 1915, and his own death index entry gives his mother's maiden name as Milnarchik."
     ],
     [
      "A loose thread",
@@ -478,6 +478,10 @@
     [
      "Brother's record supports the parents (S235)",
      "His brother Frank's Social Security record names their parents as William Shomsky and Catherine Milymar (Mlynarczyk), the couple named in their mother's 1962 obituary. Michael's own Social Security record would give the same directly."
+    ],
+    [
+     "Draft card, 1940 (S444)",
+     "Worked at Bridgeport Brass Co.; the person who would always know his address was his father-in-law, George Demchak."
     ]
    ],
    "confirm": null,
@@ -485,20 +489,27 @@
    "childGroupInfo": null,
    "partRefs": [
     52,
-    61
+    61,
+    124
    ],
    "parents": [
     "basilius-somszky",
     "catharina-mlynarczyk-shomsky"
    ],
    "sameAs": null,
-   "summary": "Born in 1909 or 1910 (his gravestone and his daughter's memorial disagree by a year). He lived in the Bridgeport and Shelton area, died in Shelton on 8 January 1989, and is buried in the Saint John the Baptist Orthodox Cemetery in Stratford. Who his own parents were is not yet established. His mother's 1962 obituary makes his parents very probably William (Basilius) Shomsky, from Kyjov in Slovakia, who died in 1914, and Katherine (Kattie) Mlynarczyk.",
+   "summary": "Michael Shomsky was born in Bridgeport on 18 September 1909. His father died when he was four. He worked at Bridgeport Brass in 1940, died in Shelton on 8 January 1989 and is buried in the Saint John the Baptist Orthodox Cemetery in Stratford. A 1915 court paper and his own death record settle that his parents were William (Basilius) Shomsky and Katie Mlynarczyk.",
    "linkNotes": [
     {
      "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
      "rule": "probable, 2026-12-09",
      "from": "S208: obituary of Mrs. Katherine Shomsky, 83, widow of William Shomsky (Bridgeport Post, Oct 1962), names sons John, MICHAEL and Frank Shomsky of Bridgeport; S196: Basilius Somszky = William Shomsky, married Catharina (Kattie) 1899; the only Michael Shomsky in CT deaths; same Stratford cemetery. Obituary read from OCR snippets, so probable.",
      "added": "2026-12-09"
+    },
+    {
+     "parent": "basilius-somszky + catharina-mlynarczyk-shomsky",
+     "rule": "confirmed, 2026-12-29",
+     "from": "S444: named as William's heir in 1915; mother's maiden name on his own death index entry",
+     "added": "2026-12-29"
     }
    ]
   },
@@ -9430,6 +9441,10 @@
     [
      "His father, a lead only (S323)",
      "Julia Demcak of Jastreb, who came in 1921 to a brother-in-law named Semancik, had a father Jurko. If she was a sister, 'Piorej' on George's own manifest may be a misread Gyorgy."
+    ],
+    [
+     "Other Demchaks of Jastreb nearby (S446)",
+     "Two Michaels, born in 1898 and 1905, and Joseph, born in 1891, all came to Bridgeport from Jastreb. The younger Michael also gave a Boston Avenue address, as George did. He may have been a brother; no record read says so."
     ]
    ],
    "confirm": null,
@@ -9581,9 +9596,9 @@
    "kind": "prose",
    "name": "Basilius “Wasko” Somszky (William Shomsky)",
    "branch": "kozak",
-   "relation": "PROBABLE great-great-grandfather: Michael Shomsky's father (his widow's 1962 obituary names Michael as her son)",
+   "relation": "Michael Shomsky's father; Grant's great-great-grandfather",
    "note": "b.Jul 22 1876 Kyjov, Stará Ľubovňa, Slovakia · d.Aug 7 1914 Bridgeport CT",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Born",
@@ -9602,19 +9617,24 @@
      "'William's parents were Johannes Somszky and Susanna (Mary) Petrik' — from his memorial bio (S196)."
     ],
     [
-     "WHY HE IS ONLY POSSIBLE",
-     "No memorial links him to Michael Shomsky. Read S196 before using this: the fit is good and it is still an inference."
-    ],
-    [
      "Named as the late husband (S208)",
      "His widow's obituary, October 1962, calls her 'Mrs. Katherine Shomsky, widow of William Shomsky', and lists sons John, Michael and Frank and daughters Mary, Susan and Catherine."
+    ],
+    [
+     "His estate (S444)",
+     "A lot 50 by 100 feet on Ohio Avenue with $400 of equity. He left no will."
+    ],
+    [
+     "Baptism, probable (S445)",
+     "Kyjov, 1876, son of Joannes Somszky and Susanna Petrik."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    61
+    61,
+    124
    ],
    "parents": [
     "johannes-somszky",
@@ -9624,7 +9644,7 @@
    "spouses": [
     "catharina-mlynarczyk-shomsky"
    ],
-   "summary": "Basilius 'Wasko' Somszky, known in America as William Shomsky, was born at Kyjov in north-eastern Slovakia on 22 July 1876. He married Catharina Mlynarczyk in 1899 and died in Bridgeport on 7 August 1914, aged 38. He may be Michael Shomsky's father, which would make him Grant's great-great-grandfather, but no record yet proves it. His widow's 1962 obituary names their son Michael, so he is now very probably Grant's great-great-grandfather."
+   "summary": "Basilius 'Wasko' Somszky, known in America as William Shomsky, was born at Kyjov in north-eastern Slovakia on 22 July 1876. He married Catharina Mlynarczyk in 1899 and bought a lot on Ohio Avenue in Bridgeport. He died on 7 August 1914, aged 38, leaving six children aged 14 down to 2. Mike, the fifth, was Grant's great-grandfather."
   },
   "catharina-mlynarczyk-shomsky": {
    "id": "catharina-mlynarczyk-shomsky",
@@ -9633,9 +9653,9 @@
    "kind": "prose",
    "name": "Catharina “Kattie” (Mlynarczyk) Shomsky",
    "branch": "kozak",
-   "relation": "PROBABLE great-great-grandmother: Michael Shomsky's mother (her 1962 obituary names him)",
+   "relation": "Michael Shomsky's mother; Grant's great-great-grandmother",
    "note": "b.Sep 28 1879 · d.Oct 18 1962 · Saint John the Baptist Orthodox Cemetery, Stratford CT (Find a Grave cemetery 103638)",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Dates",
@@ -9654,8 +9674,8 @@
      "'Katherine Shomsky, d. 18 Oct 1962' in the same cemetery is the same woman recorded twice."
     ],
     [
-     "Status",
-     "Possible only — see S196."
+     "Widowed (S444)",
+     "In January 1915 she signed the probate papers with an X for herself and her six children, and was put in charge of the estate."
     ],
     [
      "Obituary (S208)",
@@ -9668,6 +9688,10 @@
     [
      "Baptism, probable (S322)",
      "Olšavica, near Levoča, Slovakia, on 28 September 1879, the birth date on her gravestone."
+    ],
+    [
+     "1920 census (S444)",
+     "Kattie, 40, widowed, arrived 1898, with John, Frank and Michael."
     ]
    ],
    "confirm": null,
@@ -9675,7 +9699,8 @@
    "childGroupInfo": null,
    "partRefs": [
     61,
-    79
+    79,
+    124
    ],
    "parents": [
     "michael-mlynar-olsavica",
@@ -9685,7 +9710,7 @@
    "spouses": [
     "basilius-somszky"
    ],
-   "summary": "Catharina 'Kattie' Mlynarczyk married Basilius Somszky in 1899. She was born on 28 September 1879 and died on 18 October 1962, and is buried in the Orthodox cemetery in Stratford. She may be Michael Shomsky's mother, but that is not proven. Her obituary in October 1962, as Mrs. Katherine Shomsky, names her son Michael among six children, so she is very probably Grant's great-great-grandmother.",
+   "summary": "Catharina 'Kattie' Mlynarczyk was born on 28 September 1879 and married Basilius Somszky in 1899. She was widowed at 34 with six children, the youngest a toddler, and kept the family on Ohio Avenue in Bridgeport. She died on 18 October 1962 and is buried in the Orthodox cemetery in Stratford.",
    "altNames": [
     "Katherine Shomsky"
    ],
@@ -9705,28 +9730,32 @@
    "kind": "prose",
    "name": "Johannes Somszky",
    "branch": "kozak",
-   "relation": "Basilius Somszky's father — from a bio line only",
-   "note": "Kyjov, Stará Ľubovňa, Slovakia · dates unknown",
-   "prob": false,
+   "relation": "Basilius Somszky's probable father",
+   "note": "Kyjov, Slovakia · children baptized 1859-1879",
+   "prob": true,
    "facts": [
     [
      "Known from",
      "One line on Basilius Somszky's memorial: 'William's parents were Johannes Somszky and Susanna (Mary) Petrik' (S196). No dates, no linked memorial, no record cited."
     ],
     [
-     "Confidence",
-     "Possible. Tier 3 — an unsourced contributor note, and it hangs off an identification (Basilius as Michael's father) that is itself unproven."
+     "Children (S445)",
+     "Seven baptisms at Kyjov with Susanna Petrik: Christina 1859, Joannes 1862, Susanna 1864, Julianna 1867, Catharina 1871, Basilius 1876 and Joannes 1879."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    61
+    61,
+    124
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Possibly the father of Basilius Somszky, of Kyjov in Slovakia. He is known only from one line on Basilius's memorial, with no dates."
+   "summary": "Joannes lived at Kyjov, a Carpatho-Rusyn village in north-eastern Slovakia, and had seven children baptized there with Susanna Petrik between 1859 and 1879.",
+   "spouses": [
+    "susanna-petrik"
+   ]
   },
   "susanna-petrik": {
    "id": "susanna-petrik",
@@ -9735,9 +9764,9 @@
    "kind": "prose",
    "name": "Susanna (Mary) Petrik",
    "branch": "kozak",
-   "relation": "Basilius Somszky's mother — from a bio line only",
-   "note": "Kyjov, Stará Ľubovňa, Slovakia · dates unknown",
-   "prob": false,
+   "relation": "Basilius Somszky's probable mother",
+   "note": "Kyjov, Slovakia · children baptized 1859-1879",
+   "prob": true,
    "facts": [
     [
      "Known from",
@@ -9748,19 +9777,23 @@
      "PETRIK."
     ],
     [
-     "Confidence",
-     "Possible — Tier 3, and doubly conditional. See S196."
+     "Children (S445)",
+     "Seven baptisms at Kyjov with Joannes Somszky: Christina 1859, Joannes 1862, Susanna 1864, Julianna 1867, Catharina 1871, Basilius 1876 and Joannes 1879."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    61
+    61,
+    124
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Possibly the mother of Basilius Somszky, of Kyjov in Slovakia. She is known only from one line on Basilius's memorial, with no dates."
+   "summary": "Susanna Petrik lived at Kyjov, a Carpatho-Rusyn village in north-eastern Slovakia, and had seven children baptized there with Joannes Somszky between 1859 and 1879.",
+   "spouses": [
+    "johannes-somszky"
+   ]
   },
   "helen-demchak-karaffa": {
    "id": "helen-demchak-karaffa",
@@ -10938,11 +10971,15 @@
    "branch": "kozak",
    "relation": "Michael Shomsky's brother",
    "note": "Bridgeport CT, 1962",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Known from (S208)",
      "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary (John of Southbury). Spellings as read from the newspaper's OCR."
+    ],
+    [
+     "In his father's estate (S444)",
+     "Listed as an heir in January 1915, aged 12, of Ohio Avenue."
     ]
    ],
    "confirm": null,
@@ -10983,6 +11020,10 @@
     [
      "Social Security record (S235)",
      "Born 3 January 1912 in Bridgeport; died 8 October 1995. Parents: William Shomsky and Catherine 'Milymar' (Mlynarczyk). In 1950 his widowed mother Katherine, 72, lived with him."
+    ],
+    [
+     "In his father's estate (S444)",
+     "Listed as an heir in January 1915, aged 2, of Ohio Avenue."
     ]
    ],
    "confirm": null,
@@ -11020,11 +11061,15 @@
    "branch": "kozak",
    "relation": "Michael Shomsky's sister",
    "note": "Bridgeport CT, 1962",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Known from (S208)",
      "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary. Spellings as read from the newspaper's OCR."
+    ],
+    [
+     "In her father's estate (S444)",
+     "Listed as an heir in January 1915, aged 10, of Ohio Avenue."
     ]
    ],
    "confirm": null,
@@ -11056,11 +11101,15 @@
    "branch": "kozak",
    "relation": "Michael Shomsky's sister (married surname as read from OCR)",
    "note": "Bridgeport CT, 1962",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Known from (S208)",
      "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary. Spellings as read from the newspaper's OCR."
+    ],
+    [
+     "In her father's estate (S444)",
+     "Listed as an heir in January 1915, aged 14, of Ohio Avenue."
     ]
    ],
    "confirm": null,
@@ -11092,11 +11141,15 @@
    "branch": "kozak",
    "relation": "Michael Shomsky's sister",
    "note": "Bridgeport CT, 1962",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Known from (S208)",
      "Named as a child of Mrs. Katherine Shomsky, widow of William Shomsky, in her October 1962 obituary. Spellings as read from the newspaper's OCR."
+    ],
+    [
+     "In her father's estate (S444)",
+     "Listed as an heir in January 1915, aged 8, of Ohio Avenue."
     ]
    ],
    "confirm": null,
@@ -44229,6 +44282,63 @@
    ],
    "url": null,
    "num": 443
+  },
+  "S444": {
+   "person": "William Shomsky's estate, Bridgeport, 1915: the court paper that names his six children",
+   "relatedPerson": "William (Basilius) Shomsky; Katie (Mlynarczyk) Shomsky; Michael Shomsky; Susan, John, Mary, Katie and Frank Shomsky",
+   "clue": "William Shomsky, also known as Somski, of Bridgeport died on 7 August 1914 without a will. On 19 January 1915 his widow Katie asked the probate court to put her in charge of the estate. She listed his only heirs, all of Ohio Avenue: Susie 14, John 12, Mary 10, Katie 8, Mike 6 and Frank 2. She signed with an X for herself and the children. The estate was a lot 50 by 100 feet on Ohio Avenue, with an equity of $400. The undertaker was Joseph Adzina, and his bill came to $224.",
+   "type": "Probate court record (petition read on the page image)",
+   "citation": "Bridgeport probate records, FamilySearch: petition, vol. 158 p. 76, https://www.familysearch.org/ark:/61903/3:1:3QS7-992T-BFVX ; inventory https://www.familysearch.org/ark:/61903/3:1:3QS7-992T-BFQ7 ; claims https://www.familysearch.org/ark:/61903/3:1:3QS7-992T-BN3S ; account, vol. 160 p. 210, https://www.familysearch.org/ark:/61903/3:1:3QS7-992T-BF9K . Michael's death index entry https://www.familysearch.org/ark:/61903/1:1:VZGK-LCM ; his 1940 draft card https://www.familysearch.org/ark:/61903/1:1:Q2CR-B312 ; 1920 census https://www.familysearch.org/ark:/61903/1:1:MCFH-VBF . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Three more records tie this Mike to Dorothy's father. His Connecticut death index entry, 8 January 1989 at Shelton, carries his mother's maiden name, Milnarchik. His draft card (born 18 September 1909, Bridgeport) names his father-in-law, George Demchak. In 1920 he was at home with his widowed mother Kattie and brothers John and Frank. Together with the 1962 obituary (S208) this settles his parents. Another Michael Shomsky, of Stratford and later New York State, married Theresa Venaglia in 1922 and was divorced in 1938: he is a different man.",
+   "personRefs": [
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky",
+    "grant-10",
+    "john-shomsky",
+    "frank-shomsky",
+    "mary-shomsky-plavnicky",
+    "susan-shomsky",
+    "catherine-shomsky-bracket"
+   ],
+   "url": null,
+   "num": 444
+  },
+  "S445": {
+   "person": "Baptisms of William Shomsky and his brothers and sisters at Kyjov, 1859-1879",
+   "relatedPerson": "Basilius Somszky; Joannes Somszky; Susanna Petrik",
+   "clue": "Basilius Somszky was baptized at Kyjov in 1876, son of Joannes Somszky and Susanna Petrik. The same couple had Christina (1859), Joannes (1862), Susanna (1864), Julianna (1867), Catharina (1871) and another Joannes (1879). Catharina married Palko Pavlik of Kyjov in New York City at 21, and that record names her parents as John Somsky and Susanna Petrik.",
+   "type": "Slovakia church books and New York City marriages (indexes read)",
+   "citation": "Basilius https://www.familysearch.org/ark:/61903/1:1:V13T-721 and https://www.familysearch.org/ark:/61903/1:1:V13T-SNK ; Christina https://www.familysearch.org/ark:/61903/1:1:V13R-5D9 ; Joannes https://www.familysearch.org/ark:/61903/1:1:V13R-5PK ; Susanna https://www.familysearch.org/ark:/61903/1:1:V13T-SPD ; Julianna https://www.familysearch.org/ark:/61903/1:1:V13T-MCX ; Catharina https://www.familysearch.org/ark:/61903/1:1:V13T-94D ; Joannes https://www.familysearch.org/ark:/61903/1:1:V13T-4JM ; New York marriage https://www.familysearch.org/ark:/61903/1:1:24CQ-PFP . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "William's memorial (S196) gives the same village, year and parents, so this is taken as his baptism. The index does not show the day. No marriage of Joannes and Susanna turned up in the index, and neither did a baptism for either of them.",
+   "personRefs": [
+    "basilius-somszky",
+    "johannes-somszky",
+    "susanna-petrik"
+   ],
+   "url": null,
+   "num": 445
+  },
+  "S446": {
+   "person": "Other Demchaks of Jastreb in Bridgeport, 1932-1935",
+   "relatedPerson": "George Demchak Sr.; Michael Demchak (b. 1905); Michael Demchak (b. 1898); Joseph Demchak (b. 1891)",
+   "clue": "Three other men named Demchak told the Bridgeport court they were born at Jastreb. Michael, born 10 February 1905, gave his address as Boston Avenue, and George Sr.'s own petition gives 900 Boston Avenue. Michael, born 11 November 1898, came on the Berengaria under the name Michal Decak; his wife Anna followed in September 1929. Joseph, born 15 March 1891, was the husband of the other Helen Demchak.",
+   "type": "Naturalization papers (transcripts read)",
+   "citation": "Fairfield County Superior Court, FamilySearch: Michael b. 1905 https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-FWB7-H ; George https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-XSXW-8 ; Michael b. 1898 https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMW-XS7B-C ; Joseph https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9F-FW6Y-2 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The Michael at Boston Avenue may have been George's younger brother, living with him or nearby. Mrs. Semanchik's 1964 obituary (S210) names brothers George and Michael in Bridgeport. No record read says so directly, and the machine transcript gives his house number as 9000, so none of these men is linked to George.",
+   "personRefs": [
+    "george-demchak-sr"
+   ],
+   "url": null,
+   "num": 446
   }
  },
  "businesses": {
@@ -47076,6 +47186,23 @@
     "anna-chlopek-orwat"
    ],
    "summary": "Marja Orwat was born in Chicago in 1901 and lost her mother as a baby. Her father Frank took her to his village in Poland when she was four and left her with an uncle. In 1924 her brother George and his wife Emily, Jessica's great-grandparents, paid to bring her back. The passport file has her photograph, George's signature and a note in Emily's own hand (S442). It also names the village, Bagienica, and that led to Frank's probable parents and grandparents (S443)."
+  },
+  "124": {
+   "number": 124,
+   "date": "2026-12-29",
+   "title": "Mike, age 6",
+   "sourceRefs": [
+    "S444",
+    "S445"
+   ],
+   "personRefs": [
+    "grant-10",
+    "basilius-somszky",
+    "catharina-mlynarczyk-shomsky",
+    "johannes-somszky",
+    "susanna-petrik"
+   ],
+   "summary": "Michael Shomsky's parents were only probable until now. In January 1915 his widowed mother Katie went to the Bridgeport probate court and listed the six children her husband William had left: Susie, John, Mary, Katie, Mike and Frank (S444). Michael's own death record gives the same mother's maiden name. William's baptism at Kyjov in 1876 then leads to his parents and six brothers and sisters (S445)."
   }
  }
 }
