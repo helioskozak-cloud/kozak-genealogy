@@ -7525,11 +7525,11 @@
     ],
     [
      "Six siblings",
-     "Harris, Silas Jackson, Polly Jane, Fannie Maria, Candace Lucy and David S. Cook (S173). Candace Lucy was born the same year, 1855 — very likely his twin."
+     "Harris, Silas Jackson, Polly Jane, Fannie Maria, Candace Lucy and David S. Cook (S173). Candace's birthday is given as 10 May 1855, so one of the two years must be wrong (S392)."
     ],
     [
-     "HIS FATHER IS STILL UNKNOWN",
-     "Batch C could not find him. Not on Merrill's memorial, not on his brothers Harris's or Silas Jackson's, and his mother Pemlia has no spouse recorded at all. See S174 for what was searched and S175 for the one live lead."
+     "His father (S392)",
+     "Joshua Cook, named in Merrill's own death record and in the records of four brothers and sisters."
     ]
    ],
    "confirm": null,
@@ -7538,16 +7538,26 @@
    "partRefs": [
     53,
     56,
-    58
+    58,
+    104
    ],
    "parents": [
+    "joshua-cook",
     "pemlia-shufelt-cook"
    ],
    "sameAs": null,
    "spouses": [
     "addie-spaulding-cook"
    ],
-   "summary": "Marion Cook Skerry's father, born on 9 February 1855 at Iron Hill in Québec, Canada. He married Addie Spaulding on 12 February 1881 and they had two daughters, Marion and Adelaide. He died in Proctorsville, Vermont, on 16 June 1945, aged 90. His mother was Pemlia Shufelt Cook; his father has not been found."
+   "summary": "Marion Cook Skerry's father, born on 9 February 1855 at Iron Hill in Québec, Canada. He married Addie Spaulding on 12 February 1881 and they had two daughters, Marion and Adelaide. He died in Proctorsville, Vermont, on 16 June 1945, aged 90. His parents were Joshua Cook and Pemlia Shufelt.",
+   "linkNotes": [
+    {
+     "parent": "joshua-cook",
+     "rule": "Named as father in five of the children's records",
+     "from": "S392",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "addie-spaulding-cook": {
    "id": "addie-spaulding-cook",
@@ -7757,8 +7767,8 @@
      "Harris (1838), Silas Jackson (1840), Polly Jane (1849), Fannie Maria (1849), Merrill Alonzo (1855), Candace Lucy (1855) and David S. (d.1930) — S173"
     ],
     [
-     "HER HUSBAND IS MISSING",
-     "No spouse is recorded for her anywhere on Find a Grave, and she is the ONLY Cook buried at Greenbrier. See S174 — this is a real gap, not an oversight."
+     "Her husband (S392)",
+     "Joshua Cook. She was probably a widow by 1870, when she headed a household in Kendall County, Illinois."
     ],
     [
      "One Cook ruled out (S391)",
@@ -7771,14 +7781,18 @@
    "partRefs": [
     53,
     58,
-    103
+    103,
+    104
    ],
    "parents": [
     "john-shufelt",
     "jane-salls-shufelt"
    ],
    "sameAs": null,
-   "summary": "Merrill Cook's mother, born in Brome County, Québec, on 3 December 1815, the daughter of John and Jane Shufelt. She had seven children, Harris, Silas, Polly, Fannie, Merrill, Candace and David. She later moved to Iowa and died at Green Brier, Greene County, on 22 October 1899, aged 83. Her husband has not been found."
+   "summary": "Merrill Cook's mother, born in Brome County, Québec, on 3 December 1815, the daughter of John and Jane Shufelt. She had seven children, Harris, Silas, Polly, Fannie, Merrill, Candace and David. She later moved to Illinois and then Iowa and died at Green Brier, Greene County, on 22 October 1899, aged 83. Her husband was Joshua Cook, a neighbor's son.",
+   "spouses": [
+    "joshua-cook"
+   ]
   },
   "stanley-ustaseski": {
    "id": "stanley-ustaseski",
@@ -8310,13 +8324,18 @@
     [
      "Surname note",
      "Shufelt is a Palatine German name (Schönfeld / Schoefelt) that reached the Eastern Townships by way of the Hudson Valley, which is the ordinary Loyalist route into Brome. Not yet evidenced here — recorded as the direction to look."
+    ],
+    [
+     "First settler at Iron Hill (S393)",
+     "He came about 1822. His nearest neighbor was four or five miles away."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [
     "william-shufelt",
@@ -8326,7 +8345,7 @@
    "spouses": [
     "jane-salls-shufelt"
    ],
-   "summary": "Pemlia Shufelt Cook's father, born in Québec on 1 November 1788. He married Jane Salls in 1815 and died at Brome, Québec, on 24 August 1858; he is buried at Union Cemetery there. A note on his memorial names his parents as William Shufelt and Catherine Church."
+   "summary": "Pemlia Shufelt Cook's father, born in Québec on 1 November 1788. He married Jane Salls in 1815 and died at Brome, Québec, on 24 August 1858; he is buried at Union Cemetery there. His parents were William Shufelt and Catherine Church."
   },
   "jane-salls-shufelt": {
    "id": "jane-salls-shufelt",
@@ -8389,28 +8408,36 @@
    "kind": "prose",
    "name": "William Shufelt",
    "branch": "other",
-   "relation": "John Shufelt's father — from a bio line only",
-   "note": "Brome, Québec · dates unknown",
+   "relation": "John Shufelt's father",
+   "note": "b. about 1759, New York · d. 7 Jul 1810, Brome, Quebec",
    "prob": true,
    "facts": [
     [
-     "Known from",
-     "One line on John Shufelt's memorial: 'Son of William Shufelt & Catherine Church' (S176). No dates, no linked memorial, no record cited."
+     "Married (S394)",
+     "14 September 1780, Dutch Reformed Church, Claverack, New York."
     ],
     [
-     "Confidence",
-     "Possible. A contributor's bio note is Tier 3. It is recorded because it names a generation nothing else reaches, not because it is established."
+     "Soldier, probably (S394)",
+     "A William Shufelt served in the King's Loyal Americans and was taken prisoner on 14 October 1777."
+    ],
+    [
+     "Grave (S394)",
+     "His stone at Scottsmore, Quebec, reads: 'Go home my friends, wipe off your tears; I must lie here till Christ appears.'"
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Possibly John Shufelt's father. He is known only from one line on John's memorial naming his parents as William Shufelt and Catherine Church; no dates or records have been found."
+   "summary": "William Shufelt grew up on the Hudson River in New York and appears to have fought for the British in the Revolution. He moved his family to Quebec, bought land in 1800 and died in 1810. He had ten children.",
+   "spouses": [
+    "catherine-church"
+   ]
   },
   "catherine-church": {
    "id": "catherine-church",
@@ -8419,32 +8446,32 @@
    "kind": "prose",
    "name": "Catherine (Church) Shufelt",
    "branch": "other",
-   "relation": "John Shufelt's mother — from a bio line only",
-   "note": "Brome, Québec · dates unknown",
+   "relation": "John Shufelt's mother",
+   "note": "of Claverack, New York · m. 1780 · living 1812",
    "prob": true,
    "facts": [
     [
-     "Known from",
-     "The same bio line on John Shufelt's memorial (S176)."
-    ],
-    [
      "New surname",
-     "CHURCH. Unverified."
+     "The name was first Scherz; the family later used Church (S394)."
     ],
     [
-     "Confidence",
-     "Possible — Tier 3, an unsourced contributor note."
+     "Second marriage (S394)",
+     "Solomon Richardson, schoolmaster, 7 June 1812."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Possibly John Shufelt's mother. She is known only from one line on John's memorial naming his parents as William Shufelt and Catherine Church; no dates or records have been found."
+   "summary": "Catherine Church, born Catherina Scherz, married William Shufelt at Claverack, New York, in 1780 and moved with him to Quebec. Two years after he died she married a schoolmaster, Solomon Richardson.",
+   "spouses": [
+    "william-shufelt"
+   ]
   },
   "candace-shufelt-boright": {
    "id": "candace-shufelt-boright",
@@ -8658,13 +8685,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [
+    "joshua-cook",
     "pemlia-shufelt-cook"
    ],
    "sameAs": null,
-   "summary": "Merrill Cook's eldest brother, probably, born in Brome County, Québec, in 1838 to Pemlia Shufelt Cook. He married Alice Angeline Hurlbut and died in 1928."
+   "summary": "Merrill Cook's eldest brother, probably, born in Brome County, Québec, in 1838 to Pemlia Shufelt Cook. He married Alice Angeline Hurlbut and died in 1928.",
+   "linkNotes": [
+    {
+     "parent": "joshua-cook",
+     "rule": "Named as father in five of the children's records",
+     "from": "S392",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "silas-jackson-cook": {
    "id": "silas-jackson-cook",
@@ -8694,13 +8731,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [
+    "joshua-cook",
     "pemlia-shufelt-cook"
    ],
    "sameAs": null,
-   "summary": "Merrill Cook's brother, probably, born in Brome County, Québec, in 1840 to Pemlia Shufelt Cook. He married three times and died in 1919. His first name, Silas, is one of the clues that the family may descend from Silas Cook of Brome."
+   "summary": "Merrill Cook's brother, probably, born in Brome County, Québec, in 1840 to Pemlia Shufelt Cook. He married three times and died in 1919. His first name, Silas, is one of the clues that the family may descend from Silas Cook of Brome.",
+   "linkNotes": [
+    {
+     "parent": "joshua-cook",
+     "rule": "Brother of the children whose records name him",
+     "from": "S392",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "polly-jane-cook-newton": {
    "id": "polly-jane-cook-newton",
@@ -8730,13 +8777,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [
+    "joshua-cook",
     "pemlia-shufelt-cook"
    ],
    "sameAs": null,
-   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1849 to Pemlia Shufelt Cook. She married a Newton and lived to 98, dying in 1947."
+   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1849 to Pemlia Shufelt Cook. She married a Newton and lived to 98, dying in 1947.",
+   "linkNotes": [
+    {
+     "parent": "joshua-cook",
+     "rule": "Named as father in five of the children's records",
+     "from": "S392",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "fannie-maria-cook-newton": {
    "id": "fannie-maria-cook-newton",
@@ -8766,13 +8823,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [
+    "joshua-cook",
     "pemlia-shufelt-cook"
    ],
    "sameAs": null,
-   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1849, the same year as her sister Polly, so the two may have been twins. She also married a Newton and died in 1922."
+   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1849, the same year as her sister Polly, so the two may have been twins. She also married a Newton and died in 1922.",
+   "linkNotes": [
+    {
+     "parent": "joshua-cook",
+     "rule": "Named as father in five of the children's records",
+     "from": "S392",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "candace-lucy-cook": {
    "id": "candace-lucy-cook",
@@ -8795,20 +8862,30 @@
     ],
     [
      "Note",
-     "Born the same year as Merrill — likely his twin. Named for Pemlia's sister Candace, and she married another Cook."
+     "Named for Pemlia's sister Candace, and she married another Cook. Her birthday, 10 May 1855, is too close to Merrill's for both years to be right (S392)."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [
+    "joshua-cook",
     "pemlia-shufelt-cook"
    ],
    "sameAs": null,
-   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1855, the same year as Merrill, so the two may have been twins. She married a man who was also named Cook and died in 1950."
+   "summary": "Merrill Cook's sister, probably, born in Brome County, Québec, in 1855, the same year as Merrill, so the two may have been twins. She married a man who was also named Cook and died in 1950.",
+   "linkNotes": [
+    {
+     "parent": "joshua-cook",
+     "rule": "Named as father in five of the children's records",
+     "from": "S392",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "david-s-cook": {
    "id": "david-s-cook",
@@ -8838,13 +8915,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    104
    ],
    "parents": [
+    "joshua-cook",
     "pemlia-shufelt-cook"
    ],
    "sameAs": null,
-   "summary": "Merrill Cook's brother, probably, born in Brome County, Québec, to Pemlia Shufelt Cook. His birth date has not been found; he died in 1930."
+   "summary": "Merrill Cook's brother, probably, born in Brome County, Québec, to Pemlia Shufelt Cook. His birth date has not been found; he died in 1930.",
+   "linkNotes": [
+    {
+     "parent": "joshua-cook",
+     "rule": "Brother of the children whose records name him",
+     "from": "S392",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "ida-j-spaulding": {
    "id": "ida-j-spaulding",
@@ -9083,7 +9170,7 @@
    "kind": "prose",
    "name": "Silas Cook",
    "branch": "other",
-   "relation": "Brome County Cook patriarch — a LEAD, not established kin",
+   "relation": "Merrill Alonzo Cook's grandfather",
    "note": "b.May 15 1771 · d.Dec 5 1839 · Union Cemetery, Brome, Québec",
    "prob": true,
    "facts": [
@@ -9100,8 +9187,12 @@
      "Polly Allen, 1799"
     ],
     [
-     "WHY HE IS HERE",
-     "He may be Merrill Alonzo Cook's grandfather. He is NOT established as kin — read S175 before using this."
+     "Merrill Cook's grandfather (S393)",
+     "His son Joshua lived beside him at Iron Hill and is the father named in Merrill's records."
+    ],
+    [
+     "Corinth, Vermont (S393)",
+     "Three of his children's births are recorded there between 1807 and 1817, before the move to Quebec."
     ]
    ],
    "confirm": null,
@@ -9110,14 +9201,15 @@
    "partRefs": [
     58,
     87,
-    103
+    103,
+    104
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "polly-allen-cook"
    ],
-   "summary": "A Cook of Brome, Québec, who may be Merrill Cook's grandfather; that is a lead, not a proven link. He was born on 15 May 1771, married Polly Allen in 1799, and died on 5 December 1839. He is buried at Union Cemetery in Brome, the same cemetery as the Shufelts."
+   "summary": "Silas Cook was Merrill Cook's grandfather, very probably. He married Polly Allen in 1799 and lived at Corinth, Vermont, before becoming one of the first settlers at Iron Hill, Quebec. He was born on 15 May 1771, died on 5 December 1839, and is buried at Union Cemetery in Brome."
   },
   "polly-allen-cook": {
    "id": "polly-allen-cook",
@@ -9126,7 +9218,7 @@
    "kind": "prose",
    "name": "Polly (Allen) Cook",
    "branch": "other",
-   "relation": "Silas Cook's wife — part of the same lead",
+   "relation": "Merrill Alonzo Cook's grandmother",
    "note": "b. 5 Dec 1781, Brookfield, Massachusetts · d. 1 Dec 1852 · Union Cemetery, Brome, Québec",
    "prob": true,
    "facts": [
@@ -9143,8 +9235,8 @@
      "A new surname, and it recurs — their daughter was christened Achsah ALLEN Cook."
     ],
     [
-     "Status",
-     "Possible only. See S175."
+     "Merrill Cook's grandmother (S393)",
+     "Probable, through her son Joshua."
     ]
    ],
    "confirm": null,
@@ -9152,7 +9244,8 @@
    "childGroupInfo": null,
    "partRefs": [
     58,
-    87
+    87,
+    104
    ],
    "parents": [
     "william-allen-1752",
@@ -9162,7 +9255,7 @@
    "spouses": [
     "silas-cook"
    ],
-   "summary": "Silas Cook's wife, Polly Allen, who married him in 1799. She lived from 1781 to 1852 and is buried at Union Cemetery in Brome, Québec. Her link to Grant's family depends on the unproven Silas Cook lead.",
+   "summary": "Silas Cook's wife, Polly Allen, who married him in 1799. She lived from 1781 to 1852 and is buried at Union Cemetery in Brome, Québec. She was very probably Merrill Cook's grandmother.",
    "linkNotes": [
     {
      "parent": "william-allen-1752 + zilpha-gilbert-allen",
@@ -27897,6 +27990,54 @@
    ],
    "summary": "Hannah Hawley was probably the wife of Isaac Salls who made the journey from Long Island to Quebec in 1781 and 1782.",
    "linkNotes": []
+  },
+  "joshua-cook": {
+   "id": "joshua-cook",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joshua Cook",
+   "branch": "other",
+   "relation": "Merrill Alonzo Cook's father",
+   "note": "b. perhaps about 1810, probably Vermont · probably d. before 1870",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S392)",
+     "Pemlia Shufelt, before 1838."
+    ],
+    [
+     "Land (S393)",
+     "He owned land at Iron Hill, Quebec, and sold it to Isaac Cutting in 1838."
+    ],
+    [
+     "Later (S392)",
+     "The Shufelt history says they 'went to the West'. His wife headed a household in Kendall County, Illinois, in 1870, so he had probably died."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    104
+   ],
+   "parents": [
+    "silas-cook",
+    "polly-allen-cook"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "pemlia-shufelt-cook"
+   ],
+   "summary": "Joshua Cook was the father of Merrill Cook and at least six other children. He lived beside the Shufelts in the new settlement at Iron Hill, Quebec, and married John Shufelt's daughter. He was missing from this tree until his children's death and marriage records named him.",
+   "linkNotes": [
+    {
+     "parent": "silas-cook + polly-allen-cook",
+     "rule": "Called Silas's son in an 1866 history",
+     "from": "S393",
+     "added": "2026-12-29"
+    }
+   ]
   }
  },
  "sources": {
@@ -31005,7 +31146,7 @@
    "date": "2026-08-26",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "What was checked and what it showed. (1) Merrill's own memorial: a Parents group naming ONLY Pemlia, and a Spouse group. (2) His brother Harris Cook: Parents group, only Pemlia. (3) His brother Silas Jackson Cook: Parents group, only Pemlia, plus three spouses. (4) Pemlia's own memorial: it has Parents, Siblings and Children groups and NO SPOUSE GROUP AT ALL. (5) Greenbrier Cemetery, Iowa, where she is buried: one Cook, and it is her. (6) Hillcrest, Proctorsville: six Cooks, all of Merrill's own household or descent. This is consistent and structural — four separate memorials each record a mother and no father. Either he died early and far away, or the contributor who built this cluster never identified him. Find a Grave will not answer it; the next move is Québec parish registers for Brome County, or the 1851/1861 Canadian census for Brome.",
+   "notes": "What was checked and what it showed. (1) Merrill's own memorial: a Parents group naming ONLY Pemlia, and a Spouse group. (2) His brother Harris Cook: Parents group, only Pemlia. (3) His brother Silas Jackson Cook: Parents group, only Pemlia, plus three spouses. (4) Pemlia's own memorial: it has Parents, Siblings and Children groups and NO SPOUSE GROUP AT ALL. (5) Greenbrier Cemetery, Iowa, where she is buried: one Cook, and it is her. (6) Hillcrest, Proctorsville: six Cooks, all of Merrill's own household or descent. This is consistent and structural — four separate memorials each record a mother and no father. Either he died early and far away, or the contributor who built this cluster never identified him. Find a Grave will not answer it; the next move is Québec parish registers for Brome County, or the 1851/1861 Canadian census for Brome. Answered 2026-12-29: his father was Joshua Cook (see S392).",
    "dataQuirk": null,
    "personRefs": [
     "merrill-alonzo-cook",
@@ -31025,7 +31166,7 @@
    "date": "1771-1899",
    "confidenceClass": "cp",
    "confidence": "Possible",
-   "notes": "Silas Cook, 15 May 1771 – 5 Dec 1839, and his wife Polly Allen, 1781-1852, married 1799, are buried in Union Cemetery, Brome — the SAME yard as John and Jane Shufelt. Their daughter Polly Cook (1820-1899) married DAVID SHUFELT (1819-1911), who is Pemlia Shufelt's brother. So one Shufelt sibling married a Cook and another Shufelt sibling, Pemlia, also married a Cook. On top of that, Pemlia named a son SILAS JACKSON COOK. Two Shufelts marrying two Cooks in one township, plus the given name Silas carried into the next generation, is a reasonable basis for suspecting Merrill's father was a son of this Silas Cook. IT IS NOT EVIDENCE. Against it: Silas Cook's memorial lists only THREE children, all daughters — Achsah Allen Cutting (1810), Lucy Townsend (1817) and Polly Shufelt (1820) — and no son at all. This project has twice had to retract a same-name identification, so this is filed as a direction to search, not a link to draw. Test it in the Brome County census and parish registers before anyone attaches it to the tree.",
+   "notes": "Silas Cook, 15 May 1771 – 5 Dec 1839, and his wife Polly Allen, 1781-1852, married 1799, are buried in Union Cemetery, Brome — the SAME yard as John and Jane Shufelt. Their daughter Polly Cook (1820-1899) married DAVID SHUFELT (1819-1911), who is Pemlia Shufelt's brother. So one Shufelt sibling married a Cook and another Shufelt sibling, Pemlia, also married a Cook. On top of that, Pemlia named a son SILAS JACKSON COOK. Two Shufelts marrying two Cooks in one township, plus the given name Silas carried into the next generation, is a reasonable basis for suspecting Merrill's father was a son of this Silas Cook. IT IS NOT EVIDENCE. Against it: Silas Cook's memorial lists only THREE children, all daughters — Achsah Allen Cutting (1810), Lucy Townsend (1817) and Polly Shufelt (1820) — and no son at all. This project has twice had to retract a same-name identification, so this is filed as a direction to search, not a link to draw. Test it in the Brome County census and parish registers before anyone attaches it to the tree. Answered 2026-12-29: Joshua, son of this Silas (see S392 and S393).",
    "dataQuirk": "A naming coincidence in a small community. Explicitly NOT attached to the tree.",
    "personRefs": [
     "silas-cook",
@@ -34848,6 +34989,68 @@
    ],
    "url": null,
    "num": 391
+  },
+  "S392": {
+   "person": "Merrill Cook's father found: Joshua Cook",
+   "relatedPerson": "Merrill Alonzo Cook; Joshua Cook; Pemlia Shufelt Cook; Silas Cook",
+   "clue": "Five of Pemlia's children have records naming their father as Joshua Cook. (1) Merrill's Vermont death record, 16 June 1945: 'Josuah Cook' and 'Pamelia Schufelt'. (2) Harris Cook's Iowa death record, 9 March 1928: Joshua Cook and Pamala Shufelt. (3) and (4) Illinois marriage records of Fannie, who married W. G. Newton, and Jennie, who married Hiram B. Newton: Joshua Cook and Pamelia Shufelt. (5) A Jefferson, Iowa, newspaper notice of 2 January 1951 for Candace. A Shufelt family history also says: 'Parmela, born Dec. 3, 1815. Married Joshua Cook and they went to the West.' In 1870 Pamelia, 54, was head of a household at Little Rock, Kendall County, Illinois, with Merrill, 14. Joshua is not in it.",
+   "type": "State death and marriage records, a newspaper notice and a census, in FamilySearch's index; and a published family history",
+   "citation": "Merrill: https://www.familysearch.org/ark:/61903/1:1:XFGC-SJ5 . Harris: https://www.familysearch.org/ark:/61903/1:1:68C5-JFQN . Fannie: https://www.familysearch.org/ark:/61903/1:1:KFLZ-F4M . Jennie: https://www.familysearch.org/ark:/61903/1:1:KFLZ-KXZ . Candace: https://www.familysearch.org/ark:/61903/1:1:XH83-Z47L . 1870 census: https://www.familysearch.org/ark:/61903/1:1:M6WC-7YD . Book: Henry B. Shufelt, 'Our Folks: A History of the Shufelt Family', page 176, https://archive.org/details/OurFolksShufeltHistory . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This answers the question left open in S174 and S175. The index entries were read, not the page images. Joshua was probably dead by 1870, but no death record or grave has been found. An 1851 census entry for a Joshua Cook, 41, born in the United States, in the next township of Dunham may be him. Jennie is probably Polly Jane. Candace's notice gives her birthday as 10 May 1855, only three months after Merrill's, so they were not twins and one of the two years is wrong; the 1870 census makes Merrill a year younger, and the 1900 census says 1858.",
+   "personRefs": [
+    "joshua-cook",
+    "pemlia-shufelt-cook",
+    "harris-cook",
+    "silas-jackson-cook",
+    "polly-jane-cook-newton",
+    "fannie-maria-cook-newton",
+    "merrill-alonzo-cook",
+    "candace-lucy-cook",
+    "david-s-cook"
+   ],
+   "url": null,
+   "num": 392
+  },
+  "S393": {
+   "person": "Joshua Cook's father: Silas Cook, second family at Iron Hill",
+   "relatedPerson": "Joshua Cook; Silas Cook; Polly Allen Cook; John Shufelt",
+   "clue": "Cyrus Thomas's 1866 history says the first settler at Iron Hill was John Shufelt, about 1822. Later 'Silas Cook was the next settler', and 'his son, Joshua Cook' bought land there and sold it in 1838 to Isaac Cutting. Silas's daughter Achsah married a Cutting. Before Quebec the family lived at Corinth, Vermont, where the births of three children of Silas and Polly are recorded: Elony (12 November 1807), Achsah (14 December 1809) and Lucy Pelton (6 September 1817). The Shufelt history says that another daughter, Polly, was 'a lineal descendant of Francis Cook, one of the Pilgrim Fathers'.",
+   "type": "A published local history, Vermont birth records in FamilySearch's index, and a published family history",
+   "citation": "C. Thomas, 'Contributions to the History of the Eastern Townships' (1866), page 286, https://archive.org/details/cihm_41414 . Births: https://www.familysearch.org/ark:/61903/1:1:F8LB-C8Z , https://www.familysearch.org/ark:/61903/1:1:F82F-TW5 , https://www.familysearch.org/ark:/61903/1:1:F82F-T43 . Marriage index entry with no date shown: https://www.familysearch.org/ark:/61903/1:1:XFFL-YH6 . Book: 'Our Folks', page 176. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The 1866 book was written while people who knew the family were alive, but it does not say that this Joshua was the one who married Pemlia Shufelt. The match rests on the same name, the same tiny settlement and the same years, on Pemlia's son Silas, and on her brother David's marriage to Silas's daughter. It is very probable. Joshua's own birth record has not been found. The index spells Achsah as 'Actrat'. The descent from Francis Cooke of the Mayflower is a family claim with no steps given, so it is not accepted here until each generation is found.",
+   "personRefs": [
+    "joshua-cook",
+    "silas-cook",
+    "polly-allen-cook",
+    "john-shufelt",
+    "polly-cook-shufelt"
+   ],
+   "url": null,
+   "num": 393
+  },
+  "S394": {
+   "person": "William Shufelt and Catherine Church, from Livingston Manor to Quebec",
+   "relatedPerson": "William Shufelt; Catherine Church Shufelt; John Shufelt",
+   "clue": "William Zufeld married Catherina Scherz at the Dutch Reformed Church in Claverack, New York, on 14 September 1780; her family later changed its name to Church. David (1782) and Christopher (1784) were baptized at Churchtown. A William Shufelt who served in Captain Wehr's company of the King's Loyal Americans and was taken prisoner on 14 October 1777 appears to be the same man. William moved to Caldwell's Manor in Quebec, bought lot 21 in Dunham Township on 22 February 1800, moved on to Brome and died on 7 July 1810 in his 51st year. His gravestone reads: 'Go home my friends, wipe off your tears; I must lie here till Christ appears.' Catherine married Solomon Richardson, a schoolmaster, on 7 June 1812.",
+   "type": "Published family history quoting church registers, deeds and a gravestone, and a published local history",
+   "citation": "Henry B. Shufelt, 'Our Folks: A History of the Shufelt Family', pages 135-150 and 173-176, https://archive.org/details/OurFolksShufeltHistory ; C. Thomas, 'Contributions to the History of the Eastern Townships' (1866), page 162. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The author quotes the registers but says 'there seems no reason to doubt' rather than 'proved' for the marriage, and 'appears to have been' for the soldier. William's parents are not known: the author thinks he was a brother of George Adam Shufelt, son of Johannes George Zufeld of Red Hook, New York, but the baptism records for those years are lost. Families named Zufeld were in the Hudson Valley by August 1711, among the Palatine Germans; the book also reports a tradition that they were Dutch. The book gives John Shufelt's death as 12 August 1858; his memorial says 24 August.",
+   "personRefs": [
+    "william-shufelt",
+    "catherine-church",
+    "john-shufelt"
+   ],
+   "url": null,
+   "num": 394
   }
  },
  "businesses": {
@@ -35965,7 +36168,7 @@
     "polly-cook-shufelt",
     "marion-anna-cook-skerry"
    ],
-   "summary": "The whole plot was walked rather than the names already known, and the sweep itself is a finding: 27 Spauldings at Hillcrest, 6 Cooks, 2 Putnams, 2 Skerrys, 2 Brittains and NOT ONE SHUFELT.\n\nTHE SHUFELTS GO BACK TWO MORE GENERATIONS, AND THEY ARE QUÉBÉCOIS. Pemlia Shufelt Cook's parents are JOHN SHUFELT (1 Nov 1788 – 24 Aug 1858) and JANE SALLS (1 May 1791 – 2 Aug 1876), married 1815, both buried in Union Cemetery at BROME, in the Eastern Townships. That is the same township as Iron Hill and West Brome, where Merrill Alonzo Cook was born in 1855. The Canadian thread in this family is Québec on the Cook side and Québec on the Shufelt side, and Nova Scotia has nothing to do with any of it. SALLS is a new surname, and John's memorial bio adds one more line — 'Son of William Shufelt & Catherine Church' — which brings in CHURCH, and is carried at Possible because it is an unsourced bio note.\n\nPEMLIA DIED IN IOWA. Born in Québec in 1815, she died at Green Brier, Greene County, Iowa in 1899, aged 83. Her parents and siblings stayed in Brome; her son Merrill went to Vermont; she went west. This family came apart across a continent in one generation.\n\nMERRILL'S FATHER IS MISSING, AND THAT IS NOW A FINDING RATHER THAN A GAP. Four separate memorials — Merrill's, his brother Harris's, his brother Silas Jackson's and Pemlia's own — each record a mother and NO FATHER. Pemlia's memorial has Parents, Siblings and Children groups and no Spouse group at all. She is the only Cook buried in Greenbrier Cemetery. This is consistent across every record, so Find a Grave is not going to answer it; Québec parish registers or the 1851/1861 census for Brome County are the next move.\n\nThere is one lead, and it is being filed as a lead. Silas Cook (1771-1839) and Polly Allen lie in the same Brome churchyard as the Shufelts, and their daughter Polly Cook married DAVID SHUFELT — Pemlia's brother. So two Shufelt siblings married two Cooks in one small township, and Pemlia named a son SILAS JACKSON COOK. That is suggestive of Merrill's father being a son of this Silas. It is not evidence, and Silas's memorial lists only three children, all daughters. Given this project has twice had to retract a same-name match, it goes in as a direction to search and is NOT attached to the tree.\n\nSIDEWAYS, THE TREE GOT MUCH WIDER. Five new siblings for Addie Spaulding Cook (Ida, who died at three; Alice Jenny; Frank Charles; Lillian; Gertrude Ina). Six for Merrill Cook (Harris; Silas Jackson; Polly Jane and Fannie Maria, almost certainly twins; Candace Lucy, born the same year as Merrill and very likely HIS twin; and David S.). Five for Pemlia.\n\nAnd Batch A's loose end is tied off: ADELAIDE SPAULDING COOK BRITTAIN was born 31 May 1893 and died 1 July 1996 — AGED 103 — married to Clifford Samuel Brittain, both at Hillcrest. She outlived her sister Marion by eighteen years.\n\nTwo things were looked for and not found, which is worth saying plainly. Amantha Putnam's parents are absent from Find a Grave as well as from both DAR applications — two independent sources silent on the same question — and the only Putnams at Hillcrest are a couple born in 1844, far too late. And Charles Elliot Spaulding's memorial carries no parents either, so the link up to Nathaniel Spaulding and Anna Swift still rests on the DAR record alone."
+   "summary": "The whole plot was walked rather than the names already known, and the sweep itself is a finding: 27 Spauldings at Hillcrest, 6 Cooks, 2 Putnams, 2 Skerrys, 2 Brittains and NOT ONE SHUFELT.\n\nTHE SHUFELTS GO BACK TWO MORE GENERATIONS, AND THEY ARE QUÉBÉCOIS. Pemlia Shufelt Cook's parents are JOHN SHUFELT (1 Nov 1788 – 24 Aug 1858) and JANE SALLS (1 May 1791 – 2 Aug 1876), married 1815, both buried in Union Cemetery at BROME, in the Eastern Townships. That is the same township as Iron Hill and West Brome, where Merrill Alonzo Cook was born in 1855. The Canadian thread in this family is Québec on the Cook side and Québec on the Shufelt side, and Nova Scotia has nothing to do with any of it. SALLS is a new surname, and John's memorial bio adds one more line — 'Son of William Shufelt & Catherine Church' — which brings in CHURCH, and is carried at Possible because it is an unsourced bio note.\n\nPEMLIA DIED IN IOWA. Born in Québec in 1815, she died at Green Brier, Greene County, Iowa in 1899, aged 83. Her parents and siblings stayed in Brome; her son Merrill went to Vermont; she went west. This family came apart across a continent in one generation.\n\nMERRILL'S FATHER IS MISSING, AND THAT IS NOW A FINDING RATHER THAN A GAP. Four separate memorials — Merrill's, his brother Harris's, his brother Silas Jackson's and Pemlia's own — each record a mother and NO FATHER. Pemlia's memorial has Parents, Siblings and Children groups and no Spouse group at all. She is the only Cook buried in Greenbrier Cemetery. This is consistent across every record, so Find a Grave is not going to answer it; Québec parish registers or the 1851/1861 census for Brome County are the next move.\n\nThere is one lead, and it is being filed as a lead. Silas Cook (1771-1839) and Polly Allen lie in the same Brome churchyard as the Shufelts, and their daughter Polly Cook married DAVID SHUFELT — Pemlia's brother. So two Shufelt siblings married two Cooks in one small township, and Pemlia named a son SILAS JACKSON COOK. That is suggestive of Merrill's father being a son of this Silas. It is not evidence, and Silas's memorial lists only three children, all daughters. Given this project has twice had to retract a same-name match, it goes in as a direction to search and is NOT attached to the tree.\n\nSIDEWAYS, THE TREE GOT MUCH WIDER. Five new siblings for Addie Spaulding Cook (Ida, who died at three; Alice Jenny; Frank Charles; Lillian; Gertrude Ina). Six for Merrill Cook (Harris; Silas Jackson; Polly Jane and Fannie Maria, almost certainly twins; Candace Lucy, born the same year as Merrill and very likely HIS twin; and David S.). Five for Pemlia.\n\nAnd Batch A's loose end is tied off: ADELAIDE SPAULDING COOK BRITTAIN was born 31 May 1893 and died 1 July 1996 — AGED 103 — married to Clifford Samuel Brittain, both at Hillcrest. She outlived her sister Marion by eighteen years.\n\nTwo things were looked for and not found, which is worth saying plainly. Amantha Putnam's parents are absent from Find a Grave as well as from both DAR applications — two independent sources silent on the same question — and the only Putnams at Hillcrest are a couple born in 1844, far too late. And Charles Elliot Spaulding's memorial carries no parents either, so the link up to Nathaniel Spaulding and Anna Swift still rests on the DAR record alone. (Answered on 29 December 2026: his father was Joshua Cook, son of Silas; see S392 and S393.)"
   },
   "59": {
    "number": 59,
@@ -37265,6 +37468,33 @@
     "silas-cook"
    ],
    "summary": "Merrill Cook's mother descends, probably, from Isaac Salls of Long Island. He backed the British in the Revolution, lost his farm, and in 1782 took his family by river and lake to Quebec. A grandson told the story in 1850 (S389). Isaac's son Hix, whose wife was Mary Briggs, followed from Albany two years later. Notaries' papers show Hix and Mary handing their farm to their son Enoch (S390). A Silas Cook of Brome was also ruled out as Merrill's father (S391)."
+  },
+  "104": {
+   "number": 104,
+   "date": "2026-12-29",
+   "title": "Merrill Cook's father, found",
+   "sourceRefs": [
+    "S392",
+    "S393",
+    "S394"
+   ],
+   "personRefs": [
+    "joshua-cook",
+    "silas-cook",
+    "polly-allen-cook",
+    "pemlia-shufelt-cook",
+    "william-shufelt",
+    "catherine-church",
+    "john-shufelt",
+    "harris-cook",
+    "silas-jackson-cook",
+    "polly-jane-cook-newton",
+    "fannie-maria-cook-newton",
+    "merrill-alonzo-cook",
+    "candace-lucy-cook",
+    "david-s-cook"
+   ],
+   "summary": "For months this tree had no father for Merrill Cook. His own death record, and records for a brother and three sisters, all name Joshua Cook (S392). An 1866 history puts Joshua and his father Silas next door to the Shufelts at Iron Hill, Quebec (S393). That makes Silas's wife Polly Allen Merrill's grandmother, very probably, along with her Bridgewater and Plymouth ancestors. The Shufelts are traced back too, to a family that came from the Hudson Valley after the Revolution (S394). A book also claims the Cooks descend from Francis Cooke of the Mayflower; no proof of that has been found yet."
   }
  }
 }
