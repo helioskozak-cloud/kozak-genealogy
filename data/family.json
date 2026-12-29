@@ -7443,6 +7443,10 @@
     [
      "A famous cousin (S372)",
      "President Ulysses S. Grant was her fourth cousin. Their great-great-grandmothers were sisters."
+    ],
+    [
+     "Mayflower line (S416)",
+     "Through her grandmother Lydia Barnaby she descends from Richard Warren, a passenger on the Mayflower."
     ]
    ],
    "confirm": null,
@@ -7452,7 +7456,8 @@
     53,
     57,
     91,
-    96
+    96,
+    112
    ],
    "parents": [
     "noah-rockwell",
@@ -23849,21 +23854,36 @@
     [
      "Parents (S359)",
      "Timothy and Martha Barnaby."
+    ],
+    [
+     "Mayflower line (S416)",
+     "His father's grandmother, Lydia Bartlett, was a granddaughter of Richard Warren, who came on the Mayflower."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    112
    ],
-   "parents": [],
+   "parents": [
+    "timothy-barnaby",
+    "martha-barnaby"
+   ],
    "sameAs": null,
    "spouses": [
     "desiah-chappell-barnaby"
    ],
    "summary": "Stephen Barnaby was born on Cape Cod, married in Connecticut, and settled in Nova Scotia.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "timothy-barnaby + martha-barnaby",
+     "rule": "Named as parents in the Kings County history",
+     "from": "S416",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "desiah-chappell-barnaby": {
    "id": "desiah-chappell-barnaby",
@@ -23915,7 +23935,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    112
    ],
    "parents": [
     "stephen-barnaby",
@@ -32487,6 +32508,613 @@
    ],
    "summary": "Barbary was the wife of Joseph Pearce of Chelmsford.",
    "linkNotes": []
+  },
+  "richard-warren": {
+   "id": "richard-warren",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Warren",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "note": "b. about 1580, England · Mayflower passenger, 1620 · d. 1628, Plymouth",
+   "prob": false,
+   "facts": [
+    [
+     "Mayflower (S416)",
+     "He came alone in 1620. His wife and five daughters followed on the Anne in 1623."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-walker-warren"
+   ],
+   "summary": "Richard Warren sailed on the Mayflower without his family, then sent for his wife and five daughters. He died at Plymouth in 1628.",
+   "linkNotes": []
+  },
+  "elizabeth-walker-warren": {
+   "id": "elizabeth-walker-warren",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Walker) Warren",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 7th-great-grandmother",
+   "note": "bapt. Sep 1583, Baldock, Hertfordshire, England · m. 14 Apr 1610, Great Amwell · at Plymouth from 1623",
+   "prob": false,
+   "facts": [
+    [
+     "How she is known (S416)",
+     "Her father Augustine Walker's will of 1613 names Elizabeth Warren and her daughters Mary, Ann and Sarah."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "richard-warren"
+   ],
+   "summary": "Elizabeth Walker brought five girls across the Atlantic in 1623 to join her husband at Plymouth.",
+   "linkNotes": []
+  },
+  "robert-bartlett-1623": {
+   "id": "robert-bartlett-1623",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Bartlett",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "note": "came on the Anne, 1623 · d. 1676, Plymouth",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-warren-bartlett"
+   ],
+   "summary": "Robert Bartlett came to Plymouth on the Anne in 1623, the same ship that brought his future wife.",
+   "linkNotes": []
+  },
+  "mary-warren-bartlett": {
+   "id": "mary-warren-bartlett",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Warren) Bartlett",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "note": "b. about 1610, England · came on the Anne, 1623 · Plymouth",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [
+    "richard-warren",
+    "elizabeth-walker-warren"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "robert-bartlett-1623"
+   ],
+   "summary": "Mary Warren was the eldest of the five Warren sisters who crossed on the Anne to join their father.",
+   "linkNotes": [
+    {
+     "parent": "richard-warren + elizabeth-walker-warren",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S416",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "lydia-bartlett-barnaby": {
+   "id": "lydia-bartlett-barnaby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lydia (Bartlett) Barnaby",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
+   "note": "b. 1647 or 1648, Plymouth",
+   "prob": false,
+   "facts": [
+    [
+     "Second husband (S416)",
+     "John Nelson."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [
+    "robert-bartlett-1623",
+    "mary-warren-bartlett"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "james-barnaby-1"
+   ],
+   "summary": "Lydia Bartlett was a granddaughter of a Mayflower passenger. She was left a widow young, with two sons.",
+   "linkNotes": [
+    {
+     "parent": "robert-bartlett-1623 + mary-warren-bartlett",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S416",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "james-barnaby-1": {
+   "id": "james-barnaby-1",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Barnaby",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "note": "of Plymouth, Massachusetts · d. about 1677",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "lydia-bartlett-barnaby"
+   ],
+   "summary": "James Barnaby is the first of the family found at Plymouth.",
+   "linkNotes": []
+  },
+  "george-morton-1623": {
+   "id": "george-morton-1623",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Morton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "note": "m. 1612, Leiden, Holland · came on the Anne, 1623",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "juliana-carpenter-morton"
+   ],
+   "summary": "George Morton was one of the English exiles in Holland. He came to Plymouth on the Anne in 1623.",
+   "linkNotes": []
+  },
+  "juliana-carpenter-morton": {
+   "id": "juliana-carpenter-morton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Juliana (Carpenter) Morton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 7th-great-grandmother",
+   "note": "daughter of Alexander Carpenter · m. 1612, Leiden, Holland",
+   "prob": false,
+   "facts": [
+    [
+     "Second husband (S417)",
+     "Manasseh Kempton, in 1627."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-morton-1623"
+   ],
+   "summary": "Juliana Carpenter married George Morton in Holland and crossed on the Anne with their children.",
+   "linkNotes": []
+  },
+  "ephraim-morton-1623": {
+   "id": "ephraim-morton-1623",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ephraim Morton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "note": "b. 1623 · of Plymouth",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "george-morton-1623",
+    "juliana-carpenter-morton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ann-cooper-morton"
+   ],
+   "summary": "Ephraim Morton was born in the year his family crossed to Plymouth.",
+   "linkNotes": [
+    {
+     "parent": "george-morton-1623 + juliana-carpenter-morton",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S417",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "ann-cooper-morton": {
+   "id": "ann-cooper-morton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Cooper) Morton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "note": "m. 1644, Plymouth",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ephraim-morton-1623"
+   ],
+   "summary": "Ann Cooper married Ephraim Morton at Plymouth in 1644.",
+   "linkNotes": []
+  },
+  "ephraim-kempton-1": {
+   "id": "ephraim-kempton-1",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ephraim Kempton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "note": "at Plymouth, 1643 · d. 1645",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Ephraim Kempton was at Plymouth by 1643 and died two years later.",
+   "linkNotes": []
+  },
+  "ephraim-kempton-2": {
+   "id": "ephraim-kempton-2",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ephraim Kempton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "note": "of Scituate, Massachusetts · m. 1646",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "ephraim-kempton-1"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joanna-rawlins-kempton"
+   ],
+   "summary": "Ephraim Kempton lived at Scituate.",
+   "linkNotes": [
+    {
+     "parent": "ephraim-kempton-1",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S417",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "thomas-rawlins-scituate": {
+   "id": "thomas-rawlins-scituate",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Rawlins",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 7th-great-grandfather",
+   "note": "of Scituate, Massachusetts",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Rawlins was the father of Joanna, who married Ephraim Kempton in 1646.",
+   "linkNotes": []
+  },
+  "joanna-rawlins-kempton": {
+   "id": "joanna-rawlins-kempton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joanna (Rawlins) Kempton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "note": "m. 1646, Scituate, Massachusetts",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-rawlins-scituate"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ephraim-kempton-2"
+   ],
+   "summary": "Joanna Rawlins married Ephraim Kempton in 1646.",
+   "linkNotes": [
+    {
+     "parent": "thomas-rawlins-scituate",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S417",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "george-morton-1645": {
+   "id": "george-morton-1645",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Morton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "note": "b. 1645, Plymouth · m. 1664",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "ephraim-morton-1623",
+    "ann-cooper-morton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joanna-kempton-morton"
+   ],
+   "summary": "George Morton of Plymouth had ten children.",
+   "linkNotes": [
+    {
+     "parent": "ephraim-morton-1623 + ann-cooper-morton",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S417",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "joanna-kempton-morton": {
+   "id": "joanna-kempton-morton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joanna (Kempton) Morton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
+   "note": "b. 1647 · m. 1664",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "ephraim-kempton-2",
+    "joanna-rawlins-kempton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "george-morton-1645"
+   ],
+   "summary": "Joanna Kempton married George Morton at 17 and had ten children.",
+   "linkNotes": [
+    {
+     "parent": "ephraim-kempton-2 + joanna-rawlins-kempton",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S417",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "ruth-morton-barnaby": {
+   "id": "ruth-morton-barnaby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ruth (Morton) Barnaby",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandmother",
+   "note": "b. 1676, Plymouth · m. 1696 · d. by 1710",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [
+    "george-morton-1645",
+    "joanna-kempton-morton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "stephen-barnaby-1"
+   ],
+   "summary": "Ruth Morton had five children with Stephen Barnaby and died young.",
+   "linkNotes": [
+    {
+     "parent": "george-morton-1645 + joanna-kempton-morton",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S417",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "stephen-barnaby-1": {
+   "id": "stephen-barnaby-1",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Stephen Barnaby",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandfather",
+   "note": "of Plymouth, Massachusetts · m. 1696 and 1710",
+   "prob": false,
+   "facts": [
+    [
+     "Second wife (S416)",
+     "Judith, widow of Joseph Church."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "james-barnaby-1",
+    "lydia-bartlett-barnaby"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ruth-morton-barnaby"
+   ],
+   "summary": "Stephen Barnaby of Plymouth lost his father as a small boy.",
+   "linkNotes": [
+    {
+     "parent": "james-barnaby-1 + lydia-bartlett-barnaby",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S416",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "timothy-barnaby": {
+   "id": "timothy-barnaby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Timothy Barnaby",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 3rd-great-grandfather",
+   "note": "b. 1706, Plymouth, Massachusetts · Provincetown by 1728",
+   "prob": false,
+   "facts": [
+    [
+     "Warned out (S416)",
+     "In May 1738 he came back to Plymouth from Provincetown with his wife and children. The selectmen told them to leave."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    112
+   ],
+   "parents": [
+    "stephen-barnaby-1",
+    "ruth-morton-barnaby"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "martha-barnaby"
+   ],
+   "summary": "Timothy Barnaby moved from Plymouth to the tip of Cape Cod, then back, and was told by his own birthplace to move on.",
+   "linkNotes": [
+    {
+     "parent": "stephen-barnaby-1 + ruth-morton-barnaby",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S416",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "martha-barnaby": {
+   "id": "martha-barnaby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Martha Barnaby",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 3rd-great-grandmother",
+   "note": "of Provincetown, Massachusetts, 1728",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S416)",
+     "Not found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "timothy-barnaby"
+   ],
+   "summary": "Martha was the wife of Timothy Barnaby. A daughter's church record in Nova Scotia also names them both.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -39992,6 +40620,60 @@
    ],
    "url": null,
    "num": 415
+  },
+  "S416": {
+   "person": "The Barnabys back to Richard Warren of the Mayflower",
+   "relatedPerson": "Stephen Barnaby; Timothy Barnaby; Ruth Morton Barnaby; James Barnaby; Lydia Bartlett Barnaby; Robert Bartlett; Mary Warren Bartlett; Richard Warren",
+   "clue": "The Kings County history says Stephen Barnaby was born at Provincetown on 13 October 1728, son of Timothy and Martha, and married Desiah Chappell at Lebanon, Connecticut, in 1754. The Barnaby genealogy and the Plymouth register agree on the line behind him. Timothy, born at Plymouth in 1706, was the son of Stephen Barnaby and Ruth Morton, married in 1696. That Stephen was the son of James Barnaby and Lydia Bartlett. Lydia's father was Robert Bartlett, who came on the Anne in 1623, and her mother was Mary, daughter of Richard Warren, a passenger on the Mayflower in 1620. A court paper joins Plymouth to Provincetown: on 8 May 1738 the selectmen of Plymouth ordered Timothy Barnaby, his wife and children, newly arrived from Provincetown, to leave town.",
+   "type": "Published genealogies, a county history and an original court paper",
+   "citation": "Ebenezer W. Peirce, 'The Barnaby or Barneby Family' (1864): https://archive.org/details/barnabyorbarneby00peir . William T. Davis, 'Ancient Landmarks of Plymouth', genealogical register: https://archive.org/details/ancientlandmarks00davi_0 . Eaton, 'History of Kings County', p. 551: https://archive.org/details/historyofkingsco00eato . Warning-out paper, Plymouth County court records: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS41-RSTP-Z . Stephen's marriage, index: https://www.familysearch.org/ark:/61903/1:1:QP3H-YFFB . Richard Warren: http://mayflowerhistory.com/warren . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Towns 'warned out' newcomers so they would not have to support them if they became poor; it was not a punishment. The last step, that the Lebanon bridegroom and Nova Scotia settler was the boy born at Provincetown, rests on the Kings County history. Timothy's own father is stated in both genealogies. The Barnaby article gives a wrong year for James and Lydia's marriage; others give June 1670 or before. The Mayflower Society would want a record for each step.",
+   "personRefs": [
+    "stephen-barnaby",
+    "pauline-skerry",
+    "lydia-barnaby-rockwell",
+    "richard-warren",
+    "elizabeth-walker-warren",
+    "robert-bartlett-1623",
+    "mary-warren-bartlett",
+    "lydia-bartlett-barnaby",
+    "james-barnaby-1",
+    "ruth-morton-barnaby",
+    "stephen-barnaby-1",
+    "timothy-barnaby",
+    "martha-barnaby"
+   ],
+   "url": null,
+   "num": 416
+  },
+  "S417": {
+   "person": "Ruth Morton Barnaby's family at Plymouth",
+   "relatedPerson": "Ruth Morton Barnaby; George Morton; Joanna Kempton Morton; Ephraim Morton; Juliana Carpenter Morton; Ephraim Kempton",
+   "clue": "The Plymouth register gives Ruth, born in 1676, who married Stephen Barnaby, as a daughter of George Morton and Joanna Kempton, married in 1664. George was the son of Ephraim Morton and Ann Cooper, and grandson of George Morton, who married Juliana Carpenter at Leiden in 1612 and came on the Anne in 1623. Joanna was the daughter of Ephraim Kempton of Scituate and Joanna Rawlins. Robert Bartlett came on the same ship.",
+   "type": "Published town genealogy",
+   "citation": "William T. Davis, 'Ancient Landmarks of Plymouth', genealogical register, Morton and Kempton: https://archive.org/details/ancientlandmarks00davi_0 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The register does not cite its records one by one.",
+   "personRefs": [
+    "george-morton-1623",
+    "juliana-carpenter-morton",
+    "ephraim-morton-1623",
+    "ann-cooper-morton",
+    "ephraim-kempton-1",
+    "ephraim-kempton-2",
+    "thomas-rawlins-scituate",
+    "joanna-rawlins-kempton",
+    "george-morton-1645",
+    "joanna-kempton-morton",
+    "ruth-morton-barnaby"
+   ],
+   "url": null,
+   "num": 417
   }
  },
  "businesses": {
@@ -42597,6 +43279,31 @@
     "elizabeth-chamberlain-1722"
    ],
    "summary": "Two of the Proctor wives of Chelmsford now have probable parents (S415). Lydia Chamberlain's brother Samuel was the great-grandfather of Grace Fletcher, who married Daniel Webster in 1808."
+  },
+  "112": {
+   "number": 112,
+   "date": "2026-12-29",
+   "title": "A second Mayflower line, this time through Nova Scotia",
+   "sourceRefs": [
+    "S416",
+    "S417",
+    "S397"
+   ],
+   "personRefs": [
+    "pauline-skerry",
+    "lydia-barnaby-rockwell",
+    "stephen-barnaby",
+    "timothy-barnaby",
+    "james-barnaby-1",
+    "lydia-bartlett-barnaby",
+    "robert-bartlett-1623",
+    "mary-warren-bartlett",
+    "richard-warren",
+    "elizabeth-walker-warren",
+    "ruth-morton-barnaby",
+    "george-morton-1623"
+   ],
+   "summary": "Clarence Skerry's side has its own Mayflower passenger. His mother Pauline Rockwell's grandmother was Lydia Barnaby, whose family left Plymouth for Provincetown, Connecticut and finally Nova Scotia. Published genealogies carry the Barnabys back to Richard Warren, who sailed in 1620 (S416). Clarence's wife, Marian Cook, very probably descends from three other passengers (S397). The Mortons and Kemptons of Plymouth join the tree too (S417)."
   }
  }
 }
