@@ -7576,16 +7576,12 @@
      "Widowed in 1890 at 52, she died in Proctorsville in 1926 — the same village her daughter Addie and son-in-law Merrill died in. She had moved in with, or near, the next generation."
     ],
     [
-     "Open",
-     "PUTNAM parentage is not carried on either DAR application."
-    ],
-    [
      "Six children",
      "Addie (1858), Ida J (1860-1863, died at three), Alice Jenny (1866), Frank Charles (1869), Lillian M (1875) and Gertrude Ina (1878) — S170"
     ],
     [
-     "Her Putnam parents remain unknown",
-     "Neither DAR application carries them (S159, S160) and Find a Grave has no parents on her memorial either (S170). Two independent sources are silent, so this needs a different kind of record — Springfield VT town vital records."
+     "Parents (S308)",
+     "Timothy Putnam and Emily Eaton, named on her 1926 death record; she was with them at Springfield in 1850."
     ]
    ],
    "confirm": null,
@@ -7594,14 +7590,26 @@
    "partRefs": [
     53,
     56,
-    58
+    58,
+    77
    ],
-   "parents": [],
+   "parents": [
+    "timothy-putnam-1802",
+    "emily-eaton-putnam"
+   ],
    "sameAs": null,
    "spouses": [
     "charles-elliot-spaulding"
    ],
-   "summary": "Addie Spaulding Cook's mother, born Amantha Putnam in Springfield, Vermont, on 9 September 1837. She married Charles Spaulding in 1856 and had six children, and was widowed in 1890. She died in Proctorsville on 30 May 1926; her own parents are not yet known."
+   "summary": "Addie Spaulding Cook's mother, born Amantha Putnam in Springfield, Vermont, on 9 September 1837. She married Charles Spaulding in 1856 and had six children, and was widowed in 1890. She died in Proctorsville on 30 May 1926. Her parents were Timothy Putnam and Emily Eaton.",
+   "linkNotes": [
+    {
+     "parent": "timothy-putnam-1802 + emily-eaton-putnam",
+     "rule": "1926 death record and 1850 census",
+     "from": "S308",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "pemlia-shufelt-cook": {
    "id": "pemlia-shufelt-cook",
@@ -7906,13 +7914,18 @@
     [
      "The move to Springfield",
      "Born in Cavendish, died in Springfield — the same short hop his son's wife Amantha Putnam made in reverse. The two towns are six miles apart and the family moved between them for three generations."
+    ],
+    [
+     "Parents confirmed (S312)",
+     "His 1879 death record names John Spaulding and Eunice Jones."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    56
+    56,
+    77
    ],
    "parents": [
     "john-spaulding",
@@ -7950,13 +7963,22 @@
     [
      "New surname",
      "SWIFT joins Spaulding, Cook, Putnam, Shufelt, Jones and Dutton as Vermont/Massachusetts surnames entering through Elizabeth Appel's mother's side. Her parentage is not carried on either application."
+    ],
+    [
+     "Death date (S312)",
+     "The state record says 11 December 1880, two days earlier than the DAR date. It names no parents."
+    ],
+    [
+     "Parents, a lead only (S312)",
+     "William Swift was in Cavendish by 1790 and had a son there in 1804. Nothing yet names him as her father."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    56
+    56,
+    77
    ],
    "parents": [],
    "sameAs": null,
@@ -13506,6 +13528,646 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "thomas-putnam-salem": {
+   "id": "thomas-putnam-salem",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Putnam",
+   "branch": "other",
+   "relation": "Seth Putnam's father",
+   "note": "of Salem Village, Massachusetts · d. 1699",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S310)",
+     "Ann Carr, 25 November 1678."
+    ],
+    [
+     "Salem, 1692 (S310)",
+     "He, his wife and their daughter Ann were leading accusers in the witch trials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-carr-putnam"
+   ],
+   "summary": "Sergeant Thomas Putnam of Salem Village married Ann Carr in 1678. The family were leading accusers in the witch trials of 1692. Seth, their youngest, was born three years later.",
+   "linkNotes": []
+  },
+  "ann-carr-putnam": {
+   "id": "ann-carr-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Carr) Putnam",
+   "branch": "other",
+   "relation": "Seth Putnam's mother",
+   "note": "b. 15 Jun 1661, Salisbury, Massachusetts · d. 8 Jun 1699, Salem Village",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, as published (S310)",
+     "George Carr of Salisbury and his wife Elizabeth."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-putnam-salem"
+   ],
+   "summary": "Ann Carr, born at Salisbury in 1661, married Thomas Putnam of Salem Village and died there in 1699, when her son Seth was four.",
+   "linkNotes": []
+  },
+  "seth-putnam-1695": {
+   "id": "seth-putnam-1695",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Seth Putnam",
+   "branch": "other",
+   "relation": "Timothy Putnam (1732-1817)'s father",
+   "note": "b. May 1695, Salem Village, Massachusetts · d. 30 Nov 1775, Charlestown, New Hampshire",
+   "prob": true,
+   "facts": [
+    [
+     "Billerica (S310)",
+     "Bought a farm there in 1719 and raised his family."
+    ],
+    [
+     "The frontier (S310)",
+     "Moved about 1750 to Number Four, now Charlestown. His son Seth had been killed there in 1746. He was one of the first ten members of its church."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [
+    "thomas-putnam-salem",
+    "ann-carr-putnam"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ruth-whipple-putnam"
+   ],
+   "summary": "Seth Putnam was born at Salem Village three years after the witch trials. He farmed at Billerica and then moved to the New Hampshire frontier, where he helped found the church at Charlestown and died in 1775.",
+   "linkNotes": [
+    {
+     "parent": "thomas-putnam-salem + ann-carr-putnam",
+     "rule": "published Putnam history; sister's 1715 will names a brother Seth; probable",
+     "from": "S309",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "ruth-whipple-putnam": {
+   "id": "ruth-whipple-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ruth (Whipple) Putnam",
+   "branch": "other",
+   "relation": "Timothy Putnam (1732-1817)'s mother",
+   "note": "of Billerica, Massachusetts and Charlestown, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Marriage (S309)",
+     "To Seth Putnam, in the Massachusetts marriage indexes."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "seth-putnam-1695"
+   ],
+   "summary": "Ruth Whipple married Seth Putnam and had her children at Billerica between 1719 and 1732.",
+   "linkNotes": []
+  },
+  "timothy-putnam-1732": {
+   "id": "timothy-putnam-1732",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Timothy Putnam",
+   "branch": "other",
+   "relation": "Timothy Putnam (1760-1835)'s father",
+   "note": "b. 25 Dec 1732, Billerica, Massachusetts · d. 14 Jan 1817, Charlestown, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Born (S309)",
+     "25 December 1732, Billerica, to Seth and Ruth."
+    ],
+    [
+     "Buried (S309)",
+     "Charlestown, New Hampshire."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [
+    "seth-putnam-1695",
+    "ruth-whipple-putnam"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "susanna-badger-putnam"
+   ],
+   "summary": "The first of four Timothy Putnams in a row, born on Christmas Day 1732 at Billerica. He raised his family at Charlestown, New Hampshire.",
+   "linkNotes": [
+    {
+     "parent": "seth-putnam-1695 + ruth-whipple-putnam",
+     "rule": "Billerica birth record, 1732",
+     "from": "S309",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "susanna-badger-putnam": {
+   "id": "susanna-badger-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susanna (Badger) Putnam",
+   "branch": "other",
+   "relation": "Timothy Putnam (1760-1835)'s mother",
+   "note": "b. 5 Dec 1731 · d. 7 Apr 1816, Charlestown, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Buried (S309)",
+     "Charlestown; her dates come from Find a Grave."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "timothy-putnam-1732"
+   ],
+   "summary": "Susanna Badger married Timothy Putnam and had at least seven children at Charlestown, New Hampshire.",
+   "linkNotes": []
+  },
+  "timothy-putnam-1760": {
+   "id": "timothy-putnam-1760",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Timothy Putnam",
+   "branch": "other",
+   "relation": "Timothy Putnam (1781-1834)'s father",
+   "note": "b. 4 Oct 1760, Charlestown, New Hampshire · d. 18 May 1835, Charlestown",
+   "prob": false,
+   "facts": [
+    [
+     "Born (S309)",
+     "4 October 1760, Charlestown, to Timothy and Susanna."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [
+    "timothy-putnam-1732",
+    "susanna-badger-putnam"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "sarah-hewitt-putnam"
+   ],
+   "summary": "The second Timothy, born and buried at Charlestown, New Hampshire.",
+   "linkNotes": [
+    {
+     "parent": "timothy-putnam-1732 + susanna-badger-putnam",
+     "rule": "Charlestown birth record, 1760",
+     "from": "S309",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "sarah-hewitt-putnam": {
+   "id": "sarah-hewitt-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Hewitt) Putnam",
+   "branch": "other",
+   "relation": "Timothy Putnam (1781-1834)'s mother",
+   "note": "b. about 1762 · d. 24 Nov 1840, Charlestown, New Hampshire",
+   "prob": true,
+   "facts": [
+    [
+     "Name (S309)",
+     "Sally in her children's birth records; the surname Hewitt is from her Find a Grave entry only."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "timothy-putnam-1760"
+   ],
+   "summary": "Sarah, called Sally, was the mother of Timothy Putnam born at Charlestown in 1781.",
+   "linkNotes": []
+  },
+  "timothy-putnam-1781": {
+   "id": "timothy-putnam-1781",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Timothy Putnam",
+   "branch": "other",
+   "relation": "Timothy Putnam (1802-1887)'s father",
+   "note": "b. 13 Jul 1781, Charlestown, New Hampshire · d. 13 Feb 1834, Ludlow, Vermont",
+   "prob": true,
+   "facts": [
+    [
+     "Born (S309)",
+     "13 July: 1781 in the Charlestown record, 1782 in Ludlow's."
+    ],
+    [
+     "Children (S309)",
+     "At least a dozen in the Ludlow record, 1802 to 1828; one was named Simon Spaulding Putnam."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [
+    "timothy-putnam-1760",
+    "sarah-hewitt-putnam"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "betsey-hall-putnam"
+   ],
+   "summary": "The third Timothy, who left Charlestown, New Hampshire for Ludlow, Vermont and raised a dozen children there.",
+   "linkNotes": [
+    {
+     "parent": "timothy-putnam-1760 + sarah-hewitt-putnam",
+     "rule": "same name, day and month in the Charlestown and Ludlow records, one year apart; probable",
+     "from": "S309",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "betsey-hall-putnam": {
+   "id": "betsey-hall-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Betsey (Hall) Putnam",
+   "branch": "other",
+   "relation": "Timothy Putnam (1802-1887)'s mother",
+   "note": "b. about 1784 · d. 27 Aug 1833, Ludlow, Vermont",
+   "prob": false,
+   "facts": [
+    [
+     "Named as mother (S309)",
+     "Betsey Hall, in her son Timothy's 1887 death record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "timothy-putnam-1781"
+   ],
+   "summary": "Betsey Hall married Timothy Putnam and had a dozen children at Ludlow, Vermont. She died six months before him.",
+   "linkNotes": []
+  },
+  "timothy-putnam-1802": {
+   "id": "timothy-putnam-1802",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Timothy Putnam",
+   "branch": "other",
+   "relation": "Amantha Putnam Spaulding's father",
+   "note": "b. 28 Aug 1802, Ludlow, Vermont or Charlestown, New Hampshire · d. 16 Apr 1887, Springfield, Vermont",
+   "prob": false,
+   "facts": [
+    [
+     "Birthplace (S309)",
+     "Entered at Ludlow; his death record says Charlestown."
+    ],
+    [
+     "1850 (S308)",
+     "At Springfield with Emily and their children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [
+    "timothy-putnam-1781",
+    "betsey-hall-putnam"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "emily-eaton-putnam"
+   ],
+   "summary": "The fourth Timothy Putnam in a row. He raised his family at Springfield, Vermont and died there in 1887.",
+   "linkNotes": [
+    {
+     "parent": "timothy-putnam-1781 + betsey-hall-putnam",
+     "rule": "1802 Ludlow record and 1887 death record name both parents",
+     "from": "S309",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "benjamin-eaton-ashby": {
+   "id": "benjamin-eaton-ashby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benjamin Eaton",
+   "branch": "other",
+   "relation": "Asa Eaton's father",
+   "note": "of Ashby, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S311)",
+     "Asa 1785, Aaron 1790, John 1792 and Polly 1794, all born at Ashby."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "lydia-eaton-ashby"
+   ],
+   "summary": "Benjamin Eaton and his wife Lydia had their children at Ashby, Massachusetts.",
+   "linkNotes": []
+  },
+  "lydia-eaton-ashby": {
+   "id": "lydia-eaton-ashby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lydia Eaton",
+   "branch": "other",
+   "relation": "Asa Eaton's mother",
+   "note": "of Ashby, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S311)",
+     "Not found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "benjamin-eaton-ashby"
+   ],
+   "summary": "Lydia was the wife of Benjamin Eaton of Ashby. Her maiden name is not known.",
+   "linkNotes": []
+  },
+  "oliver-marble-stow": {
+   "id": "oliver-marble-stow",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Oliver Marble",
+   "branch": "other",
+   "relation": "Deborah Marble Eaton's father",
+   "note": "b. 15 Sep 1755, Stow, Massachusetts · d. 1825, buried Ashburnham",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S311)",
+     "Asa and Hannah Marble, in the Stow birth record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "deborah-bailey-marble"
+   ],
+   "summary": "Oliver Marble was born at Stow in 1755 and is buried at Ashburnham, Massachusetts.",
+   "linkNotes": []
+  },
+  "deborah-bailey-marble": {
+   "id": "deborah-bailey-marble",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deborah (Bailey) Marble",
+   "branch": "other",
+   "relation": "Deborah Marble Eaton's mother",
+   "note": "of Stow, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S311)",
+     "Bailey, also spelled Baily and Bayley."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "oliver-marble-stow"
+   ],
+   "summary": "Deborah Bailey married Oliver Marble of Stow.",
+   "linkNotes": []
+  },
+  "asa-eaton": {
+   "id": "asa-eaton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Asa Eaton",
+   "branch": "other",
+   "relation": "Emily Eaton Putnam's father",
+   "note": "b. 29 Nov 1785, Ashby, Massachusetts · d. Aug 1866, Springfield, Vermont",
+   "prob": false,
+   "facts": [
+    [
+     "Died (S311)",
+     "17 August 1866 on his grave, 28 August in one town entry."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [
+    "benjamin-eaton-ashby",
+    "lydia-eaton-ashby"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "deborah-marble-eaton"
+   ],
+   "summary": "Asa Eaton was born at Ashby, Massachusetts, and lived with his wife Deborah at Springfield, Vermont.",
+   "linkNotes": [
+    {
+     "parent": "benjamin-eaton-ashby + lydia-eaton-ashby",
+     "rule": "Ashby birth record and 1866 death record",
+     "from": "S311",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "deborah-marble-eaton": {
+   "id": "deborah-marble-eaton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deborah (Marble) Eaton",
+   "branch": "other",
+   "relation": "Emily Eaton Putnam's mother",
+   "note": "b. 6 Aug 1785, Stow, Massachusetts · d. 22 Feb 1869, Springfield, Vermont",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S311)",
+     "Emily, Arvilla, Mary, John P. and Tila are named in Vermont and New Hampshire records."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [
+    "oliver-marble-stow",
+    "deborah-bailey-marble"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "asa-eaton"
+   ],
+   "summary": "Deborah Marble was born at Stow, Massachusetts and died at Springfield, Vermont in 1869, aged 83.",
+   "linkNotes": [
+    {
+     "parent": "oliver-marble-stow + deborah-bailey-marble",
+     "rule": "Stow birth record and 1869 death record",
+     "from": "S311",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "emily-eaton-putnam": {
+   "id": "emily-eaton-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Emily (Eaton) Putnam",
+   "branch": "other",
+   "relation": "Amantha Putnam Spaulding's mother",
+   "note": "b. about 1808, New Ipswich, New Hampshire · d. 30 Jan 1883, Springfield, Vermont",
+   "prob": false,
+   "facts": [
+    [
+     "Birthplace (S311)",
+     "Her death record says New Ipswich, which is in New Hampshire, next to Ashby; it is written there as Massachusetts."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    77
+   ],
+   "parents": [
+    "asa-eaton",
+    "deborah-marble-eaton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "timothy-putnam-1802"
+   ],
+   "summary": "Emily Eaton married Timothy Putnam and raised a large family at Springfield, Vermont. She died in 1883.",
+   "linkNotes": [
+    {
+     "parent": "asa-eaton + deborah-marble-eaton",
+     "rule": "1883 death record",
+     "from": "S311",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -18595,6 +19257,107 @@
    ],
    "url": null,
    "num": 307
+  },
+  "S308": {
+   "person": "Timothy Putnam (1802-1887) and Emily Eaton (d. 1883), parents of Amantha (Putnam) Spaulding",
+   "relatedPerson": "Amantha (Putnam) Spaulding; Timothy Putnam (1802-1887); Emily (Eaton) Putnam",
+   "clue": "Amantha's Vermont death record of 30 May 1926 names her parents as Timothy Putnam and Emily Eaton. In 1850 she was 12, at Springfield, Vermont, with Timothy, 48, Emily, 42, and brothers and sisters Timothy M., Arvella, Adelaide, Amine, Tyla and Lydia. In 1880 Amantha's daughter Alice was staying with Timothy and Emily.",
+   "type": "Vermont vital records and U.S. censuses (indexes read)",
+   "citation": "Death https://www.familysearch.org/ark:/61903/1:1:KN9G-FZZ ; 1850 https://www.familysearch.org/ark:/61903/1:1:MC2V-YJ5 ; 1880 https://www.familysearch.org/ark:/61903/1:1:M8WK-9TQ ; marriage of Timothy Putnam and Emily Eaton https://www.familysearch.org/ark:/61903/1:1:XFJY-Z2C . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Answers the question left open by S159, S160 and S170, where neither DAR application nor Find a Grave named her parents.",
+   "personRefs": [
+    "amantha-putnam-spaulding",
+    "timothy-putnam-1802",
+    "emily-eaton-putnam"
+   ],
+   "url": null,
+   "num": 308
+  },
+  "S309": {
+   "person": "The Putnams from Springfield, Vermont back to Charlestown, New Hampshire and Billerica, Massachusetts",
+   "relatedPerson": "Timothy Putnam (1802-1887); Timothy Putnam (1781-1834); Timothy Putnam (1760-1835); Timothy Putnam (1732-1817); Seth Putnam (1695-1775)",
+   "clue": "Four Timothy Putnams in a row. Timothy, born 28 August 1802, is in the Ludlow, Vermont town record as son of Timothy and Betsey; his 1887 death record names his parents as Timothy Putnam and Betsey Hall. That father died at Ludlow on 13 February 1834, aged 52, and Ludlow records his own birth as 13 July 1782. Charlestown, New Hampshire records a Timothy born 13 July 1781 to Timothy and Sally Putnam. Charlestown also records that father's birth, 4 October 1760, to Timothy and Susanna. Billerica, Massachusetts records the eldest Timothy's birth, 25 December 1732, to Seth and Ruth Putnam.",
+   "type": "Town birth and death records, Find a Grave index (indexes read)",
+   "citation": "1802 birth https://www.familysearch.org/ark:/61903/1:1:V8MG-5D2 ; 1887 death https://www.familysearch.org/ark:/61903/1:1:QPQ6-RM3N ; 1834 death https://www.familysearch.org/ark:/61903/1:1:V8MG-5DF ; 1782 birth https://www.familysearch.org/ark:/61903/1:1:V8MG-5DJ ; 1781 birth https://www.familysearch.org/ark:/61903/1:1:FLP3-R25 ; 1760 birth https://www.familysearch.org/ark:/61903/1:1:FLP3-RLW ; 1732 birth https://www.familysearch.org/ark:/61903/1:1:F4VH-5WL ; Betsey's death https://www.familysearch.org/ark:/61903/1:1:V8MG-R64 ; graves https://www.familysearch.org/ark:/61903/1:1:QVLS-W6XZ , https://www.familysearch.org/ark:/61903/1:1:QVLS-W6XH , https://www.familysearch.org/ark:/61903/1:1:Q2B1-LGSR , https://www.familysearch.org/ark:/61903/1:1:Q2B1-LGS9 , https://www.familysearch.org/ark:/61903/1:1:QVLV-WK2X . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The step from Ludlow to Charlestown rests on the same name, day and month with the year one apart, so it is probable, not proven. The 1887 death record gives Charlestown as Timothy's birthplace, which supports it. Seth's marriage to Ruth Whipple is in the Massachusetts marriage indexes (FHYK-8BQ).",
+   "personRefs": [
+    "timothy-putnam-1802",
+    "timothy-putnam-1781",
+    "betsey-hall-putnam",
+    "timothy-putnam-1760",
+    "sarah-hewitt-putnam",
+    "timothy-putnam-1732",
+    "susanna-badger-putnam",
+    "seth-putnam-1695",
+    "ruth-whipple-putnam"
+   ],
+   "url": null,
+   "num": 309
+  },
+  "S310": {
+   "person": "Seth Putnam of Charlestown as the youngest child of Sergeant Thomas Putnam and Ann Carr of Salem Village",
+   "relatedPerson": "Seth Putnam (1695-1775); Thomas Putnam; Ann (Carr) Putnam",
+   "clue": "The published Putnam family history makes Seth, born at Salem Village in May 1695, the youngest child of Sergeant Thomas Putnam and Ann Carr, and follows him to Billerica and then, about 1750, to Number Four, now Charlestown, New Hampshire. The 1715 will of his sister Ann names a brother Seth. Thomas, his wife Ann and that daughter Ann were leading accusers in the Salem witch trials of 1692; the daughter made a public confession in 1706.",
+   "type": "Published family history quoted on a genealogy website",
+   "citation": "Pane-Joyce Genealogy, https://mathcs.clarku.edu/~djoyce/gen/report/rr07/rr07_160.html and https://mathcs.clarku.edu/~djoyce/gen/report/rr03/rr03_328.html , quoting A History of the Putnam Family. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "A compiled history, not an original record. No birth record for Seth himself was found in the index; the births of seven older children of Thomas Putnam and Ann Carr are there.",
+   "personRefs": [
+    "seth-putnam-1695",
+    "thomas-putnam-salem",
+    "ann-carr-putnam"
+   ],
+   "url": null,
+   "num": 310
+  },
+  "S311": {
+   "person": "Asa Eaton (1785-1866) and Deborah Marble (1785-1869) of Springfield, Vermont, and their parents",
+   "relatedPerson": "Emily (Eaton) Putnam; Asa Eaton; Deborah (Marble) Eaton; Benjamin Eaton; Lydia Eaton; Oliver Marble; Deborah Marble",
+   "clue": "Emily Putnam's 1883 death record names her parents as Asa Eaton and Deborah Marble. Asa was born at Ashby, Massachusetts on 29 November 1785, son of Benjamin and Lydia, and his 1866 death record gives the same parents. Deborah was born at Stow, Massachusetts on 6 August 1785, daughter of Oliver and Deborah, and her 1869 death record names Oliver Marble as her father.",
+   "type": "Massachusetts and Vermont vital records (indexes read)",
+   "citation": "Emily's death https://www.familysearch.org/ark:/61903/1:1:XF74-T6X ; Asa's birth https://www.familysearch.org/ark:/61903/1:1:F4GY-FZ4 and death https://www.familysearch.org/ark:/61903/1:1:XFVW-KLD ; Deborah's birth https://www.familysearch.org/ark:/61903/1:1:FHV2-MYD and death https://www.familysearch.org/ark:/61903/1:1:XFJY-ZQ3 ; Oliver Marble's birth https://www.familysearch.org/ark:/61903/1:1:FHV2-MBF . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Asa's death is entered as both 17 and 28 August 1866. Oliver Marble's marriage indexes give his wife's maiden name as Bailey, spelled several ways. A Benjamin Eaton married a Lydia Ireland in Massachusetts, but nothing yet ties that couple to Ashby.",
+   "personRefs": [
+    "emily-eaton-putnam",
+    "asa-eaton",
+    "deborah-marble-eaton",
+    "benjamin-eaton-ashby",
+    "lydia-eaton-ashby",
+    "oliver-marble-stow",
+    "deborah-bailey-marble"
+   ],
+   "url": null,
+   "num": 311
+  },
+  "S312": {
+   "person": "Vermont death records of Nathaniel Spaulding (1879) and Anna (Swift) Spaulding (1880)",
+   "relatedPerson": "Nathaniel Spaulding; Anna (Swift) Spaulding; John Spaulding; Eunice (Jones) Spaulding",
+   "clue": "Nathaniel's record, 1 January 1879 at 77 years 2 months 24 days, names his parents as John Spaulding and Eunice Jones, agreeing with the DAR applications. Anna's gives 11 December 1880, at 78 years 1 month 24 days, and no parents; the DAR date is 13 December.",
+   "type": "Vermont vital records (indexes read)",
+   "citation": "Nathaniel https://www.familysearch.org/ark:/61903/1:1:XF7T-NBK ; Anna https://www.familysearch.org/ark:/61903/1:1:XF7T-XZG . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Anna Swift's parents are still open. Two Swift households fit Cavendish: William, there by 1790, whose son Solon was born in 1804, and John, there from 1810. William suits an 1802 birth better, but no record names him as her father.",
+   "personRefs": [
+    "nathaniel-spaulding",
+    "anna-swift-spaulding",
+    "john-spaulding",
+    "eunice-jones-spaulding"
+   ],
+   "url": null,
+   "num": 312
   }
  },
  "businesses": {
@@ -20088,6 +20851,42 @@
     "mary-oconnell-relihan"
    ],
    "summary": "Frank Oliver Lang Sr. of Bridgeport was very probably the son of another Frank Oliver Lang (1881-1933) and Agnes Weinsheimer (1884-1921) of Manhattan. Their marriage record names their parents: William Lang and Maria Hughes, and John P. Weinsheimer and Frederika Bessner (S306).\n\nA correction: the death of 2 November 1972 shown for Mary (O'Connell) Relihan belongs to another woman of the same maiden name, so it has been taken off her card (S307)."
+  },
+  "77": {
+   "number": 77,
+   "date": "2026-12-28",
+   "title": "The Putnams go back to Salem Village",
+   "sourceRefs": [
+    "S308",
+    "S309",
+    "S310",
+    "S311",
+    "S312"
+   ],
+   "personRefs": [
+    "amantha-putnam-spaulding",
+    "thomas-putnam-salem",
+    "ann-carr-putnam",
+    "seth-putnam-1695",
+    "ruth-whipple-putnam",
+    "timothy-putnam-1732",
+    "susanna-badger-putnam",
+    "timothy-putnam-1760",
+    "sarah-hewitt-putnam",
+    "timothy-putnam-1781",
+    "betsey-hall-putnam",
+    "timothy-putnam-1802",
+    "benjamin-eaton-ashby",
+    "lydia-eaton-ashby",
+    "oliver-marble-stow",
+    "deborah-bailey-marble",
+    "asa-eaton",
+    "deborah-marble-eaton",
+    "emily-eaton-putnam",
+    "nathaniel-spaulding",
+    "anna-swift-spaulding"
+   ],
+   "summary": "Amantha Putnam Spaulding's parents are found: Timothy Putnam and Emily Eaton of Springfield, Vermont (S308). Behind her father are three more Timothy Putnams, then Seth Putnam, who left Billerica, Massachusetts for the New Hampshire frontier (S309). The published family history makes Seth the youngest child of Thomas and Ann Putnam of Salem Village, leading accusers in the witch trials of 1692 (S310). Two steps are probable, not proven: Ludlow back to Charlestown, and Seth back to Salem.\n\nHer mother's side runs through Asa Eaton of Ashby and Deborah Marble of Stow, Massachusetts (S311)."
   }
  }
 }
