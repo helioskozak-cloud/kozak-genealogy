@@ -650,7 +650,7 @@
     ],
     [
      "Birth year question (S212)",
-     "Aged 24 years 11 months on 20 Sep 1917 = born about 22 Sep 1892. Our date, 22 Sep 1893, came from an index; the day and month match, the year is one off. Open until a primary record (WWII draft card, naturalization) settles it."
+     "Aged 24 years 11 months on 20 Sep 1917 = born about 22 Sep 1892. Our date, 22 Sep 1893, came from an index; the day and month match, the year is one off. Settled: his 1918 citizenship petition and 1942 draft card both say 22 September 1893."
     ],
     [
      "A cousin's wedding, 1920 (S213)",
@@ -722,11 +722,15 @@
     ],
     [
      "A citizen by 1929 (S478)",
-     "A note on his father's 1929 passenger list appears to say so. The citizenship paper itself has not been found."
+     "A note on his father's 1929 passenger list says so, and his 1918 petition confirms it (S486)."
     ],
     [
-     "Citizenship paper not found yet (S484)",
-     "It should date from before August 1929 and would name his birthplace and his arrival. It is not in the New London County papers that can be searched by text."
+     "Connecticut citizenship search (S484)",
+     "No paper was found in New London County, because he had become a citizen in New York (S486)."
+    ],
+    [
+     "Citizen, 11 December 1918 (S486)",
+     "He became an American citizen while serving as a private in the U.S. Guards at Jersey City. His captain swore to his 'excellent service and good conduct'. His signature is on the petition: 'Mikolaj Kozak'."
     ]
    ],
    "confirm": null,
@@ -764,7 +768,7 @@
     "john-kozak-wilno"
    ],
    "sameAs": null,
-   "summary": "Nicholas (Mikolaj) Kozak was born on 22 September 1893 at Downary, a village of Kozaks in the Wilno country, now in Belarus. He landed at New York in April 1914 and joined his uncle Michael Woroniuk in Norwich, Connecticut. He was drafted from Greeneville in 1917 and served in the U.S. Army at home until January 1919. He married Anna Byczkowska in 1922 and raised a family on Golden Street, where his widowed father John joined them in 1929. He belonged to the Polish community around Divine Providence church and died on 8 March 1950.",
+   "summary": "Nicholas (Mikolaj) Kozak was born on 22 September 1893 at Downary, a village of Kozaks in the Wilno country, now in Belarus. He landed at New York in April 1914 and joined his uncle Michael Woroniuk in Norwich, Connecticut. He was drafted from Greeneville in 1917 and served in the U.S. Army at home until January 1919. He became an American citizen in uniform, on 11 December 1918. He married Anna Byczkowska in 1922 and raised a family on Golden Street, where his widowed father John joined them in 1929. He belonged to the Polish community around Divine Providence church and died on 8 March 1950.",
    "altNames": [
     "Micholaj Kozak",
     "Mikolaj Kozak",
@@ -49868,7 +49872,7 @@
    "date": "2026-12-29",
    "confidenceClass": "cp",
    "confidence": "Possible",
-   "notes": "The machine reading misses many handwritten names, so this does not show that no file exists. The federal court at Hartford is another place it could be.",
+   "notes": "The machine reading misses many handwritten names, so this does not show that no file exists. The federal court at Hartford is another place it could be. Later the same morning the paper was found in New York (S486).",
    "personRefs": [
     "grant-12"
    ],
@@ -49891,6 +49895,22 @@
    ],
    "url": null,
    "num": 485
+  },
+  "S486": {
+   "person": "Mikolaj Kozak becomes a citizen in uniform, New York, December 1918",
+   "relatedPerson": "Nicholas (Mikolaj) Kozak",
+   "clue": "Mikolaj Kozak, a private in Company D, 1st Battalion, U.S. Guards, at Jersey City, petitioned the Supreme Court in New York to become a citizen in December 1918. He gave his birth as 22 September 1893 and his arrival in the United States as 21 April 1914. He was not married. The petition is number 81256, and certificate of naturalization 921705 was issued on 11 December 1918. He signed his name twice, 'Mikolaj Kozak'. Two men of his own company vouched for him: Captain Robert L. Eaton and Emanuel Vinokoroff. They had known him since 1 May 1918 and swore to his 'excellent service and good conduct'.",
+   "type": "Petition for naturalization, page image read",
+   "citation": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9M8-KJ3P ; index entry https://www.familysearch.org/ark:/61903/1:1:QP8K-T7LD . New York, County Naturalization Records, petitions 1918, volume 328. Free FamilySearch sign-in. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The identity is firm: the birth date matches his 1942 draft card (S216), the arrival is within a day of his passenger list (S248), and the company matches his Army record (S212). The handwritten birthplace is hard to read; an indexer took it as 'Porto Villva, Russia', which may stand for Wilna. The examiner's date on the form is 12 December, a day after the certificate date. It was filed under an Army law of May 1918 for soldiers who were not yet citizens. The petition names no parents. This answers the search recorded in S484, which had looked in Connecticut.",
+   "personRefs": [
+    "grant-12"
+   ],
+   "url": null,
+   "num": 486
   }
  },
  "businesses": {
