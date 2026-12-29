@@ -2674,7 +2674,8 @@
     3,
     33,
     42,
-    43
+    43,
+    83
    ],
    "openQuestions": [
     {
@@ -2833,12 +2834,18 @@
     [
      "Probably of Duagh parish, north Kerry (S282)",
      "A son Patrick, of James Relihan and Mary Connor, was baptized at Duagh on 10 February 1849."
+    ],
+    [
+     "Possible kin in Connecticut (S340)",
+     "Relihans from Duagh settled at Norfolk, Connecticut before 1871. How they were related is not known."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    83
+   ],
    "parents": [],
    "sameAs": null,
    "summary": "Lived in County Kerry, Ireland. Husband of Mary O'Connor and father of Maurice Relihan, who emigrated to Connecticut.",
@@ -4940,6 +4947,10 @@
     [
      "1950 (S297)",
      "Widowed, 52, living at 197 Hawkins Street, Derby, with her two sons and working as an assembler in a tack shop."
+    ],
+    [
+     "Possible parents (S341)",
+     "Two families are being weighed; neither is proved."
     ]
    ],
    "confirm": null,
@@ -4947,7 +4958,8 @@
    "childGroupInfo": null,
    "partRefs": [
     73,
-    76
+    76,
+    83
    ],
    "parents": [],
    "sameAs": null,
@@ -9218,13 +9230,24 @@
    "childGroupInfo": null,
    "partRefs": [
     61,
-    79
+    79,
+    83
    ],
-   "parents": [],
+   "parents": [
+    "demcak-jastreb-father"
+   ],
    "sameAs": null,
    "summary": "Born 20 September 1891 in Jastreb, a Slovak village of the Kingdom of Hungary. He sailed from Hamburg on the President Lincoln and landed at New York on 15 June 1911 as Gyorgy Dembciak. He married Helen Kosch, from the same village, at Bridgeport on 31 May 1914 and raised five children there, at St. John the Baptist Carpatho-Russian Greek Catholic church. He became a citizen in the 1930s and died in Bridgeport on 24 January 1977, aged 85.",
    "spouses": [
     "helen-kosch-demchak"
+   ],
+   "linkNotes": [
+    {
+     "parent": "demcak-jastreb-father",
+     "rule": "his own ship list",
+     "from": "S338",
+     "added": "2026-12-28"
+    }
    ]
   },
   "helen-kosch-demchak": {
@@ -9287,9 +9310,12 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    61
+    61,
+    83
    ],
-   "parents": [],
+   "parents": [
+    "mihal-kosc"
+   ],
    "sameAs": null,
    "summary": "Born Helen (Ilona) Kosch in Jastreb, a Slovak village of the Kingdom of Hungary, on 12 May 1894, the daughter of Mihal Kosc. She came to America at 18 in August 1912 and married George Demchak, from the same village, at Bridgeport on 31 May 1914. She died at home at 388 Kent Avenue, Bridgeport, on 23 January 1966, aged 71.",
    "spouses": [
@@ -9297,6 +9323,14 @@
    ],
    "altNames": [
     "Helen Kotch"
+   ],
+   "linkNotes": [
+    {
+     "parent": "mihal-kosc",
+     "rule": "her probable ship list",
+     "from": "S338",
+     "added": "2026-12-28"
+    }
    ]
   },
   "helen-semanchik-demchak": {
@@ -12293,7 +12327,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    70
+    70,
+    83
    ],
    "parents": [],
    "sameAs": null,
@@ -12307,7 +12342,7 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Anna (Annie) Cikatz",
+   "name": "Anna (Ostroski) Cikatz",
    "branch": "kozak",
    "relation": "Chester Cikatz's mother",
    "note": "b. 16 Mar 1892, Russia · d. 1948, Southington CT (S285)",
@@ -12318,19 +12353,24 @@
      "16 March 1892, Russia (her husband's 1918 naturalization petition, S285)."
     ],
     [
-     "Maiden name (probable)",
-     "Ostroski, from Find a Grave; not yet on a record (S285)."
+     "Maiden name (S339)",
+     "Ostroski, confirmed by a Social Security record and her daughter's obituary."
     ],
     [
      "Died",
      "1948; buried in Southington (Find a Grave, S285)."
+    ],
+    [
+     "Later marriage (S339)",
+     "Probably, to a man named Sorokowski, after Peter died in 1927. She died on 19 March 1948."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    70
+    70,
+    83
    ],
    "parents": [],
    "sameAs": null,
@@ -18742,6 +18782,100 @@
    ],
    "summary": "Ann Hawkins married Matthew Whipple in 1622.",
    "linkNotes": []
+  },
+  "demcak-jastreb-father": {
+   "id": "demcak-jastreb-father",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Demčak (first name unclear)",
+   "branch": "kozak",
+   "relation": "George Demchak Sr.'s father",
+   "note": "of Jastreb, Kingdom of Hungary · living in 1911",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S338)",
+     "On his son's 1911 ship list, as 'Piorej D.' or 'Diorej D.'"
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    83
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "George Demchak's father was still in Jastreb when his son left for America in 1911. The clerk's spelling of his first name is hard to read.",
+   "linkNotes": []
+  },
+  "mihal-kosc": {
+   "id": "mihal-kosc",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mihal Kosc",
+   "branch": "kozak",
+   "relation": "Helen Kosch Demchak's father",
+   "note": "of Jastreb, Kingdom of Hungary · living in 1912",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S338)",
+     "On his daughter's 1912 ship list."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    83
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Mihal Kosc was living in Jastreb when his daughter Ilona, called Helen in America, left for Bridgeport in 1912.",
+   "linkNotes": []
+  },
+  "wanda-cikatz-laribee": {
+   "id": "wanda-cikatz-laribee",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Wanda Elizabeth (Cikatz) Laribee",
+   "branch": "kozak",
+   "relation": "Chester P. Cikatz's sister",
+   "note": "b. 5 Jun 1924, Southington, Connecticut · d. 5 Jun 2011, Southington",
+   "prob": false,
+   "facts": [
+    [
+     "1930 census (S339)",
+     "At Southington with her widowed mother."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    83
+   ],
+   "parents": [
+    "peter-cikatz",
+    "anna-cikatz"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Wanda Cikatz grew up in Southington, Connecticut, and lost her father when she was three. She died there on her 87th birthday.",
+   "linkNotes": [
+    {
+     "parent": "peter-cikatz + anna-cikatz",
+     "rule": "her obituary names both parents",
+     "from": "S339",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -24479,6 +24613,76 @@
    ],
    "url": null,
    "num": 337
+  },
+  "S338": {
+   "person": "Fathers in Jastreb: the ship lists of George Demchak, Helen Kosch and Anna Demchak",
+   "relatedPerson": "George Michael Demchak Sr.; Helen (Kosch) Demchak; Anna (Demchak) Semanchik; Julia Demcak",
+   "clue": "George's 1911 ship list was read from the image. The clerk wrote his father as 'Piorej D.' or 'Diorej D.', of Jastreb. The name may be György (George) written by ear. Helen's 1912 list names her father as Mihal Kosc of Jastreb. An Anna indexed as Danczak, 19, of Jastreb, landed on 18 March 1913 bound for Bridgeport; her father was Misko Demczak and her sister was Ilona.",
+   "type": "Ship list images and index, New York",
+   "citation": "George https://www.familysearch.org/ark:/61903/1:1:JJ21-JZ5 ; Helen https://www.familysearch.org/ark:/61903/1:1:JJ1F-GTP ; Anna https://www.familysearch.org/ark:/61903/1:1:JNB5-52G . FamilySearch, New York, Passenger Arrival Lists (Ellis Island). Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "George's own naturalization paper confirms his ship and date, so this is his father, but the first name is unclear. If the 1913 Anna is the later Anna Semanchik, she had a different father from Julia Demcak, whose father was Jurko. More than one Demčak family lived in the village, so Anna and Julia are not linked.",
+   "personRefs": [
+    "george-demchak-sr",
+    "helen-kosch-demchak",
+    "demcak-jastreb-father",
+    "mihal-kosc"
+   ],
+   "url": null,
+   "num": 338
+  },
+  "S339": {
+   "person": "Anna (Ostroski) Cikatz's maiden name, and her daughter Wanda Laribee",
+   "relatedPerson": "Anna (Ostroski) Cikatz; Peter Cikatz; Wanda (Cikatz) Laribee",
+   "clue": "A Social Security claim index lists Anna Ostroski Cikatz Sorokowski, born in Poland 1 November 1887, died 19 March 1948. Wanda Elizabeth (Cikatz) Laribee, born at Southington 5 June 1924, died there 5 June 2011; her obituary index names her parents as Peter Cikatz and Ann Ostroski. Wanda is with Annie Cikatz at Southington in the 1930 census.",
+   "type": "Social Security claim index, obituary index and census",
+   "citation": "Anna https://www.familysearch.org/ark:/61903/1:1:6KMX-N63Y ; Wanda https://www.familysearch.org/ark:/61903/1:1:QK54-D967 ; 1930 census https://www.familysearch.org/ark:/61903/1:1:XMPT-4H8 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Anna's husband Peter died in 1927, and the third surname points to a second marriage. Her birth is given as 1887 here and as 1892 in Peter's papers. No marriage of Peter and Anna was found.",
+   "personRefs": [
+    "anna-cikatz",
+    "peter-cikatz",
+    "wanda-cikatz-laribee"
+   ],
+   "url": null,
+   "num": 339
+  },
+  "S340": {
+   "person": "The Relihans of Norfolk, Connecticut, from the parish of Duagh",
+   "relatedPerson": "Michael Relihan; Mary Relihan; John Relihan; Mary Cahill; Maurice Relihan",
+   "clue": "The gravestone of Michael Relihan at Norfolk, Litchfield County, says he was of the parish of Duagh, County Kerry. He died on 6 or 7 April 1871, aged in his thirties. Mrs. Mary Relihan, 64, died there in August 1875. John Relihan (1842-1922) and Mary Cahill raised a large family in the town. Duagh is also the probable home parish of Maurice Relihan's parents.",
+   "type": "Find a Grave memorials, town deaths index and census",
+   "citation": "Michael https://www.findagrave.com/memorial/127005378 and https://www.familysearch.org/ark:/61903/1:1:F7K5-4PF ; Mary https://www.findagrave.com/memorial/127005280 ; John https://www.findagrave.com/memorial/46403152 ; Mary Cahill https://www.familysearch.org/ark:/61903/1:1:F7K5-F2V ; 1870 census https://www.familysearch.org/ark:/61903/1:1:MN76-9C5 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "A lead, not a proved relation. Duagh had two couples who could fit: James Relihan and Mary Connor, Maurice's parents, and a Maurice Relihan with a wife of the same name, whose son Michael was baptized in 1835 (S282). This Michael's age fits the second couple. John's 1922 death record should name his parents and is the next thing to read.",
+   "personRefs": [
+    "tpr-6",
+    "tpr-4"
+   ],
+   "url": null,
+   "num": 340
+  },
+  "S341": {
+   "person": "Leads for Mary O'Connell Relihan and Thomas J. McNamara",
+   "relatedPerson": "Mary (O'Connell) Relihan; Thomas J. McNamara",
+   "clue": "Two girls could be Mary O'Connell, who was 52 in 1950. One was born about 1898, daughter of Jennie (McKone) O'Connell, a widow in New Haven County in 1920. The other was Mary A., born at Ansonia in March 1900 to James and Mary. Separately, a Thomas J. McNamara (1858-1936) is buried at Stratford.",
+   "type": "Census indexes and Find a Grave",
+   "citation": "1920 census https://www.familysearch.org/ark:/61903/1:1:MCN5-FQC ; 1900 census https://www.familysearch.org/ark:/61903/1:1:M979-XB8 ; Thomas https://www.findagrave.com/memorial/182765037 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The first girl fits the 1950 age better. Neither is linked. Mary's 1926 marriage record at Ansonia would name her parents. FamilySearch's index of Connecticut town records does not appear to cover Ansonia or Bridgeport for these years.",
+   "personRefs": [
+    "mary-oconnell-relihan"
+   ],
+   "url": null,
+   "num": 341
   }
  },
  "businesses": {
@@ -26253,6 +26457,30 @@
     "lydia-eaton-ashby"
    ],
    "summary": "Edward and Margaret Relihan of Hartford are the probable parents of James J. Relihan (S334). David Skerry's father James is buried at Liverpool, Nova Scotia, and Jane Salls's parents lie at Clarenceville, Quebec (S335). William and Sarah Brittain of Saint John fit William Craft Brittain and Sarah Theall, whose family left New Jersey for New Brunswick (S336). The Fletcher, Stevens, Warren and Hildreth lines behind the Spauldings reach the first English settlers of Chelmsford, Massachusetts (S337).\n\nThese all rest on family links made by Find a Grave contributors, so each is marked probable."
+  },
+  "83": {
+   "number": 83,
+   "date": "2026-12-28",
+   "title": "Fathers in Jastreb, and Duagh Relihans in Connecticut",
+   "sourceRefs": [
+    "S338",
+    "S339",
+    "S340",
+    "S341"
+   ],
+   "personRefs": [
+    "anna-cikatz",
+    "demcak-jastreb-father",
+    "george-demchak-sr",
+    "helen-kosch-demchak",
+    "mary-oconnell-relihan",
+    "mihal-kosc",
+    "peter-cikatz",
+    "tpr-4",
+    "tpr-6",
+    "wanda-cikatz-laribee"
+   ],
+   "summary": "Ship lists name Helen Kosch's father, Mihal, and give an unclear first name for George Demchak's father (S338). Anna Cikatz's maiden name, Ostroski, is now confirmed, and her daughter Wanda joins the tree (S339).\n\nA gravestone at Norfolk, Connecticut names the parish of Duagh, where Maurice Relihan's family probably came from (S340). Two possible families for Mary O'Connell are noted (S341)."
   }
  }
 }
