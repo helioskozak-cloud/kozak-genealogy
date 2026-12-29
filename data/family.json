@@ -20268,7 +20268,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    99
    ],
    "parents": [],
    "sameAs": null,
@@ -20296,7 +20297,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    99
    ],
    "parents": [
     "daniel-duval"
@@ -20335,15 +20337,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    99
    ],
-   "parents": [],
+   "parents": [
+    "william-claiborne-romancoke",
+    "elizabeth-whitehead-claiborne"
+   ],
    "sameAs": null,
    "spouses": [
     "samuel-duval"
    ],
    "summary": "Lucy Claiborne married Samuel DuVal in the 1740s.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-claiborne-romancoke + elizabeth-whitehead-claiborne",
+     "rule": "published genealogy and memorial; probable",
+     "from": "S383",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "nathaniel-pope-1729": {
    "id": "nathaniel-pope-1729",
@@ -20359,21 +20372,35 @@
     [
      "Father, by his memorial (S346)",
      "John Pope (about 1695-1735)."
+    ],
+    [
+     "Washington connection (S382)",
+     "A probable third cousin of George Washington."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    99
    ],
-   "parents": [],
+   "parents": [
+    "john-pope-1695"
+   ],
    "sameAs": null,
    "spouses": [
     "lucy-fox-pope"
    ],
    "summary": "Nathaniel Pope lived in Louisa County, Virginia.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-pope-1695",
+     "rule": "linked memorials; probable",
+     "from": "S382",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "lucy-fox-pope": {
    "id": "lucy-fox-pope",
@@ -20395,7 +20422,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    99
    ],
    "parents": [],
    "sameAs": null,
@@ -20425,7 +20453,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    99
    ],
    "parents": [
     "nathaniel-pope-1729",
@@ -20465,7 +20494,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    85
+    85,
+    99
    ],
    "parents": [
     "samuel-duval",
@@ -27053,6 +27083,382 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "nathaniel-pope-immigrant": {
+   "id": "nathaniel-pope-immigrant",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lt. Col. Nathaniel Pope",
+   "branch": "hort",
+   "relation": "Nathaniel Pope (1640)'s father",
+   "note": "b. England · d. about 1660, Westmoreland County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S382)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Nathaniel Pope was in Maryland by 1646 and settled at Pope's Creek, Virginia. His daughter Anne was George Washington's great-grandmother.",
+   "linkNotes": []
+  },
+  "nathaniel-pope-1640": {
+   "id": "nathaniel-pope-1640",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nathaniel Pope",
+   "branch": "hort",
+   "relation": "Nathaniel Pope (1660)'s father",
+   "note": "b. about 1640 · d. 1670, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S382)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [
+    "nathaniel-pope-immigrant"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-sisson-pope"
+   ],
+   "summary": "Nathaniel Pope was a brother of Anne Pope, who married John Washington.",
+   "linkNotes": [
+    {
+     "parent": "nathaniel-pope-immigrant",
+     "rule": "published genealogy and linked memorials; probable",
+     "from": "S382",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "mary-sisson-pope": {
+   "id": "mary-sisson-pope",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Sisson) Pope",
+   "branch": "hort",
+   "relation": "Nathaniel Pope (1660)'s mother",
+   "note": "b. about 1641 · d. about 1685, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S382)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-pope-1640"
+   ],
+   "summary": "Mary's maiden name is given as Sisson or Lisson and is not certain.",
+   "linkNotes": []
+  },
+  "nathaniel-pope-1660": {
+   "id": "nathaniel-pope-1660",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nathaniel Pope",
+   "branch": "hort",
+   "relation": "John Pope (1695)'s father",
+   "note": "b. about 1660 · d. 1719, Westmoreland County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S382)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [
+    "nathaniel-pope-1640",
+    "mary-sisson-pope"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jane-browne-pope"
+   ],
+   "summary": "Nathaniel Pope lived near Pope's Creek.",
+   "linkNotes": [
+    {
+     "parent": "nathaniel-pope-1640 + mary-sisson-pope",
+     "rule": "published genealogy and linked memorials; probable",
+     "from": "S382",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "jane-browne-pope": {
+   "id": "jane-browne-pope",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Browne) Pope",
+   "branch": "hort",
+   "relation": "John Pope (1695)'s mother",
+   "note": "b. about 1670 · d. 1752, Westmoreland County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S382)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-pope-1660"
+   ],
+   "summary": "Jane Browne lived to about 80.",
+   "linkNotes": []
+  },
+  "john-pope-1695": {
+   "id": "john-pope-1695",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Pope",
+   "branch": "hort",
+   "relation": "Capt. Nathaniel Pope's father",
+   "note": "b. about 1695, Westmoreland County · d. 1735, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Mill, 1728 (S382)",
+     "From his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [
+    "nathaniel-pope-1660",
+    "jane-browne-pope"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "In 1728 John Pope deeded a mill at the head of Pope's Creek to Augustine Washington, George Washington's father.",
+   "linkNotes": [
+    {
+     "parent": "nathaniel-pope-1660 + jane-browne-pope",
+     "rule": "published genealogy and linked memorials; probable",
+     "from": "S382",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "william-claiborne-secretary": {
+   "id": "william-claiborne-secretary",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Claiborne",
+   "branch": "hort",
+   "relation": "Lt. Col. William Claiborne's father",
+   "note": "b. about 1587, England · d. about 1677, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S383)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Claiborne came to Virginia in 1621 as the colony's surveyor and became its Secretary of State. He started a trading settlement on Kent Island in 1631.",
+   "linkNotes": []
+  },
+  "william-claiborne-ltcol": {
+   "id": "william-claiborne-ltcol",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lt. Col. William Claiborne",
+   "branch": "hort",
+   "relation": "William Claiborne (d. 1705)'s father",
+   "note": "living 1677, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S383)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [
+    "william-claiborne-secretary"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Claiborne was a militia officer in Virginia.",
+   "linkNotes": [
+    {
+     "parent": "william-claiborne-secretary",
+     "rule": "published genealogy and linked memorials; probable",
+     "from": "S383",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "william-claiborne-1705": {
+   "id": "william-claiborne-1705",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Claiborne",
+   "branch": "hort",
+   "relation": "William Claiborne of Romancoke's father",
+   "note": "d. 1705, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S383)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [
+    "william-claiborne-ltcol"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Little is known of the third William Claiborne in the line.",
+   "linkNotes": [
+    {
+     "parent": "william-claiborne-ltcol",
+     "rule": "published genealogy and linked memorials; probable",
+     "from": "S383",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "william-claiborne-romancoke": {
+   "id": "william-claiborne-romancoke",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Claiborne of Romancoke",
+   "branch": "hort",
+   "relation": "Lucy Claiborne DuVal's father",
+   "note": "d. 1746, King William County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S383)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [
+    "william-claiborne-1705"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-whitehead-claiborne"
+   ],
+   "summary": "William Claiborne lived at Romancoke, the family's land on the York River.",
+   "linkNotes": [
+    {
+     "parent": "william-claiborne-1705",
+     "rule": "published genealogy and linked memorials; probable",
+     "from": "S383",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-whitehead-claiborne": {
+   "id": "elizabeth-whitehead-claiborne",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Whitehead) Claiborne",
+   "branch": "hort",
+   "relation": "Lucy Claiborne DuVal's mother",
+   "note": "of King William County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S383)",
+     "In the family history or linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    99
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-claiborne-romancoke"
+   ],
+   "summary": "One of Elizabeth's sons was named Philip Whitehead Claiborne.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -33800,6 +34206,54 @@
    ],
    "url": null,
    "num": 381
+  },
+  "S382": {
+   "person": "Capt. Nathaniel Pope and George Washington, probable third cousins",
+   "relatedPerson": "Nathaniel Pope; Lucy Fox; John Pope; Jane Browne; Nathaniel Pope the immigrant; Anne Pope; John Washington; George Washington; Samuel DuVal; Lucy Claiborne",
+   "clue": "A Pope family account printed in the DuVal genealogy says Nathaniel Pope, born in 1729, who married Lucy Fox and moved to Louisa County, came from the Popes of Pope's Creek, Westmoreland County. It names his children, including John, called Jack, who married Lucy DuVal and moved to Georgia. Linked memorials give his line as John Pope (1695 to 1735), Nathaniel Pope (1660 to 1719), Nathaniel Pope (1640 to 1670) and Nathaniel Pope the immigrant. The immigrant's daughter Anne married John Washington, George Washington's great-grandfather.",
+   "type": "Published genealogies and linked grave memorials",
+   "citation": "Bessie Berry Grabowskii, The DuVal Family of Virginia, 1701 (Richmond, 1931), Pope Family, pages 219-222, Internet Archive duvalfamilyofvir00grab, https://archive.org/details/duvalfamilyofvir00grab ; C. A. Hoppin, Some Descendants of Colonel John Washington, Internet Archive somedescendantso00hopp ; memorials https://www.findagrave.com/memorial/16257701 , https://www.findagrave.com/memorial/182840267 , https://www.findagrave.com/memorial/180658760 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The printed account was written from memory in 1891 and makes Nathaniel of 1729 a grandson of the immigrant, which the dates rule out. The memorials supply the two missing generations. They cite a family history by James Houston Barr III that has not been read. A will or deed naming John Pope's son Nathaniel would prove the line. Hoppin's book confirms that the immigrant Nathaniel Pope was John Washington's father-in-law.",
+   "personRefs": [
+    "nathaniel-pope-1729",
+    "lucy-fox-pope",
+    "john-pope-travel-writer",
+    "lucy-duval-pope",
+    "nathaniel-pope-immigrant",
+    "nathaniel-pope-1640",
+    "mary-sisson-pope",
+    "nathaniel-pope-1660",
+    "jane-browne-pope",
+    "john-pope-1695"
+   ],
+   "url": null,
+   "num": 382
+  },
+  "S383": {
+   "person": "Lucy Claiborne DuVal's line to William Claiborne, Secretary of Virginia",
+   "relatedPerson": "Lucy Claiborne; Samuel DuVal; William Claiborne; Elizabeth Whitehead; Daniel DuVal",
+   "clue": "The DuVal genealogy says Lucy, wife of Samuel DuVal, was a daughter of William Claiborne of Romancoke, King William County, who died in 1746. He was a son of William, who died in 1705, a grandson of Lt. Col. William Claiborne, and a great-grandson of William Claiborne, who came to Virginia in 1621 and became Secretary of State.",
+   "type": "Published genealogy, read directly",
+   "citation": "Bessie Berry Grabowskii, The DuVal Family of Virginia, 1701 (Richmond, 1931), Claiborne Family, page 185, and pages 27-32 and 171-176, Internet Archive duvalfamilyofvir00grab, https://archive.org/details/duvalfamilyofvir00grab . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Agrees with Lucy's memorial, which names her parents as William Claiborne and Elizabeth Whitehead (S346). The book says Daniel DuVal married in Virginia about 1704 and that his wife's name is lost with the parish records.",
+   "personRefs": [
+    "lucy-claiborne-duval",
+    "samuel-duval",
+    "daniel-duval",
+    "william-claiborne-secretary",
+    "william-claiborne-ltcol",
+    "william-claiborne-1705",
+    "william-claiborne-romancoke",
+    "elizabeth-whitehead-claiborne"
+   ],
+   "url": null,
+   "num": 383
   }
  },
  "businesses": {
@@ -36108,6 +36562,36 @@
     "rachel-claypoole"
    ],
    "summary": "Jessica's probable ancestor Elizabeth Claypoole was a granddaughter of Norton Claypoole, who came to Delaware in 1678 (S378). Norton's older brother John married Elizabeth Cromwell, the daughter of Oliver Cromwell, who ruled England in the 1650s. Cromwell knighted their father.\n\nA will made in 1744 shows that Elizabeth was a daughter of Jeremiah Claypoole. The Claypoole book also draws a line back to English kings, but that has not been checked and is not used here."
+  },
+  "99": {
+   "number": 99,
+   "date": "2026-12-28",
+   "title": "Jessica's Virginia families and George Washington",
+   "sourceRefs": [
+    "S382",
+    "S383"
+   ],
+   "personRefs": [
+    "daniel-duval",
+    "elizabeth-whitehead-claiborne",
+    "jane-browne-pope",
+    "john-pope-1695",
+    "john-pope-travel-writer",
+    "lucy-claiborne-duval",
+    "lucy-duval-pope",
+    "lucy-fox-pope",
+    "mary-sisson-pope",
+    "nathaniel-pope-1640",
+    "nathaniel-pope-1660",
+    "nathaniel-pope-1729",
+    "nathaniel-pope-immigrant",
+    "samuel-duval",
+    "william-claiborne-1705",
+    "william-claiborne-ltcol",
+    "william-claiborne-romancoke",
+    "william-claiborne-secretary"
+   ],
+   "summary": "Jessica's probable ancestor Capt. Nathaniel Pope, born in 1729, came from the Popes of Pope's Creek, Virginia (S382). Anne Pope of that family was George Washington's great-grandmother. If the line is right, the captain and the first President were third cousins.\n\nLucy Claiborne, who married Samuel DuVal, was a great-great-granddaughter of William Claiborne, who came to Virginia in 1621 and became its Secretary of State (S383).\n\nBoth lines are marked probable. They rest on family histories and memorials, not on wills or deeds."
   }
  }
 }
