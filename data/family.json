@@ -20480,6 +20480,10 @@
     [
      "Cooper County (S364)",
      "Settled his farm in 1827 and is called a man of some note."
+    ],
+    [
+     "Parents named by family (S432)",
+     "A great-granddaughter's 1950 letter names Adam Burney and Elizabeth Cunningham."
     ]
    ],
    "confirm": null,
@@ -20488,7 +20492,8 @@
    "partRefs": [
     84,
     93,
-    115
+    115,
+    118
    ],
    "parents": [
     "adam-burney",
@@ -35057,7 +35062,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    115
+    115,
+    118
    ],
    "parents": [
     "james-cunningham-1725",
@@ -35087,12 +35093,22 @@
    "relation": "James Cunningham Burney's probable father",
    "note": "b. about 1764, North Carolina · d. 5 Apr 1849, Limestone County, Alabama",
    "prob": true,
-   "facts": [],
+   "facts": [
+    [
+     "Children (S432)",
+     "James Cunningham, Jane, Polly, William and Adam, by a 1950 family letter."
+    ],
+    [
+     "Enslaver (S432)",
+     "A deed gave an eight-year-old girl, held in slavery, to Jane Burney."
+    ]
+   ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    115
+    115,
+    118
    ],
    "parents": [],
    "sameAs": null,
@@ -43150,7 +43166,7 @@
    "date": "2026-12-29",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "No record found yet calls James a son of Adam and Elizabeth. The link rests on his full name, the place and the year. Elizabeth's memorial links only one son, the Rev. William Sidney Burney, born 1801. The memorials also disagree with a 1780 marriage record about which wife was the mother, so the older Jane is entered as probable.",
+   "notes": "A family letter found later names both parents (S432). Before that, the link rested on his full name, the place and the year. Elizabeth's memorial links only one son, the Rev. William Sidney Burney, born 1801. The memorials also disagree with a 1780 marriage record about which wife was the mother, so the older Jane is entered as probable.",
    "personRefs": [
     "james-cunningham-burney",
     "adam-burney",
@@ -43254,6 +43270,25 @@
    ],
    "url": null,
    "num": 431
+  },
+  "S432": {
+   "person": "James Cunningham Burney's great-granddaughter names his parents",
+   "relatedPerson": "James Cunningham Burney; Adam Burney; Elizabeth Cunningham; Jane Burney; Polly Burney; William Burney; Jane Sloan; Mecca D. McCoy",
+   "clue": "On 7 February 1950 Mrs. Mecca D. McCoy of Baton Rouge wrote to an Alabama researcher about her great-grandfather. She said Adam Burney of Limestone County and his wife Elizabeth Cunningham had children James Cunningham (born 1791 in Guilford County), Jane, Polly, William and Adam. She also said James moved to Missouri before 1814 and married Jane Sloan of Tennessee there. She cited the 1790 census, where Adam is married with no children, and a deed in which Adam gave a girl of eight, held in slavery, to Jane Burney. The researcher added that Adam died in Limestone County on 5 April 1849, aged about 84.",
+   "type": "Letter in a research collection",
+   "citation": "Alabama Records volumes, Limestone County, page 90, image 831 of 1,077: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C957-HSMJ-V . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "This is a family member writing 159 years after the birth, not a record made at the time. It agrees with the grandfather's 1791 will (S426), so the link moves from a good guess to well supported. A separate man, Allen Burney, aged 84, died in the same county in April 1850, and Adam's memorial page mixes the two.",
+   "personRefs": [
+    "james-cunningham-burney",
+    "adam-burney",
+    "elizabeth-cunningham-burney",
+    "jane-sloan-burney"
+   ],
+   "url": null,
+   "num": 432
   }
  },
  "businesses": {
@@ -45992,6 +46027,21 @@
     "comfort-coulter-conwell"
    ],
    "summary": "Temperance Cross's parents are entered as probable (S429). Lucy Fox Pope's supposed parents are now in doubt, because an old prayer book lists their children and she is not there (S430). Comfort Coulter has a likely mother but no proof yet (S431)."
+  },
+  "118": {
+   "number": 118,
+   "date": "2026-12-29",
+   "title": "A 1950 letter confirms the Burney parents",
+   "sourceRefs": [
+    "S432",
+    "S426"
+   ],
+   "personRefs": [
+    "james-cunningham-burney",
+    "adam-burney",
+    "elizabeth-cunningham-burney"
+   ],
+   "summary": "A great-granddaughter of James Cunningham Burney wrote to Alabama in 1950 asking about her family. Her letter names his parents, Adam Burney and Elizabeth Cunningham, the same couple the grandfather's will had pointed to (S432)."
   }
  }
 }
