@@ -7371,7 +7371,8 @@
    "partRefs": [
     53,
     57,
-    82
+    82,
+    91
    ],
    "parents": [
     "james-skerry-1801",
@@ -7399,7 +7400,7 @@
    "name": "Pauline L. (Rockwell) Skerry",
    "branch": "other",
    "relation": "Clarence Edmond Skerry's mother",
-   "note": "b.1837 Kings County NS · d.1909 · MAIDEN NAME FOUND: Rockwell",
+   "note": "b. 1837, Kings County, Nova Scotia · d. 1909 · buried Billtown",
    "prob": true,
    "facts": [
     [
@@ -7420,7 +7421,11 @@
     ],
     [
      "Open",
-     "No Nova Scotia death registration for her has been found, although 1908-1974 is covered. Her Rockwell parents are not established."
+     "No Nova Scotia death registration for her has been found, although 1908-1974 is covered."
+    ],
+    [
+     "Parents found (S359)",
+     "Noah Rockwell and Deborah Eaton. The county history lists her as Paulina, born 1837, married 1866 to David Skerry."
     ]
    ],
    "confirm": null,
@@ -7428,13 +7433,25 @@
    "childGroupInfo": null,
    "partRefs": [
     53,
-    57
+    57,
+    91
    ],
-   "parents": [],
+   "parents": [
+    "noah-rockwell",
+    "deborah-eaton-rockwell"
+   ],
    "sameAs": null,
    "summary": "Clarence Skerry's mother, probably. She was born Pauline Rockwell in Kings County, Nova Scotia, in 1837, married David Skerry, and died in 1909, a few months before him. She is buried with David at Lakeview Cemetery in Billtown. She registered Clarence's birth herself, giving his birthday as 21 September.",
    "spouses": [
     "david-skerry"
+   ],
+   "linkNotes": [
+    {
+     "parent": "noah-rockwell + deborah-eaton-rockwell",
+     "rule": "published genealogy",
+     "from": "S359",
+     "added": "2026-12-28"
+    }
    ]
   },
   "merrill-alonzo-cook": {
@@ -8183,7 +8200,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    57
+    57,
+    91
    ],
    "parents": [
     "david-skerry",
@@ -8220,7 +8238,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    57
+    57,
+    91
    ],
    "parents": [
     "david-skerry",
@@ -15456,7 +15475,7 @@
    "name": "Charles Sanford",
    "branch": "other",
    "relation": "Roxanna Sanford Bentley's father",
-   "note": "b. about 1811, Nova Scotia",
+   "note": "b. 18 Mar 1811, Nova Scotia",
    "prob": false,
    "facts": [
     [
@@ -15468,15 +15487,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    91
    ],
-   "parents": [],
+   "parents": [
+    "john-sanford-1776",
+    "waity-palmeter-sanford"
+   ],
    "sameAs": null,
    "spouses": [
     "rebecca-sanford"
    ],
    "summary": "Charles Sanford farmed at Canning, Nova Scotia.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-sanford-1776 + waity-palmeter-sanford",
+     "rule": "published genealogy",
+     "from": "S361",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "rebecca-sanford": {
    "id": "rebecca-sanford",
@@ -15486,27 +15516,38 @@
    "name": "Rebecca Ann Sanford",
    "branch": "other",
    "relation": "Roxanna Sanford Bentley's mother",
-   "note": "b. about 1814, Nova Scotia",
+   "note": "b. 2 Jul 1814, Nova Scotia",
    "prob": false,
    "facts": [
     [
-     "Maiden name (S318)",
-     "Not found."
+     "Maiden name (S361)",
+     "Sanford. She and Charles were first cousins."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    91
    ],
-   "parents": [],
+   "parents": [
+    "benjamin-sanford-jr",
+    "freedom-strong-sanford"
+   ],
    "sameAs": null,
    "spouses": [
     "charles-sanford"
    ],
    "summary": "Rebecca Ann was the wife of Charles Sanford of Canning.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "benjamin-sanford-jr + freedom-strong-sanford",
+     "rule": "published genealogy",
+     "from": "S361",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "asahel-bentley": {
    "id": "asahel-bentley",
@@ -15568,7 +15609,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    91
    ],
    "parents": [
     "charles-sanford",
@@ -23149,6 +23191,933 @@
    ],
    "summary": "Anna and Pierson Eaton had children at Lunenburg for more than twenty years.",
    "linkNotes": []
+  },
+  "jonathan-rockwell": {
+   "id": "jonathan-rockwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jonathan Rockwell",
+   "branch": "other",
+   "relation": "Joseph Rockwell's father",
+   "note": "b. 2 May 1723 · settled Cornwallis, Nova Scotia, 1761",
+   "prob": false,
+   "facts": [
+    [
+     "Grant (S359)",
+     "One share at Cornwallis, Nova Scotia, 1761."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-rockwell-1723"
+   ],
+   "summary": "Jonathan Rockwell brought his family from Connecticut to Nova Scotia, where the government was giving land to New Englanders.",
+   "linkNotes": []
+  },
+  "margaret-rockwell-1723": {
+   "id": "margaret-rockwell-1723",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret Rockwell",
+   "branch": "other",
+   "relation": "Joseph Rockwell's mother",
+   "note": "of Connecticut and Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S359)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jonathan-rockwell"
+   ],
+   "summary": "Margaret had most of her children before the move north. Her maiden name is not known.",
+   "linkNotes": []
+  },
+  "joseph-rockwell-1751": {
+   "id": "joseph-rockwell-1751",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Rockwell",
+   "branch": "other",
+   "relation": "Noah Rockwell's father",
+   "note": "b. 1751 · of Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S359)",
+     "Lydia Barnaby, 22 February 1775."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "jonathan-rockwell",
+    "margaret-rockwell-1723"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "lydia-barnaby-rockwell"
+   ],
+   "summary": "Joseph Rockwell came to Nova Scotia as a boy and had thirteen children there.",
+   "linkNotes": [
+    {
+     "parent": "jonathan-rockwell + margaret-rockwell-1723",
+     "rule": "published genealogy",
+     "from": "S359",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "stephen-barnaby": {
+   "id": "stephen-barnaby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Stephen Barnaby",
+   "branch": "other",
+   "relation": "Lydia Barnaby Rockwell's father",
+   "note": "b. 13 Oct 1728, Provincetown, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S359)",
+     "Timothy and Martha Barnaby."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "desiah-chappell-barnaby"
+   ],
+   "summary": "Stephen Barnaby was born on Cape Cod, married in Connecticut, and settled in Nova Scotia.",
+   "linkNotes": []
+  },
+  "desiah-chappell-barnaby": {
+   "id": "desiah-chappell-barnaby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Desiah (Chappell) Barnaby",
+   "branch": "other",
+   "relation": "Lydia Barnaby Rockwell's mother",
+   "note": "m. 5 Dec 1754, Lebanon, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S359)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "stephen-barnaby"
+   ],
+   "summary": "Desiah Chappell lost her first baby, also named Desiah, in 1755.",
+   "linkNotes": []
+  },
+  "lydia-barnaby-rockwell": {
+   "id": "lydia-barnaby-rockwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lydia (Barnaby) Rockwell",
+   "branch": "other",
+   "relation": "Noah Rockwell's mother",
+   "note": "m. 22 Feb 1775, Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S359)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "stephen-barnaby",
+    "desiah-chappell-barnaby"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joseph-rockwell-1751"
+   ],
+   "summary": "Lydia Barnaby had thirteen children between 1776 and about 1797.",
+   "linkNotes": [
+    {
+     "parent": "stephen-barnaby + desiah-chappell-barnaby",
+     "rule": "published genealogy",
+     "from": "S359",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "noah-rockwell": {
+   "id": "noah-rockwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Noah Rockwell",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's father",
+   "note": "b. 27 Nov 1782 · d. 1861 · buried Billtown, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S359)",
+     "Elijah, Joseph, Gideon, Leonard, Lavinia, Prudence, Charlotte, William, Leander and Paulina."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "joseph-rockwell-1751",
+    "lydia-barnaby-rockwell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "deborah-eaton-rockwell"
+   ],
+   "summary": "Noah Rockwell and Deborah Eaton had ten children. Pauline, the youngest, was born when he was 54.",
+   "linkNotes": [
+    {
+     "parent": "joseph-rockwell-1751 + lydia-barnaby-rockwell",
+     "rule": "published genealogy",
+     "from": "S359",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-eaton-haverhill": {
+   "id": "john-eaton-haverhill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Eaton",
+   "branch": "other",
+   "relation": "Immigrant ancestor of the Haverhill Eatons",
+   "note": "of Salisbury and Haverhill, Massachusetts, 1600s",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anne-eaton-haverhill"
+   ],
+   "summary": "John Eaton and his wife Anne founded one of the best-known Eaton families in New England.",
+   "linkNotes": []
+  },
+  "anne-eaton-haverhill": {
+   "id": "anne-eaton-haverhill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anne Eaton",
+   "branch": "other",
+   "relation": "John Eaton's wife",
+   "note": "of Haverhill, Massachusetts, 1600s",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-eaton-haverhill"
+   ],
+   "summary": "Anne's maiden name is not known.",
+   "linkNotes": []
+  },
+  "thomas-eaton-1631": {
+   "id": "thomas-eaton-1631",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Eaton",
+   "branch": "other",
+   "relation": "Jonathan Eaton's father",
+   "note": "b. about 1631 · of Haverhill, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "john-eaton-haverhill",
+    "anne-eaton-haverhill"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "eunice-singletery-eaton"
+   ],
+   "summary": "Thomas Eaton had nine children with his second wife, Eunice.",
+   "linkNotes": [
+    {
+     "parent": "john-eaton-haverhill + anne-eaton-haverhill",
+     "rule": "published genealogy",
+     "from": "S360",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "eunice-singletery-eaton": {
+   "id": "eunice-singletery-eaton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Eunice (Singletery) Eaton",
+   "branch": "other",
+   "relation": "Jonathan Eaton's mother",
+   "note": "of Haverhill, Massachusetts, 1600s",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-eaton-1631"
+   ],
+   "summary": "Eunice Singletery was Thomas Eaton's second wife.",
+   "linkNotes": []
+  },
+  "jonathan-eaton-1668": {
+   "id": "jonathan-eaton-1668",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jonathan Eaton",
+   "branch": "other",
+   "relation": "James Eaton's father",
+   "note": "b. 23 Apr 1668, Haverhill, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "thomas-eaton-1631",
+    "eunice-singletery-eaton"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Jonathan Eaton was the fourth of nine children.",
+   "linkNotes": [
+    {
+     "parent": "thomas-eaton-1631 + eunice-singletery-eaton",
+     "rule": "published genealogy",
+     "from": "S360",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "james-eaton-1697": {
+   "id": "james-eaton-1697",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Eaton",
+   "branch": "other",
+   "relation": "David Eaton's father",
+   "note": "b. 9 Mar 1697, Haverhill, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "jonathan-eaton-1668"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rachel-ayer-eaton"
+   ],
+   "summary": "James Eaton stayed in Haverhill when his son David went north.",
+   "linkNotes": [
+    {
+     "parent": "jonathan-eaton-1668",
+     "rule": "published genealogy",
+     "from": "S360",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "rachel-ayer-eaton": {
+   "id": "rachel-ayer-eaton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rachel (Ayer) Eaton",
+   "branch": "other",
+   "relation": "David Eaton's mother",
+   "note": "of Haverhill, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-eaton-1697"
+   ],
+   "summary": "Rachel's surname is Ayer in the county history. A grave memorial calls her Kimball.",
+   "linkNotes": []
+  },
+  "david-eaton-1729": {
+   "id": "david-eaton-1729",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "David Eaton",
+   "branch": "other",
+   "relation": "Elijah Eaton's father",
+   "note": "b. 1 Apr 1729, Haverhill, Massachusetts · d. 17 Jul 1803, Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S360)",
+     "Deborah White, 10 October 1751."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "james-eaton-1697",
+    "rachel-ayer-eaton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "deborah-white-eaton"
+   ],
+   "summary": "David Eaton came to Nova Scotia in 1761. All the Kings County Eatons descend from him.",
+   "linkNotes": [
+    {
+     "parent": "james-eaton-1697 + rachel-ayer-eaton",
+     "rule": "published genealogy",
+     "from": "S360",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "deborah-white-eaton": {
+   "id": "deborah-white-eaton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deborah (White) Eaton",
+   "branch": "other",
+   "relation": "Elijah Eaton's mother",
+   "note": "b. 19 May 1732 · d. 20 May 1790, Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S360)",
+     "Thomas White and Sarah Miller."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "david-eaton-1729"
+   ],
+   "summary": "Deborah was a daughter of Thomas and Sarah (Miller) White of Coventry, Connecticut.",
+   "linkNotes": []
+  },
+  "elijah-eaton-1763": {
+   "id": "elijah-eaton-1763",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elijah Eaton",
+   "branch": "other",
+   "relation": "Deborah Eaton Rockwell's father",
+   "note": "b. 16 Oct 1763, Cornwallis, Nova Scotia · d. 1816 · buried Medford, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S360)",
+     "Elizabeth Rand, 2 May 1785."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "david-eaton-1729",
+    "deborah-white-eaton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-rand-eaton"
+   ],
+   "summary": "Elijah Eaton was named for a brother who had died two years earlier.",
+   "linkNotes": [
+    {
+     "parent": "david-eaton-1729 + deborah-white-eaton",
+     "rule": "published genealogy",
+     "from": "S360",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "caleb-rand": {
+   "id": "caleb-rand",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Caleb Rand",
+   "branch": "other",
+   "relation": "Elizabeth Rand Eaton's father",
+   "note": "b. Charlestown, Massachusetts · d. before 1780, Cornwallis, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S360)",
+     "Caleb Rand and Katherine Kettell."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-mayhew-rand"
+   ],
+   "summary": "Caleb Rand was one of three brothers who took up grants at Cornwallis.",
+   "linkNotes": []
+  },
+  "mary-mayhew-rand": {
+   "id": "mary-mayhew-rand",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Mayhew) Rand",
+   "branch": "other",
+   "relation": "Elizabeth Rand Eaton's mother",
+   "note": "b. Martha's Vineyard, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "caleb-rand"
+   ],
+   "summary": "Mary Mayhew was widowed at Cornwallis and married Thomas Woodworth.",
+   "linkNotes": []
+  },
+  "elizabeth-rand-eaton": {
+   "id": "elizabeth-rand-eaton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Rand) Eaton",
+   "branch": "other",
+   "relation": "Deborah Eaton Rockwell's mother",
+   "note": "b. 8 Oct 1766 · d. 1852 · buried Medford, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S360)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "caleb-rand",
+    "mary-mayhew-rand"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elijah-eaton-1763"
+   ],
+   "summary": "Elizabeth Rand outlived her husband by 36 years.",
+   "linkNotes": [
+    {
+     "parent": "caleb-rand + mary-mayhew-rand",
+     "rule": "published genealogy",
+     "from": "S360",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "deborah-eaton-rockwell": {
+   "id": "deborah-eaton-rockwell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deborah (Eaton) Rockwell",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's mother",
+   "note": "b. about 1791 · d. 31 Aug 1873 · buried Billtown, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S360)",
+     "12 January 1814."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "elijah-eaton-1763",
+    "elizabeth-rand-eaton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "noah-rockwell"
+   ],
+   "summary": "Deborah Eaton raised ten children. Her grandson Aubrey Eaton Skerry carried her maiden name.",
+   "linkNotes": [
+    {
+     "parent": "elijah-eaton-1763 + elizabeth-rand-eaton",
+     "rule": "published genealogy",
+     "from": "S360",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "benjamin-sanford-1732": {
+   "id": "benjamin-sanford-1732",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benjamin Sanford",
+   "branch": "other",
+   "relation": "Grandfather of both Charles and Rebecca Sanford",
+   "note": "b. 1732, Newport, Rhode Island · settled Kings County, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Father (S361)",
+     "Capt. Esbon Sanford of Newport."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "amelia-sanford"
+   ],
+   "summary": "Benjamin Sanford came on the sloop Sally in 1760 and founded the Kings County Sanfords.",
+   "linkNotes": []
+  },
+  "amelia-sanford": {
+   "id": "amelia-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Amelia Sanford",
+   "branch": "other",
+   "relation": "Benjamin Sanford's first wife",
+   "note": "m. 1754 · d. about 1800, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S361)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "benjamin-sanford-1732"
+   ],
+   "summary": "Amelia had thirteen children. Her maiden name is not known.",
+   "linkNotes": []
+  },
+  "john-sanford-1776": {
+   "id": "john-sanford-1776",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Sanford",
+   "branch": "other",
+   "relation": "Charles Sanford's father",
+   "note": "b. 1 Apr 1776, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S361)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "benjamin-sanford-1732",
+    "amelia-sanford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "waity-palmeter-sanford"
+   ],
+   "summary": "John Sanford was the youngest of thirteen.",
+   "linkNotes": [
+    {
+     "parent": "benjamin-sanford-1732 + amelia-sanford",
+     "rule": "published genealogy",
+     "from": "S361",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "waity-palmeter-sanford": {
+   "id": "waity-palmeter-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Waity (Palmeter) Sanford",
+   "branch": "other",
+   "relation": "Charles Sanford's mother",
+   "note": "m. 1800 · d. May 1813, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S361)",
+     "Charles and Hannah (Huntley) Palmeter."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-sanford-1776"
+   ],
+   "summary": "Waity Palmeter died when Charles was two.",
+   "linkNotes": []
+  },
+  "benjamin-sanford-jr": {
+   "id": "benjamin-sanford-jr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benjamin Sanford Jr.",
+   "branch": "other",
+   "relation": "Rebecca Sanford's father",
+   "note": "b. 2 Apr 1763, Horton, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S361)",
+     "In the published history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [
+    "benjamin-sanford-1732",
+    "amelia-sanford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "freedom-strong-sanford"
+   ],
+   "summary": "Benjamin Sanford is said to have lived to almost a hundred.",
+   "linkNotes": [
+    {
+     "parent": "benjamin-sanford-1732 + amelia-sanford",
+     "rule": "published genealogy",
+     "from": "S361",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "freedom-strong-sanford": {
+   "id": "freedom-strong-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Freedom (Strong) Sanford",
+   "branch": "other",
+   "relation": "Rebecca Sanford's mother",
+   "note": "b. 21 Jul 1766 · d. about 1860, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S361)",
+     "25 March 1790."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    91
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "benjamin-sanford-jr"
+   ],
+   "summary": "Freedom was a daughter of Stephen Strong Jr. and Elizabeth Strong. She lived past 90.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -29379,6 +30348,86 @@
    ],
    "url": null,
    "num": 358
+  },
+  "S359": {
+   "person": "Pauline Rockwell Skerry's parents: Noah Rockwell and Deborah Eaton",
+   "relatedPerson": "Pauline (Rockwell) Skerry; David Skerry; Noah Rockwell; Deborah Eaton; Joseph Rockwell; Lydia Barnaby; Jonathan Rockwell",
+   "clue": "The history of Kings County, Nova Scotia, lists Paulina, born in 1837, who married David Skerry in 1866. She was the youngest of ten children of Noah Rockwell (born 27 November 1782) and Deborah Eaton, who married on 12 January 1814. Noah was a son of Joseph Rockwell and Lydia Barnaby. Joseph's father Jonathan came from Connecticut and received a grant at Cornwallis in 1761, on land left empty after the Acadians were expelled.",
+   "type": "Published county history, read directly, with grave records",
+   "citation": "Arthur Wentworth Hamilton Eaton, The History of Kings County, Nova Scotia (Salem, Massachusetts, 1910), Family Sketches, Internet Archive historyofkingsco00eato, https://archive.org/details/historyofkingsco00eato, The Rockwell Family, pages 802-803, and The Barnaby Family, page 550 on ; Pauline https://www.findagrave.com/memorial/234233153 ; Noah https://www.findagrave.com/memorial/168731008 ; Deborah https://www.findagrave.com/memorial/168730495 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Name, birth year, place and husband all match (S163 to S166). Noah and Deborah are buried at Billtown, where Pauline and David lie. Two of Pauline's children carry family names: Aubrey Eaton Skerry has her mother's maiden name, and Frederick Leander Skerry the name of her brother Leander. The county history calls Jonathan's parents, Joseph Rockwell and Hannah Huntington, only probably of East Windsor, Connecticut.",
+   "personRefs": [
+    "pauline-skerry",
+    "david-skerry",
+    "aubrey-eaton-skerry",
+    "frederick-leander-skerry",
+    "jonathan-rockwell",
+    "margaret-rockwell-1723",
+    "joseph-rockwell-1751",
+    "stephen-barnaby",
+    "desiah-chappell-barnaby",
+    "lydia-barnaby-rockwell",
+    "noah-rockwell"
+   ],
+   "url": null,
+   "num": 359
+  },
+  "S360": {
+   "person": "Deborah Eaton Rockwell's family, from Haverhill to Nova Scotia",
+   "relatedPerson": "Deborah Eaton; Elijah Eaton; Elizabeth Rand; David Eaton; Deborah White; James Eaton; John Eaton of Haverhill; Caleb Rand; Mary Mayhew",
+   "clue": "The Eaton genealogy lists Deborah, daughter of Elijah Eaton and Elizabeth Rand, who married Noah Rockwell on 12 January 1814 and had ten children who grew up. Elijah was a son of David Eaton, who moved from Haverhill, Massachusetts, to Connecticut and then to Cornwallis in 1761, and Deborah White. David's line runs back through James, Jonathan and Thomas to John and Anne Eaton. Elizabeth Rand was a daughter of Caleb Rand and Mary Mayhew of Martha's Vineyard.",
+   "type": "Published genealogies, read directly",
+   "citation": "Arthur Wentworth Hamilton Eaton, The Eaton Family of Nova Scotia, 1760-1929 (Cambridge, Massachusetts, 1929), pages 37-41, Internet Archive eatonfamilyofnov00eato, https://archive.org/details/eatonfamilyofnov00eato ; Arthur Wentworth Hamilton Eaton, The History of Kings County, Nova Scotia (Salem, Massachusetts, 1910), Family Sketches, Internet Archive historyofkingsco00eato, https://archive.org/details/historyofkingsco00eato, The Eaton Family and The Rand Family ; David https://www.findagrave.com/memorial/97580379 ; Elijah https://www.findagrave.com/memorial/128469359 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The two books agree on Deborah's marriage and parents. Elijah's birth is 16 October 1763 in the genealogy; his memorial says 1760, but that was an older brother of the same name who died in 1761. No link is known between these Eatons and the Eatons of Lunenburg and Ashby on the Putnam side.",
+   "personRefs": [
+    "pauline-skerry",
+    "john-eaton-haverhill",
+    "anne-eaton-haverhill",
+    "thomas-eaton-1631",
+    "eunice-singletery-eaton",
+    "jonathan-eaton-1668",
+    "james-eaton-1697",
+    "rachel-ayer-eaton",
+    "david-eaton-1729",
+    "deborah-white-eaton",
+    "elijah-eaton-1763",
+    "caleb-rand",
+    "mary-mayhew-rand",
+    "elizabeth-rand-eaton",
+    "deborah-eaton-rockwell"
+   ],
+   "url": null,
+   "num": 360
+  },
+  "S361": {
+   "person": "Charles and Rebecca Sanford of Canning, Nova Scotia: first cousins",
+   "relatedPerson": "Charles Sanford; Rebecca Ann Sanford; John Sanford; Waity Palmeter; Benjamin Sanford Jr.; Freedom Strong; Benjamin Sanford",
+   "clue": "The Kings County history says Charles Sanford, born 18 March 1811, son of John Sanford and Waity Palmeter, married Rebecca Ann Sanford, born 2 July 1814, daughter of Benjamin Sanford Jr. and Freedom Strong. Both fathers were sons of Benjamin Sanford, who came from Newport, Rhode Island, in 1760 on the sloop Sally.",
+   "type": "Published county history, read directly",
+   "citation": "Arthur Wentworth Hamilton Eaton, The History of Kings County, Nova Scotia (Salem, Massachusetts, 1910), Family Sketches, Internet Archive historyofkingsco00eato, https://archive.org/details/historyofkingsco00eato, The Sanford Family, pages 809-812. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The birth years match the 1881 census ages (S318). Rebecca's maiden name was Sanford as well, which is why it had not been found.",
+   "personRefs": [
+    "charles-sanford",
+    "rebecca-sanford",
+    "roxanna-sanford-bentley",
+    "benjamin-sanford-1732",
+    "amelia-sanford",
+    "john-sanford-1776",
+    "waity-palmeter-sanford",
+    "benjamin-sanford-jr",
+    "freedom-strong-sanford"
+   ],
+   "url": null,
+   "num": 361
   }
  },
  "businesses": {
@@ -31426,6 +32475,53 @@
     "anna-eaton-lunenburg"
    ],
    "summary": "The Lunenburg town book gives Benjamin Eaton's birth on 4 March 1762 as a son of Pierson and Anna Eaton (S358). His wife Lydia Ireland's parents are not found, and one couple was ruled out."
+  },
+  "91": {
+   "number": 91,
+   "date": "2026-12-28",
+   "title": "Pauline Rockwell's parents found",
+   "sourceRefs": [
+    "S359",
+    "S360",
+    "S361"
+   ],
+   "personRefs": [
+    "amelia-sanford",
+    "anne-eaton-haverhill",
+    "aubrey-eaton-skerry",
+    "benjamin-sanford-1732",
+    "benjamin-sanford-jr",
+    "caleb-rand",
+    "charles-sanford",
+    "david-eaton-1729",
+    "david-skerry",
+    "deborah-eaton-rockwell",
+    "deborah-white-eaton",
+    "desiah-chappell-barnaby",
+    "elijah-eaton-1763",
+    "elizabeth-rand-eaton",
+    "eunice-singletery-eaton",
+    "frederick-leander-skerry",
+    "freedom-strong-sanford",
+    "james-eaton-1697",
+    "john-eaton-haverhill",
+    "john-sanford-1776",
+    "jonathan-eaton-1668",
+    "jonathan-rockwell",
+    "joseph-rockwell-1751",
+    "lydia-barnaby-rockwell",
+    "margaret-rockwell-1723",
+    "mary-mayhew-rand",
+    "noah-rockwell",
+    "pauline-skerry",
+    "rachel-ayer-eaton",
+    "rebecca-sanford",
+    "roxanna-sanford-bentley",
+    "stephen-barnaby",
+    "thomas-eaton-1631",
+    "waity-palmeter-sanford"
+   ],
+   "summary": "A printed history of Kings County, Nova Scotia, names Pauline exactly: Paulina, born 1837, married in 1866 to David Skerry. Her parents were Noah Rockwell and Deborah Eaton, both buried at Billtown, where Pauline and David lie (S359).\n\nAll four of her grandparents' families were New Englanders who moved to Nova Scotia about 1761. The Eatons go back to John and Anne Eaton of Haverhill, Massachusetts (S360). Her son Aubrey Eaton Skerry was named for them.\n\nThe same book answers why Rebecca Sanford's maiden name could not be found: it was Sanford. She and her husband Charles were first cousins (S361)."
   }
  }
 }
