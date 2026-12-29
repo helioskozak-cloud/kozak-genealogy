@@ -4192,31 +4192,23 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Rose McBride",
+   "name": "Rose A. (Fox) McBride",
    "branch": "rel",
-   "relation": "Unidentified woman in the John Relihan Sr. (Dooley branch) household, Bridgeport CT, 1950 census — relationship not yet established",
-   "note": "appears Bridgeport CT 1950 census · d.Sep 5 1967 Bridgeport CT",
+   "relation": "A 1950 neighbor of the Relihans of Bridgeport, not known kin",
+   "note": "b. 20 Sep 1889, Connecticut · d. 5 Sep 1967, Bridgeport",
    "prob": true,
    "facts": [
-    [
-     "1950 US Census, 765 Myrtle Ave Bridgeport CT",
-     "Household: John Relihan Sr. + Rose McBride + Ann Relihan + Margaret Mary Relihan + Thomas Relihan. Ann Duley Relihan (John Sr.'s wife) is ABSENT from this household; Senator John Jr. and Edward have moved out."
-    ],
     [
      "Death confirmed",
      "CT Death Index: ROSE MCBRIDE d.Sep 5 1967 BRIDGEPORT CT — she remained in Bridgeport 17 years after the 1950 census."
     ],
     [
-     "Identity — UNRESOLVED",
-     "Does not appear in Ann Relihan Lang's 2008 obituary sibling list (S32), so she is not one of the five confirmed Dooley-branch children. Leading hypotheses: a widowed sister of Ann Duley Relihan, or another relative who moved in with the family c.1940-1950. No CT marriage record connects any \"McBride\" to \"Duley\" or \"Relihan\" (1897-2001)."
+     "Who she was (S319)",
+     "Born Rose Fox, daughter of Patrick and Mary Fox of Bridgeport, and widow of Henry McBride."
     ],
     [
-     "Husband candidates (unconfirmed)",
-     "Three male Bridgeport McBrides died between the 1940 and 1950 censuses, any of whom could explain widowhood: GEORGE McBride d.Jul 17 1942; JOHN McBride d.Jun 5 1943; DANIEL McBride d.Aug 6 1943."
-    ],
-    [
-     "Source",
-     "S85, S79, S78"
+     "Not a Relihan relative, as far as the records show (S319)",
+     "She was once read as part of John Relihan's 1950 household. The index makes her the daughter of a different head, so the two were probably neighbors."
     ]
    ],
    "confirm": null,
@@ -4224,7 +4216,8 @@
    "childGroupInfo": null,
    "partRefs": [
     6,
-    7
+    7,
+    78
    ],
    "openQuestions": [
     {
@@ -4242,7 +4235,7 @@
    ],
    "parents": [],
    "sameAs": null,
-   "summary": "Rose McBride was living with John Relihan's family on Myrtle Avenue in Bridgeport at the 1950 census, but how she was related to them is not known. She is not among the children named in their daughter Ann's obituary. She died in Bridgeport on 5 September 1967."
+   "summary": "Rose Fox was born in Connecticut in 1889 to Irish parents and married Henry McBride. She was once thought to be living with John Relihan's family in 1950, but the index points to a separate household."
   },
   "senator-john-j-relihan-jr": {
    "id": "senator-john-j-relihan-jr",
@@ -6326,24 +6319,24 @@
    "name": "William Herr Appel",
    "branch": "other",
    "relation": "Elizabeth Anna Appel's father",
-   "note": "d.1999 · m. Susan Skerry 1960",
+   "note": "b. 24 Oct 1920, Cambridge, Massachusetts · d. 12 Feb 1999, of Keene, New Hampshire · m. Susan Skerry 1960",
    "prob": true,
    "facts": [
-    [
-     "Died",
-     "1999 — implied by three independent sources (S33, S124, S128); no obituary reachable on the free web"
-    ],
     [
      "Married",
      "Susan Skerry, 1960"
     ],
     [
-     "Middle name",
-     "HERR — Swiss/Palatine German Mennonite (S138). Points his mother's line at Lancaster County PA."
+     "Born (S313)",
+     "24 October 1920, Cambridge, Massachusetts."
     ],
     [
-     "Note",
-     "A Jr. exists, so he is a Sr. Not found in the CT death index 1897-2001 (S143 tooling), consistent with death in NH or GA."
+     "Died (S313)",
+     "12 February 1999, living at Keene, New Hampshire; buried at Proctorsville, Vermont."
+    ],
+    [
+     "Middle name (S313)",
+     "Herr, from his mother, a Lancaster County doctor's daughter."
     ]
    ],
    "confirm": null,
@@ -6352,13 +6345,25 @@
    "partRefs": [
     44,
     46,
-    49
+    49,
+    78
    ],
-   "parents": [],
+   "parents": [
+    "richard-gilmore-appel",
+    "anna-herr-appel"
+   ],
    "sameAs": null,
    "summary": "Elizabeth Appel's father. He married Susan Skerry in 1960 and they had four children: Elizabeth, Sarah, William Jr. and Edmund. He probably died in 1999; no obituary has been found. His middle name, Herr, may point to a Pennsylvania German family on his mother's side.",
    "spouses": [
     "susan-skerry-appel"
+   ],
+   "linkNotes": [
+    {
+     "parent": "richard-gilmore-appel + anna-herr-appel",
+     "rule": "birth record and Social Security record",
+     "from": "S313",
+     "added": "2026-12-28"
+    }
    ]
   },
   "susan-skerry-appel": {
@@ -6664,6 +6669,10 @@
     [
      "Not in NS deaths",
      "No Lucy Skerry death registered in Nova Scotia 1864-1974 — she and Clarence appear to have left together."
+    ],
+    [
+     "Born (S318)",
+     "31 January 1877 or 1878, Sheffield's Mills, Kings County, Nova Scotia."
     ]
    ],
    "confirm": null,
@@ -6671,11 +6680,23 @@
    "childGroupInfo": null,
    "partRefs": [
     47,
-    51
+    51,
+    78
    ],
-   "parents": [],
+   "parents": [
+    "asahel-bentley",
+    "roxanna-sanford-bentley"
+   ],
    "sameAs": null,
-   "summary": "Lucy A. Bentley married a Clarence E. Skerry in Kings County, Nova Scotia, in 1895, from an old local Bentley family. If that Clarence is Susan Skerry Appel's father, she was his first wife; that is still uncertain. No death for her has been found in Nova Scotia."
+   "summary": "Lucy A. Bentley married a Clarence E. Skerry in Kings County, Nova Scotia, in 1895, from an old local Bentley family. If that Clarence is Susan Skerry Appel's father, she was his first wife; that is still uncertain. No death for her has been found in Nova Scotia.",
+   "linkNotes": [
+    {
+     "parent": "asahel-bentley + roxanna-sanford-bentley",
+     "rule": "1895 marriage record and 1881 census, probable",
+     "from": "S318",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "sarah-appel-gardner": {
    "id": "sarah-appel-gardner",
@@ -8880,14 +8901,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    78
    ],
-   "parents": [],
+   "parents": [
+    "samuel-thiel-brittain",
+    "phoebe-eliza-blizard-brittain"
+   ],
    "sameAs": null,
    "spouses": [
     "adelaide-cook-brittain"
    ],
-   "summary": "The husband of Adelaide Cook Brittain, Marion Cook Skerry's sister. He was born on 2 December 1884 and died in March 1969, and the couple are buried at Hillcrest Cemetery in Proctorsville, Vermont."
+   "summary": "The husband of Adelaide Cook Brittain, Marion Cook Skerry's sister. He was born on 2 December 1884 and died in March 1969, and the couple are buried at Hillcrest Cemetery in Proctorsville, Vermont.",
+   "linkNotes": [
+    {
+     "parent": "samuel-thiel-brittain + phoebe-eliza-blizard-brittain",
+     "rule": "marriage record, 1900 census and draft card",
+     "from": "S317",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "silas-cook": {
    "id": "silas-cook",
@@ -11477,6 +11510,10 @@
     [
      "Married",
      "Margaret M. Relihan, 1953 (S269)"
+    ],
+    [
+     "1940",
+     "At twelve he was a ward in the household of Osborn and Eleanor Squires at Trumbull, Connecticut, and had been in Bridgeport in 1935 (FamilySearch K71S-44N). His parents are not found."
     ]
    ],
    "confirm": null,
@@ -14165,6 +14202,902 @@
      "parent": "asa-eaton + deborah-marble-eaton",
      "rule": "1883 death record",
      "from": "S311",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "andrew-apple-easton": {
+   "id": "andrew-apple-easton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Andrew Apple",
+   "branch": "other",
+   "relation": "Rev. Thomas Gilmore Apple's father",
+   "note": "of Easton, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Counted (S314)",
+     "An Andrew Apple is in the Easton censuses of 1820 and 1830."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-gilmore-apple"
+   ],
+   "summary": "Andrew Apple, also written Appel, raised a large family at Easton, Pennsylvania.",
+   "linkNotes": []
+  },
+  "elizabeth-gilmore-apple": {
+   "id": "elizabeth-gilmore-apple",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Gilmore) Apple",
+   "branch": "other",
+   "relation": "Rev. Thomas Gilmore Apple's mother",
+   "note": "of Easton, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Her name lives on (S314)",
+     "Gilmore was the middle name of her son Thomas and her great-grandson Richard Appel."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "andrew-apple-easton"
+   ],
+   "summary": "Elizabeth Gilmore married Andrew Apple of Easton. Her maiden name passed down as a middle name for generations.",
+   "linkNotes": []
+  },
+  "thomas-gilmore-apple": {
+   "id": "thomas-gilmore-apple",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rev. Thomas Gilmore Apple",
+   "branch": "other",
+   "relation": "John Wilberforce Appel's father",
+   "note": "b. 14 Nov 1829, Easton, Pennsylvania · d. 17 Sep 1898, Lancaster",
+   "prob": false,
+   "facts": [
+    [
+     "College president (S314)",
+     "Mercersburg College from 1865, then Franklin & Marshall College from 1877."
+    ],
+    [
+     "Family (S314)",
+     "He had eleven children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "andrew-apple-easton",
+    "elizabeth-gilmore-apple"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "A Reformed Church minister who was president of Mercersburg College and then of Franklin & Marshall College in Lancaster.",
+   "linkNotes": [
+    {
+     "parent": "andrew-apple-easton + elizabeth-gilmore-apple",
+     "rule": "biographical directory; brother's marriage record",
+     "from": "S314",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-roberts-chester": {
+   "id": "john-roberts-chester",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Roberts",
+   "branch": "other",
+   "relation": "Anthony Ellmaker Roberts's father",
+   "note": "of Chester and Lancaster Counties, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Moved (S315)",
+     "From Chester County to Lancaster County in 1804."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-ellmaker-roberts"
+   ],
+   "summary": "John Roberts moved his family from Chester County to Lancaster County, Pennsylvania in 1804.",
+   "linkNotes": []
+  },
+  "mary-ellmaker-roberts": {
+   "id": "mary-ellmaker-roberts",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Ellmaker) Roberts",
+   "branch": "other",
+   "relation": "Anthony Ellmaker Roberts's mother",
+   "note": "of Chester and Lancaster Counties, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Her brother (S315)",
+     "Isaac Ellmaker kept the New Holland store where her son started work at thirteen."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-roberts-chester"
+   ],
+   "summary": "Mary Ellmaker was the mother of Congressman Anthony Ellmaker Roberts.",
+   "linkNotes": []
+  },
+  "anthony-ellmaker-roberts": {
+   "id": "anthony-ellmaker-roberts",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anthony Ellmaker Roberts",
+   "branch": "other",
+   "relation": "Ella Roberts Appel's father",
+   "note": "b. 29 Oct 1803, Chester County, Pennsylvania · d. 23 Jan 1885, Lancaster",
+   "prob": false,
+   "facts": [
+    [
+     "Congress (S315)",
+     "Member from Lancaster, 1855 to 1859; earlier the county sheriff."
+    ],
+    [
+     "Abolitionist (S315)",
+     "A close associate of Thaddeus Stevens."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "john-roberts-chester",
+    "mary-ellmaker-roberts"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "emma-bushong-roberts"
+   ],
+   "summary": "A store clerk who became sheriff of Lancaster County and then a member of Congress. He opposed slavery and worked closely with Thaddeus Stevens.",
+   "linkNotes": [
+    {
+     "parent": "john-roberts-chester + mary-ellmaker-roberts",
+     "rule": "published biography",
+     "from": "S315",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "emma-bushong-roberts": {
+   "id": "emma-bushong-roberts",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Emma (Bushong) Roberts",
+   "branch": "other",
+   "relation": "Ella Roberts Appel's mother",
+   "note": "b. about 1822, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S315)",
+     "Bushong, from her son John Levi's record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anthony-ellmaker-roberts"
+   ],
+   "summary": "Emma Bushong married Anthony Ellmaker Roberts of Lancaster.",
+   "linkNotes": []
+  },
+  "john-wilberforce-appel": {
+   "id": "john-wilberforce-appel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Wilberforce Appel",
+   "branch": "other",
+   "relation": "Richard Gilmore Appel's father",
+   "note": "b. 12 Feb 1856 · d. 26 Apr 1928 · buried Lancaster, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Lawyer (S314)",
+     "Founded Appel & Appel in Lancaster with his brother William in 1883; the firm still exists."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "thomas-gilmore-apple"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ella-roberts-appel"
+   ],
+   "summary": "A Lancaster lawyer who founded a firm with his brother in 1883.",
+   "linkNotes": [
+    {
+     "parent": "thomas-gilmore-apple",
+     "rule": "law firm history; 1898 death notice",
+     "from": "S314",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "ella-roberts-appel": {
+   "id": "ella-roberts-appel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ella Julia (Roberts) Appel",
+   "branch": "other",
+   "relation": "Richard Gilmore Appel's mother",
+   "note": "b. Apr 1856 · d. 1905 · buried Lancaster, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Sons (S315)",
+     "Thomas Roberts, John W. Jr., Richard Gilmore and Kenneth Ellmaker."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "anthony-ellmaker-roberts",
+    "emma-bushong-roberts"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-wilberforce-appel"
+   ],
+   "summary": "Ella Julia Roberts grew up in Lancaster and married the lawyer John Wilberforce Appel. She died in 1905.",
+   "linkNotes": [
+    {
+     "parent": "anthony-ellmaker-roberts + emma-bushong-roberts",
+     "rule": "1870 household, age, and sons' middle names; probable",
+     "from": "S313",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "sarah-hubley": {
+   "id": "sarah-hubley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah Hubley",
+   "branch": "other",
+   "relation": "Rosina Hubley Herr's probable mother",
+   "note": "b. about 1820, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Lancaster (S316)",
+     "Head of the household there in 1860 and 1870 with Rosina; still living in 1889."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Sarah Hubley kept house in Lancaster with Rosina, probably her daughter.",
+   "linkNotes": []
+  },
+  "martin-light-herr": {
+   "id": "martin-light-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Dr. Martin Light Herr",
+   "branch": "other",
+   "relation": "Anna Herr Appel's father",
+   "note": "b. 13 Sep 1838 · d. 8 Feb 1902 · buried Lancaster, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Physician (S316)",
+     "His papers are at LancasterHistory in Lancaster, dated 1772 to 1970; not yet read."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "rosina-hubley-herr"
+   ],
+   "summary": "A Lancaster physician. His family papers, with Civil War documents and photographs, are kept by the historical society there.",
+   "linkNotes": []
+  },
+  "rosina-hubley-herr": {
+   "id": "rosina-hubley-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rosina E. (Hubley) Herr",
+   "branch": "other",
+   "relation": "Anna Herr Appel's mother",
+   "note": "b. 2 Jun 1846 · d. 2 Feb 1889, Lancaster, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Died (S316)",
+     "2 February 1889, when her daughter Anna was eight."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "sarah-hubley"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "martin-light-herr"
+   ],
+   "summary": "Rosina Hubley of Lancaster married Dr. Martin Herr and died in 1889, aged 42.",
+   "linkNotes": [
+    {
+     "parent": "sarah-hubley",
+     "rule": "1860 and 1870 households; 1889 death notice; probable",
+     "from": "S316",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "richard-gilmore-appel": {
+   "id": "richard-gilmore-appel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Gilmore Appel",
+   "branch": "other",
+   "relation": "William Herr Appel's father",
+   "note": "b. 25 Apr 1889, Lancaster, Pennsylvania · d. 18 Nov 1975, Cambridge, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Musician (S313)",
+     "Organist, and on the music staff of the Boston Public Library from 1922 to 1952."
+    ],
+    [
+     "Papers (S316)",
+     "A Richard G. Appel Collection, 1903-1974, is at LancasterHistory; not yet read."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "john-wilberforce-appel",
+    "ella-roberts-appel"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "anna-herr-appel"
+   ],
+   "summary": "An organist and music librarian, born in Lancaster, who settled in Cambridge and worked at the Boston Public Library for thirty years.",
+   "linkNotes": [
+    {
+     "parent": "john-wilberforce-appel + ella-roberts-appel",
+     "rule": "delayed birth record; 1900 census",
+     "from": "S313",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "anna-herr-appel": {
+   "id": "anna-herr-appel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Elizabeth (Herr) Appel",
+   "branch": "other",
+   "relation": "William Herr Appel's mother",
+   "note": "b. 17 Jul 1880, Lancaster, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S313)",
+     "Elizabeth, Richard, Eleanor and William, born 1914 to 1920."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "martin-light-herr",
+    "rosina-hubley-herr"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "richard-gilmore-appel"
+   ],
+   "summary": "Anna Herr, a Lancaster doctor's daughter, married Richard Appel and raised four children in Cambridge, Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "martin-light-herr + rosina-hubley-herr",
+     "rule": "delayed birth record",
+     "from": "S313",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "william-brittain-nb": {
+   "id": "william-brittain-nb",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Brittain",
+   "branch": "other",
+   "relation": "Samuel Thiel Brittain's father",
+   "note": "of Saint John, New Brunswick",
+   "prob": false,
+   "facts": [
+    [
+     "Named as father (S317)",
+     "On his son's 1918 death record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-thiel-brittain"
+   ],
+   "summary": "William Brittain of New Brunswick was the father of Samuel Thiel Brittain.",
+   "linkNotes": []
+  },
+  "sarah-thiel-brittain": {
+   "id": "sarah-thiel-brittain",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Thiel) Brittain",
+   "branch": "other",
+   "relation": "Samuel Thiel Brittain's mother",
+   "note": "of Saint John, New Brunswick",
+   "prob": false,
+   "facts": [
+    [
+     "Named as mother (S317)",
+     "On her son's 1918 death record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-brittain-nb"
+   ],
+   "summary": "Sarah Thiel gave her maiden name to her son as his middle name.",
+   "linkNotes": []
+  },
+  "james-h-blizard": {
+   "id": "james-h-blizard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James H. Blizard",
+   "branch": "other",
+   "relation": "Phoebe Eliza Blizard Brittain's father",
+   "note": "of Saint John, New Brunswick",
+   "prob": false,
+   "facts": [
+    [
+     "Named as father (S317)",
+     "On his daughter's 1910 death record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-j-porter-blizard"
+   ],
+   "summary": "James H. Blizard of Saint John was the father of Phoebe Eliza.",
+   "linkNotes": []
+  },
+  "mary-j-porter-blizard": {
+   "id": "mary-j-porter-blizard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary J. (Porter) Blizard",
+   "branch": "other",
+   "relation": "Phoebe Eliza Blizard Brittain's mother",
+   "note": "of Saint John, New Brunswick",
+   "prob": false,
+   "facts": [
+    [
+     "Named as mother (S317)",
+     "On her daughter's 1910 death record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-h-blizard"
+   ],
+   "summary": "Mary J. Porter married James H. Blizard of Saint John.",
+   "linkNotes": []
+  },
+  "samuel-thiel-brittain": {
+   "id": "samuel-thiel-brittain",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Thiel Brittain",
+   "branch": "other",
+   "relation": "Clifford Brittain's father",
+   "note": "b. 14 Sep 1842, New Brunswick · d. 25 Sep 1918, Boston",
+   "prob": false,
+   "facts": [
+    [
+     "Came to Boston (S317)",
+     "1882, with his wife and children."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "william-brittain-nb",
+    "sarah-thiel-brittain"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "phoebe-eliza-blizard-brittain"
+   ],
+   "summary": "Samuel Brittain brought his family from Saint John, New Brunswick to Boston in 1882.",
+   "linkNotes": [
+    {
+     "parent": "william-brittain-nb + sarah-thiel-brittain",
+     "rule": "1918 death record",
+     "from": "S317",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "phoebe-eliza-blizard-brittain": {
+   "id": "phoebe-eliza-blizard-brittain",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Phoebe Eliza (Blizard) Brittain",
+   "branch": "other",
+   "relation": "Clifford Brittain's mother",
+   "note": "b. 12 Sep 1846, Saint John, New Brunswick · d. 5 Aug 1910, Hyde Park, Boston",
+   "prob": false,
+   "facts": [
+    [
+     "Known as Eliza (S317)",
+     "In the 1900 census."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "james-h-blizard",
+    "mary-j-porter-blizard"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "samuel-thiel-brittain"
+   ],
+   "summary": "Phoebe Eliza Blizard was born at Saint John and came to Boston in 1882.",
+   "linkNotes": [
+    {
+     "parent": "james-h-blizard + mary-j-porter-blizard",
+     "rule": "1910 death record",
+     "from": "S317",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "george-bentley": {
+   "id": "george-bentley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Bentley",
+   "branch": "other",
+   "relation": "Asahel Bentley's father",
+   "note": "of Kings County, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Named as father (S318)",
+     "On Asahel's marriage record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-bentley"
+   ],
+   "summary": "George Bentley was the father of Asahel Bentley of Kings County.",
+   "linkNotes": []
+  },
+  "jane-bentley": {
+   "id": "jane-bentley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane Bentley",
+   "branch": "other",
+   "relation": "Asahel Bentley's mother",
+   "note": "of Kings County, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S318)",
+     "Not found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-bentley"
+   ],
+   "summary": "Jane was the mother of Asahel Bentley.",
+   "linkNotes": []
+  },
+  "charles-sanford": {
+   "id": "charles-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Charles Sanford",
+   "branch": "other",
+   "relation": "Roxanna Sanford Bentley's father",
+   "note": "b. about 1811, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "1881 (S318)",
+     "A farmer at Canning, counted next to Asahel and Roxanna."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "rebecca-sanford"
+   ],
+   "summary": "Charles Sanford farmed at Canning, Nova Scotia.",
+   "linkNotes": []
+  },
+  "rebecca-sanford": {
+   "id": "rebecca-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rebecca Ann Sanford",
+   "branch": "other",
+   "relation": "Roxanna Sanford Bentley's mother",
+   "note": "b. about 1814, Nova Scotia",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S318)",
+     "Not found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "charles-sanford"
+   ],
+   "summary": "Rebecca Ann was the wife of Charles Sanford of Canning.",
+   "linkNotes": []
+  },
+  "asahel-bentley": {
+   "id": "asahel-bentley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Asahel Bentley",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's father",
+   "note": "Farmer, Canning, Kings County, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Age unsettled (S318)",
+     "Born about 1835 by his marriage record, about 1816 by the 1881 census."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "george-bentley",
+    "jane-bentley"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "roxanna-sanford-bentley"
+   ],
+   "summary": "Asahel Bentley farmed near Canning, Nova Scotia and married Roxanna Sanford about 1874.",
+   "linkNotes": [
+    {
+     "parent": "george-bentley + jane-bentley",
+     "rule": "marriage record",
+     "from": "S318",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "roxanna-sanford-bentley": {
+   "id": "roxanna-sanford-bentley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Roxanna (Sanford) Bentley",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's mother",
+   "note": "b. about 1844, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Name (S318)",
+     "'Rosey' on Lucy's marriage record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    78
+   ],
+   "parents": [
+    "charles-sanford",
+    "rebecca-sanford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "asahel-bentley"
+   ],
+   "summary": "Roxanna Sanford married Asahel Bentley at about thirty.",
+   "linkNotes": [
+    {
+     "parent": "charles-sanford + rebecca-sanford",
+     "rule": "marriage record and 1881 census",
+     "from": "S318",
      "added": "2026-12-28"
     }
    ]
@@ -19358,6 +20291,144 @@
    ],
    "url": null,
    "num": 312
+  },
+  "S313": {
+   "person": "Parents of William Herr Appel: Richard Gilmore Appel and Anna Elizabeth Herr of Cambridge, Massachusetts",
+   "relatedPerson": "William Herr Appel; Richard Gilmore Appel; Anna Elizabeth (Herr) Appel; John Wilberforce Appel; Ella Julia (Roberts) Appel",
+   "clue": "William H. Appel was born at Cambridge, Massachusetts on 24 October 1920, son of Richard G. Appel and Anna Herr, and died 12 February 1999, living at Keene, New Hampshire. He is buried at Proctorsville, Vermont. Richard Gilmore Appel was born at Lancaster, Pennsylvania on 25 April 1889, son of John W. Appel and Ella Roberts Appel; Anna on 17 July 1880, also at Lancaster, daughter of Martin L. Herr and Rosina Hubley Herr. A composers' reference site says Richard was an organist, took a Harvard master's degree in 1912 and worked in the music department of the Boston Public Library from 1922 to 1952.",
+   "type": "Massachusetts birth record, Social Security record, Pennsylvania delayed birth records, censuses (indexes read)",
+   "citation": "William's birth https://www.familysearch.org/ark:/61903/1:1:QLGR-TDTC ; his Social Security record https://www.familysearch.org/ark:/61903/1:1:6KMV-186M ; grave https://www.familysearch.org/ark:/61903/1:1:6Z75-BQ63 ; Richard's birth https://www.familysearch.org/ark:/61903/1:1:8WMB-8K6Z ; Anna's birth https://www.familysearch.org/ark:/61903/1:1:8WMB-8KPZ ; 1930 census https://www.familysearch.org/ark:/61903/1:1:XQGB-ZPP ; 1900 census https://www.familysearch.org/ark:/61903/1:1:M33X-BXV . Read 2026-12-28. Career: https://composers-classical-music.com/a/AppelRichardGilmore.htm",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Settles the lead in S138: Herr was his mother's maiden name and she was from Lancaster County.",
+   "personRefs": [
+    "william-herr-appel",
+    "richard-gilmore-appel",
+    "anna-herr-appel",
+    "john-wilberforce-appel",
+    "ella-roberts-appel"
+   ],
+   "url": null,
+   "num": 313
+  },
+  "S314": {
+   "person": "The Appels of Lancaster and Easton, Pennsylvania: John Wilberforce Appel and Rev. Thomas Gilmore Apple",
+   "relatedPerson": "John Wilberforce Appel; Rev. Thomas Gilmore Apple; Andrew Apple; Elizabeth Gilmore",
+   "clue": "John Wilberforce Appel (1856-1928) and his brother William founded a Lancaster law firm in 1883. The firm's own history names their father as Rev. Thomas Gilmore Apple, president of Mercersburg College and then of Franklin & Marshall College. A 1898 death notice for Thomas lists John W. among the family. A biographical directory says Thomas was born at Easton on 14 November 1829, seventh son of Andrew and Elizabeth (Gilmore) Apple; the New York marriage record of Alfred Appel, born about 1828, names the same parents. The family wrote the name both Apple and Appel.",
+   "type": "Law firm history, newspaper death notice, marriage and burial indexes",
+   "citation": "https://appelyost.com/our-story/ ; https://prabook.com/web/thomas.apple/3763226 (search extract only) ; death notice https://www.familysearch.org/ark:/61903/1:1:XH9Q-RXZH ; John's grave https://www.familysearch.org/ark:/61903/1:1:QVL2-4LGM ; Alfred's marriage https://www.familysearch.org/ark:/61903/1:1:24MX-JVL . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Thomas's wife is not yet confirmed.",
+   "personRefs": [
+    "john-wilberforce-appel",
+    "thomas-gilmore-apple",
+    "andrew-apple-easton",
+    "elizabeth-gilmore-apple"
+   ],
+   "url": null,
+   "num": 314
+  },
+  "S315": {
+   "person": "Ella Julia (Roberts) Appel as daughter of Congressman Anthony Ellmaker Roberts of Lancaster",
+   "relatedPerson": "Ella Julia (Roberts) Appel; Anthony Ellmaker Roberts; Emma (Bushong) Roberts",
+   "clue": "In 1870 Ella J. Roberts, 14, was in Lancaster with Anthony Roberts, 66, and Emma B., 48. Ella Julia Roberts Appel's grave gives 1856 to 1905, and the 1900 census has her born in April 1856. Her sons included Thomas Roberts Appel and Kenneth Ellmaker Appel. Anthony Ellmaker Roberts (29 October 1803 to 23 January 1885) was a sheriff of Lancaster County, a member of Congress from 1855 to 1859, an abolitionist and an associate of Thaddeus Stevens. His parents were John Roberts and Mary Ellmaker. The Social Security record of his son John Levi names the mother as Emma Bushong.",
+   "type": "Census, burial and Social Security indexes; encyclopedia article",
+   "citation": "1870 census https://www.familysearch.org/ark:/61903/1:1:MZPF-QD8 ; 1900 census https://www.familysearch.org/ark:/61903/1:1:M33X-BXF ; Ella's grave https://www.familysearch.org/ark:/61903/1:1:QVK4-J583 ; Anthony's grave https://www.familysearch.org/ark:/61903/1:1:QVVX-TGY1 ; John Levi Roberts https://www.familysearch.org/ark:/61903/1:1:6K9P-87YC . Read 2026-12-28. https://en.wikipedia.org/wiki/Anthony_Ellmaker_Roberts",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No single record seen names Ella as his daughter after her marriage. The match rests on her age, the town, and the names Roberts and Ellmaker given to her sons.",
+   "personRefs": [
+    "ella-roberts-appel",
+    "anthony-ellmaker-roberts",
+    "emma-bushong-roberts",
+    "john-roberts-chester",
+    "mary-ellmaker-roberts"
+   ],
+   "url": null,
+   "num": 315
+  },
+  "S316": {
+   "person": "Dr. Martin Light Herr of Lancaster and Rosina Hubley",
+   "relatedPerson": "Dr. Martin Light Herr; Rosina E. (Hubley) Herr; Sarah Hubley; Anna Elizabeth (Herr) Appel",
+   "clue": "Dr. Martin Light Herr was born 13 September 1838 and died 8 February 1902; he is buried at Lancaster, and his death notice lists Miss Annie Elizabeth Herr. Rosina E. Hubley Herr died 2 February 1889, aged 42; her notice names Dr. M. L. Herr and Sarah Hubley. In 1860 and 1870 Rosina was in Lancaster with Sarah Hubley, born about 1820. By 1900 Annie was living with Elizabeth Hager Herr, and she later named a daughter Elizabeth Hagar.",
+   "type": "Burial, census and newspaper indexes",
+   "citation": "Martin's grave https://www.familysearch.org/ark:/61903/1:1:QVK4-VWXX ; his notice https://www.familysearch.org/ark:/61903/1:1:XH9P-1Q9C ; Rosina's grave https://www.familysearch.org/ark:/61903/1:1:QVK4-VWXK ; her notice https://www.familysearch.org/ark:/61903/1:1:XHHP-YQ3T ; 1860 census https://www.familysearch.org/ark:/61903/1:1:MX5Q-HTL ; 1870 census https://www.familysearch.org/ark:/61903/1:1:MZPN-HSM ; 1900 census https://www.familysearch.org/ark:/61903/1:1:M33N-F2X . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "LancasterHistory in Lancaster holds a Martin L. Herr, M.D. Collection, 1772-1970, with Civil War papers, marriage certificates and photographs, and a Richard G. Appel Collection, 1903-1974. Neither has been read. Sarah is taken as Rosina's mother from the ages and shared homes; the censuses of those years do not state it.",
+   "personRefs": [
+    "martin-light-herr",
+    "rosina-hubley-herr",
+    "sarah-hubley",
+    "anna-herr-appel"
+   ],
+   "url": null,
+   "num": 316
+  },
+  "S317": {
+   "person": "Parents and grandparents of Clifford Samuel Brittain",
+   "relatedPerson": "Clifford Samuel Brittain; Samuel Thiel Brittain; Phoebe Eliza (Blizard) Brittain; William Brittain; Sarah Thiel; James H. Blizard; Mary J. Porter",
+   "clue": "Clifford's marriage record names his parents as Samuel Brittain and Eliza, and in 1900 he was in Boston with Samuel T. and Eliza Brittain, who had come from New Brunswick in 1882. Samuel Thiel Brittain, born 14 September 1842, died in Boston on 25 September 1918; his death record names William Brittain and Sarah Thiel. Phoebe Eliza Blizard Brittain, born at Saint John on 12 September 1846, died at Hyde Park on 5 August 1910; hers names James H. Blizard and Mary J. Porter.",
+   "type": "Marriage, census and Massachusetts death indexes",
+   "citation": "marriage https://www.familysearch.org/ark:/61903/1:1:KZ9J-M5T ; 1900 census https://www.familysearch.org/ark:/61903/1:1:M9YR-TRC ; Samuel's death https://www.familysearch.org/ark:/61903/1:1:23RK-335 ; Eliza's death https://www.familysearch.org/ark:/61903/1:1:N437-4BJ ; draft card naming his father https://www.familysearch.org/ark:/61903/1:1:49KZ-153Z . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The marriage index reads Eliza's surname as Hazzard; every Massachusetts record has Blizard or Blizzard.",
+   "personRefs": [
+    "clifford-brittain",
+    "samuel-thiel-brittain",
+    "phoebe-eliza-blizard-brittain",
+    "william-brittain-nb",
+    "sarah-thiel-brittain",
+    "james-h-blizard",
+    "mary-j-porter-blizard"
+   ],
+   "url": null,
+   "num": 317
+  },
+  "S318": {
+   "person": "Lucy Annabel Bentley's parents, Asahel Bentley and Roxanna Sanford of Kings County, Nova Scotia",
+   "relatedPerson": "Lucy Annabel (Bentley) Skerry; Asahel Bentley; Roxanna Sanford",
+   "clue": "Lucy's 1895 marriage record to Clarence Skerry gives her birthplace as Sheffield's Mills and her parents as Asahel and 'Rosey'. In 1881 Asahel Bentley, a farmer, and Roxanna were at nearby Canning. Asahel married Roxanna Sanford, daughter of Charles and Rebecca Ann, when she was 30; he was a son of George and Jane. Lucy's Massachusetts naturalization papers give her birth as 31 January, 1877 in one and 1878 in others.",
+   "type": "Nova Scotia marriage and census indexes; Massachusetts naturalization indexes",
+   "citation": "Lucy's marriage https://www.familysearch.org/ark:/61903/1:1:DXFB-JDZM ; 1881 census https://www.familysearch.org/ark:/61903/1:1:MV6B-G7Y ; her parents' marriage https://www.familysearch.org/ark:/61903/1:1:DXFN-BBW2 ; naturalization https://www.familysearch.org/ark:/61903/1:1:6YQ3-89YR . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Asahel's age does not agree: 39 at the marriage, about 1874, but 65 in 1881. In 1881 a Lucy Bentley, 4, was in another Canning household, with Delos and Annie Holmes.",
+   "personRefs": [
+    "lucy-bentley-skerry",
+    "asahel-bentley",
+    "roxanna-sanford-bentley",
+    "george-bentley",
+    "jane-bentley",
+    "charles-sanford",
+    "rebecca-sanford"
+   ],
+   "url": null,
+   "num": 318
+  },
+  "S319": {
+   "person": "Rose McBride of Bridgeport was born Rose Fox",
+   "relatedPerson": "Rose A. (Fox) McBride",
+   "clue": "Find a Grave lists Rose A. Fox McBride, died September 1967, buried at Stratford. Social Security gives her birth as 20 September 1889, and the Connecticut index calls her the widow of Henr[y]. Rose Fox, born September 1889, was in Bridgeport in 1900 with her parents Patrick and Mary Fox, both born in Ireland. In 1920 and 1930 she was with Henry McBride. In 1950 she is entered as the daughter of the head of her household, with a Patrick Fox entered as grandson.",
+   "type": "Death, burial and census indexes",
+   "citation": "death https://www.familysearch.org/ark:/61903/1:1:VZL1-6SN ; Social Security https://www.familysearch.org/ark:/61903/1:1:VS6Z-H26 ; grave https://www.familysearch.org/ark:/61903/1:1:QPSH-ZF8Z ; 1900 census https://www.familysearch.org/ark:/61903/1:1:M9QD-422 ; 1930 census https://www.familysearch.org/ark:/61903/1:1:XMR9-R87 ; 1950 census https://www.familysearch.org/ark:/61903/1:1:6FMZ-HT9Y . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "She was therefore not a sister of Ann Duley Relihan, and a daughter of the head does not fit John Relihan's household. The earlier reading of the 1950 page (S85) probably joined two neighboring households; the page image should be checked.",
+   "personRefs": [
+    "rose-mcbride"
+   ],
+   "url": null,
+   "num": 319
   }
  },
  "businesses": {
@@ -20887,6 +21958,53 @@
     "anna-swift-spaulding"
    ],
    "summary": "Amantha Putnam Spaulding's parents are found: Timothy Putnam and Emily Eaton of Springfield, Vermont (S308). Behind her father are three more Timothy Putnams, then Seth Putnam, who left Billerica, Massachusetts for the New Hampshire frontier (S309). The published family history makes Seth the youngest child of Thomas and Ann Putnam of Salem Village, leading accusers in the witch trials of 1692 (S310). Two steps are probable, not proven: Ludlow back to Charlestown, and Seth back to Salem.\n\nHer mother's side runs through Asa Eaton of Ashby and Deborah Marble of Stow, Massachusetts (S311)."
+  },
+  "78": {
+   "number": 78,
+   "date": "2026-12-28",
+   "title": "The Appels of Lancaster, and three more families",
+   "sourceRefs": [
+    "S313",
+    "S314",
+    "S315",
+    "S316",
+    "S317",
+    "S318",
+    "S319"
+   ],
+   "personRefs": [
+    "rose-mcbride",
+    "william-herr-appel",
+    "lucy-bentley-skerry",
+    "clifford-brittain",
+    "andrew-apple-easton",
+    "elizabeth-gilmore-apple",
+    "thomas-gilmore-apple",
+    "john-roberts-chester",
+    "mary-ellmaker-roberts",
+    "anthony-ellmaker-roberts",
+    "emma-bushong-roberts",
+    "john-wilberforce-appel",
+    "ella-roberts-appel",
+    "sarah-hubley",
+    "martin-light-herr",
+    "rosina-hubley-herr",
+    "richard-gilmore-appel",
+    "anna-herr-appel",
+    "william-brittain-nb",
+    "sarah-thiel-brittain",
+    "james-h-blizard",
+    "mary-j-porter-blizard",
+    "samuel-thiel-brittain",
+    "phoebe-eliza-blizard-brittain",
+    "george-bentley",
+    "jane-bentley",
+    "charles-sanford",
+    "rebecca-sanford",
+    "asahel-bentley",
+    "roxanna-sanford-bentley"
+   ],
+   "summary": "William Herr Appel's parents are found: Richard Gilmore Appel, an organist and music librarian, and Anna Herr, both from Lancaster, Pennsylvania (S313). His father's side leads to Rev. Thomas Gilmore Apple, president of Franklin & Marshall College (S314), and probably to Congressman Anthony Ellmaker Roberts, an abolitionist (S315). His mother's father was Dr. Martin Light Herr (S316). The historical society in Lancaster holds papers from both families.\n\nClifford Brittain's family came from Saint John, New Brunswick (S317). Lucy Bentley's parents were probably Asahel Bentley and Roxanna Sanford of Kings County, Nova Scotia (S318). Rose McBride of Bridgeport was born Rose Fox and was probably a neighbor of the Relihans, not a relative (S319)."
   }
  }
 }
