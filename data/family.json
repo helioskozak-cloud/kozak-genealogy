@@ -6566,7 +6566,8 @@
     50,
     51,
     53,
-    57
+    57,
+    128
    ],
    "parents": [
     "david-skerry",
@@ -6644,7 +6645,8 @@
     48,
     49,
     53,
-    56
+    56,
+    128
    ],
    "parents": [
     "merrill-alonzo-cook",
@@ -27476,6 +27478,10 @@
     [
      "Named (S376)",
      "In the published family history."
+    ],
+    [
+     "August 1740 (S459)",
+     "Five of his children died within three weeks of a throat epidemic."
     ]
    ],
    "confirm": null,
@@ -27517,6 +27523,10 @@
     [
      "Named (S376)",
      "In the published family history."
+    ],
+    [
+     "August 1740 (S459)",
+     "Lydia, Hannah, Peter, Ruby and Abel died between the 3rd and the 23rd."
     ]
    ],
    "confirm": null,
@@ -27551,12 +27561,16 @@
    "name": "Stephen Strong Jr.",
    "branch": "other",
    "relation": "Freedom Strong Sanford's father",
-   "note": "b. 30 Jan 1725 · of Coventry, Connecticut, and Cornwallis, Nova Scotia",
+   "note": "b. 30 Jan 1725 · d. 6 Jul 1787, Cornwallis, Nova Scotia",
    "prob": true,
    "facts": [
     [
      "Named (S376)",
      "In the published family history."
+    ],
+    [
+     "Named for the lost (S459)",
+     "He gave three of his own children the names of a brother and two sisters who died in 1740."
     ]
    ],
    "confirm": null,
@@ -27588,15 +27602,19 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Elizabeth Strong",
+   "name": "Elizabeth (Barstow) Strong",
    "branch": "other",
    "relation": "Freedom Strong Sanford's mother",
-   "note": "of Coventry, Connecticut, and Cornwallis, Nova Scotia",
+   "note": "b. 28 May 1727, Hanover, Massachusetts · of Cornwallis, Nova Scotia",
    "prob": true,
    "facts": [
     [
      "Named (S376)",
      "In the published family history."
+    ],
+    [
+     "Maiden name (S459)",
+     "Barstow. A son was called Samuel Barstow Strong."
     ]
    ],
    "confirm": null,
@@ -27605,13 +27623,23 @@
    "partRefs": [
     97
    ],
-   "parents": [],
+   "parents": [
+    "samuel-barstow-1684",
+    "lydia-randall-barstow"
+   ],
    "sameAs": null,
    "spouses": [
     "stephen-strong-jr"
    ],
-   "summary": "Elizabeth's maiden name is not known.",
-   "linkNotes": []
+   "summary": "Elizabeth Barstow was the first child born in the new town of Hanover, Massachusetts. She married Stephen Strong on her 20th birthday and went with him to Nova Scotia.",
+   "linkNotes": [
+    {
+     "parent": "samuel-barstow-1684 + lydia-randall-barstow",
+     "rule": "Compiled genealogy citing town and church records; a son was named Samuel Barstow Strong",
+     "from": "S460",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "esbon-sanford": {
    "id": "esbon-sanford",
@@ -30052,9 +30080,12 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    128
+   ],
    "parents": [
-    "william-randall-scituate"
+    "william-randall-scituate",
+    "elizabeth-carver-randall"
    ],
    "sameAs": null,
    "spouses": [
@@ -30066,6 +30097,12 @@
      "parent": "william-randall-scituate",
      "rule": "Named as father in a published town history",
      "from": "S414",
+     "added": "2026-12-29"
+    },
+    {
+     "parent": "elizabeth-carver-randall",
+     "rule": "William Randall of Scituate's wife in the years of her birth; probable",
+     "from": "S460",
      "added": "2026-12-29"
     }
    ]
@@ -32900,17 +32937,24 @@
     [
      "In court (S414)",
      "Fined in 1664 for poking a neighbor with a hoe-pole."
+    ],
+    [
+     "Wife and son Job (S460)",
+     "Elizabeth Carver was his wife. Their son Job, a shipwright, is an ancestor of Clarence Skerry; their daughter Elizabeth is an ancestor of his wife, Marian Cook."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    110
+    110,
+    128
    ],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "elizabeth-carver-randall"
+   ],
    "summary": "William Randall farmed at Scituate and was often in court. He and his wife would not pay the minister's tax.",
    "linkNotes": []
   },
@@ -37288,6 +37332,306 @@
    ],
    "summary": "Rosina Weaver was widowed at 36, ran the Swan Hotel on her own, and in her late sixties founded a society that nursed the wounded of Gettysburg.",
    "linkNotes": []
+  },
+  "william-barstow-1650s": {
+   "id": "william-barstow-1650s",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Barstow",
+   "branch": "other",
+   "relation": "Joseph Barstow's father",
+   "note": "of Dedham and Scituate, Massachusetts, 1639-1662",
+   "prob": false,
+   "facts": [
+    [
+     "The first bridge (S460)",
+     "Authorized in October 1656 to build a bridge over the North River, fit for horse and foot. The next year he was allowed to sell wine and beer to the travellers who crossed it."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-hubbard-barstow"
+   ],
+   "summary": "William Barstow built the first bridge over the North River near Scituate.",
+   "linkNotes": []
+  },
+  "anna-hubbard-barstow": {
+   "id": "anna-hubbard-barstow",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna (Hubbard) Barstow",
+   "branch": "other",
+   "relation": "Joseph Barstow's mother",
+   "note": "of Dedham and Scituate, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S460)",
+     "As 'An', William's wife, on Joseph's 1639 birth record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-barstow-1650s"
+   ],
+   "summary": "Anna Hubbard married William Barstow.",
+   "linkNotes": []
+  },
+  "elizabeth-carver-randall": {
+   "id": "elizabeth-carver-randall",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Carver) Randall",
+   "branch": "other",
+   "relation": "Job Randall's mother",
+   "note": "of Scituate, Massachusetts, 1655",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S460)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    128
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-randall-scituate"
+   ],
+   "summary": "Elizabeth Carver married William Randall of Scituate.",
+   "linkNotes": []
+  },
+  "joseph-barstow-1639": {
+   "id": "joseph-barstow-1639",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Barstow",
+   "branch": "other",
+   "relation": "Samuel Barstow's father",
+   "note": "b. 6 Jun 1639, Dedham, Massachusetts · d. 17 Apr 1712, Scituate",
+   "prob": false,
+   "facts": [
+    [
+     "Innkeeper (S460)",
+     "Licensed in March 1672 to keep an ordinary for travellers."
+    ],
+    [
+     "King Philip's War (S460)",
+     "His house was a garrison."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-barstow-1650s",
+    "anna-hubbard-barstow"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "susanna-lincoln-barstow"
+   ],
+   "summary": "Joseph Barstow kept an inn at Scituate that served as a fortified house in the war of 1675-76.",
+   "linkNotes": [
+    {
+     "parent": "william-barstow-1650s + anna-hubbard-barstow",
+     "rule": "Compiled genealogy citing town and church records",
+     "from": "S460",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "susanna-lincoln-barstow": {
+   "id": "susanna-lincoln-barstow",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susanna (Lincoln) Barstow",
+   "branch": "other",
+   "relation": "Samuel Barstow's mother",
+   "note": "b. 16 Aug 1646 · d. 31 Jan 1730",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S460)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joseph-barstow-1639"
+   ],
+   "summary": "Susanna Lincoln married Joseph Barstow of Scituate.",
+   "linkNotes": []
+  },
+  "job-randall-1655": {
+   "id": "job-randall-1655",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Job Randall",
+   "branch": "other",
+   "relation": "Lydia Randall Barstow's father",
+   "note": "b. 8 Feb 1655 · d. 19 Sep 1727 · Scituate, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Trade (S460)",
+     "Shipwright."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    128
+   ],
+   "parents": [
+    "william-randall-scituate",
+    "elizabeth-carver-randall"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-doughty-randall"
+   ],
+   "summary": "Job Randall was a shipwright on the North River at Scituate.",
+   "linkNotes": [
+    {
+     "parent": "william-randall-scituate + elizabeth-carver-randall",
+     "rule": "Compiled genealogy citing town and church records",
+     "from": "S460",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-doughty-randall": {
+   "id": "elizabeth-doughty-randall",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Doughty) Randall",
+   "branch": "other",
+   "relation": "Lydia Randall Barstow's mother",
+   "note": "b. 5 Mar 1654, Scituate, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S460)",
+     "James Doughty and Lydia Turner."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "job-randall-1655"
+   ],
+   "summary": "Elizabeth Doughty married Job Randall in 1679.",
+   "linkNotes": []
+  },
+  "samuel-barstow-1684": {
+   "id": "samuel-barstow-1684",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Barstow",
+   "branch": "other",
+   "relation": "Elizabeth Barstow Strong's father",
+   "note": "b. 1 Jan 1684, Scituate · d. 23 Oct 1730, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Land (S460)",
+     "Close to a thousand acres at Hanover. His estate was valued at 3,700 pounds."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "joseph-barstow-1639",
+    "susanna-lincoln-barstow"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "lydia-randall-barstow"
+   ],
+   "summary": "Samuel Barstow was a well-to-do farmer when Hanover became a town in 1727.",
+   "linkNotes": [
+    {
+     "parent": "joseph-barstow-1639 + susanna-lincoln-barstow",
+     "rule": "Compiled genealogy citing town and church records",
+     "from": "S460",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "lydia-randall-barstow": {
+   "id": "lydia-randall-barstow",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lydia (Randall) Barstow",
+   "branch": "other",
+   "relation": "Elizabeth Barstow Strong's mother",
+   "note": "b. 24 Oct 1690, Scituate, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Married again (S460)",
+     "Thomas Tracy, 28 May 1733."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "job-randall-1655",
+    "elizabeth-doughty-randall"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "samuel-barstow-1684"
+   ],
+   "summary": "Lydia Randall was widowed in 1730, when Elizabeth was three.",
+   "linkNotes": [
+    {
+     "parent": "job-randall-1655 + elizabeth-doughty-randall",
+     "rule": "Compiled genealogy citing town and church records",
+     "from": "S460",
+     "added": "2026-12-29"
+    }
+   ]
   }
  },
  "sources": {
@@ -45694,6 +46038,53 @@
    ],
    "url": null,
    "num": 458
+  },
+  "S459": {
+   "person": "Five Strong children lost in three weeks, Lebanon, Connecticut, 1740",
+   "relatedPerson": "Stephen Strong; Abigail (Buell) Strong; Stephen Strong Jr.; Elizabeth Strong",
+   "clue": "(1) Stephen Strong and Abigail Buell lost five of their eleven children to 'the black throat distemper' in August 1740: Lydia on the 3rd, Hannah on the 9th, Peter on the 12th, Ruby on the 16th and Abel on the 23rd. Stephen junior, then 15, lived. (2) Stephen junior farmed at Coventry and settled at Minas, Nova Scotia, in 1762. He had eleven children with his wife Elizabeth, among them another Lydia, Ruby and Abel, a Freedom, and a Samuel Barstow Strong.",
+   "type": "Published family genealogy",
+   "citation": "Benjamin W. Dwight, The History of the Descendants of Elder John Strong (1871), vol. 2, https://archive.org/details/historyofdescend002dwig , numbers 14282 and 14300. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book does not give Elizabeth's maiden name. The son called Samuel Barstow points to Barstow, and town records confirm it (S460). The epidemic is now thought to have been mostly diphtheria.",
+   "personRefs": [
+    "stephen-strong-1690",
+    "abigail-buell-strong",
+    "stephen-strong-jr",
+    "elizabeth-strong-ns",
+    "freedom-strong-sanford"
+   ],
+   "url": null,
+   "num": 459
+  },
+  "S460": {
+   "person": "Elizabeth Strong was Elizabeth Barstow, the first child born in Hanover, Massachusetts",
+   "relatedPerson": "Elizabeth (Barstow) Strong; Samuel Barstow; Lydia Randall; Joseph Barstow; Susanna Lincoln; William Barstow; Anna Hubbard; Job Randall; Elizabeth Doughty; William Randall; Elizabeth Carver",
+   "clue": "(1) The town clerk of Hanover recorded that Elizabeth, daughter of Samuel Barstow, was born on 28 May 1727, 'being the first that was born in hanover'. (2) She married Stephen Strong at Lebanon, Connecticut, on 28 May 1747, her 20th birthday. (3) Her father Samuel Barstow, born at Scituate on 1 January 1684, married Lydia Randall there on 17 March 1708 and died on 23 October 1730. He farmed close to a thousand acres. Lydia, born 24 October 1690, married Thomas Tracy in 1733. (4) Samuel's parents were Joseph Barstow (6 June 1639 to 17 April 1712) and Susanna Lincoln (16 August 1646 to 31 January 1730). Joseph kept an inn from 1672, and his house was a garrison in King Philip's War. (5) Joseph's father, William Barstow, was authorized in October 1656 to build the first bridge over the North River, and in 1662 he agreed to keep it up for twenty years for 20 pounds. (6) Lydia's parents were Job Randall, a shipwright (8 February 1655 to 19 September 1727), and Elizabeth Doughty; Job's were William Randall and Elizabeth Carver.",
+   "type": "Compiled genealogy quoting town records and a town history",
+   "citation": "Pane-Joyce Genealogy: (1) (2) https://mathcs.clarku.edu/~djoyce/gen/report/rr10/rr10_478.html ; (3) https://mathcs.clarku.edu/~djoyce/gen/report/rr05/rr05_090.html ; (4) (5) https://mathcs.clarku.edu/~djoyce/gen/report/rr02/rr02_409.html ; (6) https://mathcs.clarku.edu/~djoyce/gen/report/rr02/rr02_438.html . It cites the Hanover and Scituate vital records, church records and Barry's History of Hanover. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The compiler quotes the town clerk's words and names a source for most events. The Strong family's own naming agrees: Stephen and Elizabeth called a son Samuel Barstow Strong (S459). No link is claimed between Susanna Lincoln and President Lincoln.",
+   "personRefs": [
+    "elizabeth-strong-ns",
+    "stephen-strong-jr",
+    "samuel-barstow-1684",
+    "lydia-randall-barstow",
+    "joseph-barstow-1639",
+    "susanna-lincoln-barstow",
+    "william-barstow-1650s",
+    "anna-hubbard-barstow",
+    "job-randall-1655",
+    "elizabeth-doughty-randall",
+    "william-randall-scituate",
+    "elizabeth-carver-randall"
+   ],
+   "url": null,
+   "num": 460
   }
  },
  "businesses": {
@@ -48606,6 +48997,23 @@
     "michael-hubley"
    ],
    "summary": "Rosina Hubley Herr was named for her grandmother, who organized the Patriot Daughters of Lancaster ten days after Fort Sumter and sent them to nurse the wounded at Gettysburg (S457). Rosina's probable great-grandfather, John Hubley, helped write Pennsylvania's constitution in 1776 and sat in the convention that ratified the U.S. Constitution in 1787 (S458)."
+  },
+  "128": {
+   "number": 128,
+   "date": "2026-12-29",
+   "title": "Cousins through a Scituate shipyard",
+   "sourceRefs": [
+    "S460"
+   ],
+   "personRefs": [
+    "william-randall-scituate",
+    "elizabeth-carver-randall",
+    "job-randall-1655",
+    "elizabeth-randall-davis",
+    "clarence-edmund-skerry",
+    "marion-anna-cook-skerry"
+   ],
+   "summary": "Clarence Skerry and Marian Cook, who married far from Massachusetts, both descend from William Randall and Elizabeth Carver of Scituate: he through their son Job, a shipwright, and she, probably, through their daughter Elizabeth (S460)."
   }
  }
 }
