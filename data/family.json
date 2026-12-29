@@ -10902,7 +10902,7 @@
    "name": "Jeanne Phyllis (Bernard) Lindsey",
    "branch": "hort",
    "relation": "Probable mother of Dianne (Lindsey) Walsh; Jessica's probable great-grandmother",
-   "note": "b. about 1920, Minnesota · married 1939 Los Angeles",
+   "note": "b. 14 May 1919, St. Paul, Minnesota · m. 1939 Los Angeles · d. 3 Sep 1993, San Diego",
    "prob": true,
    "facts": [
     [
@@ -10914,14 +10914,20 @@
      "Jeanne B. Lindsey, 30, born Minnesota, mother of Dianne (9) in Los Angeles."
     ],
     [
-     "Still open",
-     "Her death; whether she later remarried."
+     "Born and died (S303)",
+     "14 May 1919, St. Paul, Minnesota; 3 September 1993, with a last address in San Diego (Social Security record)."
+    ],
+    [
+     "Later marriage (S303)",
+     "Her Social Security record is under Jeanne Bernard Jacoby, so she married a Mr. Jacoby after Robert Lindsey. Not yet found: the marriage."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    74
+   ],
    "parents": [
     "edgar-allen-bernard",
     "alma-luella-ohlsson"
@@ -10930,7 +10936,7 @@
    "spouses": [
     "robert-morrison-lindsey"
    ],
-   "summary": "Jeanne Phyllis Bernard was born in Minnesota about 1920, the daughter of Edgar Allen Bernard and Alma Luella Ohlsson. She married the architect Robert M. Lindsey in Los Angeles in 1939 and was very probably the mother of Dianne (Lindsey) Walsh, Jessica's grandmother.",
+   "summary": "Jeanne Phyllis Bernard was born in St. Paul, Minnesota in 1919, the daughter of Edgar Allen Bernard and Alma Luella Ohlsson. She married the architect Robert M. Lindsey in Los Angeles in 1939 and was very probably the mother of Dianne (Lindsey) Walsh, Jessica's grandmother. She later married a Mr. Jacoby and died in 1993.",
    "linkNotes": [
     {
      "parent": "edgar-allen-bernard + alma-luella-ohlsson",
@@ -11014,21 +11020,36 @@
     [
      "Chicago childhood (S296)",
      "Born 20 October 1894 in Kansas City, Missouri; died 12 March 1974 in Los Angeles. Her family lived at 5751 Drexel Avenue, Chicago, in 1900, so that census entry should name her parents. Married George on 15 June 1913 at Highland Park, Los Angeles."
+    ],
+    [
+     "Parents (S300)",
+     "Elbert Edwin Chandler and Minnie Ingrum, both born in Missouri, on her 1913 marriage record."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    73
+    73,
+    74
    ],
-   "parents": [],
+   "parents": [
+    "elbert-edwin-chandler",
+    "minnie-ingrum-chandler"
+   ],
    "sameAs": null,
    "spouses": [
     "george-morrison-lindsey"
    ],
    "summary": "Helen Marie Chandler, born in Kansas City in 1894, married the architect George M. Lindsey in Los Angeles in 1913 and was the mother of Robert M. Lindsey. She died in Los Angeles in 1974.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "elbert-edwin-chandler + minnie-ingrum-chandler",
+     "rule": "named on the person's own record, 2026-12-28; the whole line is probable through Dianne",
+     "from": "S300",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "edgar-allen-bernard": {
    "id": "edgar-allen-bernard",
@@ -11038,7 +11059,7 @@
    "name": "Edgar Allen Bernard",
    "branch": "hort",
    "relation": "Jeanne Bernard's father; Jessica's probable great-great-grandfather",
-   "note": "named 1939 · probably Minnesota, then California",
+   "note": "b. 11 Dec 1892, St. Paul, Minnesota · d. 29 Jul 1956, Los Angeles",
    "prob": true,
    "facts": [
     [
@@ -11046,21 +11067,41 @@
      "'Edgar Allen Bernard', father of the bride, on her 1939 Los Angeles marriage."
     ],
     [
-     "Still open",
-     "His dates and origins; the Bernards were probably in Minnesota about 1920, when Jeanne was born."
+     "Born and died (S302)",
+     "11 December 1892, St. Paul, Minnesota; 29 July 1956, Los Angeles."
+    ],
+    [
+     "Parents (S302)",
+     "Swen Bernard and Hilda Julin, both from Sweden. Hilda died when he was three and he grew up with his stepmother, Anna Bjork."
+    ],
+    [
+     "Moves (S302)",
+     "Ironton, Minnesota in 1920; University City, Missouri in 1930; Los Angeles by 1939."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    74
+   ],
+   "parents": [
+    "swen-bernard",
+    "hilda-julin-bernard"
+   ],
    "sameAs": null,
    "spouses": [
     "alma-luella-ohlsson"
    ],
-   "summary": "Edgar Allen Bernard was the father of Jeanne Bernard Lindsey, named on her 1939 marriage in Los Angeles.",
-   "linkNotes": []
+   "summary": "Edgar Allen Bernard was born in St. Paul in 1892 to Swedish parents and moved through Minnesota and Missouri to Los Angeles, where he died in 1956. He and Alma Ohlsson were the parents of Jeanne Bernard.",
+   "linkNotes": [
+    {
+     "parent": "swen-bernard + hilda-julin-bernard",
+     "rule": "named on the person's own record, 2026-12-28; the whole line is probable through Dianne",
+     "from": "S302",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "alma-luella-ohlsson": {
    "id": "alma-luella-ohlsson",
@@ -11070,25 +11111,45 @@
    "name": "Alma Luella (Ohlsson) Bernard",
    "branch": "hort",
    "relation": "Jeanne Bernard's mother; Jessica's probable great-great-grandmother",
-   "note": "named 1939 · maiden name Ohlsson (Swedish)",
+   "note": "b. 4 Apr 1893, St. Paul, Minnesota · d. 28 May 1986, San Diego, California",
    "prob": true,
    "facts": [
     [
      "Named as Jeanne's mother (S233)",
      "'Alma Luella Ohlsson', mother of the bride, on her 1939 Los Angeles marriage. Ohlsson is a Swedish surname, common in Minnesota."
+    ],
+    [
+     "Born and died (S303)",
+     "4 April 1893, St. Paul, Minnesota (as Olson); 28 May 1986, San Diego County, aged 93."
+    ],
+    [
+     "Parents (S303)",
+     "Gustave H. Ohlsson, from Sweden, and Cora Staus, born in Minnesota to a German father and a Norwegian mother."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    74
+   ],
+   "parents": [
+    "gustave-h-ohlsson",
+    "cora-staus-ohlsson"
+   ],
    "sameAs": null,
    "spouses": [
     "edgar-allen-bernard"
    ],
-   "summary": "Alma Luella Ohlsson was the mother of Jeanne Bernard Lindsey, named on her 1939 marriage in Los Angeles. Her Swedish surname fits a Minnesota family.",
-   "linkNotes": []
+   "summary": "Alma Luella Ohlsson was born in St. Paul in 1893, married Edgar Bernard, and died in San Diego in 1986 at 93. She was the mother of Jeanne Bernard.",
+   "linkNotes": [
+    {
+     "parent": "gustave-h-ohlsson + cora-staus-ohlsson",
+     "rule": "named on the person's own record, 2026-12-28; the whole line is probable through Dianne",
+     "from": "S303",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "william-albert-lindsey": {
    "id": "william-albert-lindsey",
@@ -11108,21 +11169,36 @@
     [
      "Dates (S296), probable",
      "Born 3 February 1852 in Kentucky; died 26 December 1906 in Los Angeles. Children: Cora (born 1885), William Alexander (1886-1961) and George (born 1891)."
+    ],
+    [
+     "Parents (S299)",
+     "Robert Lindsey and Harriette Dawson, on his 1906 Los Angeles death record."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    73
+    73,
+    74
    ],
-   "parents": [],
+   "parents": [
+    "robert-lindsey-ky",
+    "harriette-dawson-lindsey"
+   ],
    "sameAs": null,
    "spouses": [
     "anna-eliza-morrison-lindsey"
    ],
    "summary": "William Albert Lindsey, a teacher and architect, was the father of the Los Angeles architect George M. Lindsey (born Denver, 1891).",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "robert-lindsey-ky + harriette-dawson-lindsey",
+     "rule": "named on the person's own record, 2026-12-28; the whole line is probable through Dianne",
+     "from": "S299",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "anna-eliza-morrison-lindsey": {
    "id": "anna-eliza-morrison-lindsey",
@@ -11142,21 +11218,36 @@
     [
      "Dates (S296), probable",
      "Born 20 December 1857 in Canada to Scottish-born parents; died 12 January 1943 in Los Angeles County."
+    ],
+    [
+     "Parents (S299)",
+     "Alexander Morrison and Margaret McKay, on her 1943 Los Angeles death record."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    73
+    73,
+    74
    ],
-   "parents": [],
+   "parents": [
+    "alexander-morrison-on",
+    "margaret-mckay-morrison"
+   ],
    "sameAs": null,
    "spouses": [
     "william-albert-lindsey"
    ],
    "summary": "Anna Eliza Morrison, born in Canada, was the mother of George Morrison Lindsey and grandmother of Robert Morrison Lindsey.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "alexander-morrison-on + margaret-mckay-morrison",
+     "rule": "named on the person's own record, 2026-12-28; the whole line is probable through Dianne",
+     "from": "S299",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "andrew-dooley": {
    "sourceTree": "prose",
@@ -12178,6 +12269,563 @@
      "rule": "probable, 2026-12-25",
      "from": "S296 (PCAD biography)",
      "added": "2026-12-25"
+    }
+   ]
+  },
+  "robert-lindsey-ky": {
+   "id": "robert-lindsey-ky",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Lindsey",
+   "branch": "hort",
+   "relation": "William Albert Lindsey's father; Jessica's probable 4th-great-grandfather",
+   "note": "Kentucky, 1852 · dates not known",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S299)",
+     "On William Albert Lindsey's 1906 Los Angeles death record. William was born in Kentucky in 1852; Robert's own dates and birthplace are not yet known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "harriette-dawson-lindsey"
+   ],
+   "summary": "Robert Lindsey was the father of William Albert Lindsey, who was born in Kentucky in 1852.",
+   "linkNotes": []
+  },
+  "harriette-dawson-lindsey": {
+   "id": "harriette-dawson-lindsey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Harriette (Dawson) Lindsey",
+   "branch": "hort",
+   "relation": "William Albert Lindsey's mother; Jessica's probable 4th-great-grandmother",
+   "note": "Kentucky, 1852 · dates not known",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S299)",
+     "'Harriette Dawson' on William Albert Lindsey's 1906 Los Angeles death record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-lindsey-ky"
+   ],
+   "summary": "Harriette Dawson was the mother of William Albert Lindsey, who was born in Kentucky in 1852.",
+   "linkNotes": []
+  },
+  "alexander-morrison-on": {
+   "id": "alexander-morrison-on",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alexander Morrison",
+   "branch": "hort",
+   "relation": "Anna Eliza Morrison's father; Jessica's probable 4th-great-grandfather",
+   "note": "born Scotland · Canada, 1857",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S299)",
+     "On Anna Eliza Lindsey's 1943 Los Angeles death record. Both her parents were born in Scotland (S296)."
+    ],
+    [
+     "A possible marriage (S299)",
+     "Ontario's marriage records include an Alexander Morrison and a Margaret McKay; not proven to be this couple."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-mckay-morrison"
+   ],
+   "summary": "Alexander Morrison, born in Scotland, was in Canada by 1857, when his daughter Anna Eliza was born.",
+   "linkNotes": []
+  },
+  "margaret-mckay-morrison": {
+   "id": "margaret-mckay-morrison",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret (McKay) Morrison",
+   "branch": "hort",
+   "relation": "Anna Eliza Morrison's mother; Jessica's probable 4th-great-grandmother",
+   "note": "born Scotland · Canada, 1857",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S299)",
+     "'Margaret McKay' on Anna Eliza Lindsey's 1943 Los Angeles death record. Her granddaughter Cora McKay Lindsey carried the name."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "alexander-morrison-on"
+   ],
+   "summary": "Margaret McKay, born in Scotland, was the mother of Anna Eliza Morrison. Her surname was passed on to her granddaughter Cora McKay Lindsey.",
+   "linkNotes": []
+  },
+  "william-j-chandler": {
+   "id": "william-j-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William J. Chandler",
+   "branch": "hort",
+   "relation": "Elbert Chandler's father; Jessica's probable 4th-great-grandfather",
+   "note": "b. about 1836, Ohio · d. 1870-1880, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S300)",
+     "'William Chandler' on Elbert E. Chandler's 1954 Los Angeles death record."
+    ],
+    [
+     "Pleasant Hill, 1870 (S301), probable",
+     "William J. Chandler, 34, born Ohio, with Elizabeth and three small boys at Pleasant Hill, Cass County, Missouri. Elizabeth was a widow by 1880."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-brown-chandler"
+   ],
+   "summary": "William J. Chandler, born in Ohio about 1836, settled at Pleasant Hill, Missouri, and died between 1870 and 1880.",
+   "linkNotes": []
+  },
+  "elizabeth-brown-chandler": {
+   "id": "elizabeth-brown-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Brown) Chandler",
+   "branch": "hort",
+   "relation": "Elbert Chandler's mother; Jessica's probable 4th-great-grandmother",
+   "note": "b. about 1839 · widowed by 1880, Pleasant Hill, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S300)",
+     "'Elizabeth Brown' on Elbert E. Chandler's 1954 Los Angeles death record."
+    ],
+    [
+     "Pleasant Hill (S301), probable",
+     "In 1880 a widow of 40 keeping house with her sons Charles, a store clerk, William and Edwin, and her brother-in-law Abraham Chandler, a butcher. Born in Maryland (1870) or Ohio (1880)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-j-chandler"
+   ],
+   "summary": "Elizabeth Brown was widowed in the 1870s and raised three sons at Pleasant Hill, Missouri.",
+   "linkNotes": []
+  },
+  "john-ingrum": {
+   "id": "john-ingrum",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Ingrum",
+   "branch": "hort",
+   "relation": "Minnie Ingrum's father; Jessica's probable 4th-great-grandfather",
+   "note": "b. about 1839 · farmer, Cass County, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S300)",
+     "On Minnie I. Chandler's 1943 Los Angeles death record."
+    ],
+    [
+     "Cass County (S301), probable",
+     "A farmer in Union Township in 1880, 41, born Missouri to Tennessee-born parents (the 1870 census says 40, born Ohio)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "phoebe-burney-ingrum"
+   ],
+   "summary": "John Ingrum farmed in Cass County, Missouri, where he and Phoebe Burney raised a large family in the 1860s and 1870s.",
+   "linkNotes": []
+  },
+  "phoebe-burney-ingrum": {
+   "id": "phoebe-burney-ingrum",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Phoebe Adeline (Burney) Ingrum",
+   "branch": "hort",
+   "relation": "Minnie Ingrum's mother; Jessica's probable 4th-great-grandmother",
+   "note": "b. about 1837, Missouri",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S300)",
+     "'Phoebe Burney' on Minnie I. Chandler's 1943 Los Angeles death record."
+    ],
+    [
+     "Full name",
+     "'Phoebe Adeline Burney' on the California marriage record of a younger daughter, Lola T. Ingrum, to Clarence E. Woodbury (https://www.familysearch.org/ark:/61903/1:1:XLWP-YTF). Minnie named her son Burney."
+    ],
+    [
+     "Cass County (S301), probable",
+     "43 in 1880, born Missouri; her father born in Alabama and her mother in Tennessee."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-ingrum"
+   ],
+   "summary": "Phoebe Adeline Burney, born in Missouri about 1837, raised a large family with John Ingrum in Cass County. Her grandson Burney Chandler carried her family's name.",
+   "linkNotes": []
+  },
+  "elbert-edwin-chandler": {
+   "id": "elbert-edwin-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elbert Edwin Chandler",
+   "branch": "hort",
+   "relation": "Helen Chandler Lindsey's father; Jessica's probable 3rd-great-grandfather",
+   "note": "b. 20 Oct 1869, Missouri · d. 27 May 1954, Los Angeles",
+   "prob": true,
+   "facts": [
+    [
+     "Named as Helen's father (S300)",
+     "On her 1913 Los Angeles marriage to George M. Lindsey."
+    ],
+    [
+     "Moves (S300)",
+     "Kansas City by 1894, Chicago in 1900, Kansas City or elsewhere in Missouri about 1904, Los Angeles by 1910."
+    ],
+    [
+     "Died (S300)",
+     "27 May 1954, Los Angeles; buried in North Hollywood."
+    ],
+    [
+     "Boyhood (S301), probable",
+     "Pleasant Hill, Missouri, with his widowed mother and two older brothers."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [
+    "william-j-chandler",
+    "elizabeth-brown-chandler"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "minnie-ingrum-chandler"
+   ],
+   "summary": "Elbert Edwin Chandler, born in Missouri in 1869, took his family from Kansas City to Chicago and then to Los Angeles, where he died in 1954 aged 84.",
+   "linkNotes": [
+    {
+     "parent": "william-j-chandler + elizabeth-brown-chandler",
+     "rule": "parents named on his death record; household match probable, 2026-12-28",
+     "from": "S300",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "minnie-ingrum-chandler": {
+   "id": "minnie-ingrum-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Minnie I. (Ingrum) Chandler",
+   "branch": "hort",
+   "relation": "Helen Chandler Lindsey's mother; Jessica's probable 3rd-great-grandmother",
+   "note": "b. 15 Apr 1866, Missouri · d. 2 May 1943, Los Angeles",
+   "prob": true,
+   "facts": [
+    [
+     "Named as Helen's mother (S300)",
+     "'Minie Ingrum' on the 1913 Los Angeles marriage."
+    ],
+    [
+     "Children (S300)",
+     "Helen Marie (1894) and Burney I. (born about 1904)."
+    ],
+    [
+     "A sister in Chicago (S301), probable",
+     "Emeline Shouse, who boarded with the Chandlers in 1900 with her husband John, was very probably Minnie's younger sister."
+    ],
+    [
+     "Died (S300)",
+     "2 May 1943, Los Angeles."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [
+    "john-ingrum",
+    "phoebe-burney-ingrum"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elbert-edwin-chandler"
+   ],
+   "summary": "Minnie Ingrum grew up on a farm in Cass County, Missouri, married Elbert Chandler and died in Los Angeles in 1943.",
+   "linkNotes": [
+    {
+     "parent": "john-ingrum + phoebe-burney-ingrum",
+     "rule": "parents named on her death record; household match probable, 2026-12-28",
+     "from": "S300",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "swen-bernard": {
+   "id": "swen-bernard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Swen Bernard",
+   "branch": "hort",
+   "relation": "Edgar Bernard's father; Jessica's probable 3rd-great-grandfather",
+   "note": "b. May 1861, Sweden · arr. about 1880 · d. 22 Nov 1954, St. Paul, Minnesota",
+   "prob": true,
+   "facts": [
+    [
+     "Came to America (S302)",
+     "About 1880-1881, from Sweden. In 1885 he and his future wife Hilda were listed at the same address in St. Paul."
+    ],
+    [
+     "Married (S302)",
+     "(1) Hilda Julin, who died in 1896; (2) Anna Bjork. Both marriages in Minnesota."
+    ],
+    [
+     "Long life (S302)",
+     "In St. Paul in every census from 1885 to 1950; died there on 22 November 1954, aged 94 on the record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hilda-julin-bernard"
+   ],
+   "summary": "Swen Bernard left Sweden about 1880 and lived in St. Paul for more than seventy years, dying there in 1954 at about 93.",
+   "linkNotes": []
+  },
+  "hilda-julin-bernard": {
+   "id": "hilda-julin-bernard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hilda Maria (Julin) Bernard",
+   "branch": "hort",
+   "relation": "Edgar Bernard's mother; Jessica's probable 3rd-great-grandmother",
+   "note": "b. 5 Sep 1864, Sweden · d. 23 Mar 1896, St. Paul, Minnesota",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S302)",
+     "'Juline Hilda' on Edgar's 1892 St. Paul birth record; also spelled Julin and Juleen."
+    ],
+    [
+     "Died young (S302)",
+     "23 March 1896, St. Paul, aged 31, when Edgar was three; buried in Maplewood, Minnesota."
+    ],
+    [
+     "A son lost in 1918 (S302)",
+     "Her elder son Arold (Aron in 1900), born 1890, died at Coleraine, Minnesota on 21 October 1918 (https://www.familysearch.org/ark:/61903/1:1:CNN4-VVPZ)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "swen-bernard"
+   ],
+   "summary": "Hilda Julin came from Sweden as a young woman, married Swen Bernard in Minnesota and died in St. Paul in 1896 at 31.",
+   "linkNotes": []
+  },
+  "gustave-h-ohlsson": {
+   "id": "gustave-h-ohlsson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Gustave H. Ohlsson",
+   "branch": "hort",
+   "relation": "Alma Ohlsson's father; Jessica's probable 3rd-great-grandfather",
+   "note": "b. about 1865, Sweden · d. 28 May 1931, St. Paul, Minnesota",
+   "prob": true,
+   "facts": [
+    [
+     "Came to America (S303)",
+     "1886 or 1887. He used both Ohlsson and Olson."
+    ],
+    [
+     "Married (S303)",
+     "Cora Staus, in Minnesota. Children: Alma (1893) and Edna May (1897)."
+    ],
+    [
+     "Died (S303)",
+     "28 May 1931, eight days after his wife."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "cora-staus-ohlsson"
+   ],
+   "summary": "Gustave Ohlsson came from Sweden in the 1880s, settled in St. Paul and died there in May 1931, eight days after his wife Cora.",
+   "linkNotes": []
+  },
+  "john-staus": {
+   "id": "john-staus",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Staus",
+   "branch": "hort",
+   "relation": "Cora Staus's father; Jessica's probable 4th-great-grandfather",
+   "note": "born Germany · Minnesota, 1860s",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S303)",
+     "On Cora Ohlsson's 1931 death record. The 1900 and 1930 censuses say Cora's father was born in Germany and her mother in Norway; her mother's name is not yet known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Staus, born in Germany, was in Minnesota by the 1860s, when his daughter Cora was born.",
+   "linkNotes": []
+  },
+  "cora-staus-ohlsson": {
+   "id": "cora-staus-ohlsson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Cora Anne (Staus) Ohlsson",
+   "branch": "hort",
+   "relation": "Alma Ohlsson's mother; Jessica's probable 3rd-great-grandmother",
+   "note": "b. 18 Aug 1867 (1863 in the 1900 census), Minnesota · d. 20 May 1931, Carver County, Minnesota",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S303)",
+     "On Alma's 1893 St. Paul birth record. Spelled Staus, Stans and Stairs in the indexes."
+    ],
+    [
+     "Parents' origins (S303)",
+     "Father born in Germany, mother in Norway."
+    ],
+    [
+     "Died (S303)",
+     "20 May 1931, Watertown Township, Carver County; buried in Roseville, Minnesota."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    74
+   ],
+   "parents": [
+    "john-staus"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "gustave-h-ohlsson"
+   ],
+   "summary": "Cora Staus was born in Minnesota in the 1860s to a German father and a Norwegian mother.",
+   "linkNotes": [
+    {
+     "parent": "john-staus",
+     "rule": "father named on her death record, 2026-12-28",
+     "from": "S303",
+     "added": "2026-12-28"
     }
    ]
   }
@@ -16648,333 +17296,380 @@
    "relatedPerson": "John Relihan Sr. and Ann (Duley/Dooley) Relihan, Thomas Relihan's parents",
    "clue": "Names the groom's parents as Maurice Relihan and May Dolan, and the bride's as Andrew Dooley and May Gisley",
    "type": "County marriage record, index (Tier 2: index of a primary record; image not yet seen)",
-   "citation": "'Pennsylvania, County Marriages, 1775-1991', FamilySearch index, Philadelphia, 18 June 1926: John Joseph Relihan and Anna Elizabeth Dooley, https://www.familysearch.org/ark:/61903/1:1:Q2ZM-732Q (parents of both); second index entry dated 19 June 1926 (licence/return), https://www.familysearch.org/ark:/61903/1:1:Q2ZM-739K. Read 2026-12-12 signed in to FamilySearch."
+   "citation": "'Pennsylvania, County Marriages, 1775-1991', FamilySearch index, Philadelphia, 18 June 1926: John Joseph Relihan and Anna Elizabeth Dooley, https://www.familysearch.org/ark:/61903/1:1:Q2ZM-732Q (parents of both); second index entry dated 19 June 1926 (licence/return), https://www.familysearch.org/ark:/61903/1:1:Q2ZM-739K. Read 2026-12-12 signed in to FamilySearch.",
+   "num": 247
   },
   "S248": {
    "person": "Nikola Kozak, Ellis Island arrival, 22 April 1914 (S.S. Rhein from Bremen)",
    "relatedPerson": "Nicholas Kozak (b. 22 Sep 1893)",
    "clue": "His arrival, home village, father at home and the relative he joined in Norwich",
    "type": "Passenger manifest (Tier 1: image read 2026-12-12) with FamilySearch index",
-   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 2301, page 90 (images 179-180 of 737), https://www.familysearch.org/ark:/61903/1:1:JJS5-L6P: Nikola Kozak, 21, single, laborer, Russia / Polish; last residence and birthplace written 'Downary' (index reads 'Downazy'); nearest relative at home 'f[ather] Jan Kozak', same place, Wilno; going to his 'uncle Majk Woroniuk', 386 ..., Norwich, Conn.; 5 ft 5 in."
+   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 2301, page 90 (images 179-180 of 737), https://www.familysearch.org/ark:/61903/1:1:JJS5-L6P: Nikola Kozak, 21, single, laborer, Russia / Polish; last residence and birthplace written 'Downary' (index reads 'Downazy'); nearest relative at home 'f[ather] Jan Kozak', same place, Wilno; going to his 'uncle Majk Woroniuk', 386 ..., Norwich, Conn.; 5 ft 5 in.",
+   "num": 248
   },
   "S249": {
    "person": "Aniela Buczkowska, Ellis Island arrival, 3 September 1912 (S.S. Patricia from Hamburg) - a lead for Anna Byczkowska",
    "relatedPerson": "Anna (Byczkowska) Kozak",
    "clue": "A possible arrival for Nicholas Kozak's wife",
    "type": "Passenger list index (Tier 2); manifest line not yet found on the image",
-   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', T715 roll 1925, page 65, https://www.familysearch.org/ark:/61903/1:1:JJRM-8J8: Aniela Buczkowska, 17, single, Russia / Polish, residence Wilna; father Konstanti Buczkowski; cousin Dominik Wojtkun. Attached to Anna by a FamilySearch tree user; not confirmed (destination not read)."
+   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', T715 roll 1925, page 65, https://www.familysearch.org/ark:/61903/1:1:JJRM-8J8: Aniela Buczkowska, 17, single, Russia / Polish, residence Wilna; father Konstanti Buczkowski; cousin Dominik Wojtkun. Attached to Anna by a FamilySearch tree user; not confirmed (destination not read).",
+   "num": 249
   },
   "S250": {
    "person": "FamilySearch Family Tree profiles for Nicholas John Kozak (GYYF-Y9W) and Anna Byczkowska (GYYN-MT1)",
    "relatedPerson": "Nicholas and Anna Kozak",
    "clue": "Another researcher's compiled profiles: marriage 26 Nov 1922 Norwich; Nicholas born 'dovkary, Oshmiany, Vilna'; father Jan Kozak 1860-1941; Anna d. 14 Nov 1981",
    "type": "User-contributed online tree (Tier 3: leads only, not evidence)",
-   "citation": "https://www.familysearch.org/tree/person/details/GYYF-Y9W and .../GYYN-MT1, built 11 Nov 2026 by another user; read-only, 2026-12-12. Their 1922 marriage date and the Oszmiana placement are unsourced on the profile."
+   "citation": "https://www.familysearch.org/tree/person/details/GYYF-Y9W and .../GYYN-MT1, built 11 Nov 2026 by another user; read-only, 2026-12-12. Their 1922 marriage date and the Oszmiana placement are unsourced on the profile.",
+   "num": 250
   },
   "S251": {
    "person": "Ann Dooley: birth, Philadelphia, 6 October 1894 (father Andrew Edward Dooley, mother Mary)",
    "relatedPerson": "Ann (Dooley) Relihan",
    "clue": "Her probable birth record",
    "type": "Birth/christening index (Tier 2)",
-   "citation": "'Pennsylvania, Births and Christenings, 1709-1950', FamilySearch index, https://www.familysearch.org/ark:/61903/1:1:HFHV-2RMM: Ann Dooley, b. 6 Oct 1894, Philadelphia; father Andrew Edward Dooley, mother Mary. Read 2026-12-12."
+   "citation": "'Pennsylvania, Births and Christenings, 1709-1950', FamilySearch index, https://www.familysearch.org/ark:/61903/1:1:HFHV-2RMM: Ann Dooley, b. 6 Oct 1894, Philadelphia; father Andrew Edward Dooley, mother Mary. Read 2026-12-12.",
+   "num": 251
   },
   "S252": {
    "person": "Andrew Dooley: death, Philadelphia, 14 May 1899, born about 1870 in Ireland (candidate)",
    "relatedPerson": "Andrew Dooley, Ann Relihan's father",
    "clue": "A possible early death for her father",
    "type": "City death certificate index (Tier 2); candidate only",
-   "citation": "'Pennsylvania, Philadelphia, City Death Certificates, 1803-1915', FamilySearch index: Andrew Dooley, d. 14 May 1899, Philadelphia, b. about 1870 Ireland, buried 16 May 1899. Not adopted: Philadelphia had several Andrew Dooleys."
+   "citation": "'Pennsylvania, Philadelphia, City Death Certificates, 1803-1915', FamilySearch index: Andrew Dooley, d. 14 May 1899, Philadelphia, b. about 1870 Ireland, buried 16 May 1899. Not adopted: Philadelphia had several Andrew Dooleys.",
+   "num": 252
   },
   "S253": {
    "person": "Estelle O. Sykes, born 9 August 1924: residence Temple City, Los Angeles County, California, 1993-2000",
    "relatedPerson": "Estelle (Orwat) Horton Sykes",
    "clue": "Ties the Elmhurst 'Estelle Sykes' grave (same birth date) to the San Gabriel Valley, next to Arcadia, with middle initial O",
    "type": "Public-records index (Tier 3: compiled address index)",
-   "citation": "'United States, Public Records, 1970-2009', FamilySearch index: Estelle O Sykes, born 9 Aug 1924, residence Temple City, Los Angeles, California, 1 Dec 1993 to 13 Nov 2000. Read 2026-12-12."
+   "citation": "'United States, Public Records, 1970-2009', FamilySearch index: Estelle O Sykes, born 9 Aug 1924, residence Temple City, Los Angeles, California, 1 Dec 1993 to 13 Nov 2000. Read 2026-12-12.",
+   "num": 253
   },
   "S254": {
    "person": "Michael Woroniuk, Connecticut Military Census, Norwich, 20 Feb 1917",
    "relatedPerson": "Nicholas Kozak (b. 22 Sep 1893)",
    "clue": "Identifies the 'uncle Majk Woroniuk' of Nikola's 1914 manifest: same street number, 386",
    "type": "State military census questionnaire (Tier 1: image read 2026-12-12) with FamilySearch index",
-   "citation": "'Connecticut, Military Census Questionnaires, 1917', https://www.familysearch.org/ark:/61903/1:1:ZKVK-SDW2 (image 751 of 1,874): Woroniuk, Michael, 386 No. Main St, Norwich, 20 Feb 1917; age 36; shipping-room, fire-arms factory, formerly mill-hand; 6 ft, 195 lb; married, three dependents; not a citizen, Russian; one year in the Russian army, infantry, private."
+   "citation": "'Connecticut, Military Census Questionnaires, 1917', https://www.familysearch.org/ark:/61903/1:1:ZKVK-SDW2 (image 751 of 1,874): Woroniuk, Michael, 386 No. Main St, Norwich, 20 Feb 1917; age 36; shipping-room, fire-arms factory, formerly mill-hand; 6 ft, 195 lb; married, three dependents; not a citizen, Russian; one year in the Russian army, infantry, private.",
+   "num": 254
   },
   "S255": {
    "person": "Mary Dooley household, 1900 census, Philadelphia Ward 36",
    "relatedPerson": "Ann (Dooley) Relihan",
    "clue": "Anna aged 5 with her mother Mary and sister Rose; no husband in the household",
    "type": "Federal census index (Tier 2; image viewed, top lines not legible on screen)",
-   "citation": "'United States, Census, 1900', https://www.familysearch.org/ark:/61903/1:1:M3WG-5K6: Philadelphia Ward 36, ED 927, sheet 9A, boarders in the household of Mary Duffy: Mary Dooley, b. Mar 1870 Ireland, married, 6 years married, 3 children born / 2 living; Anna Dooley, b. Feb 1895 Pennsylvania, parents born Ireland; Rose Dooley, 2, Pennsylvania."
+   "citation": "'United States, Census, 1900', https://www.familysearch.org/ark:/61903/1:1:M3WG-5K6: Philadelphia Ward 36, ED 927, sheet 9A, boarders in the household of Mary Duffy: Mary Dooley, b. Mar 1870 Ireland, married, 6 years married, 3 children born / 2 living; Anna Dooley, b. Feb 1895 Pennsylvania, parents born Ireland; Rose Dooley, 2, Pennsylvania.",
+   "num": 255
   },
   "S256": {
    "person": "Mary Dooley household, 1910 census, Philadelphia Ward 36",
    "relatedPerson": "Ann (Dooley) Relihan",
    "clue": "Mary is now a WIDOW and head of household, with Anna, 14",
    "type": "Federal census index (Tier 2)",
-   "citation": "'United States, Census, 1910', https://www.familysearch.org/ark:/61903/1:1:MGZG-NXF: Philadelphia Ward 36, ED 879, sheet 8A: Mary Dooley, head, 34, b. Ireland, widowed; Anna Dooley, daughter, 14, b. Pennsylvania, parents born Ireland."
+   "citation": "'United States, Census, 1910', https://www.familysearch.org/ark:/61903/1:1:MGZG-NXF: Philadelphia Ward 36, ED 879, sheet 8A: Mary Dooley, head, 34, b. Ireland, widowed; Anna Dooley, daughter, 14, b. Pennsylvania, parents born Ireland.",
+   "num": 256
   },
   "S257": {
    "person": "Mary Dooley household, 1920 census, Philadelphia",
    "relatedPerson": "Ann (Dooley) Relihan",
    "clue": "Mary, widow, arrived 1889, with daughters Anna and Rose F.",
    "type": "Federal census index (Tier 2)",
-   "citation": "'United States, Census, 1920', https://www.familysearch.org/ark:/61903/1:1:MNMG-LVW: Philadelphia, ED 1501, sheet 16A, line 7: Mary Dooley, head, 47, b. Ireland, immigrated 1889, widowed; Anna C. Dooley, daughter, 24, single, b. Pennsylvania; Rose F. Dooley, daughter. The middle initial 'C' does not match 'Elizabeth' on the 1926 marriage (S247) and should be checked on the image."
+   "citation": "'United States, Census, 1920', https://www.familysearch.org/ark:/61903/1:1:MNMG-LVW: Philadelphia, ED 1501, sheet 16A, line 7: Mary Dooley, head, 47, b. Ireland, immigrated 1889, widowed; Anna C. Dooley, daughter, 24, single, b. Pennsylvania; Rose F. Dooley, daughter. The middle initial 'C' does not match 'Elizabeth' on the 1926 marriage (S247) and should be checked on the image.",
+   "num": 257
   },
   "S258": {
    "person": "Andrew Dooley and Mary McGivney, marriage, Philadelphia, 1893",
    "relatedPerson": "Ann (Dooley) Relihan",
    "clue": "Her parents' marriage; gives her mother's maiden name as McGIVNEY (the 1926 index's 'Gisley' is a misreading)",
    "type": "Civil marriage index (Tier 2), two entries",
-   "citation": "'Pennsylvania, Civil Marriages, 1677-1950', FamilySearch: https://www.familysearch.org/ark:/61903/1:1:Q29S-43L5 (Andrew Dooley and Mary McGivney, 23 Aug 1893, Philadelphia; bride aged 24) and https://www.familysearch.org/ark:/61903/1:1:Q29S-43P7 (same couple, 14 Sep 1893, page 62606). Probably licence and ceremony. Read 2026-12-12."
+   "citation": "'Pennsylvania, Civil Marriages, 1677-1950', FamilySearch: https://www.familysearch.org/ark:/61903/1:1:Q29S-43L5 (Andrew Dooley and Mary McGivney, 23 Aug 1893, Philadelphia; bride aged 24) and https://www.familysearch.org/ark:/61903/1:1:Q29S-43P7 (same couple, 14 Sep 1893, page 62606). Probably licence and ceremony. Read 2026-12-12.",
+   "num": 258
   },
   "S259": {
    "person": "Rose F. Dooley and David A. O'Keefe, marriage, Philadelphia, 15 Oct 1925",
    "relatedPerson": "Ann (Dooley) Relihan",
    "clue": "Ann's sister Rose; her record names the same parents, 'Andrew Dooley' and 'Mary McGinney'",
    "type": "County marriage index (Tier 2)",
-   "citation": "'Pennsylvania, County Marriages, 1775-1991', https://www.familysearch.org/ark:/61903/1:1:Q2ZM-96S9: David A. O'Keefe and Rose F. Dooley, 15 Oct 1925, Philadelphia; bride's parents Andrew Dooley and Mary McGinney. Read 2026-12-12."
+   "citation": "'Pennsylvania, County Marriages, 1775-1991', https://www.familysearch.org/ark:/61903/1:1:Q2ZM-96S9: David A. O'Keefe and Rose F. Dooley, 15 Oct 1925, Philadelphia; bride's parents Andrew Dooley and Mary McGinney. Read 2026-12-12.",
+   "num": 259
   },
   "S260": {
    "person": "Andrew Dooley, return of a death, Philadelphia, 14 May 1899",
    "relatedPerson": "Andrew Dooley (Ann Relihan's father)",
    "clue": "Married Irish laborer, 29, of Ward 36, where his widow and daughters lived in 1900 and 1910",
    "type": "City death return (Tier 1: image read 2026-12-12) with FamilySearch index",
-   "citation": "'Pennsylvania, Philadelphia, City Death Certificates, 1803-1915', https://www.familysearch.org/ark:/61903/1:1:JKQB-HB9 (image 1334 of 1,623; second index https://www.familysearch.org/ark:/61903/1:1:J6J2-VL9, cn 26154): Andrew Dooley, white, male, 29 years, married, died May 14th 1899, cause read as chronic pneumonia; laborer; born Ireland; Ward 36, 1915 Seigel St.; buried May 16, Holy Cross Cemetery. One index misreads his age as 19. The return does not name his wife."
+   "citation": "'Pennsylvania, Philadelphia, City Death Certificates, 1803-1915', https://www.familysearch.org/ark:/61903/1:1:JKQB-HB9 (image 1334 of 1,623; second index https://www.familysearch.org/ark:/61903/1:1:J6J2-VL9, cn 26154): Andrew Dooley, white, male, 29 years, married, died May 14th 1899, cause read as chronic pneumonia; laborer; born Ireland; Ward 36, 1915 Seigel St.; buried May 16, Holy Cross Cemetery. One index misreads his age as 19. The return does not name his wife.",
+   "num": 260
   },
   "S261": {
    "person": "Demchak naturalizations, Bridgeport: men born in Jastreb",
    "relatedPerson": "George Demchak Sr.",
    "clue": "Several Bridgeport Demchaks give Jastreb (Jastrabie) as their birthplace, supporting it as the family village",
    "type": "Naturalization indexes (Tier 2)",
-   "citation": "'Connecticut, Naturalization Records, 1795-1945' (Fairfield County Superior Court petitions), FamilySearch: Michael Demchak, b. 11 Nov 1898 Jastreb, naturalized 30 Oct 1934, wife Anna b. Jastreb (https://www.familysearch.org/ark:/61903/1:1:6R6C-SSMB); Mike Demchak, b. 6 Nov 1876 'Yestreb', naturalized 3 Dec 1919 (https://www.familysearch.org/ark:/61903/1:1:6R7W-SBSG); Joseph Demchak or Demcak, b. 15 Mar 1891 Jastreb, wife Helen; Michael Demchak or Demcak, b. 10 Feb 1905 Jastreb, wife Zuzanna. George Sr.'s own naturalization was not found under Demchak, Demcak or Dem*. Read 2026-12-12."
+   "citation": "'Connecticut, Naturalization Records, 1795-1945' (Fairfield County Superior Court petitions), FamilySearch: Michael Demchak, b. 11 Nov 1898 Jastreb, naturalized 30 Oct 1934, wife Anna b. Jastreb (https://www.familysearch.org/ark:/61903/1:1:6R6C-SSMB); Mike Demchak, b. 6 Nov 1876 'Yestreb', naturalized 3 Dec 1919 (https://www.familysearch.org/ark:/61903/1:1:6R7W-SBSG); Joseph Demchak or Demcak, b. 15 Mar 1891 Jastreb, wife Helen; Michael Demchak or Demcak, b. 10 Feb 1905 Jastreb, wife Zuzanna. George Sr.'s own naturalization was not found under Demchak, Demcak or Dem*. Read 2026-12-12.",
+   "num": 261
   },
   "S262": {
    "person": "Jan Kozak, arrival at New York, August 1929 (S.S. Hellig Olav from Copenhagen)",
    "relatedPerson": "John Kozak (Nicholas's father)",
    "clue": "His arrival, his village 'Dewnary' and the son he joined at 103 Golden Street, Norwich",
    "type": "Passenger manifest (Tier 1: both pages read 2026-12-12) with FamilySearch index",
-   "citation": "'New York, New York Passenger and Crew Lists, 1909, 1925-1958', NARA T715 roll 4566, S.S. Hellig Olav, sailing from Copenhagen, arriving New York 26-28 Aug 1929, list 11 line 7 (images 622-623 of 945), https://www.familysearch.org/ark:/61903/1:1:24XB-WFN: Kozak, Jan, 67, male, widowed, farmer, Polish, born Poland, place of birth 'Dewnary'; quota visa no. 1435, Warsaw, 2 Aug 1929; last permanent residence Dewnary, Poland. Facing page: nearest relative at home 'br.i.l. Stanislaw Kozak, Dewnary, Poland' (as written); destination Norwich, Conn.; passage paid by son; going to 'son Mikolaj Kozak, 103 Golden str., Norwich Conn.'"
+   "citation": "'New York, New York Passenger and Crew Lists, 1909, 1925-1958', NARA T715 roll 4566, S.S. Hellig Olav, sailing from Copenhagen, arriving New York 26-28 Aug 1929, list 11 line 7 (images 622-623 of 945), https://www.familysearch.org/ark:/61903/1:1:24XB-WFN: Kozak, Jan, 67, male, widowed, farmer, Polish, born Poland, place of birth 'Dewnary'; quota visa no. 1435, Warsaw, 2 Aug 1929; last permanent residence Dewnary, Poland. Facing page: nearest relative at home 'br.i.l. Stanislaw Kozak, Dewnary, Poland' (as written); destination Norwich, Conn.; passage paid by son; going to 'son Mikolaj Kozak, 103 Golden str., Norwich Conn.'",
+   "num": 262
   },
   "S263": {
    "person": "Downary, village in Bakszty (Bakshty) village council, Ivye district, Grodno region, Belarus",
    "relatedPerson": "Nicholas Kozak; John (Jan) Kozak",
    "clue": "A village named Downary in the old Bakszty volost of Oszmiana district, Vilna province: the probable 'Downary'/'Dewnary' of the 1914 and 1929 manifests",
    "type": "Gazetteers (Tier 3: place identification, not a record of the family)",
-   "citation": "radzima.net, 'wieś Downary (rejon iwiejski, obwód grodzieński)', https://www.radzima.net/pl/miejsce/downary_1.html (Bakshty village council; Russian Empire to 1910s, Second Polish Republic 1920-1939); JewishGen KehilaLinks, 'Bakshty', https://kehilalinks.jewishgen.org/lida-District/bakshty.htm (Bakshty a volost centre in Oshmyany district, Vilna province, from 1795; gmina of 52 villages in Oszmiana district per the Slownik geograficzny). Other places named Downary (Stolbtsy district, Minsk; Goniadz, Bialystok) were not in Vilna province. Read 2026-12-12."
+   "citation": "radzima.net, 'wieś Downary (rejon iwiejski, obwód grodzieński)', https://www.radzima.net/pl/miejsce/downary_1.html (Bakshty village council; Russian Empire to 1910s, Second Polish Republic 1920-1939); JewishGen KehilaLinks, 'Bakshty', https://kehilalinks.jewishgen.org/lida-District/bakshty.htm (Bakshty a volost centre in Oshmyany district, Vilna province, from 1795; gmina of 52 villages in Oszmiana district per the Slownik geograficzny). Other places named Downary (Stolbtsy district, Minsk; Goniadz, Bialystok) were not in Vilna province. Read 2026-12-12.",
+   "num": 263
   },
   "S264": {
    "person": "Alexander Woroniuk, naturalization, Meriden CT, 18 April 1938",
    "relatedPerson": "Michael Woroniuk (Nicholas Kozak's uncle)",
    "clue": "A Connecticut Woroniuk born in Bakszty, the volost containing Downary; ties the uncle's surname to the same district (link to Michael not shown)",
    "type": "Naturalization index (Tier 2)",
-   "citation": "'Connecticut, Naturalization Records, 1795-1945', https://www.familysearch.org/ark:/61903/1:1:6K1D-ZBJS (also 1:1:6K1H-F8PM): Alexander Woroniuk, b. 10 Jan 1882, 'Bakszty (Russia) Poland', naturalized Meriden 18 Apr 1938. Read 2026-12-12."
+   "citation": "'Connecticut, Naturalization Records, 1795-1945', https://www.familysearch.org/ark:/61903/1:1:6K1D-ZBJS (also 1:1:6K1H-F8PM): Alexander Woroniuk, b. 10 Jan 1882, 'Bakszty (Russia) Poland', naturalized Meriden 18 Apr 1938. Read 2026-12-12.",
+   "num": 264
   },
   "S265": {
    "person": "George Demchak (Gyorgy Dembciak), Declaration of Intention, Bridgeport, 16 Aug 1932",
    "relatedPerson": "George Demchak Sr.; Helen (Kosch) Demchak",
    "clue": "His village, birth date, arrival ship and date, marriage date, and his wife's birthplace, birth date and arrival",
    "type": "Naturalization declaration with photograph (Tier 1: image read 2026-12-12) with FamilySearch index",
-   "citation": "'Connecticut, Naturalization Records, 1795-1945', Fairfield County Superior Court, Bridgeport; FamilySearch film 007766125 item 2, image 31 of 1,017; index https://www.familysearch.org/ark:/61903/1:1:6R6H-Y9KR (declaration, cert. 31928, 16 Aug 1932) and https://www.familysearch.org/ark:/61903/1:1:6R6C-9HRM (cert. 18380, 5 Nov 1934). Text: George Demchak (Gyorgy Dembciak, Georgy Demcsak), 610 Hallett Street, Bridgeport, laborer, 40; fair, blue eyes, light brown hair, 5 ft 4 in, 170 lb, scar on right side of forehead; race Slovak, nationality Czechoslovak; born Jastreb, Hungary, 20 Sep 1891; married Helen 31 May 1914 at Bridgeport; she born Jastreb, Hungary, 12 May 1894, entered at New York 27 Aug 1912; children Mary 11 Jul 1915, Helen 7 Sep 1918, Anna 21 Aug 1921, Michael 12 Oct 1924, George 3 Apr 1928, all of Bridgeport; last foreign residence Jastreb, Hungary; emigrated from Hamburg; lawful entry at New York 15 Jun 1911 under the name Gyorgy Dembciak on the vessel President Lincoln. Signed 'George Demchak', with photograph."
+   "citation": "'Connecticut, Naturalization Records, 1795-1945', Fairfield County Superior Court, Bridgeport; FamilySearch film 007766125 item 2, image 31 of 1,017; index https://www.familysearch.org/ark:/61903/1:1:6R6H-Y9KR (declaration, cert. 31928, 16 Aug 1932) and https://www.familysearch.org/ark:/61903/1:1:6R6C-9HRM (cert. 18380, 5 Nov 1934). Text: George Demchak (Gyorgy Dembciak, Georgy Demcsak), 610 Hallett Street, Bridgeport, laborer, 40; fair, blue eyes, light brown hair, 5 ft 4 in, 170 lb, scar on right side of forehead; race Slovak, nationality Czechoslovak; born Jastreb, Hungary, 20 Sep 1891; married Helen 31 May 1914 at Bridgeport; she born Jastreb, Hungary, 12 May 1894, entered at New York 27 Aug 1912; children Mary 11 Jul 1915, Helen 7 Sep 1918, Anna 21 Aug 1921, Michael 12 Oct 1924, George 3 Apr 1928, all of Bridgeport; last foreign residence Jastreb, Hungary; emigrated from Hamburg; lawful entry at New York 15 Jun 1911 under the name Gyorgy Dembciak on the vessel President Lincoln. Signed 'George Demchak', with photograph.",
+   "num": 265
   },
   "S266": {
    "person": "Ilona Kosc, Ellis Island arrival, 21 Aug 1912 (S.S. President Lincoln from Hamburg)",
    "relatedPerson": "Helen (Kosch) Demchak",
    "clue": "Her probable arrival: 18, of Jastreb, father Mihal Kosc, joining brother-in-law John Pawlik",
    "type": "Ellis Island passenger manifest (Tier 1: image viewed 2026-12-12, line 20) with FamilySearch index",
-   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 1918, page 118, https://www.familysearch.org/ark:/61903/1:1:JJ1F-GTP: Ilona Kosc, 18, female, single, Hungary/Slovak, residence Jastreb, Hungary; father Mihal Kosc; brother-in-law John Pawlik; ship President Lincoln from Hamburg; arrived 21 Aug 1912. Her husband's 1932 declaration (S265) gives her entry as 27 Aug 1912. Read 2026-12-12. Image (manifest of the President Lincoln sailing from Hamburg 9 Aug 1912, image 920 of 1,052), line 20: 'Kosc, Ilona', 18, female, single, Hungary, Slovak, Jastreb; father Mihal Kosc, Jastreb; destination Conn., Bridgeport."
+   "citation": "'New York, Passenger Arrival Lists (Ellis Island), 1892-1925', NARA T715 roll 1918, page 118, https://www.familysearch.org/ark:/61903/1:1:JJ1F-GTP: Ilona Kosc, 18, female, single, Hungary/Slovak, residence Jastreb, Hungary; father Mihal Kosc; brother-in-law John Pawlik; ship President Lincoln from Hamburg; arrived 21 Aug 1912. Her husband's 1932 declaration (S265) gives her entry as 27 Aug 1912. Read 2026-12-12. Image (manifest of the President Lincoln sailing from Hamburg 9 Aug 1912, image 920 of 1,052), line 20: 'Kosc, Ilona', 18, female, single, Hungary, Slovak, Jastreb; father Mihal Kosc, Jastreb; destination Conn., Bridgeport.",
+   "num": 266
   },
   "S267": {
    "person": "Šarišské Jastrabie (Hungarian Jesztreb), Sáros county: the Demcsák village",
    "relatedPerson": "George Demchak Sr.; Helen (Kosch) Demchak",
    "clue": "Identifies 'Jastreb' as the Greek Catholic (Rusyn) village of Šarišské Jastrabie, formerly Jesztreb, Sáros county, now Stará Ľubovňa district, Slovakia",
    "type": "FamilySearch catalog entry and indexes (Tier 2: indexes and catalog read 2026-12-16; register images not viewable online)",
-   "citation": "FamilySearch catalog https://www.familysearch.org/en/search/catalog/koha:705983 , Greek Catholic parish registers of Šarišské Jastrabie, 'formerly Jesztreb (also called Felsőkánya), Sáros, Hungary', 1827-1952, originals in the State Archive at Levoča; baptisms 1885-1952 on film 1794093 item 4 (DGS 4406897), images restricted online (FamilySearch Center only, checked 2026-12-16). 'Slovakia, Church and Synagogue Books, 1592-1935' index, Demcsák baptisms at Šarišské Jastrabie: Anna 1846 (parents János Demcsák and Anna), https://www.familysearch.org/ark:/61903/1:1:V186-RCJ ; Mihály 1849 (János Demcsák, Anna Molnár), 1:1:V17P-GSC ; Éva 1849 (János Demcsák, Éva Szavosák), 1:1:V17P-5DQ ; Joannes 1850 (Michael Demcsák, Maria Urda), 1:1:V175-99M . Ellis Island index: Janos Demcsak, 16, single, residence Jesztreb, Hungary, arrived 3 Dec 1906 from Bremen, https://www.familysearch.org/ark:/61903/1:1:JF64-CYS . Neither George's 1891 nor Helen's 1894 baptism is indexed; no Kosc baptism at Šarišské Jastrabie is indexed."
+   "citation": "FamilySearch catalog https://www.familysearch.org/en/search/catalog/koha:705983 , Greek Catholic parish registers of Šarišské Jastrabie, 'formerly Jesztreb (also called Felsőkánya), Sáros, Hungary', 1827-1952, originals in the State Archive at Levoča; baptisms 1885-1952 on film 1794093 item 4 (DGS 4406897), images restricted online (FamilySearch Center only, checked 2026-12-16). 'Slovakia, Church and Synagogue Books, 1592-1935' index, Demcsák baptisms at Šarišské Jastrabie: Anna 1846 (parents János Demcsák and Anna), https://www.familysearch.org/ark:/61903/1:1:V186-RCJ ; Mihály 1849 (János Demcsák, Anna Molnár), 1:1:V17P-GSC ; Éva 1849 (János Demcsák, Éva Szavosák), 1:1:V17P-5DQ ; Joannes 1850 (Michael Demcsák, Maria Urda), 1:1:V175-99M . Ellis Island index: Janos Demcsak, 16, single, residence Jesztreb, Hungary, arrived 3 Dec 1906 from Bremen, https://www.familysearch.org/ark:/61903/1:1:JF64-CYS . Neither George's 1891 nor Helen's 1894 baptism is indexed; no Kosc baptism at Šarišské Jastrabie is indexed.",
+   "num": 267
   },
   "S268": {
    "person": "Anna E. Dooley Relihan, Find a Grave memorial 235163736 (Mount Saint Peter Cemetery, Derby CT)",
    "relatedPerson": "Ann (Duley/Dooley) Relihan; her children Thomas P. Relihan, Ann Terese Relihan Lang, Margaret M. 'Babe' Relihan Mellott",
    "clue": "Ann died 10 February 1961 in OHIO, aged 66, a widow living in Bridgeport, and is buried at Mount Saint Peter, Derby: the Relihan home town. The memorial links Thomas, Ann and Margaret as her children. This replaces the 1970 Waterbury death, which belongs to another Anna Relihan.",
    "type": "Find a Grave memorial transcribing an Ohio death index entry (Tier 2: index transcription, no image seen), read 2026-12-23",
-   "citation": "Find a Grave, memorial 235163736, 'Anna E Dooley Relihan', https://www.findagrave.com/memorial/235163736 : transcribed death record 'Anna E Relihan, female, white, widowed, born abt 1895, residence Bridgeport, Fairfield, Connecticut, died 10 Feb 1961, Ohio, age 66'; burial Mount Saint Peter Cemetery, Derby. Children linked: Thomas P Relihan 1930-1990 (https://www.findagrave.com/memorial/257231700), Ann Terese Relihan Lang 1932-2008 (https://www.findagrave.com/memorial/123643593), Margaret M 'Babe' Relihan Mellott 1933-2013 (https://www.findagrave.com/memorial/163084404). Also read: Frank Oliver Lang, 12 Sep 1933 - 2 Nov 2018, Northwest Cemetery, Woodbridge, married 1954 (https://www.findagrave.com/memorial/255869626); James Joseph Mellott, 5 Mar 1928 Queens NY - 21 Oct 1994 Fairfield CT, US Navy, Korea, married 1953 (https://www.findagrave.com/memorial/177952252)."
+   "citation": "Find a Grave, memorial 235163736, 'Anna E Dooley Relihan', https://www.findagrave.com/memorial/235163736 : transcribed death record 'Anna E Relihan, female, white, widowed, born abt 1895, residence Bridgeport, Fairfield, Connecticut, died 10 Feb 1961, Ohio, age 66'; burial Mount Saint Peter Cemetery, Derby. Children linked: Thomas P Relihan 1930-1990 (https://www.findagrave.com/memorial/257231700), Ann Terese Relihan Lang 1932-2008 (https://www.findagrave.com/memorial/123643593), Margaret M 'Babe' Relihan Mellott 1933-2013 (https://www.findagrave.com/memorial/163084404). Also read: Frank Oliver Lang, 12 Sep 1933 - 2 Nov 2018, Northwest Cemetery, Woodbridge, married 1954 (https://www.findagrave.com/memorial/255869626); James Joseph Mellott, 5 Mar 1928 Queens NY - 21 Oct 1994 Fairfield CT, US Navy, Korea, married 1953 (https://www.findagrave.com/memorial/177952252).",
+   "num": 268
   },
   "S269": {
    "person": "Margaret M. 'Babe' (Relihan) Mellott obituary, Milford Mirror, 14 Jan 2013",
    "relatedPerson": "Margaret M. Relihan Mellott; her parents John J. Relihan Sr. and Anne E. Relihan; her brothers Sen. John J. Jr., Thomas and Edward; her sister Anne Lang",
    "clue": "The right Margaret: born in Bridgeport to John J. Relihan Sr. and Anne E. Relihan, married James J. Mellott in 1953, died at Fairfield 12 January 2013, aged 79. Names all four siblings. The Pittsburgh 'Margaret R. Mellott' of S73 and S83 was a different woman.",
    "type": "Newspaper obituary (Tier 2), read 2026-12-23",
-   "citation": "Milford Mirror, 14 Jan 2013, 'Margaret M. Mellott', https://www.legacy.com/us/obituaries/milfordmirror/name/margaret-mellott-obituary?id=39170904 ; matching Find a Grave memorial 163084404 (born 17 Jun 1933 Bridgeport, died 12 Jan 2013 Fairfield, buried Lawncroft Cemetery, Fairfield), https://www.findagrave.com/memorial/163084404 . Survivors: two daughters and sons-in-law (Terese A. Travis-Horvath; Denise M. Barnes), three grandsons. Predeceased by brothers Senator John J. Relihan Jr., Thomas Relihan and Edward Relihan and sister Anne Lang."
+   "citation": "Milford Mirror, 14 Jan 2013, 'Margaret M. Mellott', https://www.legacy.com/us/obituaries/milfordmirror/name/margaret-mellott-obituary?id=39170904 ; matching Find a Grave memorial 163084404 (born 17 Jun 1933 Bridgeport, died 12 Jan 2013 Fairfield, buried Lawncroft Cemetery, Fairfield), https://www.findagrave.com/memorial/163084404 . Survivors: two daughters and sons-in-law (Terese A. Travis-Horvath; Denise M. Barnes), three grandsons. Predeceased by brothers Senator John J. Relihan Jr., Thomas Relihan and Edward Relihan and sister Anne Lang.",
+   "num": 269
   },
   "S270": {
    "person": "John Joseph Relihan (1894-1957) and Mabel A. McNamara Relihan (1900-1987), Find a Grave memorials 185103560 and 185103561, Saint Michael's Cemetery, Stratford CT",
    "relatedPerson": "John J. Relihan Sr. of the McNamara branch; his parents James J. Relihan (1856-1935) and Frances E. Byrne Relihan (d.1923) of Bloomfield/Hartford",
    "clue": "The McNamara-branch John was born in CHICAGO on 23 October 1894, a son of James J. Relihan and Frances E. Byrne, who are buried at Bloomfield in Hartford County, a civil engineer of Fairfield, died at Bridgeport 31 July 1957. He is not Maurice Relihan's son. The two Bridgeport Johns came from different Relihan families.",
    "type": "Find a Grave memorials with linked family (Tier 2), read 2026-12-23",
-   "citation": "Find a Grave, memorial 185103560, 'John Joseph Relihan', https://www.findagrave.com/memorial/185103560 (born 23 Oct 1894 Chicago, Cook County IL; died 31 Jul 1957 Bridgeport; 'Fairfield resident, a Civil Engineer'; parents linked: James J. Relihan 1856-1935, https://www.findagrave.com/memorial/92409899 , and Frances E. Byrne Relihan d.1923, https://www.findagrave.com/memorial/92409897 ; siblings linked: Francis James 'Frank' Relihan 1881-1972, Mary Relihan McCann Brinkman 1888-1965, Marguerite M. Relihan Calnen 1889-1980, Catherine E. Relihan d.1962; spouse Mabel A. McNamara Relihan 7 Mar 1900 - 12 Dec 1987, https://www.findagrave.com/memorial/185103561)."
+   "citation": "Find a Grave, memorial 185103560, 'John Joseph Relihan', https://www.findagrave.com/memorial/185103560 (born 23 Oct 1894 Chicago, Cook County IL; died 31 Jul 1957 Bridgeport; 'Fairfield resident, a Civil Engineer'; parents linked: James J. Relihan 1856-1935, https://www.findagrave.com/memorial/92409899 , and Frances E. Byrne Relihan d.1923, https://www.findagrave.com/memorial/92409897 ; siblings linked: Francis James 'Frank' Relihan 1881-1972, Mary Relihan McCann Brinkman 1888-1965, Marguerite M. Relihan Calnen 1889-1980, Catherine E. Relihan d.1962; spouse Mabel A. McNamara Relihan 7 Mar 1900 - 12 Dec 1987, https://www.findagrave.com/memorial/185103561).",
+   "num": 270
   },
   "S271": {
    "person": "Morris (Maurice) Relihan household, 1900 US census, Derby city Ward 2, New Haven County CT",
    "relatedPerson": "Maurice Relihan; Mary (Dolan) Relihan; children Mary A., John T., Nellie, James",
    "clue": "Married 14 years (so about 1886); Mary the mother of 4 children, all 4 living. Maurice born 1855 in Ireland and came to America in 1859, as a small child; Mary born 1860 in Ireland, came 1878. Children: Mary A. (May 1887), John T. (Feb 1889), Nellie (Jan 1892), James (Jun 1894), all born in Connecticut.",
    "type": "Census (Tier 1: FamilySearch index; image on film 1240142, read 2026-12-23 as index only)",
-   "citation": "'United States, Census, 1900', FamilySearch, Morris Relihan, Derby, New Haven, Connecticut, https://www.familysearch.org/ark:/61903/1:1:M97S-TGK ; FHL film 1240142, image 918, line 18."
+   "citation": "'United States, Census, 1900', FamilySearch, Morris Relihan, Derby, New Haven, Connecticut, https://www.familysearch.org/ark:/61903/1:1:M97S-TGK ; FHL film 1240142, image 918, line 18.",
+   "num": 271
   },
   "S272": {
    "person": "Maurice Relihan and Mary Dolan: marriage (Waterbury) and children's births (Meriden), 'Connecticut, Marriages, 1640-1939' (town vital records)",
    "relatedPerson": "Maurice Relihan; Mary Dolan; Mary Relihan b.1887; John Relihan b.1889; Ellen Relihan b.1891",
    "clue": "Maurice Relihan, 35, married Mary Dolan, 27, in the Waterbury town records (about 1886, from the 1900 census). Their daughter Mary was born at MERIDEN on 19 May 1887 (parents Morris Relihan and Mary Dolan) and John at Meriden on 8 Feb 1889. An Ellen Relihan born at Meriden on 11 Jan 1891 to Mary Dolan (father indexed as James) is very probably 'Nellie', the Helen of later records. So the family lived in Meriden before Derby.",
    "type": "Town vital records, FamilySearch index (Tier 1 index; images not read)",
-   "citation": "FamilySearch 'Connecticut, Marriages, 1640-1939' (collection 2448940): marriage Maurice Relihan 35 / Mary Dolan 27, Waterbury, https://www.familysearch.org/ark:/61903/1:1:QPM3-L1HD (film 1412885); birth Mary Relihan, 19 May 1887, Meriden, parents Morris Relihan and Mary Dolan, https://www.familysearch.org/ark:/61903/1:1:QPM3-MSTZ ; birth John Relihan, 8 Feb 1889, Meriden, https://www.familysearch.org/ark:/61903/1:1:QPMS-FHVL ; birth Ellen Relihan, 11 Jan 1891, Meriden, father James Relihan, mother Mary Dolan, https://www.familysearch.org/ark:/61903/1:1:QG1R-PC93 (Meriden register, film 1403299)."
+   "citation": "FamilySearch 'Connecticut, Marriages, 1640-1939' (collection 2448940): marriage Maurice Relihan 35 / Mary Dolan 27, Waterbury, https://www.familysearch.org/ark:/61903/1:1:QPM3-L1HD (film 1412885); birth Mary Relihan, 19 May 1887, Meriden, parents Morris Relihan and Mary Dolan, https://www.familysearch.org/ark:/61903/1:1:QPM3-MSTZ ; birth John Relihan, 8 Feb 1889, Meriden, https://www.familysearch.org/ark:/61903/1:1:QPMS-FHVL ; birth Ellen Relihan, 11 Jan 1891, Meriden, father James Relihan, mother Mary Dolan, https://www.familysearch.org/ark:/61903/1:1:QG1R-PC93 (Meriden register, film 1403299).",
+   "num": 272
   },
   "S273": {
    "person": "John Joseph Relihan and James Thomas Relihan, World War I draft registration cards, Derby CT, 5 June 1917 (consecutive cards 4248 and 4247)",
    "relatedPerson": "John Relihan Sr. (Grant's great-grandfather); his brother James T. Relihan; their father Maurice Relihan",
    "clue": "The two brothers registered one after the other from the same house, 20 Hawthorne Avenue, Derby, and each named his FATHER as dependent on him (their mother had died in 1911). John Joseph: 26, born 8 Feb 1891 [sic; his birth record says 1889] at Meriden, final assembler at the Underwood Computing Machine Co., Hartford, single. James Thomas: 21, born 16 Jun 1895 at Derby, clerk at S. Blumenthal & Co., Shelton, single. This puts John Joseph Relihan inside Maurice Relihan's household by a primary record.",
    "type": "WWI draft registration cards (Tier 1: images read 2026-12-23)",
-   "citation": "'United States, World War I Draft Registration Cards, 1917-1918', FamilySearch: John Joseph Relihan, https://www.familysearch.org/ark:/61903/1:1:4JTP-6YZM (image 4917 of 5836); James Thomas Relihan, https://www.familysearch.org/ark:/61903/1:1:4JTP-6YW2 (image 4916)."
+   "citation": "'United States, World War I Draft Registration Cards, 1917-1918', FamilySearch: John Joseph Relihan, https://www.familysearch.org/ark:/61903/1:1:4JTP-6YZM (image 4917 of 5836); James Thomas Relihan, https://www.familysearch.org/ark:/61903/1:1:4JTP-6YW2 (image 4916).",
+   "num": 273
   },
   "S274": {
    "person": "1920 US census: Morris Relihan household (New Haven County, Derby) and John J. Relihan, lodger, Hartford",
    "relatedPerson": "Maurice Relihan; Mary A., Helen and James Relihan; John Relihan Sr.",
    "clue": "Morris Relihan, 69, WIDOWED, born 1851 in Ireland, arrival given as 1864, with his unmarried children Mary (29), Helen (25) and James (24). John, the one child not at home, is very probably the John J. Relihan, 29, single, born Connecticut to Irish parents, lodging in Hartford in 1920, where his 1917 draft card has him working for the Underwood Computing Machine Co.",
    "type": "Census (Tier 1: FamilySearch index, read 2026-12-23)",
-   "citation": "'United States, Census, 1920', FamilySearch: Morris Relihan, New Haven County CT, https://www.familysearch.org/ark:/61903/1:1:MCNH-RDD ; John J Relihan, lodger, Hartford CT, https://www.familysearch.org/ark:/61903/1:1:MCFY-9PG ."
+   "citation": "'United States, Census, 1920', FamilySearch: Morris Relihan, New Haven County CT, https://www.familysearch.org/ark:/61903/1:1:MCNH-RDD ; John J Relihan, lodger, Hartford CT, https://www.familysearch.org/ark:/61903/1:1:MCFY-9PG .",
+   "num": 274
   },
   "S275": {
    "person": "Edward A. Relihan (1929-1989): Social Security claims index, Connecticut death index, 1950 census",
    "relatedPerson": "Edward A. Relihan; his parents John R. Relihan and Anna Dooley",
    "clue": "Social Security names his parents John R. Relihan and Anna Dooley and gives his birth as 24 June 1929 at Bridgeport. He lived in Southbury in 1950 (aged 20) and Southbury was still his residence when he died at Waterbury on 21 May 1989. No marriage of his is in the Connecticut index (S78, S91).",
    "type": "Indexes (Tier 2) and census (Tier 1 index), read 2026-12-23",
-   "citation": "FamilySearch: 'United States, Social Security Numerical Identification Files', Edward Relihan, https://www.familysearch.org/ark:/61903/1:1:6KM2-1BHT ; 'Connecticut, Death Index, 1949-2012', Edward Relihan, https://www.familysearch.org/ark:/61903/1:1:VZGJ-29P ; 'United States, Census, 1950', Edward Relihan, Southbury, New Haven County, https://www.familysearch.org/ark:/61903/1:1:6FMD-N65S ."
+   "citation": "FamilySearch: 'United States, Social Security Numerical Identification Files', Edward Relihan, https://www.familysearch.org/ark:/61903/1:1:6KM2-1BHT ; 'Connecticut, Death Index, 1949-2012', Edward Relihan, https://www.familysearch.org/ark:/61903/1:1:VZGJ-29P ; 'United States, Census, 1950', Edward Relihan, Southbury, New Haven County, https://www.familysearch.org/ark:/61903/1:1:6FMD-N65S .",
+   "num": 275
   },
   "S276": {
    "person": "Connecticut Death Index, 1949-2012: Kozak, Little, Cikatz entries naming father's surname and spouse",
    "relatedPerson": "Helen (Ustaseski) Kozak; Anna (Byczkowska) Kozak; Marion B. (Kozak) Little; Jane M. (Ustaseski) Cikatz; Chester P. Cikatz",
    "clue": "The index gives each person's father's surname and spouse's first name, which ties each death to the right woman: HELEN S. KOZAK, born 13 Apr 1924, of Norwich, died 4 Jan 1999 at New London, father USTASESKI, spouse JOHN. ANNA KOZAK, born 17 Dec 1894 abroad, died 14 Nov 1981 at Norwich, aged 87, father BITZKOWSKI, spouse NICHO[LAS]. MARION B. LITTLE, born 4 Nov 1928 Connecticut, died 22 Jul 1982 at Norwich, father KOZAK, spouse ALFRE[D]. JANE M. CIKATZ, born 21 Aug 1917, of Norwich, died 23 Oct 1994 at New London, father USTASESKI, spouse CHEST[ER]. CHESTER P. CIKATZ, born 1913, died 6 Dec 1971 at Norwich, spouse JANE.",
    "type": "State death index (Tier 2), read 2026-12-23",
-   "citation": "FamilySearch 'Connecticut, Death Index, 1949-2012': Helen S Kozak https://www.familysearch.org/ark:/61903/1:1:VZP9-D7C ; Anna Kozak https://www.familysearch.org/ark:/61903/1:1:VZGX-1KF ; Marion B Little https://www.familysearch.org/ark:/61903/1:1:VZG7-4ZR ; Jane M Cikatz https://www.familysearch.org/ark:/61903/1:1:VZP8-CN2 ; Chester P Cikatz https://www.familysearch.org/ark:/61903/1:1:VZPZ-775 . Also 'United States, Social Security Numerical Identification Files': Jane Ustaseski Cikatz, born 21 Aug 1917 Norwich, parents Frank Ustaseski and Mary Gill, https://www.familysearch.org/ark:/61903/1:1:6KMV-4PHT ; Chester Cikatz, born 10 Nov 1913, https://www.familysearch.org/ark:/61903/1:1:6KMX-K3GW ."
+   "citation": "FamilySearch 'Connecticut, Death Index, 1949-2012': Helen S Kozak https://www.familysearch.org/ark:/61903/1:1:VZP9-D7C ; Anna Kozak https://www.familysearch.org/ark:/61903/1:1:VZGX-1KF ; Marion B Little https://www.familysearch.org/ark:/61903/1:1:VZG7-4ZR ; Jane M Cikatz https://www.familysearch.org/ark:/61903/1:1:VZP8-CN2 ; Chester P Cikatz https://www.familysearch.org/ark:/61903/1:1:VZPZ-775 . Also 'United States, Social Security Numerical Identification Files': Jane Ustaseski Cikatz, born 21 Aug 1917 Norwich, parents Frank Ustaseski and Mary Gill, https://www.familysearch.org/ark:/61903/1:1:6KMV-4PHT ; Chester Cikatz, born 10 Nov 1913, https://www.familysearch.org/ark:/61903/1:1:6KMX-K3GW .",
+   "num": 276
   },
   "S277": {
    "person": "Nicholas Kozak household, 1930 US census, Norwich, and a Chicago lead (1940)",
    "relatedPerson": "Nicholas and Annie Kozak; children John, Jennie, Marion; his father John",
    "clue": "1930: Nicholas, 36, came to America in 1914 (matching his 22 Apr 1914 manifest, S248); Annie, 35, came in 1913. A LEAD ONLY: in 1940 a different Nicholas Kozak (born 1891, Poland) lived in Chicago with a Michael Bychkowski in the house. A Kozak and a Byczkowski under one roof is a coincidence worth checking for kin of Anna's; nothing links them yet.",
    "type": "Census (Tier 1: FamilySearch index), read 2026-12-23",
-   "citation": "'United States, Census, 1930', Nicholas Kozak, Norwich, https://www.familysearch.org/ark:/61903/1:1:XM5T-BZS ; Annie Kozak https://www.familysearch.org/ark:/61903/1:1:XM5T-BZ3 . 'United States, Census, 1940', Nicholas Kozak, Chicago, Cook, Illinois, https://www.familysearch.org/ark:/61903/1:1:KW1S-3H9 (lead only)."
+   "citation": "'United States, Census, 1930', Nicholas Kozak, Norwich, https://www.familysearch.org/ark:/61903/1:1:XM5T-BZS ; Annie Kozak https://www.familysearch.org/ark:/61903/1:1:XM5T-BZ3 . 'United States, Census, 1940', Nicholas Kozak, Chicago, Cook, Illinois, https://www.familysearch.org/ark:/61903/1:1:KW1S-3H9 (lead only).",
+   "num": 277
   },
   "S278": {
    "person": "Amelia Byczkowska and Joseph Bartusiewicz, marriage, Griswold CT, 1 February 1915",
    "relatedPerson": "Possible sister of Anna (Byczkowska) Kozak",
    "clue": "Amelia Byczkowska, 22 (born about 1893), married Joseph Bartusiewicz, 23, at Griswold (Jewett City), eight miles from Norwich, on 1 February 1915. Her parents: Konstanty Byczkowski and Michalina Siedziel (indexed 'Michael Siedzielouna', i.e. Siedzielówna). His: Konstanty Bartusiewicz and Anna Ruszczówna. A Byczkowska bride in New London County two years after Anna's 1913 arrival, with a father named Konstanty, fits the earlier lead of an 'Aniela Buczkowska', 17, of Wilno, father Konstanty, landing in 1912 (S249). Amelia and Aniela may be one woman and Anna's sister. NOT a finding until a record names Anna's father's first name.",
    "type": "Town marriage register, FamilySearch index (Tier 1 index; image seen but not legible at screen size), read 2026-12-23",
-   "citation": "FamilySearch 'Connecticut, Marriages, 1640-1939', Amelia Byczkowska, Griswold, 1 Feb 1915, https://www.familysearch.org/ark:/61903/1:1:QLM7-83WW (Griswold marriage registers 1910-1917, film 1311197)."
+   "citation": "FamilySearch 'Connecticut, Marriages, 1640-1939', Amelia Byczkowska, Griswold, 1 Feb 1915, https://www.familysearch.org/ark:/61903/1:1:QLM7-83WW (Griswold marriage registers 1910-1917, film 1311197).",
+   "num": 278
   },
   "S279": {
    "person": "Two other Byczkowski / Kozak leads, checked 2026-12-23",
    "relatedPerson": "Anna (Byczkowska) Kozak; Nicholas Kozak",
    "clue": "(1) CLOSED: the Chicago Nicholas Kozak who shared a house with Michael Bychkowski in 1940 was a different man, born 6 May 1891 in Ukraine, buried 30 Dec 1957 at Leyden, Illinois. (2) OPEN: a Bychkowski family lived in Bridgeport: Frank Bychkowski, born 14 Jul 1891, came 1912, died 27 Dec 1967, wife Olga (Buiak), sons Nicholas and Michael. So the Byczkowski name WAS in Connecticut under that spelling (the earlier 'no Byczkowski ever died in Connecticut', S188, searched other spellings). Whether Frank was kin to Anna is untested.",
    "type": "Census, draft and death indexes (FamilySearch), read 2026-12-23",
-   "citation": "FamilySearch: 1940 census Chicago https://www.familysearch.org/ark:/61903/1:1:KW1S-3H9 ; Nicholas Kozak b. 6 May 1891 burial index (Leyden IL); 1940 census Bridgeport https://www.familysearch.org/ark:/61903/1:1:KWMK-CGS ; Frank Bychkowski WWII draft https://www.familysearch.org/ark:/61903/1:1:X5LY-B65 ; CT death index https://www.familysearch.org/ark:/61903/1:1:VZGM-KN5 ."
+   "citation": "FamilySearch: 1940 census Chicago https://www.familysearch.org/ark:/61903/1:1:KW1S-3H9 ; Nicholas Kozak b. 6 May 1891 burial index (Leyden IL); 1940 census Bridgeport https://www.familysearch.org/ark:/61903/1:1:KWMK-CGS ; Frank Bychkowski WWII draft https://www.familysearch.org/ark:/61903/1:1:X5LY-B65 ; CT death index https://www.familysearch.org/ark:/61903/1:1:VZGM-KN5 .",
+   "num": 279
   },
   "S280": {
    "person": "Amelia (Byczkowska) Bartoszewicz: 1920 census (New London County) and her husband's 1943 naturalization",
    "relatedPerson": "Amelia Byczkowska, possible sister of Anna (Byczkowska) Kozak; Joseph Bartoszewicz",
    "clue": "The Griswold bride of 1915 traced forward. 1920: Joseph Bartoszewicz, 29, born Lithuania, came 1912, with wife Amelia, 25, born Lithuania [i.e. the Wilno region], came 1912, and children Joseph (born 1915), Helen (1917) and Anna (1919), in New London County. 1943: Joseph 'Juosapas' Bartasewicz, born 19 Mar 1891 at Gielazy, Kowno, naturalized at Providence, RI; wife Amelia, born 1893 at WILNO. So Amelia was a Wilno-born woman who came in 1912, the same as the 1912 'Aniela Buczkowska, of Wilno, father Konstanty' (S249). Anna Kozak was also from the Wilno region and came in 1913. Sisters is now likely; proof needs a record naming Anna's father (her 1922 Norwich marriage, her 1913 passenger list, or her Social Security application).",
    "type": "Census (Tier 1 index) and naturalization index (Tier 2), read 2026-12-23",
-   "citation": "FamilySearch: 'United States, Census, 1920', Joseph Bartoszewicz, New London County CT, https://www.familysearch.org/ark:/61903/1:1:MCNR-JTT ; 'Rhode Island, U.S. District Court Naturalization Indexes', Joseph or Juosapas Bart or Bartasewicz, 9 Jul 1943, https://www.familysearch.org/ark:/61903/1:1:6PGP-PN56 ."
+   "citation": "FamilySearch: 'United States, Census, 1920', Joseph Bartoszewicz, New London County CT, https://www.familysearch.org/ark:/61903/1:1:MCNR-JTT ; 'Rhode Island, U.S. District Court Naturalization Indexes', Joseph or Juosapas Bart or Bartasewicz, 9 Jul 1943, https://www.familysearch.org/ark:/61903/1:1:6PGP-PN56 .",
+   "num": 280
   },
   "S281": {
    "person": "The Lang family of Bridgeport: Frank Oliver Lang Sr. and Cecelia Helen Eagan",
    "relatedPerson": "Frank Oliver Lang (1933-2018), husband of Ann Relihan Lang; his parents and sister",
    "clue": "Frank Oliver Lang Jr.'s parents were Frank Oliver Lang Sr., born 13 May 1906 in New York City, and Cecelia Helen Eagan, born 27 Oct 1906 in Bridgeport; they married at Stamford on 12 Jul 1927. Frank Sr. died in 1958; Cecelia married Thomas Joseph Gallagher (1905-1966) in 1963 and died at Bridgeport on 17 Jun 1991. The family is in Bridgeport in 1930, 1940 and 1950 with Jean (1928-1996, later Ruby) and Frank Jr. A lead only: a Frank Oliver Lang born 24 Apr 1881, buried at Green-Wood, Brooklyn, wife Agnes, may be Frank Sr.'s father.",
    "type": "Find a Grave memorials, WWII draft index and censuses (FamilySearch), read 2026-12-23",
-   "citation": "Find a Grave: Cecelia Helen Eagan Lang Gallagher https://www.findagrave.com/memorial/162448281 (bio: married Frank Oliver Lang 12 Jul 1927 at Stamford; he died 1958); Jean Audrey Lang Ruby https://www.findagrave.com/memorial/162448351 ; Thomas Joseph Gallagher https://www.findagrave.com/memorial/162448241 . FamilySearch: Frank Oliver Lang, b. 13 May 1906 New York City, WWII draft, Bridgeport, contact Cecelia Helen Lang, https://www.familysearch.org/ark:/61903/1:1:Q2CR-N2J8 ; 1940 census Bridgeport https://www.familysearch.org/ark:/61903/1:1:KWM6-FPR ; 1930 census https://www.familysearch.org/ark:/61903/1:1:XMGT-KBF ."
+   "citation": "Find a Grave: Cecelia Helen Eagan Lang Gallagher https://www.findagrave.com/memorial/162448281 (bio: married Frank Oliver Lang 12 Jul 1927 at Stamford; he died 1958); Jean Audrey Lang Ruby https://www.findagrave.com/memorial/162448351 ; Thomas Joseph Gallagher https://www.findagrave.com/memorial/162448241 . FamilySearch: Frank Oliver Lang, b. 13 May 1906 New York City, WWII draft, Bridgeport, contact Cecelia Helen Lang, https://www.familysearch.org/ark:/61903/1:1:Q2CR-N2J8 ; 1940 census Bridgeport https://www.familysearch.org/ark:/61903/1:1:KWM6-FPR ; 1930 census https://www.familysearch.org/ark:/61903/1:1:XMGT-KBF .",
+   "num": 281
   },
   "S282": {
    "person": "Kerry Catholic baptism transcripts: Relihan, Duagh parish, 1845-1862 (irishgenealogy.ie church records)",
    "relatedPerson": "James Relihan and Mary O'Connor, Maurice Relihan's parents; Patrick Relihan, a probable brother",
    "clue": "Of 114 Relihan baptisms transcribed for Kerry 1845-1862, read one by one on 2026-12-23, exactly one has the parents Maurice's death record gives: PATRICK RELIHAN, baptized at DUAGH on 10 February 1849, son of James Relihan and Mary Connor. No Maurice of these parents appears (the only Duagh Maurice, 7 Nov 1852, was the son of John Relihan and Margaret Collins), so Maurice's own baptism is either outside these years, in a gap in the register, or under another spelling. Duagh, in north Kerry near Listowel, is the probable home parish. A second probable sibling from the 1830-1844 transcripts: MARY RELIHAN, baptized at Duagh on 3 September 1837, daughter of James Relihan and Mary Connor. Caution: Duagh also had a Maurice Relihan married to a Mary Connor in the 1830s (children Michael 1835, Honora 1839), so the names repeat in the parish. FULL PASS (2026-12-23): every transcribed Kerry Relihan baptism 1830-1866 (about 360 records, each opened) was read; the only children of a James Relihan and a Mary Connor are Mary (Duagh, 1837) and Patrick (Duagh, 1849). Maurice is not among them under 'Relihan', so his baptism is in a register gap or under another spelling. If he was born about 1851-1856, his mother was then in her forties or older.",
    "type": "Church register transcripts (Tier 2: Diocese of Kerry transcripts on irishgenealogy.ie), read 2026-12-23",
-   "citation": "irishgenealogy.ie church records, Kerry (RC), Duagh: baptism of Patrick Relihan, 10 Feb 1849, father James Relihan, mother Mary Connor. Search: church records, surname Relihan, baptisms 1845-1862 (114 results, all opened). Non-matching Duagh Maurice: baptism 7 Nov 1852, father John Relihan, mother Mgt. Collins, https://www.irishgenealogy.ie/view/?record_id=71002881c1-22163 ."
+   "citation": "irishgenealogy.ie church records, Kerry (RC), Duagh: baptism of Patrick Relihan, 10 Feb 1849, father James Relihan, mother Mary Connor. Search: church records, surname Relihan, baptisms 1845-1862 (114 results, all opened). Non-matching Duagh Maurice: baptism 7 Nov 1852, father John Relihan, mother Mgt. Collins, https://www.irishgenealogy.ie/view/?record_id=71002881c1-22163 .",
+   "num": 282
   },
   "S283": {
    "person": "Irish civil birth registers 1866: every Mary Dolan registered in Roscommon and its border districts",
    "relatedPerson": "Mary (Dolan) Relihan; her parents Thomas Dolan and Mary Towie",
    "clue": "Searched 2026-12-23 on irishgenealogy.ie (owner's OK, Q297 = a). Pre-1900 indexes do not give the mother's maiden name, so each register page was opened. None is a Mary born to Thomas Dolan and Mary Towie/Towey: Strokestown, 17 Jun 1866, Mary, father Thomas Dolan of Doghill, mother Jane McDermott (cibi-7773885). Boyle (Ballyfarnon), 12 Sep 1866, Mary, father Thomas Dolan of Tulanure, mother Catherine Loughlin (cibi-7780871, late registration 1867). Glenamaddy workhouse, 12 May 1866, Mary, father Thomas Dolan of Bridewell, mother Catherine Shine (cibi-7773917). Athlone (Bridewell), 19 May 1866, Maria, father Patrick Dolan, mother Catherine Cryan (cibi-7773975). Strokestown (Elphin), 8 Jul 1866, Marie, father James Doolan, mother Jane McDonnell (cibi-7737750). Two index entries were misreadings: Strokestown cibi-7940897 is Mary Bolan, and Ballinasloe cibi-7563443 has no Dolan on the page. Three Thomas Dolans with daughters named Mary in Roscommon in 1866 show how common the name is; none married a Towey.",
    "type": "Civil birth registers, images read (Tier 1), 2026-12-23",
-   "citation": "irishgenealogy.ie civil births 1866: https://www.irishgenealogy.ie/view/?record_id=cibi-7773885, https://www.irishgenealogy.ie/view/?record_id=cibi-7780871, https://www.irishgenealogy.ie/view/?record_id=cibi-7773917, https://www.irishgenealogy.ie/view/?record_id=cibi-7773975, https://www.irishgenealogy.ie/view/?record_id=cibi-7737750, https://www.irishgenealogy.ie/view/?record_id=cibi-7940897, https://www.irishgenealogy.ie/view/?record_id=cibi-7563443."
+   "citation": "irishgenealogy.ie civil births 1866: https://www.irishgenealogy.ie/view/?record_id=cibi-7773885, https://www.irishgenealogy.ie/view/?record_id=cibi-7780871, https://www.irishgenealogy.ie/view/?record_id=cibi-7773917, https://www.irishgenealogy.ie/view/?record_id=cibi-7773975, https://www.irishgenealogy.ie/view/?record_id=cibi-7737750, https://www.irishgenealogy.ie/view/?record_id=cibi-7940897, https://www.irishgenealogy.ie/view/?record_id=cibi-7563443.",
+   "num": 283
   },
   "S284": {
    "person": "Estelle Horton and John R. Sykes, marriage, Clark County (Las Vegas), Nevada, 8 October 1964",
    "relatedPerson": "Estelle (Orwat) Horton Sykes",
    "clue": "The Nevada marriage index has John R. Sykes marrying Estelle Horton on 8 October 1964, registered in Clark County. This is the Sykes marriage Grant remembered and that her mother's 1975 notice implies ('Estelle Sykes'). So Estelle was still using the Horton name in 1964; California birth-index entries for her Horton sons (mother's maiden name Orwat) show the Horton marriage lasted into the early 1960s. The index gives no ages or parents, so which John R. Sykes is not proven. A strong candidate: John Richard Sykes, born 26 July 1918 in South Bend, Indiana, son of Thomas G. Sykes and Olyve M. Brumbaugh, World War II sergeant, died in Los Angeles County on 18 November 1971 and buried at Forest Lawn, Covina. His death would explain why Estelle appears as a Sykes, not a Horton, in 1975, and she never remarried under another name in the records found. Not proven: no record found links him to Estelle.",
    "type": "State marriage index (Tier 2), death index and Find a Grave, read 2026-12-23",
-   "citation": "FamilySearch 'Nevada, Marriage Index, 1956-2005', John R Sykes and Estelle Horton, 8 Oct 1964, Clark County, https://www.familysearch.org/ark:/61903/1:1:VVVC-M27 and https://www.familysearch.org/ark:/61903/1:1:VVBS-4QG ; 'California, Death Index, 1940-1997', John R Sykes, b. 26 Jul 1918 Indiana, d. 18 Nov 1971 Los Angeles, https://www.familysearch.org/ark:/61903/1:1:VPXH-HWD ; Find a Grave memorial 94405228, John Richard Sykes, Forest Lawn Memorial Park, Covina, https://www.findagrave.com/memorial/94405228/john-richard-sykes ."
+   "citation": "FamilySearch 'Nevada, Marriage Index, 1956-2005', John R Sykes and Estelle Horton, 8 Oct 1964, Clark County, https://www.familysearch.org/ark:/61903/1:1:VVVC-M27 and https://www.familysearch.org/ark:/61903/1:1:VVBS-4QG ; 'California, Death Index, 1940-1997', John R Sykes, b. 26 Jul 1918 Indiana, d. 18 Nov 1971 Los Angeles, https://www.familysearch.org/ark:/61903/1:1:VPXH-HWD ; Find a Grave memorial 94405228, John Richard Sykes, Forest Lawn Memorial Park, Covina, https://www.findagrave.com/memorial/94405228/john-richard-sykes .",
+   "num": 284
   },
   "S285": {
    "person": "Peter Cikatz, petition for naturalization, Hartford, Connecticut, filed 31 December 1918",
    "relatedPerson": "Chester P. Cikatz; his parents Peter and Annie (Anna) Cikatz",
    "clue": "Peter Cikatz of West Center Street, Southington, a foreman, born 26 June 1887 at Makow, Russia (Russian Poland), arrived at Baltimore in 1905 on the ship Hanover and has lived in Connecticut since 26 March 1912; he declared his intention at New London on 27 April 1912. His wife is Annie, born 16 March 1892 in Russia, living with him in Southington. He lists one child: written 'Tesse P.', born 10 November 1913, 'born and resides at Southington'. The birth date and middle initial are exactly those of Chester P. Cikatz (born 10 November 1913, Social Security, S276), and no other Cikatz family appears in Connecticut, so this is Chester and Peter and Annie are his parents. The indexed record gives Annie's birthplace as New London County; the image says Russia. Find a Grave has Peter (1883-1927) and Anna (Ostroski) Cikatz (1892-1948) buried in Southington; Anna's 1892 birth year matches.",
    "type": "Naturalization petition, image read (Tier 1), 2026-12-23",
-   "citation": "FamilySearch 'Connecticut, Naturalization Records, 1795-1945', Peter Cikatz, 31 Dec 1918, Hartford, https://www.familysearch.org/ark:/61903/1:1:6R8G-3YBB , image https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM7-RJH (film 007765193, image 1445); declaration 27 Apr 1912 New London, https://www.familysearch.org/ark:/61903/1:1:6R8F-Y1K7 ; Find a Grave memorials 190196445 and 190196446 (Peter and Anna Cikatz, Southington)."
+   "citation": "FamilySearch 'Connecticut, Naturalization Records, 1795-1945', Peter Cikatz, 31 Dec 1918, Hartford, https://www.familysearch.org/ark:/61903/1:1:6R8G-3YBB , image https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM7-RJH (film 007765193, image 1445); declaration 27 Apr 1912 New London, https://www.familysearch.org/ark:/61903/1:1:6R8F-Y1K7 ; Find a Grave memorials 190196445 and 190196446 (Peter and Anna Cikatz, Southington).",
+   "num": 285
   },
   "S286": {
    "person": "Searches for Anna (Byczkowska) Kozak's marriage and naturalization, 2026-12-23 (negative)",
    "relatedPerson": "Anna (Byczkowska) Kozak",
    "clue": "No 1920-1924 marriage of Nicholas Kozak to an Anna is indexed for Connecticut on FamilySearch, under Byczkowska or any near spelling; the 'Nicholas Kozak and Doci Pidnarowska' marriage (groom born 1895, parents Fedor Kozak and Paraska Stadnyk) is a different man. The only Anna Kozak in 'Connecticut, Naturalization Records, 1795-1945' (Hartford, 27 March 1944) is a different woman: born 15 April 1895 at Golovonevsk, Russia, living on Sigourney Street, Hartford, wife of David, with four Hartford-born children. That fits the 1950 census, which shows our Anna had not naturalized. Her father's first name still rests on the Norwich 1922 marriage register, which is not indexed online.",
    "type": "Index searches and one image read (negative), 2026-12-23",
-   "citation": "FamilySearch searches 2026-12-23; Anna Kozak naturalization, Hartford, 27 Mar 1944, https://www.familysearch.org/ark:/61903/1:1:6R7L-6QQF (image https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-W3NS-7, film 007765315); Nicholas Kozak and Doci Pidnarowska, https://www.familysearch.org/ark:/61903/1:1:27DK-Q53 ."
+   "citation": "FamilySearch searches 2026-12-23; Anna Kozak naturalization, Hartford, 27 Mar 1944, https://www.familysearch.org/ark:/61903/1:1:6R7L-6QQF (image https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-W3NS-7, film 007765315); Nicholas Kozak and Doci Pidnarowska, https://www.familysearch.org/ark:/61903/1:1:27DK-Q53 .",
+   "num": 286
   },
   "S287": {
    "person": "Connecticut Vital Records Index of Deaths, 1897-2001: John Kozak, Norwich, 14 Aug 1941",
    "relatedPerson": "John Kozak (Nicholas Kozak's father)",
    "clue": "The state's own death index (the data.ct.gov dataset, which runs from 1897, not 1949) lists JOHN KOZAK, died 14 August 1941 at Norwich. It gives only name, date and town (no age, parents or spouse), so it cannot say which John Kozak this is. It is the only John Kozak death in Norwich in the whole index 1897-1960 (the other Norwich Kozak deaths are Mary Kozaczenska 1918, Frank 1948, Nicholas 1950, Micha 1955). Our John Kozak, a widower of about 80, was living with his son Nicholas at 103 Golden Street at the April 1940 census (S217) and is in no later record; a death 16 months after that census fits. PROBABLE, not proven. A Norwich Bulletin notice would settle it: the Library of Congress site was returning errors on the night of 2026-12-24, so that search is not done (an error, not a negative).",
    "type": "State death index (Tier 2), read 2026-12-24",
-   "citation": "https://data.ct.gov/resource/psf6-3vsu.json?lastname=KOZAK&city=NORWICH (Connecticut Vital Records Index of Deaths 1897-2001); same data via tools/ctvital.py deaths Kozak --city Norwich --to 1960."
+   "citation": "https://data.ct.gov/resource/psf6-3vsu.json?lastname=KOZAK&city=NORWICH (Connecticut Vital Records Index of Deaths 1897-2001); same data via tools/ctvital.py deaths Kozak --city Norwich --to 1960.",
+   "num": 287
   },
   "S288": {
    "person": "Find a Grave memorial 203286168: William Gill, 1886-1963, Divine Providence Cemetery, Norwich",
    "relatedPerson": "William Gill (Frank Ustaseski's brother-in-law)",
    "clue": "William Gill, born 1 January 1886, died 20 February 1963 (aged 77), buried in Divine Providence Cemetery, Norwich: the same small parish cemetery as Mary (Gill) Ustaszewska (memorial 203286143, S154). The memorial is a bare transcription with no family links, so it names no parent or sibling. It fits the William Gill who died at Norwich on 19 February 1963 in the death index (S201; one day off the stone), and who lived with Frank Ustaseski in 1940 as brother-in-law (S198). The birth year differs: 1886 on the memorial, about 1892 from the 1940 census age of 48. PROBABLE that this is the same man; the six-year gap in his age is unexplained, and no record yet says he was Mary's brother. No other William Gill dies in Norwich in the death index.",
    "type": "Find a Grave transcription (Tier 3), read 2026-12-24",
-   "citation": "https://www.findagrave.com/memorial/203286168 (found with tools/fg.py search --surname Gill --cemetery-id 2146742); CT death index, WILLI GILL, Norwich, 1963-02-19."
+   "citation": "https://www.findagrave.com/memorial/203286168 (found with tools/fg.py search --surname Gill --cemetery-id 2146742); CT death index, WILLI GILL, Norwich, 1963-02-19.",
+   "num": 288
   },
   "S289": {
    "person": "Connecticut Vital Records Index of Marriages, 1897-2001: Mikolak Kozak and Anna Bychkowska, Norwich, 26 Nov 1922",
    "relatedPerson": "Nicholas Kozak; Anna (Byczkowska) Kozak",
    "clue": "The state marriage index (data.ct.gov dataset fy7b-hj53) lists MIKOLAK KOZAK x ANNA BYCHKOWSKA, married at Norwich on 26 November 1922. This is the marriage another researcher's tree gave without a source (S250); the date and town now stand on an index of the town record. 'Mikolak' is the Polish Mikolaj written as the clerk heard it; Anna's surname is spelled Bychkowska here, Byczkowska elsewhere and BITZKOWSKI on her death record (S276). The index gives no parents. An earlier search of FamilySearch for this marriage found nothing (S286): the Connecticut state index is the place it appears. The Norwich town marriage register would add each party's parents.",
    "type": "State marriage index (Tier 2), read 2026-12-24",
-   "citation": "https://data.ct.gov/resource/fy7b-hj53.json?groom_surname=KOZAK&city_town=NORWICH (Connecticut Vital Records Index of Marriages 1897-2001), row dated 11/26/1922."
+   "citation": "https://data.ct.gov/resource/fy7b-hj53.json?groom_surname=KOZAK&city_town=NORWICH (Connecticut Vital Records Index of Marriages 1897-2001), row dated 11/26/1922.",
+   "num": 289
   },
   "S290": {
    "person": "Norwich Woroniuk-variant marriages and deaths (CT indexes) and Find a Grave, searched 2026-12-24",
    "relatedPerson": "Michael Woroniuk (Nicholas Kozak's uncle)",
    "clue": "Michael Woroniuk himself (36 in 1917, S254) is NOT in the Connecticut marriage or death indexes under Woroniuk, Woronick, Woronuk, Voronuk or the other spellings tried, so his wife and death are still unknown (an index gap, not a finding). What the Norwich indexes do hold is a cluster of Woroniuk-like names, each unproven as kin: marriages at Norwich of Ignatius Tulka x Michalina WOROMINK (17 Sep 1906), Joseph WORONICK x Anna Awizzcz (20 Feb 1906), Paul WORININK x Julia Janowicz (12 Sep 1909), Boleslaus Pietrowski x Rosalie WORONINK (28 Sep 1909), John Kopozowski x Anna WORONIK (6 Jul 1914) and Nicholas VORONUK x Mary Povlovich (11 Jun 1916). Find a Grave, Saint Joseph Cemetery, Norwich: Paul Woronuk (24 Jun 1893 - 24 Jan 1959) and wife Stella (1896 - 24 May 1953), whose son Stanley Paul Woronik (1921-2004) is buried at Salem; and Joseph Voronuk (1923-1995, born Montville). Paul is 12 years younger than Michael, so he could be a brother or a cousin, or no kin: spelling and town only. Nothing links any of them to Michael or to the Kozaks.",
    "type": "State marriage and death indexes (Tier 2) and Find a Grave (Tier 3), read 2026-12-24",
-   "citation": "https://data.ct.gov/resource/fy7b-hj53.json and https://data.ct.gov/resource/psf6-3vsu.json (surname prefix WOR/VOR, city NORWICH); Find a Grave memorials 184518924 (Paul Woronuk), 184518925 (Stella), 71700077 (Stanley Paul Woronik), 185405775 (Joseph Voronuk); tools/fg.py search --surname Woronuk/Voronuk/Woronick --location-id state_8."
+   "citation": "https://data.ct.gov/resource/fy7b-hj53.json and https://data.ct.gov/resource/psf6-3vsu.json (surname prefix WOR/VOR, city NORWICH); Find a Grave memorials 184518924 (Paul Woronuk), 184518925 (Stella), 71700077 (Stanley Paul Woronik), 185405775 (Joseph Voronuk); tools/fg.py search --surname Woronuk/Voronuk/Woronick --location-id state_8.",
+   "num": 290
   },
   "S291": {
    "person": "Searches of 2026-12-24 that found nothing new: Amelia Bartoszewicz, Derby Dolans, Lisbon Kozakiewiczes, Connecticut newspapers 1895-1941",
    "relatedPerson": "Anna (Byczkowska) Kozak; Mary Dolan Relihan; John Kozak; Frank Ustaseski",
    "clue": "(1) AMELIA BARTOSZEWICZ, Anna Kozak's probable sister: Find a Grave has no Amelia, Joseph, Helen or Anna Bartoszewicz of the right ages in Rhode Island (only a Pawtucket Anna, 1913-1978, and a Dolores), and the Connecticut marriage and death indexes show nothing for the children; the family left Connecticut for Rhode Island, so her later life needs the Rhode Island census and death records (queued for FamilySearch). (2) DERBY DOLANS: eight Dolan memorials at Mount Saint Peter, Derby (John d. 1923 and Bridget Higgins d. 1925; Jane d. 1922; John J. 1901-1982 and Mabelle Cotter; Christopher James, born Derby 7 Jul 1879, 1879-1965, and Sarah McKenzie of Lancashire; Robert J. 1906-1931) carry no family link to Mary Dolan Relihan, who came in 1878 and died in Derby in 1911; Christopher James, born at Derby the year after she arrived, is the only one with a birth that could fit a younger brother, a pure guess with no record. No Mary Dolan Relihan memorial exists there. (3) KOZAKIEWICZ at Lisbon, CT: Alexander Kozakiewicz (1885-1945, Find a Grave 211769771) has no family section; the surname is distinct from Kozak and nothing connects it to Nicholas. (4) FRANK USTASESKI's surname: the death index also holds Joseph USTASZEWSKI, died at Bridgeport on 25 October 1917, a rare spelling like Mary's headstone; no age or kin, and Joseph does not appear elsewhere on the site, so he is recorded as a possible relative only. (5) NEWSPAPERS (Library of Congress): the Norwich Bulletin has no digitized pages after 1922, so no 1941 notice of John Kozak can be searched there; the only Connecticut paper digitized for August 1941 in the search was the Waterbury Democrat, which returned nothing for Kozak in Norwich. Relihan in Connecticut papers 1895-1925: 33 hits, all in the Norfolk, Greenwich/Norwalk and Bridgeport papers about other Relihan families (a 1920 Greenwich divorce, deaths at Norfolk, Noroton Heights, a 1921 Bridgeport funeral with a William Relihan as pallbearer); none names Maurice or the Derby-Shelton family. Woroniuk, Woronuk, Woroniak and Byczkowska/Bychkowska/Bitzkowski spellings in Connecticut newspapers 1900-1930: nothing for Michael or for Anna's family (one 1923 Chicago accident). Woronick/Woronik do appear in the Norwich Bulletin: Joseph Woronick of 93 West Main Street on the September 1918 draft registration list, John S. Woronick of Norwich, wounded severely in France (December 1918, address 93 West Main), and Archien and Steve Woronik in 1917 lists; a Norwich Woronick household, kin to Michael unproven. No Bulletin page of November 1922 mentions a Kozak wedding (the Bulletin's 1922-1923 Kozak hit is a New Britain motorcyclist). (6) MAURICE RELIHAN himself: Find a Grave's 53 Connecticut Relihan memorials include no Maurice and no Mary Dolan Relihan; the Norfolk (Litchfield County) Relihans are a separate family, so his burial place (probably Shelton or Derby) is still unknown.",
    "type": "Index, Find a Grave and newspaper searches, mostly negative, read 2026-12-24",
-   "citation": "tools/fg.py search (Bartoszewicz, Bartusiewicz, Bartasewicz, Dolan at cemetery 103492), https://www.findagrave.com/memorial/157874119 and /211769771; https://data.ct.gov/resource/psf6-3vsu.json?lastname=USTASZEWSKI ; Library of Congress Chronicling America full-text search (loc.gov), queries and dates in tools/searches.jsonl. loc.gov returned HTTP 503 several times that night; those attempts were repeated and are not counted as negatives."
+   "citation": "tools/fg.py search (Bartoszewicz, Bartusiewicz, Bartasewicz, Dolan at cemetery 103492), https://www.findagrave.com/memorial/157874119 and /211769771; https://data.ct.gov/resource/psf6-3vsu.json?lastname=USTASZEWSKI ; Library of Congress Chronicling America full-text search (loc.gov), queries and dates in tools/searches.jsonl. loc.gov returned HTTP 503 several times that night; those attempts were repeated and are not counted as negatives.",
+   "num": 291
   },
   "S292": {
    "person": "FamilySearch searches of 2026-12-24 (signed in) that found nothing new: Maurice Relihan's parents, Michael Woroniuk, Amelia Bartoszewicz, Estelle Orwat's Horton marriage",
    "relatedPerson": "Maurice Relihan; James Relihan and Mary O'Connor; Michael Woroniuk; Anna (Byczkowska) Kozak; Estelle (Orwat) Horton Sykes",
-   "clue": "(1) MAURICE RELIHAN'S PARENTS: the 1860, 1870 and 1880 United States censuses for Connecticut, searched with the exact surnames Relihan, Rellihan, Relehan, Ralihan, Rolihan, Reilahan, Relahan and Rellahan, and again by given name Maurice or Morris born 1849-1858 with a loose surname, hold no Maurice/Morris and no James-and-Mary Relihan household. The Connecticut Relihans indexed there are other families: John and Mary at Norfolk (1870); John and Mary with Michael, Mary and a son Park at Hartford (1870, spelled Relahan); Thomas and Mary at Hartford, Edward and Margret at Hartford, and William and Cornelius Relihan at Darien (1880); Francis Ralihan at Hartford (1880). So the family is probably indexed under a spelling not yet tried, or lived outside Connecticut until Maurice's marriage at Waterbury about 1886. (2) MICHAEL WORONIUK: no World War I draft card for a Michael or Mike Woroniuk at Norwich, and no Woroniuk in the 1920 or 1930 census at Norwich. A Michael Woroniuk of Branford is named on the 1917 draft card of John Woroniuk (born 13 Nov 1882), probably as his nearest relative; Find a Grave has a John Woroniuk (died 6 Dec 1930) and a Dimitry Woroniuk (died 9 Oct 1928) at Saint Agnes Cemetery, Branford. Whether this Branford Michael is Nicholas's uncle of 386 North Main Street, Norwich, is unproven. (3) AMELIA BARTOSZEWICZ: not found in the 1930 or 1940 census of Rhode Island under that spelling. The Providence Bartoszewicz household of 1930 (Nichol, born 1881 Poland, and Sophia, with Anna born 1913 and Henry born 1917) is a different family. (4) ESTELLE'S HORTON MARRIAGE: still no marriage record for an Estelle Horton, 1942-1956. The California Birth Index again gives her two Horton sons (born Los Angeles 1955 and 1961) with Orwat as the mother's maiden name, both already on the site; the 1961 birth puts the Horton marriage into the early 1960s, before her Sykes marriage in 1964.",
+   "clue": "(1) MAURICE RELIHAN'S PARENTS: the 1860, 1870 and 1880 United States censuses for Connecticut, searched with the exact surnames Relihan, Rellihan, Relehan, Ralihan, Rolihan, Reilahan, Relahan and Rellahan, and again by given name Maurice or Morris born 1849-1858 with a loose surname, hold no Maurice/Morris and no James-and-Mary Relihan household. The Connecticut Relihans indexed there are other families: John and Mary at Norfolk (1870); John and Mary with Michael, Mary and a son Park at Hartford (1870, spelled Relahan); Thomas and Mary at Hartford, Edward and Margret at Hartford, and William and Cornelius Relihan at Darien (1880); Francis Ralihan at Hartford (1880). So the family is probably indexed under a spelling not yet tried, or lived outside Connecticut until Maurice's marriage at Waterbury about 1886. (2) MICHAEL WORONIUK: no World War I draft card for a Michael or Mike Woroniuk at Norwich, and no Woroniuk in the 1920 or 1930 census at Norwich. A Michael Woroniuk of Branford is named on the 1917 draft card of John Woroniuk (born 13 Nov 1882), probably as his nearest relative; Find a Grave has a John Woroniuk (died 6 Dec 1930) and a Dimitry Woroniuk (died 9 Oct 1928) at Saint Agnes Cemetery, Branford. Whether this Branford Michael is Nicholas's uncle of 386 North Main Street, Norwich, is unproven. (3) AMELIA BARTOSZEWICZ: not found in the 1930 or 1940 census of Rhode Island under that spelling. The Providence Bartoszewicz household of 1930 (Nichol, born 1881 Poland, and Sophia, with Anna born 1913 and Henry born 1917) is a different family. (4) ESTELLE'S HORTON MARRIAGE: still no marriage record for an Estelle Horton, 1942-1956. The California Birth Index again gives her Horton sons with Orwat as the mother's maiden name, both already on the site; the Horton marriage lasted into the early 1960s, before her Sykes marriage in 1964.",
    "type": "FamilySearch index searches, negative, 2026-12-24",
-   "citation": "FamilySearch historical records search (signed in): United States Census 1860, 1870, 1880 (Connecticut), 1920, 1930, 1940; World War I Draft Registration Cards 1917-1918 (John Woroniuk, ark 61903/1:1:4VYC-B5MM); California Birth Index 1905-1995. Searches paced about one every 3.5 seconds."
+   "citation": "FamilySearch historical records search (signed in): United States Census 1860, 1870, 1880 (Connecticut), 1920, 1930, 1940; World War I Draft Registration Cards 1917-1918 (John Woroniuk, ark 61903/1:1:4VYC-B5MM); California Birth Index 1905-1995. Searches paced about one every 3.5 seconds.",
+   "num": 292
   },
   "S293": {
    "person": "Bitzkowski family of Norwich, the spelling Anna Kozak's death record gives her father",
    "relatedPerson": "Anna (Byczkowska) Kozak",
-   "clue": "Connecticut's marriage and death indexes, searched under the death-record spelling, hold a Bitzkowski family at Norwich: EDWARD BITZKOWSKI x FLORENCE DUBICKI 28 Jun 1941; CHARLES BITZKOWSKI x JENNIE GULAK 10 Jan 1942; BENJAMIN BITZKOWSKI JR x GENEVIEVE SERWANSKI 13 Feb 1943 (Windham); HELEN BITZKOWSKI x FRANK BERARDO 26 Jun 1948; THEODORE BITZKOWSKI x BARBARA PERKINS 14 Oct 1950 (New Britain); deaths MARY BITZKOWSKI 12 Jun 1965 and EDWARD 10 Apr 1967, both Norwich. Benjamin's obituary: 'He was born February 24, 1921 in Norwich, CT' and 'He is also survived by his brother Raymond Bitzkowski of Norwich, CT; his sister Helen Berardo of Westerly, RI'. Theodore's Find a Grave obituary: 'a native of Norwich, CT', survived by 'sister Helen Barardo of Westerly, RI'. The 1950 census (ED 6-120, sheet 39; ED 6-105, sheet 16) shows Edward Bitzkowski, 32, son-in-law of Joseph Dubicki, and Charles 'Bichkowski', 27, both born Connecticut.",
+   "clue": "Connecticut's marriage and death indexes, searched under the death-record spelling, hold a Bitzkowski family at Norwich: EDWARD BITZKOWSKI x FLORENCE DUBICKI 28 Jun 1941; CHARLES BITZKOWSKI x JENNIE GULAK 10 Jan 1942; BENJAMIN BITZKOWSKI JR x GENEVIEVE SERWANSKI 13 Feb 1943 (Windham); HELEN BITZKOWSKI x FRANK BERARDO 26 Jun 1948; THEODORE BITZKOWSKI x BARBARA PERKINS 14 Oct 1950 (New Britain); deaths MARY BITZKOWSKI 12 Jun 1965 and EDWARD 10 Apr 1967, both Norwich. Benjamin's obituary: 'He was born February 24, 1921 in Norwich, CT' and names a brother and a sister. Theodore's Find a Grave obituary calls him 'a native of Norwich, CT' and names the same sister. The 1950 census (ED 6-120, sheet 39; ED 6-105, sheet 16) shows Edward Bitzkowski, 32, son-in-law of Joseph Dubicki, and Charles 'Bichkowski', 27, both born Connecticut.",
    "type": "State vital indexes; newspaper obituaries; Find a Grave; 1950 census images (read)",
    "citation": "data.ct.gov fy7b-hj53 and psf6-3vsu; Hartford Courant obituary of Benjamin S. Bitzkowski, Jan 2010, https://www.legacy.com/us/obituaries/hartfordcourant/name/benjamin-bitzkowski-obituary?id=22070351 ; Find a Grave 46620508, 24435135, 218873746, 184290657; 1950 census https://1950census.archives.gov (CT, New London, ED 6-120 and 6-105); read 2026-12-25.",
    "date": "2026-12-25",
    "confidenceClass": "cp",
    "confidence": "Possible",
-   "notes": "The family itself is documented. Its link to Anna is NOT: no record read names the parents of these siblings or calls any of them Anna's kin. The one tie is the surname spelling BITZKOWSKI on Anna's death-index entry (S276). This corrects S188, which searched only the BYCZKOW/BICZKOW/BYCKOW/BUCZKOW spellings and concluded her family was not in Norwich."
+   "notes": "The family itself is documented. Its link to Anna is NOT: no record read names the parents of these siblings or calls any of them Anna's kin. The one tie is the surname spelling BITZKOWSKI on Anna's death-index entry (S276). This corrects S188, which searched only the BYCZKOW/BICZKOW/BYCKOW/BUCZKOW spellings and concluded her family was not in Norwich.",
+   "num": 293
   },
   "S294": {
    "person": "Other Byczkowski-type brides and grooms at Norwich, 1915-1916, and the Bychkowsky family of St Nicholas Orthodox cemetery",
@@ -16985,7 +17680,8 @@
    "date": "2026-12-25",
    "confidenceClass": "cp",
    "confidence": "Possible",
-   "notes": "Leads only. None of these is shown to be kin of Anna. Each marriage register entry should name the parents, which would test them against Konstanty and Michalina (S278)."
+   "notes": "Leads only. None of these is shown to be kin of Anna. Each marriage register entry should name the parents, which would test them against Konstanty and Michalina (S278).",
+   "num": 294
   },
   "S295": {
    "person": "Night searches of 2026-12-25 for Michael Woroniuk, William Gill and John Kozak; Frank Ustaseski's 1950 sheet read from the image",
@@ -16996,7 +17692,8 @@
    "date": "2026-12-25",
    "confidenceClass": "cp",
    "confidence": "Negative result",
-   "notes": "Machine-read census names are often garbled, so a name missing from them does not show a person was absent. Find a Grave refused further automated pages during the night (HTTP 403), so the cemetery was not listed in full."
+   "notes": "Machine-read census names are often garbled, so a name missing from them does not show a person was absent. Find a Grave refused further automated pages during the night (HTTP 403), so the cemetery was not listed in full.",
+   "num": 295
   },
   "S296": {
    "person": "George M. Lindsey and Robert M. Lindsey: Pacific Coast Architecture Database biographies, read in full",
@@ -17007,7 +17704,8 @@
    "date": "2026-12-25",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "PCAD does not name Helen's parents. The 1900 Chicago census at 5751 Drexel Avenue would."
+   "notes": "PCAD does not name Helen's parents. The 1900 Chicago census at 5751 Drexel Avenue would.",
+   "num": 296
   },
   "S297": {
    "person": "1950 census name searches of 2026-12-25: Derby Relihan household read; Estelle Horton, Amelia Bartoszewicz and the Bernards not found",
@@ -17018,9 +17716,11 @@
    "date": "2026-12-25",
    "confidenceClass": "cp",
    "confidence": "Negative result",
-   "notes": "The name index is machine-read and often wrong, so a miss does not show that a person was not enumerated there."
+   "notes": "The name index is machine-read and often wrong, so a miss does not show that a person was not enumerated there.",
+   "num": 297
   },
   "S298": {
+   "num": 298,
    "person": "FamilySearch lookups of 2026-12-28 (signed in): the Norwich Bitzkowskis and Agafia Bychkovska set apart from Anna Kozak; a Miastkowo-born Ustasiewski in Chicago; the Bakshty church film",
    "relatedPerson": "Anna (Byczkowska) Kozak; Frank Ustaseski; Nicholas and John Kozak",
    "clue": "(1) The parents of the Norwich Bitzkowski children are Benjamin Bitzkowski, born Poland about 1898, arrived 1905, and Mary, born Poland about 1891 (1930, 1940 and 1950 censuses). Son Charles's 2004 obituary index calls the parents 'Benjamin Byckala' and 'Mary Bielekiewicz Byckala Bitzkowski', and Charles himself 'Bykalo', so Bitzkowski may not be the family's original name. (2) Connecticut marriage record index, Agafia Bychkovska, 21, and Karille Laput: her parents are Daniel and Mary. (3) John Ustasiewski, born 17 December 1877 at 'Miastkows' / 'Miastkowo', Poland, died Chicago 18 January 1945; father Paul. (4) FamilySearch catalogue entry 1010462 (Bakshty Pokrovskaya church) holds the 1843 book only.",
@@ -17030,6 +17730,110 @@
    "confidenceClass": "cp",
    "confidence": "Possible",
    "notes": "Negative searches the same day: no Franciszek Ustaszewski born 1884 near Lomza with parents Pawel and Adolfa (also tried Ostaszewski and Ustasiewski); no Kozak indexed at Downary, Bakshty or Oshmiany for 1855-1895 (the Kozak births returned are from Grodno province); no Amelia Bartoszewicz in Rhode Island (the Providence family is Nicholas and Sophie's); no parents found for Anna Byozkowska x Joseph Majda or John Bichkovsky x Mary Stankevich. A blank result in these indexes does not prove absence. Geneteka lists a Pawel Ustaszewski x Marianna Ustaszewska marriage at Miastkowo in 1868, which could be John's parents; Frank's mother was Adolpha, so John is at most a possible relative."
+  },
+  "S299": {
+   "person": "William Albert Lindsey (1852-1906) and Anna Eliza Morrison Lindsey (1857-1943): Los Angeles death records name their parents",
+   "relatedPerson": "William Albert Lindsey; Anna Eliza (Morrison) Lindsey; Robert Lindsey; Harriette Dawson; Alexander Morrison; Margaret McKay",
+   "clue": "William Albert Lindsey's death record (Los Angeles, 26 December 1906, aged 54) gives his parents as Robert Lindsey and Harriette Dawson. Anna Eliza Lindsey's (Los Angeles, 12 January 1943, aged 85) gives hers as Alexander Morrison and Margaret McKay, and names William Albert Lindsey as her husband; the state death index repeats the birth date 20 December 1857, Canada, and the maiden names Morrison and McKay. The McKay name also explains their daughter's name, Cora McKay Lindsey. The 1900 census has the household in Los Angeles: William, Anna E., Cora, William A. and George. Ontario's marriage records include an Alexander Morrison and a Margaret McKay, with no date in the index.",
+   "type": "County death records, state death index, 1900 census (indexes read)",
+   "citation": "California County Birth and Death Records: https://www.familysearch.org/ark:/61903/1:1:QG66-NJFG and https://www.familysearch.org/ark:/61903/1:1:QGR1-Y392 ; California Death Index https://www.familysearch.org/ark:/61903/1:1:VPF7-BGY ; 1900 census https://www.familysearch.org/ark:/61903/1:1:M9PN-NFT ; Ontario marriage https://www.familysearch.org/ark:/61903/1:1:XLPB-46G . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Everything rests on index entries read on FamilySearch, not on the original images. The whole Lindsey line is shown as probable because Jessica's link to it runs through her grandmother Dianne (S232). The Ontario marriage is a match of two common Scottish names and is only a lead. A Morrison family with the same parents' names came from Port Burwell, Ontario to Detroit (daughters Elizabeth, born 1862, and Helen, born 1870); they may be Anna's sisters, not proven.",
+   "personRefs": [
+    "william-albert-lindsey",
+    "anna-eliza-morrison-lindsey",
+    "robert-lindsey-ky",
+    "harriette-dawson-lindsey",
+    "alexander-morrison-on",
+    "margaret-mckay-morrison"
+   ],
+   "url": null,
+   "num": 299
+  },
+  "S300": {
+   "person": "Helen Marie Chandler's parents: Elbert Edwin Chandler and Minnie Ingrum, Kansas City, Chicago and Los Angeles",
+   "relatedPerson": "Helen Marie (Chandler) Lindsey; Elbert Edwin Chandler; Minnie (Ingrum) Chandler; William J. Chandler; Elizabeth Brown; John Ingrum; Phoebe Adeline Burney",
+   "clue": "The 1913 Los Angeles marriage of George Morrison Lindsey, 22, and Helen Marie Chandler, 18, names all four parents: William Albert Lindsey and Annie Eliza Morrison, Elbert Edwin Chandler and Minnie Ingrum. In 1900 the Chandlers were in Chicago: Elbert E. (born October 1869, Missouri), Minnie I. (born April 1866, Missouri) and Helen M. (born October 1894, Missouri), with John and Emeline Shouse boarding. By 1910 they were in Los Angeles with a son, Burney I., 6. Elbert died in Los Angeles on 27 May 1954; his record gives his birth as 20 October 1869, Missouri, and his parents as William Chandler and Elizabeth Brown. Minnie died there on 2 May 1943; hers gives 15 April 1866, Missouri, and parents John Ingrum and Phoebe Burney.",
+   "type": "County marriage and death records, state death index, 1900 and 1910 censuses (indexes read)",
+   "citation": "Marriage https://www.familysearch.org/ark:/61903/1:1:XL44-H76 ; 1900 census https://www.familysearch.org/ark:/61903/1:1:MS7H-935 ; 1910 census https://www.familysearch.org/ark:/61903/1:1:MVL9-91S ; deaths https://www.familysearch.org/ark:/61903/1:1:CSWF-PB2M , https://www.familysearch.org/ark:/61903/1:1:VPDJ-572 , https://www.familysearch.org/ark:/61903/1:1:QGLV-DDCD , https://www.familysearch.org/ark:/61903/1:1:VPQW-699 ; Find a Grave index https://www.familysearch.org/ark:/61903/1:1:66M7-W51P . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Everything rests on index entries read on FamilySearch, not on the original images. The whole Lindsey line is shown as probable because Jessica's link to it runs through her grandmother Dianne (S232).",
+   "personRefs": [
+    "helen-marie-chandler",
+    "elbert-edwin-chandler",
+    "minnie-ingrum-chandler",
+    "william-j-chandler",
+    "elizabeth-brown-chandler",
+    "john-ingrum",
+    "phoebe-burney-ingrum",
+    "george-morrison-lindsey"
+   ],
+   "url": null,
+   "num": 300
+  },
+  "S301": {
+   "person": "The Chandlers of Pleasant Hill and the Ingrums of Union Township, both in Cass County, Missouri, 1870 and 1880",
+   "relatedPerson": "William J. Chandler; Elizabeth (Brown) Chandler; Elbert Edwin Chandler; John Ingrum; Phoebe Adeline (Burney) Ingrum; Minnie (Ingrum) Chandler",
+   "clue": "CHANDLER: in 1870 at Pleasant Hill, Cass County, William J. Chandler, 34, born Ohio, with Elizabeth B., 31, Charles C., 3, William W., 2, and a baby indexed 'Edmond D.', 8 months. By 1880 Elizabeth was a widow keeping house there with Charles, William W. and 'Edwin E.', 10, and a brother-in-law, Abraham A. Chandler, a butcher. A baby of 8 months in June 1870 was born about October 1869, which is Elbert Edwin's birth month. INGRUM: in 1880 in Union Township, Cass County, John 'Ingram', 41, a farmer, wife 'Heby A.' (Phoebe A.), 43, and children Martha, Mary, Robert, Minnie J., 14, Prudy and Emma. In 1870 the same family has a baby 'Emelina', 1. The Emeline Shouse living with Minnie and Elbert in Chicago in 1900 was born in Missouri in September 1869, so she was very probably Minnie's sister. A state census of 1876 also lists Phebe A. and Minnie J. Ingrum in Cass.",
+   "type": "1870 and 1880 United States censuses; Missouri state census 1876 (indexes read)",
+   "citation": "Chandler 1870 https://www.familysearch.org/ark:/61903/1:1:M4X6-9J1 , 1880 https://www.familysearch.org/ark:/61903/1:1:M662-YMM ; Ingrum 1870 https://www.familysearch.org/ark:/61903/1:1:M4X6-3CQ , 1880 https://www.familysearch.org/ark:/61903/1:1:M662-KZD ; 1876 https://www.familysearch.org/ark:/61903/1:1:Z4MH-XWMM and https://www.familysearch.org/ark:/61903/1:1:Z4MH-XW6Z . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "These households are matched to the parents named on the death records (S300) by names, ages, birthplaces and county; no single record ties them together. Weak points: the indexes read the boy's name as Edmond in 1870 and Edwin in 1880, never Elbert; Minnie's middle initial is J in 1880 and I later.",
+   "personRefs": [
+    "william-j-chandler",
+    "elizabeth-brown-chandler",
+    "elbert-edwin-chandler",
+    "john-ingrum",
+    "phoebe-burney-ingrum",
+    "minnie-ingrum-chandler"
+   ],
+   "url": null,
+   "num": 301
+  },
+  "S302": {
+   "person": "Edgar Allen Bernard (1892-1956) and his Swedish parents, Swen Bernard and Hilda Julin of St. Paul",
+   "relatedPerson": "Edgar Allen Bernard; Swen Bernard; Hilda Maria (Julin) Bernard; Jeanne Phyllis (Bernard) Lindsey",
+   "clue": "Edgar Allan 'Bernhard' was born in St. Paul, Minnesota on 11 December 1892 to Swen and Hilda (Julin). His Los Angeles death record (29 July 1956) names Swen Bernard, 'Ann Juleen' and his wife Alma O. Bernard. Swen, born in Sweden in May 1861, came to America about 1880 and married Hilda Julin, then Anna Bjork, both in Minnesota. In the 1885 state census Swan Bernard, 23, and Hilda Juleen, 20, are listed at the same address in St. Paul's Fifth Ward. Hilda (born 5 September 1864) died on 23 March 1896, when Edgar was three. The 1900 census shows Swen with his second wife Anna, Aron, Edgar and Julia. Swen died in St. Paul on 22 November 1954, aged 94. Edgar and Alma were at Ironton, Minnesota in 1920 with baby Jean, in University City, Missouri in 1930, and in Los Angeles by 1939.",
+   "type": "Birth, marriage and death records; censuses 1885-1950; Find a Grave index (indexes read)",
+   "citation": "Birth https://www.familysearch.org/ark:/61903/1:1:XPN8-DFS ; death https://www.familysearch.org/ark:/61903/1:1:QP7R-X5YF and https://www.familysearch.org/ark:/61903/1:1:VPDK-X2X ; marriages https://www.familysearch.org/ark:/61903/1:1:Q2M5-Z7BD and https://www.familysearch.org/ark:/61903/1:1:Q2Z5-3QKD ; 1885 https://www.familysearch.org/ark:/61903/1:1:MQXP-4V7 ; 1900 https://www.familysearch.org/ark:/61903/1:1:M936-WCV ; 1920 https://www.familysearch.org/ark:/61903/1:1:MWY7-1D4 ; 1930 https://www.familysearch.org/ark:/61903/1:1:XHNT-5BS ; Hilda https://www.familysearch.org/ark:/61903/1:1:QK1L-P2HD and https://www.familysearch.org/ark:/61903/1:1:XPFC-YZD ; Swen's death https://www.familysearch.org/ark:/61903/1:1:WGQF-686Z . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Everything rests on index entries read on FamilySearch, not on the original images. The whole Lindsey line is shown as probable because Jessica's link to it runs through her grandmother Dianne (S232). 'Ann Juleen' on the death record mixes his stepmother's first name with his mother's surname.",
+   "personRefs": [
+    "edgar-allen-bernard",
+    "swen-bernard",
+    "hilda-julin-bernard",
+    "jeanne-bernard-lindsey"
+   ],
+   "url": null,
+   "num": 302
+  },
+  "S303": {
+   "person": "Alma Luella Ohlsson (1893-1986) and her parents, Gustave H. Ohlsson and Cora Staus of St. Paul",
+   "relatedPerson": "Alma Luella (Ohlsson) Bernard; Gustave H. Ohlsson; Cora Anne (Staus) Ohlsson; John Staus; Jeanne Phyllis (Bernard) Lindsey",
+   "clue": "Alma Luella 'Olson' was born in St. Paul on 4 April 1893 to Gustave Olson and Cora Staus. She is the Alma O. Bernard, born 4 April 1893 in Minnesota, who died in San Diego on 28 May 1986 (parents' surnames Ohlsson and Staus). Her parents' marriage is recorded as 'Gust H. Ohlsson or Olson' and Cora Staus. In 1900 the family was in St. Paul's Ninth Ward: Gustave, born Sweden 1865, arrived 1887; Cora, born Minnesota to a German father and a Norwegian mother; Alma and Edna. Cora died on 20 May 1931 in Carver County (her father: John Staus), and Gustave eight days later, on 28 May 1931, in St. Paul. The Social Security record of Alma's daughter Jeanne Bernard Jacoby gives her birth as 14 May 1919 at St. Paul, her death as 3 September 1993, San Diego, and her parents as Edgar A. Bernard and Alma L. Ohlsson, so Jeanne married again, to a Mr. Jacoby.",
+   "type": "Birth, marriage and death records; censuses; Social Security records; Find a Grave index (indexes read)",
+   "citation": "Birth https://www.familysearch.org/ark:/61903/1:1:XPNQ-FZK ; Alma's death https://www.familysearch.org/ark:/61903/1:1:VGPQ-768 ; marriage https://www.familysearch.org/ark:/61903/1:1:Q2M5-HKYY ; 1900 https://www.familysearch.org/ark:/61903/1:1:M93V-2RD ; 1930 https://www.familysearch.org/ark:/61903/1:1:X3DQ-5C8 ; Cora's death https://www.familysearch.org/ark:/61903/1:1:CBQR-ZV6Z and grave https://www.familysearch.org/ark:/61903/1:1:QV2P-CW2H ; Gustave's death https://www.familysearch.org/ark:/61903/1:1:DDG8-FVW2 ; Jeanne https://www.familysearch.org/ark:/61903/1:1:6K4H-LVBN . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Everything rests on index entries read on FamilySearch, not on the original images. The whole Lindsey line is shown as probable because Jessica's link to it runs through her grandmother Dianne (S232). Cora's birth is August 1863 in the 1900 census, 18 August 1867 on her grave and about 1868 in the 1930 census. The 1920 census wrongly gives Alma's father as born in Minnesota.",
+   "personRefs": [
+    "alma-luella-ohlsson",
+    "gustave-h-ohlsson",
+    "cora-staus-ohlsson",
+    "john-staus",
+    "jeanne-bernard-lindsey"
+   ],
+   "url": null,
+   "num": 303
   }
  },
  "businesses": {
@@ -18441,6 +19245,42 @@
     "estelle-horton"
    ],
    "summary": "The architecture database biography of George M. Lindsey, read in full, gives his parents' dates: William Albert Lindsey (born 1852 in Kentucky, died 1906 in Los Angeles) and Anna Eliza Morrison (born 1857 in Canada to Scottish parents, died 1943). George had a sister, Cora (Mrs. Burd), and a brother, William Alexander, also an architect (S296).\n\nHis wife Helen Chandler's parents are still unnamed. Her family lived at 5751 Drexel Avenue in Chicago in 1900, which gives the next record to read. The whole line is probable, because Jessica's link runs through her grandmother Dianne.\n\nThe 1950 census shows Mary (O'Connell) Relihan widowed on Hawkins Street in Derby with her two sons. Name searches for Estelle Horton, Amelia Bartoszewicz and the Bernards found nothing (S297)."
+  },
+  "74": {
+   "number": 74,
+   "date": "2026-12-28",
+   "title": "Five sets of parents on the Lindsey line",
+   "sourceRefs": [
+    "S299",
+    "S300",
+    "S301",
+    "S302",
+    "S303"
+   ],
+   "personRefs": [
+    "william-albert-lindsey",
+    "anna-eliza-morrison-lindsey",
+    "helen-marie-chandler",
+    "edgar-allen-bernard",
+    "alma-luella-ohlsson",
+    "jeanne-bernard-lindsey",
+    "robert-lindsey-ky",
+    "harriette-dawson-lindsey",
+    "alexander-morrison-on",
+    "margaret-mckay-morrison",
+    "elbert-edwin-chandler",
+    "minnie-ingrum-chandler",
+    "william-j-chandler",
+    "elizabeth-brown-chandler",
+    "john-ingrum",
+    "phoebe-burney-ingrum",
+    "swen-bernard",
+    "hilda-julin-bernard",
+    "gustave-h-ohlsson",
+    "cora-staus-ohlsson",
+    "john-staus"
+   ],
+   "summary": "Records read on FamilySearch tonight name the parents of five people on Jessica's Lindsey line. Helen Chandler's were Elbert Edwin Chandler and Minnie Ingrum, both from Cass County, Missouri, and their own parents are named too (S300, S301). William Albert Lindsey's were Robert Lindsey and Harriette Dawson, and his wife Anna Eliza Morrison's were Alexander Morrison and Margaret McKay, both born in Scotland (S299).\n\nThe Bernards turn out to be Swedish: Edgar, born in St. Paul in 1892, was the son of Swen Bernard and Hilda Julin (S302). His wife Alma's father, Gustave Ohlsson, was also Swedish; her mother Cora Staus was half German and half Norwegian (S303). Their daughter Jeanne died in 1993 as Jeanne Jacoby.\n\nEach record names its own people clearly. The line as a whole stays probable, because Jessica's link runs through her grandmother Dianne."
   }
  }
 }
