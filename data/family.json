@@ -20046,7 +20046,7 @@
    "name": "Abraham Armstrong",
    "branch": "hort",
    "relation": "Alice Armstrong Chandler's father",
-   "note": "b. about 1772, Muddy Creek, Greene County, Pennsylvania · d. 1848, Cumberland Township, Greene County",
+   "note": "b. 23 Jul 1772, Greene County, Pennsylvania · d. Sep 1846 or 1848, Greene County",
    "prob": true,
    "facts": [
     [
@@ -20064,6 +20064,10 @@
     [
      "Estate (S433)",
      "75 acres on the Monongahela, divided among eight children's families."
+    ],
+    [
+     "Married (S473)",
+     "3 February 1795, Ruth Conwell. Eight children, born 1795 to 1816."
     ]
    ],
    "confirm": null,
@@ -20109,6 +20113,10 @@
     [
      "Portrait (S434)",
      "Made about 1840, a pair with her husband's."
+    ],
+    [
+     "Children (S473)",
+     "William, Lydia, Alice, Elizabeth, Comfort, Mary, John and Sarah Jane."
     ]
    ],
    "confirm": null,
@@ -36020,6 +36028,10 @@
     [
      "Famous descendant (S436)",
      "Neil Armstrong, through his son John."
+    ],
+    [
+     "Perhaps him (S474)",
+     "In 1811 a John Armstrong senior declined to settle the estate of his son James. Another son, William, answered for him."
     ]
    ],
    "confirm": null,
@@ -49449,6 +49461,42 @@
    ],
    "url": null,
    "num": 472
+  },
+  "S473": {
+   "person": "Abraham Armstrong and Ruth Conwell: marriage date and eight children",
+   "relatedPerson": "Abraham Armstrong; Ruth Conwell; Alice Armstrong; William Conwell; Comfort Coulter; Joseph Davidson Armstrong",
+   "clue": "A grandson's published biography says Abraham Armstrong was born in Greene County, Pennsylvania, on 23 July 1772 and married Ruth Conwell on 3 February 1795. She was the daughter of Capt. William and Comfort (Coulter) Conwell. Their children were William (11 November 1795), Lydia (8 August 1797), Alice (11 July 1799), Elizabeth (10 May 1801), Comfort (7 April 1804), Mary (7 September 1807), John (17 April 1811) and Sarah Jane (14 February 1816). William Conwell came to Fayette County in June 1767. Abraham died in September 1846.",
+   "type": "Published county biography",
+   "citation": "Nelson's Biographical Dictionary and Historical Reference Book of Fayette County, Pennsylvania (1900), page 866, sketch of Joseph Davidson Armstrong, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9B-95W1 (free sign-in). Read as a computer transcript 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Written about 50 years after Abraham died, by his grandson's family. Other accounts put his death in 1848. The exact birth dates of Alice and Ruth agree with what the tree already had.",
+   "personRefs": [
+    "abraham-armstrong",
+    "ruth-conwell-armstrong",
+    "alice-armstrong-chandler",
+    "william-conwell",
+    "comfort-coulter-conwell"
+   ],
+   "url": null,
+   "num": 473
+  },
+  "S474": {
+   "person": "John Armstrong senior and the estate of his son James, 1811",
+   "relatedPerson": "John Armstrong; James Armstrong; William Armstrong",
+   "clue": "James Armstrong of Greene County, Pennsylvania, died without a will. On 26 September 1811 the register called his father, John Armstrong senior, to come to Waynesburg and take charge of the estate. John did not come. His son William answered that his father did not intend to do it.",
+   "type": "County will book, read as a computer transcript",
+   "citation": "Greene County, Pennsylvania, Wills 1796-1862, page 93, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G991-Z3XX (free sign-in). Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The county may have had more than one John Armstrong. This one was old enough to be called senior and had grown sons in 1811, which fits Abraham's father.",
+   "personRefs": [
+    "john-armstrong-muddy-creek"
+   ],
+   "url": null,
+   "num": 474
   }
  },
  "businesses": {
