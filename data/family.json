@@ -12722,6 +12722,10 @@
     [
      "Pleasant Hill, 1870 (S301), probable",
      "William J. Chandler, 34, born Ohio, with Elizabeth and three small boys at Pleasant Hill, Cass County, Missouri. Elizabeth was a widow by 1880."
+    ],
+    [
+     "Married (S356)",
+     "Elizabeth H. Brown, 14 November 1865."
     ]
    ],
    "confirm": null,
@@ -12729,7 +12733,8 @@
    "childGroupInfo": null,
    "partRefs": [
     74,
-    84
+    84,
+    89
    ],
    "parents": [
     "isaac-hollingsworth-chandler",
@@ -12774,7 +12779,8 @@
    "childGroupInfo": null,
    "partRefs": [
     74,
-    84
+    84,
+    89
    ],
    "parents": [
     "josiah-brown-md",
@@ -14206,6 +14212,10 @@
     [
      "Named as mother (S309)",
      "Betsey Hall, in her son Timothy's 1887 death record."
+    ],
+    [
+     "Full name (S310)",
+     "Betsy Dickey Hall of Charlestown; the marriage was published 23 August 1801, by the History of Charlestown, New Hampshire."
     ]
    ],
    "confirm": null,
@@ -19082,7 +19092,7 @@
    "branch": "hort",
    "relation": "George Chandler's father",
    "note": "b. 30 Oct 1732, Chester County, Pennsylvania · d. 9 Apr 1802, Delaware",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Parents, by his memorial (S342)",
@@ -19093,15 +19103,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    89
    ],
-   "parents": [],
+   "parents": [
+    "george-chandler-1700",
+    "esther-taylor-chandler"
+   ],
    "sameAs": null,
    "spouses": [
     "esther-chandler-chandler"
    ],
    "summary": "Isaac Chandler was a Quaker. The DAR lists him as a patriot for paying a supply tax.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "george-chandler-1700 + esther-taylor-chandler",
+     "rule": "published genealogy",
+     "from": "S356",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "esther-chandler-chandler": {
    "id": "esther-chandler-chandler",
@@ -19111,8 +19132,8 @@
    "name": "Esther (Chandler) Chandler",
    "branch": "hort",
    "relation": "George Chandler's mother",
-   "note": "b. 1740 · d. 1818",
-   "prob": true,
+   "note": "b. 1 Jul 1740, Delaware · d. 6 Aug 1818",
+   "prob": false,
    "facts": [
     [
      "Married (S342)",
@@ -19123,15 +19144,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    89
    ],
-   "parents": [],
+   "parents": [
+    "swithin-chandler-1715",
+    "ann-wilson-chandler"
+   ],
    "sameAs": null,
    "spouses": [
     "isaac-chandler-1732"
    ],
    "summary": "Esther Chandler shared her husband's surname before they married.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "swithin-chandler-1715 + ann-wilson-chandler",
+     "rule": "published genealogy",
+     "from": "S356",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "george-chandler-1764": {
    "id": "george-chandler-1764",
@@ -19153,7 +19185,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    89
    ],
    "parents": [
     "isaac-chandler-1732",
@@ -19193,15 +19226,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    89
    ],
-   "parents": [],
+   "parents": [
+    "thomas-hollingsworth-1729",
+    "jane-smith-hollingsworth"
+   ],
    "sameAs": null,
    "spouses": [
     "george-chandler-1764"
    ],
    "summary": "Mary Hollingsworth lived to 94. Her surname became her son's middle name.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-hollingsworth-1729 + jane-smith-hollingsworth",
+     "rule": "published genealogy",
+     "from": "S357",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "william-conwell": {
    "id": "william-conwell",
@@ -19347,13 +19391,18 @@
     [
      "Married (S342)",
      "1824."
+    ],
+    [
+     "Work and service (S356)",
+     "A tailor and farmer. He served six months in the War of 1812, mostly at Fort Meigs, and was a justice of the peace at Flushing, Ohio, for eighteen years."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    89
    ],
    "parents": [
     "george-chandler-1764",
@@ -19393,7 +19442,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    89
    ],
    "parents": [
     "abraham-armstrong",
@@ -22379,6 +22429,653 @@
     "robert-looney"
    ],
    "summary": "Elizabeth Llewellyn married Robert Looney about 1715.",
+   "linkNotes": []
+  },
+  "george-chandler-wiltshire": {
+   "id": "george-chandler-wiltshire",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Chandler",
+   "branch": "hort",
+   "relation": "Immigrant ancestor of the Chandlers of Chester County",
+   "note": "of Great Hodge, Wiltshire, England · d. at sea about 1687",
+   "prob": false,
+   "facts": [
+    [
+     "Bond (S356)",
+     "31 March 1686, with his brother John, to repay a loan in Pennsylvania."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-chandler-wiltshire"
+   ],
+   "summary": "George Chandler borrowed money for the voyage in March 1686, sailed for Pennsylvania with his family, and died on the way.",
+   "linkNotes": []
+  },
+  "jane-chandler-wiltshire": {
+   "id": "jane-chandler-wiltshire",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane Chandler",
+   "branch": "hort",
+   "relation": "George Chandler's wife",
+   "note": "of Wiltshire, England, and Chester County, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S356)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-chandler-wiltshire"
+   ],
+   "summary": "Jane arrived in Pennsylvania a widow with children to raise. Her maiden name is not given here.",
+   "linkNotes": []
+  },
+  "george-chandler-1671": {
+   "id": "george-chandler-1671",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Chandler",
+   "branch": "hort",
+   "relation": "George Chandler's father",
+   "note": "b. 14 Jun 1671, England · d. 1715, Chester County, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S356)",
+     "Ruth Bezer, 1698."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [
+    "george-chandler-wiltshire",
+    "jane-chandler-wiltshire"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ruth-bezer-chandler"
+   ],
+   "summary": "George Chandler came to Pennsylvania with his parents as a teenager.",
+   "linkNotes": [
+    {
+     "parent": "george-chandler-wiltshire + jane-chandler-wiltshire",
+     "rule": "published genealogy",
+     "from": "S356",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "ruth-bezer-chandler": {
+   "id": "ruth-bezer-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ruth (Bezer) Chandler",
+   "branch": "hort",
+   "relation": "George Chandler's mother",
+   "note": "m. 1698, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Father (S356)",
+     "Edward Bezer."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-chandler-1671"
+   ],
+   "summary": "Ruth was a daughter of Edward Bezer, who also came from Wiltshire.",
+   "linkNotes": []
+  },
+  "george-chandler-1700": {
+   "id": "george-chandler-1700",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Chandler",
+   "branch": "hort",
+   "relation": "Isaac Chandler's father",
+   "note": "b. about 1700, Chester County, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S356)",
+     "Esther Taylor, 1724."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [
+    "george-chandler-1671",
+    "ruth-bezer-chandler"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "esther-taylor-chandler"
+   ],
+   "summary": "George Chandler was the third George in a row.",
+   "linkNotes": [
+    {
+     "parent": "george-chandler-1671 + ruth-bezer-chandler",
+     "rule": "published genealogy",
+     "from": "S356",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "esther-taylor-chandler": {
+   "id": "esther-taylor-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Esther (Taylor) Chandler",
+   "branch": "hort",
+   "relation": "Isaac Chandler's mother",
+   "note": "m. 1724, Chester County, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S356)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-chandler-1700"
+   ],
+   "summary": "Esther Taylor had at least five children.",
+   "linkNotes": []
+  },
+  "swithin-chandler-sr": {
+   "id": "swithin-chandler-sr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Swithin Chandler",
+   "branch": "hort",
+   "relation": "Swithin Chandler's father",
+   "note": "b. England · of Pennsylvania and Delaware",
+   "prob": false,
+   "facts": [
+    [
+     "Estate papers (S356)",
+     "Named as an executor with Thomas Chandler."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [
+    "george-chandler-wiltshire",
+    "jane-chandler-wiltshire"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ann-chandler-swithin"
+   ],
+   "summary": "Swithin Chandler came as a child and later helped settle an estate dated 1704.",
+   "linkNotes": [
+    {
+     "parent": "george-chandler-wiltshire + jane-chandler-wiltshire",
+     "rule": "published genealogy",
+     "from": "S356",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "ann-chandler-swithin": {
+   "id": "ann-chandler-swithin",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann Chandler",
+   "branch": "hort",
+   "relation": "Swithin Chandler's mother",
+   "note": "of Pennsylvania and Delaware",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S356)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "swithin-chandler-sr"
+   ],
+   "summary": "Ann was Swithin Chandler's wife. Her maiden name is not given here.",
+   "linkNotes": []
+  },
+  "swithin-chandler-1715": {
+   "id": "swithin-chandler-1715",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Swithin Chandler",
+   "branch": "hort",
+   "relation": "Esther Chandler's father",
+   "note": "b. 1 Oct 1715 · of Christiana Hundred, Delaware",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S356)",
+     "Ann Wilson, 1739."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [
+    "swithin-chandler-sr",
+    "ann-chandler-swithin"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ann-wilson-chandler"
+   ],
+   "summary": "Swithin Chandler lived in Delaware, near the Quaker meeting at Centre.",
+   "linkNotes": [
+    {
+     "parent": "swithin-chandler-sr + ann-chandler-swithin",
+     "rule": "published genealogy",
+     "from": "S356",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "christopher-wilson-quaker": {
+   "id": "christopher-wilson-quaker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Christopher Wilson",
+   "branch": "hort",
+   "relation": "Ann Wilson Chandler's father",
+   "note": "of Delaware",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S356)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Christopher Wilson was a well-known Quaker minister in Delaware.",
+   "linkNotes": []
+  },
+  "ann-wilson-chandler": {
+   "id": "ann-wilson-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Wilson) Chandler",
+   "branch": "hort",
+   "relation": "Esther Chandler's mother",
+   "note": "b. 1720 · d. 1810, Delaware",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S356)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [
+    "christopher-wilson-quaker"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "swithin-chandler-1715"
+   ],
+   "summary": "Ann Wilson was a Quaker minister's daughter and lived to about 90.",
+   "linkNotes": [
+    {
+     "parent": "christopher-wilson-quaker",
+     "rule": "published genealogy",
+     "from": "S356",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "valentine-hollingsworth": {
+   "id": "valentine-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Valentine Hollingsworth",
+   "branch": "hort",
+   "relation": "Immigrant ancestor of the Hollingsworths",
+   "note": "b. about 1632, County Armagh, Ireland · d. about 1711, Delaware",
+   "prob": false,
+   "facts": [
+    [
+     "Burying ground (S357)",
+     "Gave half an acre to the Friends in 1687."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-ree-hollingsworth"
+   ],
+   "summary": "Valentine Hollingsworth, a Quaker, came from Ireland in 1682, months after William Penn, and sat in the first Pennsylvania Assembly.",
+   "linkNotes": []
+  },
+  "ann-ree-hollingsworth": {
+   "id": "ann-ree-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Ree) Hollingsworth",
+   "branch": "hort",
+   "relation": "Valentine Hollingsworth's first wife",
+   "note": "b. about 1628, County Armagh, Ireland · d. 1 Feb 1671, Ireland",
+   "prob": false,
+   "facts": [
+    [
+     "Father (S357)",
+     "Nicholas Ree of Tanderagee."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "valentine-hollingsworth"
+   ],
+   "summary": "Ann Ree married Valentine Hollingsworth in 1655 and died in Ireland, before the family left.",
+   "linkNotes": []
+  },
+  "thomas-hollingsworth-1661": {
+   "id": "thomas-hollingsworth-1661",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Hollingsworth",
+   "branch": "hort",
+   "relation": "Thomas Hollingsworth's father",
+   "note": "b. March 1661, Ireland · of Rockland Manor, Delaware",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S357)",
+     "30 October 1723."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [
+    "valentine-hollingsworth",
+    "ann-ree-hollingsworth"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "grace-cook-hollingsworth"
+   ],
+   "summary": "Thomas Hollingsworth crossed with his father in 1682 and settled on the Brandywine.",
+   "linkNotes": [
+    {
+     "parent": "valentine-hollingsworth + ann-ree-hollingsworth",
+     "rule": "published genealogy",
+     "from": "S357",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "grace-cook-hollingsworth": {
+   "id": "grace-cook-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Grace (Cook) Hollingsworth",
+   "branch": "hort",
+   "relation": "Thomas Hollingsworth's mother",
+   "note": "of Concord, Pennsylvania · m. 31 Jan 1692",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S357)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-hollingsworth-1661"
+   ],
+   "summary": "Grace Cook was Thomas Hollingsworth's second wife.",
+   "linkNotes": []
+  },
+  "thomas-hollingsworth-1698": {
+   "id": "thomas-hollingsworth-1698",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Hollingsworth",
+   "branch": "hort",
+   "relation": "Thomas Hollingsworth's father",
+   "note": "b. 23 Dec 1698 · d. 1 Sep 1753, buried Pipe Creek, Maryland",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S357)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [
+    "thomas-hollingsworth-1661",
+    "grace-cook-hollingsworth"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "judith-lampley-hollingsworth"
+   ],
+   "summary": "Thomas Hollingsworth was buried in William Farquhar's burying place in Maryland.",
+   "linkNotes": [
+    {
+     "parent": "thomas-hollingsworth-1661 + grace-cook-hollingsworth",
+     "rule": "published genealogy",
+     "from": "S357",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "judith-lampley-hollingsworth": {
+   "id": "judith-lampley-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Judith (Lampley) Hollingsworth",
+   "branch": "hort",
+   "relation": "Thomas Hollingsworth's mother",
+   "note": "b. 1700 · d. 1766",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S357)",
+     "Nathaniel Lampley and Susanna Bezer."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-hollingsworth-1698"
+   ],
+   "summary": "Judith was a daughter of Nathaniel and Susanna (Bezer) Lampley.",
+   "linkNotes": []
+  },
+  "thomas-hollingsworth-1729": {
+   "id": "thomas-hollingsworth-1729",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Hollingsworth",
+   "branch": "hort",
+   "relation": "Mary Hollingsworth Chandler's father",
+   "note": "b. 13 Dec 1729 · d. 1 Mar 1799",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S357)",
+     "Jane Smith, 20 November 1754."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [
+    "thomas-hollingsworth-1698",
+    "judith-lampley-hollingsworth"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jane-smith-hollingsworth"
+   ],
+   "summary": "Thomas Hollingsworth and Jane Smith had twelve children.",
+   "linkNotes": [
+    {
+     "parent": "thomas-hollingsworth-1698 + judith-lampley-hollingsworth",
+     "rule": "published genealogy",
+     "from": "S357",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "jane-smith-hollingsworth": {
+   "id": "jane-smith-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Smith) Hollingsworth",
+   "branch": "hort",
+   "relation": "Mary Hollingsworth Chandler's mother",
+   "note": "m. 1754 · d. 6 May 1825",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S357)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    89
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-hollingsworth-1729"
+   ],
+   "summary": "Jane Smith outlived her husband by 26 years.",
    "linkNotes": []
   }
  },
@@ -28532,6 +29229,65 @@
    ],
    "url": null,
    "num": 355
+  },
+  "S356": {
+   "person": "The Chandler family from Wiltshire to Missouri, in a published genealogy",
+   "relatedPerson": "George and Jane Chandler; Swithin Chandler; Isaac Chandler; Esther Chandler; George Chandler; Isaac H. Chandler; William James Chandler; Elizabeth Brown",
+   "clue": "A 1937 genealogy of the descendants of George and Jane Chandler lists the whole line. William J. Chandler, born 2 November 1835 and died 16 August 1872, married Elizabeth H. Brown on 14 November 1865. He was a son of Isaac H. Chandler and Alice Armstrong, grandson of George Chandler and Mary Hollingsworth, and great-grandson of Isaac Chandler and his cousin Esther Chandler. Isaac descends from George and Jane's son George, and Esther from their son Swithin. George and Jane left Wiltshire, England, for Pennsylvania in 1686 or 1687, and George died at sea.",
+   "type": "Published genealogy, read directly",
+   "citation": "Descendants of George and Jane Chandler Who Emigrated to Pennsylvania from Wiltshire, England, in 1687 (Philadelphia, 1937), nos. 3, 10, 15, 33, 94, 292, 2005 and 2045, Internet Archive, https://archive.org/details/DescOfGeorgeAndJaneChandlerWhoEmigratedToPennsylvaniaFromWiltshireEnglandIn1687 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "William's birth and death dates and his wife's name match his grave record (S342). The book gives two years, 1757 and 1759, for Isaac and Esther's marriage, and dates the family's departure to 1686 in one place and 1687 in another.",
+   "personRefs": [
+    "william-j-chandler",
+    "elizabeth-brown-chandler",
+    "isaac-hollingsworth-chandler",
+    "alice-armstrong-chandler",
+    "george-chandler-1764",
+    "mary-hollingsworth-chandler",
+    "isaac-chandler-1732",
+    "esther-chandler-chandler",
+    "george-chandler-wiltshire",
+    "jane-chandler-wiltshire",
+    "george-chandler-1671",
+    "ruth-bezer-chandler",
+    "george-chandler-1700",
+    "esther-taylor-chandler",
+    "swithin-chandler-sr",
+    "ann-chandler-swithin",
+    "swithin-chandler-1715",
+    "christopher-wilson-quaker",
+    "ann-wilson-chandler"
+   ],
+   "url": null,
+   "num": 356
+  },
+  "S357": {
+   "person": "Mary Hollingsworth Chandler's line to Valentine Hollingsworth",
+   "relatedPerson": "Mary (Hollingsworth) Chandler; Thomas Hollingsworth; Jane Smith; Judith Lampley; Grace Cook; Valentine Hollingsworth; Ann Ree",
+   "clue": "The Hollingsworth genealogy lists Mary, born 29 August 1760, who married George Chandler of Ohio. She was a daughter of Thomas Hollingsworth and Jane Smith, who married on 20 November 1754. Thomas was a son of Thomas and Judith Lampley, and grandson of Thomas and Grace Cook. That Thomas was a son of Valentine Hollingsworth, a Quaker from County Armagh, Ireland, who came in 1682, sat in the first Pennsylvania Assembly, and gave land for a burying ground at Newark in Delaware.",
+   "type": "Published genealogies, read directly",
+   "citation": "Joseph Adger Stewart, Descendants of Valentine Hollingsworth, Sr. (Louisville, 1925), Internet Archive descendantsofval00stew, https://archive.org/details/descendantsofval00stew ; Hollingsworth Genealogical Memoranda, Internet Archive hollingsworthgen00neil ; Descendants of George and Jane Chandler (1937), no. 33. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The Chandler book independently names Mary's parents as Thomas Hollingsworth and Jane Smith. The two Hollingsworth books give her birth as 29 August and 24 August 1760. Judith Lampley's marriage is given as 1723 in two places and 1732 in another; children born from 1724 favor 1723. Robert T. Hollingsworth of Maryland, on Elizabeth Brown's side, was not found in this book.",
+   "personRefs": [
+    "mary-hollingsworth-chandler",
+    "george-chandler-1764",
+    "valentine-hollingsworth",
+    "ann-ree-hollingsworth",
+    "thomas-hollingsworth-1661",
+    "grace-cook-hollingsworth",
+    "thomas-hollingsworth-1698",
+    "judith-lampley-hollingsworth",
+    "thomas-hollingsworth-1729",
+    "jane-smith-hollingsworth"
+   ],
+   "url": null,
+   "num": 357
   }
  },
  "businesses": {
@@ -30525,6 +31281,45 @@
     "william-wood-concord"
    ],
    "summary": "Linked grave memorials add probable parents for the Ellmaker, Lightner and Nusbickel families of Pennsylvania (S352), the Putnams, Carrs and Badgers of Massachusetts (S353), the Concord and Dedham families behind Capt. Joseph Adams and his wife (S354), and the Looneys on Jessica's side (S355).\n\nTwo links were left out because the dates do not work. Elizabeth Rutter's supposed mother was only twelve years older than she was, and Margaret Moore was born, by her memorial, five years before her supposed parents married."
+  },
+  "89": {
+   "number": 89,
+   "date": "2026-12-28",
+   "title": "Jessica's Quaker ancestors: Chandler and Hollingsworth",
+   "sourceRefs": [
+    "S356",
+    "S357"
+   ],
+   "personRefs": [
+    "alice-armstrong-chandler",
+    "ann-chandler-swithin",
+    "ann-ree-hollingsworth",
+    "ann-wilson-chandler",
+    "christopher-wilson-quaker",
+    "elizabeth-brown-chandler",
+    "esther-chandler-chandler",
+    "esther-taylor-chandler",
+    "george-chandler-1671",
+    "george-chandler-1700",
+    "george-chandler-1764",
+    "george-chandler-wiltshire",
+    "grace-cook-hollingsworth",
+    "isaac-chandler-1732",
+    "isaac-hollingsworth-chandler",
+    "jane-chandler-wiltshire",
+    "jane-smith-hollingsworth",
+    "judith-lampley-hollingsworth",
+    "mary-hollingsworth-chandler",
+    "ruth-bezer-chandler",
+    "swithin-chandler-1715",
+    "swithin-chandler-sr",
+    "thomas-hollingsworth-1661",
+    "thomas-hollingsworth-1698",
+    "thomas-hollingsworth-1729",
+    "valentine-hollingsworth",
+    "william-j-chandler"
+   ],
+   "summary": "The Chandler family now has a printed genealogy behind it, from William James Chandler of Pleasant Hill, Missouri, back to Wiltshire, England. George and Jane Chandler sailed for Pennsylvania with their children about 1687. George died at sea (S356).\n\nWilliam's grandmother Mary Hollingsworth descends from Valentine Hollingsworth, a Quaker from County Armagh who arrived in 1682 and sat in the first Pennsylvania Assembly (S357). Isaac Chandler and his wife Esther were cousins, so the family descends from George and Jane twice."
   }
  }
 }
