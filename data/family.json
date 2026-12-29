@@ -13134,7 +13134,8 @@
    "childGroupInfo": null,
    "partRefs": [
     74,
-    84
+    84,
+    92
    ],
    "parents": [],
    "sameAs": null,
@@ -13152,24 +13153,31 @@
    "name": "John Staus",
    "branch": "hort",
    "relation": "Cora Staus's father; Jessica's probable 4th-great-grandfather",
-   "note": "born Germany · Minnesota, 1860s",
+   "note": "b. about 1836, Germany · buried Watertown, Minnesota",
    "prob": true,
    "facts": [
     [
      "Named as father (S303)",
-     "On Cora Ohlsson's 1931 death record. The 1900 and 1930 censuses say Cora's father was born in Germany and her mother in Norway; her mother's name is not yet known."
+     "On Cora Ohlsson's 1931 death record. The 1900 and 1930 censuses say Cora's father was born in Germany and her mother in Norway."
+    ],
+    [
+     "Civil War (S362)",
+     "Company G, 6th Minnesota Infantry, 13 August 1862 to 19 August 1865. Promoted to corporal."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    92
    ],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
-   "summary": "John Staus, born in Germany, was in Minnesota by the 1860s, when his daughter Cora was born.",
+   "spouses": [
+    "elizabeth-olson-staus"
+   ],
+   "summary": "John Staus came from Germany and served three years as a Civil War soldier with the 6th Minnesota Infantry. He is buried at Watertown, near where his daughter Cora later died.",
    "linkNotes": []
   },
   "cora-staus-ohlsson": {
@@ -13194,16 +13202,22 @@
     [
      "Died (S303)",
      "20 May 1931, Watertown Township, Carver County; buried in Roseville, Minnesota."
+    ],
+    [
+     "Mother, probably (S362)",
+     "Elizabeth Olson, from Norway."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    92
    ],
    "parents": [
-    "john-staus"
+    "john-staus",
+    "elizabeth-olson-staus"
    ],
    "sameAs": null,
    "spouses": [
@@ -13215,6 +13229,12 @@
      "parent": "john-staus",
      "rule": "father named on her death record, 2026-12-28",
      "from": "S303",
+     "added": "2026-12-28"
+    },
+    {
+     "parent": "elizabeth-olson-staus",
+     "rule": "mother of a probable sister; origins match; probable",
+     "from": "S362",
      "added": "2026-12-28"
     }
    ]
@@ -24118,6 +24138,74 @@
    ],
    "summary": "Freedom was a daughter of Stephen Strong Jr. and Elizabeth Strong. She lived past 90.",
    "linkNotes": []
+  },
+  "elizabeth-olson-staus": {
+   "id": "elizabeth-olson-staus",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Olson) Staus",
+   "branch": "hort",
+   "relation": "Cora Staus's probable mother",
+   "note": "b. Norway · Minnesota, 1860s",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S362)",
+     "As Julia Staus's mother on a 1951 death certificate."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    92
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-staus"
+   ],
+   "summary": "Elizabeth Olson came from Norway and had at least one daughter in Minnesota while her husband was away in the Civil War.",
+   "linkNotes": []
+  },
+  "julia-staus-pigott": {
+   "id": "julia-staus-pigott",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Julia Louise (Staus) Pigott",
+   "branch": "hort",
+   "relation": "Cora Staus's probable sister",
+   "note": "b. 8 Apr 1863, Minnesota · d. 5 Oct 1951, Yakima, Washington",
+   "prob": true,
+   "facts": [
+    [
+     "1880 (S362)",
+     "Aged 17, working in a book bindery in St. Paul and living with another family."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    92
+   ],
+   "parents": [
+    "john-staus",
+    "elizabeth-olson-staus"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Julia Staus worked in a St. Paul book bindery at 17, married twice, and died in Washington State at 88.",
+   "linkNotes": [
+    {
+     "parent": "john-staus + elizabeth-olson-staus",
+     "rule": "death certificate as quoted on a memorial; probable",
+     "from": "S362",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -30428,6 +30516,26 @@
    ],
    "url": null,
    "num": 361
+  },
+  "S362": {
+   "person": "John Staus, Civil War soldier, and Elizabeth Olson: Cora Staus's probable parents",
+   "relatedPerson": "John Staus; Elizabeth Olson; Julia Louise (Staus) Pigott; Cora (Staus) Ohlsson",
+   "clue": "John Staus enlisted on 13 August 1862, aged 26, in Company G of the 6th Minnesota Infantry, a St. Paul company. He was promoted to corporal and discharged on 19 August 1865. His gravestone at Watertown, Carver County, names the same company. The memorial links a daughter, Julia, born in Minnesota on 8 April 1863. Her Washington death certificate, as quoted on her memorial, names her parents as John Staus and Elizabeth Olson, and her 1880 census entry in St. Paul gives a father born in Germany and a mother born in Norway.",
+   "type": "Published military rosters, read directly, with grave memorials",
+   "citation": "Minnesota in the Civil and Indian Wars, 1861-1865 (St. Paul, 1890), roster of Company G, Sixth Regiment, Internet Archive minnesotacivil01minnrich, https://archive.org/details/minnesotacivil01minnrich ; History of Ramsey County and the City of St. Paul (1881), about page 221, Internet Archive historyoframseyc00warn ; John https://www.findagrave.com/memorial/89609016 ; Julia https://www.findagrave.com/memorial/187363353 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Cora was born in Ramsey County in 1867. Her father was John Staus, born in Germany, and her mother was born in Norway (S303). She died in Watertown Township, where this John is buried. That makes Julia her probable sister and Elizabeth Olson her probable mother. No record naming Cora and Julia together has been seen. The death certificate itself has not been read.",
+   "personRefs": [
+    "john-staus",
+    "cora-staus-ohlsson",
+    "gustave-h-ohlsson",
+    "elizabeth-olson-staus",
+    "julia-staus-pigott"
+   ],
+   "url": null,
+   "num": 362
   }
  },
  "businesses": {
@@ -32522,6 +32630,22 @@
     "waity-palmeter-sanford"
    ],
    "summary": "A printed history of Kings County, Nova Scotia, names Pauline exactly: Paulina, born 1837, married in 1866 to David Skerry. Her parents were Noah Rockwell and Deborah Eaton, both buried at Billtown, where Pauline and David lie (S359).\n\nAll four of her grandparents' families were New Englanders who moved to Nova Scotia about 1761. The Eatons go back to John and Anne Eaton of Haverhill, Massachusetts (S360). Her son Aubrey Eaton Skerry was named for them.\n\nThe same book answers why Rebecca Sanford's maiden name could not be found: it was Sanford. She and her husband Charles were first cousins (S361)."
+  },
+  "92": {
+   "number": 92,
+   "date": "2026-12-28",
+   "title": "Jessica's side: a Civil War soldier, John Staus",
+   "sourceRefs": [
+    "S362"
+   ],
+   "personRefs": [
+    "john-staus",
+    "cora-staus-ohlsson",
+    "gustave-h-ohlsson",
+    "elizabeth-olson-staus",
+    "julia-staus-pigott"
+   ],
+   "summary": "Cora Staus's father John was probably the John Staus who served in Company G of the 6th Minnesota Infantry from 1862 to 1865. His stone at Watertown, Minnesota, names the company, and Cora died in the same township. Another daughter's death certificate names the mother: Elizabeth Olson (S362)."
   }
  }
 }
