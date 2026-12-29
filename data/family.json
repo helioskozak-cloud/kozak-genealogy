@@ -3185,7 +3185,7 @@
    "name": "John J. Relihan Sr. (McNamara branch)",
    "branch": "rel",
    "relation": "Joan's father — McNamara branch; DIFFERENT from Dooley-branch patriarch",
-   "note": "Fairfield/Bridgeport CT · buried St. Michael's Stratford CT · m. Mabel McNamara Sep 15 1926 · d.Jul 31 1957 Bridgeport CT (probable)",
+   "note": "b. 23 Oct 1894, Chicago · m. Mabel McNamara 15 Sep 1926 · d. 31 Jul 1957, Bridgeport CT · buried St. Michael's, Stratford",
    "prob": true,
    "facts": [
     [
@@ -3227,6 +3227,10 @@
     [
      "Not Maurice's son (S270)",
      "This settles the old question of whether the two Bridgeport Johns were brothers or cousins: this one is the son of James J. Relihan of Hartford County, not of Maurice Relihan of Derby. Any kinship between the two families would lie back in Ireland and is not shown."
+    ],
+    [
+     "Death confirmed (S325)",
+     "The death index for 31 July 1957 names his spouse as 'Mabe', for Mabel, and gives his home as Fairfield."
     ]
    ],
    "confirm": null,
@@ -3235,13 +3239,14 @@
    "partRefs": [
     2,
     8,
-    38
+    38,
+    80
    ],
    "openQuestions": [
     {
      "id": "sq-mcn-patriarch",
      "title": "Search Queue: John J. Relihan Sr. (McNamara branch) — death date lead",
-     "status": "open",
+     "status": "closed",
      "priority": null,
      "origin": "search-queue",
      "summary": "Found lead: JOHN RELIHAN d.Jul 31 1957 Bridgeport CT is the only unattributed of three Bridgeport John Relihan deaths in the full CT Death Index sweep, and is the probable McNamara-branch patriarch (consistent with Mabel McNamara Relihan's 30-year widowhood to 1987). Needs archive: Bridgeport Post microfilm ~Aug 1-7 1957. If his obituary names Maurice Relihan + Mary Dolan as parents, it would be the single most important document remaining in the entire research project — definitively connecting both Bridgeport Relihan branches to Maurice's line.",
@@ -3250,12 +3255,23 @@
      ]
     }
    ],
-   "parents": [],
+   "parents": [
+    "james-j-relihan-1856",
+    "frances-byrne-relihan"
+   ],
    "sameAs": null,
    "spouses": [
     "mcn-3"
    ],
-   "summary": "John Joseph Relihan, born in Chicago in 1894 to James J. Relihan and Frances Byrne of the Hartford-area Relihans, was a civil engineer. He married Mabel McNamara at Bridgeport in 1926 and died there in 1957. He is a different man, from a different family, than Thomas Relihan's grandfather."
+   "summary": "John Joseph Relihan, born in Chicago in 1894 to James J. Relihan and Frances Byrne of the Hartford-area Relihans, was a civil engineer. He married Mabel McNamara at Bridgeport in 1926 and died there in 1957. He is a different man, from a different family, than Thomas Relihan's grandfather.",
+   "linkNotes": [
+    {
+     "parent": "james-j-relihan-1856 + frances-byrne-relihan",
+     "rule": "1910 census and linked graves",
+     "from": "S325",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "mcn-3": {
    "id": "mcn-3",
@@ -3265,7 +3281,7 @@
    "name": "Mabel McNamara Relihan",
    "branch": "other",
    "relation": "Joan's mother — confirmed S01",
-   "note": "Buried St. Michael's Cemetery Stratford CT",
+   "note": "b. 7 Mar 1900, Bridgeport CT · d. 12 Dec 1987 · buried St. Michael's Cemetery, Stratford",
    "prob": false,
    "facts": [
     [
@@ -3279,6 +3295,14 @@
     [
      "Source",
      "S01"
+    ],
+    [
+     "Born (S324)",
+     "7 March 1900, Bridgeport."
+    ],
+    [
+     "Died (S324)",
+     "12 December 1987, aged 87."
     ]
    ],
    "confirm": null,
@@ -3286,14 +3310,26 @@
    "childGroupInfo": null,
    "partRefs": [
     8,
-    38
+    38,
+    80
    ],
-   "parents": [],
+   "parents": [
+    "thomas-j-mcnamara",
+    "sarah-ryan-mcnamara"
+   ],
    "sameAs": null,
    "spouses": [
     "mcn-2"
    ],
-   "summary": "Mabel McNamara Relihan married John J. Relihan Sr. in 1926 and was the mother of Sally, Joan, Ann Louise and John Jr. She is buried with her husband at St. Michael's Cemetery in Stratford. This Relihan family is not yet connected to Grant's."
+   "summary": "Mabel McNamara Relihan married John J. Relihan Sr. in 1926 and was the mother of Sally, Joan, Ann Louise and John Jr. She is buried with her husband at St. Michael's Cemetery in Stratford. This Relihan family is not yet connected to Grant's.",
+   "linkNotes": [
+    {
+     "parent": "thomas-j-mcnamara + sarah-ryan-mcnamara",
+     "rule": "her Social Security application",
+     "from": "S324",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "mcn-cg0-1": {
    "id": "mcn-cg0-1",
@@ -14070,7 +14106,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    80
    ],
    "parents": [],
    "sameAs": null,
@@ -14100,15 +14137,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    80
    ],
-   "parents": [],
+   "parents": [
+    "asa-marble-stow",
+    "hannah-wheeler-marble"
+   ],
    "sameAs": null,
    "spouses": [
     "deborah-bailey-marble"
    ],
    "summary": "Oliver Marble was born at Stow in 1755 and is buried at Ashburnham, Massachusetts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "asa-marble-stow + hannah-wheeler-marble",
+     "rule": "1755 Stow birth record",
+     "from": "S328",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "deborah-bailey-marble": {
    "id": "deborah-bailey-marble",
@@ -14130,7 +14178,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    80
    ],
    "parents": [],
    "sameAs": null,
@@ -14344,14 +14393,17 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    80
    ],
    "parents": [
     "andrew-apple-easton",
     "elizabeth-gilmore-apple"
    ],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "emma-miller-apple"
+   ],
    "summary": "A Reformed Church minister who was president of Mercersburg College and then of Franklin & Marshall College in Lancaster.",
    "linkNotes": [
     {
@@ -14480,6 +14532,10 @@
     [
      "Maiden name (S315)",
      "Bushong, from her son John Levi's record."
+    ],
+    [
+     "Married",
+     "Anthony Roberts in 1840; twelve children (Wikipedia, 'Anthony E. Roberts')."
     ]
    ],
    "confirm": null,
@@ -14516,10 +14572,12 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    80
    ],
    "parents": [
-    "thomas-gilmore-apple"
+    "thomas-gilmore-apple",
+    "emma-miller-apple"
    ],
    "sameAs": null,
    "spouses": [
@@ -14530,6 +14588,12 @@
     {
      "parent": "thomas-gilmore-apple",
      "rule": "law firm history; 1898 death notice",
+     "from": "S314",
+     "added": "2026-12-28"
+    },
+    {
+     "parent": "emma-miller-apple",
+     "rule": "1870 census and biography of his brother Henry",
      "from": "S314",
      "added": "2026-12-28"
     }
@@ -14583,19 +14647,24 @@
    "name": "Sarah Hubley",
    "branch": "other",
    "relation": "Rosina Hubley Herr's probable mother",
-   "note": "b. about 1820, Pennsylvania",
+   "note": "b. Oct 1817, Pennsylvania · d. 1 Oct 1901, Lancaster",
    "prob": true,
    "facts": [
     [
      "Lancaster (S316)",
      "Head of the household there in 1860 and 1870 with Rosina; still living in 1889."
+    ],
+    [
+     "Born and died (S326)",
+     "October 1817 by the 1900 census; died at Lancaster on 1 October 1901."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    80
    ],
    "parents": [],
    "sameAs": null,
@@ -14617,21 +14686,35 @@
     [
      "Physician (S316)",
      "His papers are at LancasterHistory in Lancaster, dated 1772 to 1970; not yet read."
+    ],
+    [
+     "Second wife (S326)",
+     "Elizabeth Hager Herr, listed with him on an 1894 passport application."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    80
    ],
-   "parents": [],
+   "parents": [
+    "maria-light-herr"
+   ],
    "sameAs": null,
    "spouses": [
     "rosina-hubley-herr"
    ],
    "summary": "A Lancaster physician. His family papers, with Civil War documents and photographs, are kept by the historical society there.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "maria-light-herr",
+     "rule": "shared homes in 1850 and 1870, and his middle name; probable",
+     "from": "S326",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "rosina-hubley-herr": {
    "id": "rosina-hubley-herr",
@@ -15696,6 +15779,244 @@
     "michael-mlynar-olsavica"
    ],
    "summary": "Maria Zubaly married Michael Mlynar of Olšavica.",
+   "linkNotes": []
+  },
+  "thomas-j-mcnamara": {
+   "id": "thomas-j-mcnamara",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas J. McNamara",
+   "branch": "other",
+   "relation": "Mabel McNamara Relihan's father",
+   "note": "b. about 1858, Connecticut · d. 1936, buried Stratford",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S324)",
+     "Both born in Ireland, by the 1910 and 1920 censuses."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    80
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-ryan-mcnamara"
+   ],
+   "summary": "Thomas J. McNamara raised his family in Bridgeport, Connecticut.",
+   "linkNotes": []
+  },
+  "sarah-ryan-mcnamara": {
+   "id": "sarah-ryan-mcnamara",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah M. (Ryan) McNamara",
+   "branch": "other",
+   "relation": "Mabel McNamara Relihan's mother",
+   "note": "b. about 1871, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S324)",
+     "John T., Thomas and Mabel in the 1910 census."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    80
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-j-mcnamara"
+   ],
+   "summary": "Sarah Ryan married Thomas J. McNamara and lived in Bridgeport.",
+   "linkNotes": []
+  },
+  "james-j-relihan-1856": {
+   "id": "james-j-relihan-1856",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James J. Relihan",
+   "branch": "rel",
+   "relation": "John J. Relihan Sr.'s father (McNamara branch)",
+   "note": "b. 1856, Connecticut · d. 12 Oct 1935 · buried Bloomfield, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Moved about (S325)",
+     "Children born in Connecticut, California and Illinois; at Madison, Wisconsin in 1910 and Hartford in 1920."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    80
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "frances-byrne-relihan"
+   ],
+   "summary": "James J. Relihan was born in Connecticut to Irish parents, lived in California, Chicago and Wisconsin, and came back to Hartford.",
+   "linkNotes": []
+  },
+  "frances-byrne-relihan": {
+   "id": "frances-byrne-relihan",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Frances E. (Byrne) Relihan",
+   "branch": "other",
+   "relation": "John J. Relihan Sr.'s mother (McNamara branch)",
+   "note": "b. about 1860, Massachusetts · d. 13 Dec 1923 · buried Bloomfield, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S325)",
+     "Both born in Ireland, by the 1910 census."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    80
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-j-relihan-1856"
+   ],
+   "summary": "Frances Byrne married James J. Relihan and raised a large family.",
+   "linkNotes": []
+  },
+  "maria-light-herr": {
+   "id": "maria-light-herr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maria (Light) Herr",
+   "branch": "other",
+   "relation": "Dr. Martin Light Herr's probable mother",
+   "note": "b. 9 Aug 1815 · d. 29 Oct 1898, Lancaster, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S326)",
+     "Martin, Adam, Ann Elizabeth and Frances, by the 1850 and 1870 censuses."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    80
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Maria Light raised her children in Lancaster County and lived with her son the doctor in 1870.",
+   "linkNotes": []
+  },
+  "emma-miller-apple": {
+   "id": "emma-miller-apple",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Emma (Miller) Apple",
+   "branch": "other",
+   "relation": "John Wilberforce Appel's mother",
+   "note": "b. about 1827, Pennsylvania",
+   "prob": false,
+   "facts": [
+    [
+     "Two given names (S327)",
+     "Anna M. in the 1870 census, Emma in 1880."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    80
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-gilmore-apple"
+   ],
+   "summary": "Emma Miller married the Rev. Thomas Gilmore Apple and raised a large family.",
+   "linkNotes": []
+  },
+  "asa-marble-stow": {
+   "id": "asa-marble-stow",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Asa Marble",
+   "branch": "other",
+   "relation": "Oliver Marble's father",
+   "note": "of Stow, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named as father (S328)",
+     "On Oliver's 1755 birth record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    80
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hannah-wheeler-marble"
+   ],
+   "summary": "Asa Marble lived at Stow, Massachusetts.",
+   "linkNotes": []
+  },
+  "hannah-wheeler-marble": {
+   "id": "hannah-wheeler-marble",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Wheeler) Marble",
+   "branch": "other",
+   "relation": "Oliver Marble's mother",
+   "note": "of Stow, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S328)",
+     "From the marriage indexes."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    80
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "asa-marble-stow"
+   ],
+   "summary": "Hannah Wheeler married Asa Marble of Stow.",
    "linkNotes": []
   }
  },
@@ -21106,6 +21427,112 @@
    ],
    "url": null,
    "num": 323
+  },
+  "S324": {
+   "person": "Mabel McNamara's parents, Thomas J. McNamara and Sarah M. Ryan of Bridgeport",
+   "relatedPerson": "Mabel (McNamara) Relihan; Thomas J. McNamara; Sarah M. (Ryan) McNamara",
+   "clue": "Mabel A. Relihan's 1972 Social Security application gives her birth as 7 March 1900 at Bridgeport and her parents as Thomas J. McNamara and Sarah M. Ryan. The family is at Bridgeport in 1910 (Thomas 51, Sarah 39, John 14, Thomas 12, Mabel 10) and in Fairfield County in 1920. Her brother John's Massachusetts marriage names the same parents. A Thomas J. McNamara, 1858 to 1936, is buried at Stratford.",
+   "type": "Social Security, census, marriage and burial indexes",
+   "citation": "Mabel's application https://www.familysearch.org/ark:/61903/1:1:6KMV-WPMV ; 1910 census https://www.familysearch.org/ark:/61903/1:1:MKKL-VB3 ; 1920 census https://www.familysearch.org/ark:/61903/1:1:MCFH-R45 ; John's marriage https://www.familysearch.org/ark:/61903/1:1:Q282-DYKK ; Thomas's grave https://www.familysearch.org/ark:/61903/1:1:QL25-866M . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The grave is matched on name, age and place. Thomas's parents were born in Ireland by both censuses. The two censuses disagree on Sarah's: Ireland in 1910, England in 1920.",
+   "personRefs": [
+    "mcn-3",
+    "thomas-j-mcnamara",
+    "sarah-ryan-mcnamara"
+   ],
+   "url": null,
+   "num": 324
+  },
+  "S325": {
+   "person": "John J. Relihan's family at Madison, Wisconsin, 1910, and his death index entry",
+   "relatedPerson": "John J. Relihan Sr. (McNamara branch); James J. Relihan; Frances E. (Byrne) Relihan",
+   "clue": "In 1910 James J. Relihan, 52, born in Connecticut to Irish-born parents, was at Madison, Wisconsin with his wife Frances, 50, born in Massachusetts, and children Frank, Marguerite, Catherine, Anna and John J., 15. The children's birthplaces run from Connecticut to California to Illinois. By 1920 the parents were back in Hartford. The Connecticut death index for John J. Relihan, 31 July 1957, gives 'Mabe' as his spouse, cut short for Mabel.",
+   "type": "Census, birth, burial and death indexes",
+   "citation": "1910 census https://www.familysearch.org/ark:/61903/1:1:MPJ5-HWV ; 1920 census https://www.familysearch.org/ark:/61903/1:1:MCFY-PSD ; John's death https://www.familysearch.org/ark:/61903/1:1:VZLR-CV8 ; a son Edward's birth https://www.familysearch.org/ark:/61903/1:1:F7QC-4JR ; James's grave https://www.familysearch.org/ark:/61903/1:1:QVLW-BLQG ; Frances's grave https://www.familysearch.org/ark:/61903/1:1:QVLW-BLQL ; Edward and Margaret in 1880 https://www.familysearch.org/ark:/61903/1:1:MFCN-WN5 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "James's own parents are not proved. Edward Relihan, a stone mason, and his wife Margaret, both born in Ireland, were in Hartford in 1880 with children born from 1858 on, which makes them a possible fit and no more.",
+   "personRefs": [
+    "mcn-2",
+    "james-j-relihan-1856",
+    "frances-byrne-relihan"
+   ],
+   "url": null,
+   "num": 325
+  },
+  "S326": {
+   "person": "Dr. Martin Light Herr's mother, Maria Light",
+   "relatedPerson": "Dr. Martin Light Herr; Maria (Light) Herr; Sarah Hubley",
+   "clue": "In 1870 Dr. Martin L. Herr, 31, headed a Lancaster household with Maria Herr, 54, Adam F., 29, Annie E., 27, and Frances, 24. In 1850 Mariah Herr, 34, was in West Lampeter Township with Martin, 11, Ann Elizabeth, 7, and a younger child. Maria Light Herr, born 9 August 1815, died 29 October 1898 and is buried at Lancaster. Martin's middle name was her maiden name.",
+   "type": "Census and burial indexes",
+   "citation": "1850 census https://www.familysearch.org/ark:/61903/1:1:M4HL-R4G ; 1870 census https://www.familysearch.org/ark:/61903/1:1:MZPF-BTR ; Maria's grave https://www.familysearch.org/ark:/61903/1:1:QVK4-VWXD ; Martin's 1894 passport application https://www.familysearch.org/ark:/61903/1:1:Q24F-XSXW ; Sarah Hubley in 1900 https://www.familysearch.org/ark:/61903/1:1:M33F-CS2 ; Sarah's death https://www.familysearch.org/ark:/61903/1:1:H56J-YV2M . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Neither census states relationships in the index, so Maria is probable, though the ages, the shared homes and the name all agree. Martin's father was not in the 1850 household and is not yet named. The 1894 passport application gives his birth year as 1839, not 1838, and lists Elizabeth H. Herr with him, his second wife. Sarah Hubley's birth is October 1817 in the 1900 census; a Sophia Young, 76, lived with her in 1870 and may be her mother.",
+   "personRefs": [
+    "martin-light-herr",
+    "maria-light-herr",
+    "sarah-hubley"
+   ],
+   "url": null,
+   "num": 326
+  },
+  "S327": {
+   "person": "Thomas Gilmore Apple's wife, Emma Miller",
+   "relatedPerson": "Rev. Thomas Gilmore Apple; Emma (Miller) Apple; John Wilberforce Appel",
+   "clue": "A biography of Henry Harbaugh Apple, later president of Franklin & Marshall, calls him the son of Thomas Gilmore Apple and Emma Miller. In 1870 Thomas G. Apple, 40, was in Montgomery Township, Franklin County, with Anna M., 42, and children Anna, Elizabeth G., John W., 14, Ida Kate, Charles and William N. In 1880 he was a minister at Lancaster with his wife Emma, 53.",
+   "type": "Census indexes and published biography",
+   "citation": "1870 census https://www.familysearch.org/ark:/61903/1:1:MZP7-Y97 ; 1880 census https://www.familysearch.org/ark:/61903/1:1:MWF1-7HN . Read 2026-12-28. Wikipedia, 'Henry Harbaugh Apple'.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The wife is Anna M. in 1870 and Emma in 1880, with matching ages and the same children, Kate, Charles and William, so she is taken as one woman with two given names.",
+   "personRefs": [
+    "thomas-gilmore-apple",
+    "emma-miller-apple",
+    "john-wilberforce-appel"
+   ],
+   "url": null,
+   "num": 327
+  },
+  "S328": {
+   "person": "Oliver Marble's parents, Asa Marble and Hannah Wheeler",
+   "relatedPerson": "Oliver Marble; Asa Marble; Hannah (Wheeler) Marble; Deborah (Bailey) Marble; Benjamin Eaton",
+   "clue": "Oliver Marble's birth record at Stow, 15 September 1755, names his parents as Asa and Hannah. Asa Marble's marriage to Hannah Wheeler is in the Massachusetts indexes.",
+   "type": "Massachusetts town records (indexes read)",
+   "citation": "Oliver's birth https://www.familysearch.org/ark:/61903/1:1:FHV2-MBF ; Asa and Hannah's marriage https://www.familysearch.org/ark:/61903/1:1:QP86-TKTX ; Deborah Bailey's baptism https://www.familysearch.org/ark:/61903/1:1:V5NH-WZN ; Benjamin Eaton and Lydia Ireland https://www.familysearch.org/ark:/61903/1:1:Q29L-TNFB . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Two leads, not linked. A Deborah Bailey was baptized at Marlborough, near Stow, on 15 March 1761, daughter of Benoni Bailey. A Benjamin Eaton married a Lydia Ireland, but the index gives no town, so she may not be the Lydia of Ashby.",
+   "personRefs": [
+    "oliver-marble-stow",
+    "asa-marble-stow",
+    "hannah-wheeler-marble",
+    "deborah-bailey-marble",
+    "lydia-eaton-ashby"
+   ],
+   "url": null,
+   "num": 328
+  },
+  "S329": {
+   "person": "FamilySearch lookups that found nothing new, 28 December 2026",
+   "relatedPerson": "William Gill; Amelia Bartoszewicz; Peter Cikatz; Cecelia Eagan; James J. Mellott; Silas Cook; David Skerry; Pauline Rockwell",
+   "clue": "Searched without a usable match: Michael Woroniuk's family; William Gill's draft card and 1950 census; Amelia Bartoszewicz in Rhode Island, 1930 and 1940; the parents of Peter Cikatz, Cecelia Eagan, James J. Mellott, Pauline Rockwell, David Skerry, Eunice Jones and Mary Lynch McGivney; Robert Lindsey and Harriette Dawson in Kentucky; Alexander Morrison and Margaret McKay in Ontario; and births or baptisms for Silas Cook and Polly Allen.",
+   "type": "Search log",
+   "citation": "https://www.familysearch.org/en/search/ . Searched 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "A blank index result is not proof that no record exists. Many registers are filmed but not indexed.",
+   "personRefs": [],
+   "url": null,
+   "num": 329
   }
  },
  "businesses": {
@@ -22717,6 +23144,39 @@
     "maria-zubaly-mlynar"
    ],
    "summary": "William Spalding, who marched to Saratoga in 1777, is now traced through Westford and Chelmsford, Massachusetts to the first Edward Spaulding there, who died in 1670 (S320). His wife Esther Dutton's parents were Joseph Dutton and Rebecca Adams of Westford (S321).\n\nCatharina Shomsky's probable baptism is at Olšavica in Slovakia, on her exact birth date, with parents Michael Mlynar and Maria Zubaly (S322). Two smaller leads, on Stanley Ustaseski and George Demchak Sr., are recorded but not linked (S323)."
+  },
+  "80": {
+   "number": 80,
+   "date": "2026-12-28",
+   "title": "McNamara, Ryan, Light and Miller",
+   "sourceRefs": [
+    "S324",
+    "S325",
+    "S326",
+    "S327",
+    "S328",
+    "S329"
+   ],
+   "personRefs": [
+    "mcn-2",
+    "mcn-3",
+    "lydia-eaton-ashby",
+    "oliver-marble-stow",
+    "deborah-bailey-marble",
+    "thomas-gilmore-apple",
+    "john-wilberforce-appel",
+    "sarah-hubley",
+    "martin-light-herr",
+    "thomas-j-mcnamara",
+    "sarah-ryan-mcnamara",
+    "james-j-relihan-1856",
+    "frances-byrne-relihan",
+    "maria-light-herr",
+    "emma-miller-apple",
+    "asa-marble-stow",
+    "hannah-wheeler-marble"
+   ],
+   "summary": "Mabel McNamara Relihan's parents are Thomas J. McNamara and Sarah M. Ryan of Bridgeport (S324). Her husband John's parents, James J. Relihan and Frances Byrne, are now in the tree (S325); that Relihan family is still not tied to Maurice's.\n\nOn the Appel side, Dr. Martin Light Herr's mother was probably Maria Light (S326), the Rev. Thomas Gilmore Apple's wife was Emma Miller (S327), and Oliver Marble's parents were Asa Marble and Hannah Wheeler (S328). Searches that found nothing are listed in S329."
   }
  }
 }
