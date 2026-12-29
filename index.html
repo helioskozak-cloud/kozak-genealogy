@@ -278,9 +278,18 @@ async function load() {
    brothers and sisters to the left, husband or wife to the right, and children
    below. Click a card to move to that person; double-click opens another tab. */
 // In the one-person view a name in the side card moves the focus; otherwise it centres the chart.
+// On a phone the card sits below the tree, off screen: slide down to it (Q318, 2026-12-28).
+// The wait lets a double-tap still open the person's own page.
+let revealTimer = null;
+function reveal(wait) {
+  clearTimeout(revealTimer);
+  if (!matchMedia("(max-width:820px)").matches) return;
+  revealTimer = setTimeout(() => document.getElementById("panel").scrollIntoView({behavior: "smooth", block: "start"}), wait || 0);
+}
 function goTo(id) {
   if (document.getElementById("focus").classList.contains("on")) { history.replaceState(null, "", "?person=" + encodeURIComponent(id)); showFocus(id); }
   else select(id, true);
+  reveal();
 }
 function openPerson(id) {
   const u = new URL(location.href); u.search = "?person=" + encodeURIComponent(id); u.hash = "";
@@ -463,8 +472,8 @@ function drawNodes(list) {
   });
   N.innerHTML = nh; onChart = new Set(list.map(p => p.id));
   N.querySelectorAll(".node").forEach(el => {
-    el.addEventListener("click", ev => { ev.stopPropagation(); select(el.dataset.id, false); });
-    el.addEventListener("dblclick", ev => { ev.stopPropagation(); openPerson(el.dataset.id); });
+    el.addEventListener("click", ev => { ev.stopPropagation(); select(el.dataset.id, false); reveal(320); });
+    el.addEventListener("dblclick", ev => { ev.stopPropagation(); clearTimeout(revealTimer); openPerson(el.dataset.id); });
   });
 }
 
@@ -707,13 +716,13 @@ stage.addEventListener("pointerup", e => { if (drag && !drag.moved) intro(); dra
 document.getElementById("zin").onclick = () => { const r = stage.getBoundingClientRect(); zoomAt(1.25, r.width / 2, r.height / 2); };
 document.getElementById("zout").onclick = () => { const r = stage.getBoundingClientRect(); zoomAt(0.8, r.width / 2, r.height / 2); };
 document.getElementById("zfit").onclick = fit;
-document.getElementById("unplacedBtn").onclick = showUnplaced;
-document.getElementById("questionsBtn").onclick = showQuestions;
+document.getElementById("unplacedBtn").onclick = () => { showUnplaced(); reveal(); };
+document.getElementById("questionsBtn").onclick = () => { showQuestions(); reveal(); };
 document.getElementById("search").addEventListener("change", e => {
   const q = e.target.value.trim().toLowerCase(); if (!q) return;
   const p = people.find(x => x.name.toLowerCase() === q) || people.find(x => x.name.toLowerCase().includes(q))
     || people.find(x => x.alts.some(a => a.toLowerCase().includes(q)));
-  if (p) select(p.id, true);
+  if (p) { select(p.id, true); reveal(); }
 });
 window.addEventListener("resize", () => sel ? null : fit());
 load().catch(err => { document.getElementById("count").textContent = "The family data could not load: " + err.message; });
