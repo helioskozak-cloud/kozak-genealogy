@@ -27379,15 +27379,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    98
+    98,
+    116
    ],
-   "parents": [],
+   "parents": [
+    "james-claypoole-1599",
+    "joan-henson-claypoole"
+   ],
    "sameAs": null,
    "spouses": [
     "dorothy-wingfield-claypoole"
    ],
    "summary": "Adam Claypoole married into the Wingfields, a leading English family.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "james-claypoole-1599 + joan-henson-claypoole",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S427",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "dorothy-wingfield-claypoole": {
    "id": "dorothy-wingfield-claypoole",
@@ -27409,15 +27420,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    98
+    98,
+    116
    ],
-   "parents": [],
+   "parents": [
+    "robert-wingfield-upton",
+    "elizabeth-cecil-wingfield"
+   ],
    "sameAs": null,
    "spouses": [
     "adam-claypoole"
    ],
    "summary": "Dorothy was a niece of Lord Burghley, Queen Elizabeth I's chief minister, according to the Claypoole genealogy.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "robert-wingfield-upton + elizabeth-cecil-wingfield",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S427",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "sir-john-claypoole": {
    "id": "sir-john-claypoole",
@@ -27481,13 +27503,22 @@
    "partRefs": [
     98
    ],
-   "parents": [],
+   "parents": [
+    "william-angell-london"
+   ],
    "sameAs": null,
    "spouses": [
     "sir-john-claypoole"
    ],
    "summary": "Mary was a daughter of William Angell of London. Three of her sons went to the American colonies.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-angell-london",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S427",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "norton-claypoole": {
    "id": "norton-claypoole",
@@ -27808,7 +27839,7 @@
    "name": "William Claiborne",
    "branch": "hort",
    "relation": "Lt. Col. William Claiborne's father",
-   "note": "b. about 1587, England · d. about 1677, Virginia",
+   "note": "bapt. 10 Aug 1600, Crayford, Kent, England · d. 1679, Virginia",
    "prob": true,
    "facts": [
     [
@@ -27820,13 +27851,24 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    99
+    99,
+    116
    ],
-   "parents": [],
+   "parents": [
+    "thomas-cleyborne",
+    "sara-smyth-cleyborne"
+   ],
    "sameAs": null,
    "spouses": [],
    "summary": "William Claiborne came to Virginia in 1621 as the colony's surveyor and became its Secretary of State. He started a trading settlement on Kent Island in 1631.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-cleyborne + sara-smyth-cleyborne",
+     "rule": "Named as father in the Crayford baptism; mother from the Dictionary of Virginia Biography",
+     "from": "S428",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "william-claiborne-ltcol": {
    "id": "william-claiborne-ltcol",
@@ -34913,7 +34955,7 @@
    "name": "Robert Green",
    "branch": "hort",
    "relation": "Abigail Green Hollingsworth's father",
-   "note": "living 1760s · daughter married 1783",
+   "note": "daughter Abigail married 1783",
    "prob": true,
    "facts": [],
    "confirm": null,
@@ -35037,6 +35079,243 @@
     "elizabeth-cunningham-burney"
    ],
    "summary": "Adam Burney moved from North Carolina to northern Alabama.",
+   "linkNotes": []
+  },
+  "john-claypoole-kingscliffe": {
+   "id": "john-claypoole-kingscliffe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Claypoole",
+   "branch": "hort",
+   "relation": "Adam Claypoole's grandfather",
+   "note": "of King's Cliffe, Northamptonshire, England",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Claypoole of King's Cliffe is the first of the family the genealogy can place.",
+   "linkNotes": []
+  },
+  "james-claypoole-1599": {
+   "id": "james-claypoole-1599",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Claypoole",
+   "branch": "hort",
+   "relation": "Adam Claypoole's father",
+   "note": "of Northborough, Northamptonshire, England · buried Oct 1599",
+   "prob": true,
+   "facts": [
+    [
+     "Manor (S427)",
+     "He bought Northborough in 1572 and was granted arms in 1583."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    116
+   ],
+   "parents": [
+    "john-claypoole-kingscliffe"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joan-henson-claypoole"
+   ],
+   "summary": "James Claypoole bought the manor of Northborough, where his great-grandson later lived with Oliver Cromwell's daughter.",
+   "linkNotes": [
+    {
+     "parent": "john-claypoole-kingscliffe",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S427",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "joan-henson-claypoole": {
+   "id": "joan-henson-claypoole",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joan (Henson) Claypoole",
+   "branch": "hort",
+   "relation": "Adam Claypoole's mother",
+   "note": "m. before 1560 · of Northborough, England",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-claypoole-1599"
+   ],
+   "summary": "Joan Henson married James Claypoole before he bought Northborough.",
+   "linkNotes": []
+  },
+  "richard-cecil": {
+   "id": "richard-cecil",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Cecil",
+   "branch": "hort",
+   "relation": "Dorothy Wingfield Claypoole's grandfather",
+   "note": "of Burghley, near Stamford, England · d. 1553",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    116
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Richard Cecil was sheriff of Northamptonshire. His son William became Lord Burghley, chief minister to Queen Elizabeth I.",
+   "linkNotes": []
+  },
+  "robert-wingfield-upton": {
+   "id": "robert-wingfield-upton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Wingfield",
+   "branch": "hort",
+   "relation": "Dorothy Wingfield Claypoole's father",
+   "note": "of Upton, Northamptonshire, England · d. 1580",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-cecil-wingfield"
+   ],
+   "summary": "Robert Wingfield of Upton sat in Parliament.",
+   "linkNotes": []
+  },
+  "elizabeth-cecil-wingfield": {
+   "id": "elizabeth-cecil-wingfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Cecil) Wingfield",
+   "branch": "hort",
+   "relation": "Dorothy Wingfield Claypoole's mother",
+   "note": "of Upton, Northamptonshire, England",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    116
+   ],
+   "parents": [
+    "richard-cecil"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "robert-wingfield-upton"
+   ],
+   "summary": "Elizabeth was a sister of William Cecil, Lord Burghley.",
+   "linkNotes": [
+    {
+     "parent": "richard-cecil",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S427",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "william-angell-london": {
+   "id": "william-angell-london",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Angell",
+   "branch": "hort",
+   "relation": "Mary Angell Claypoole's father",
+   "note": "of London, England",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Angell was a Londoner whose daughter married into the Claypooles in 1622.",
+   "linkNotes": []
+  },
+  "thomas-cleyborne": {
+   "id": "thomas-cleyborne",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Cleyborne",
+   "branch": "hort",
+   "relation": "William Claiborne's father",
+   "note": "of King's Lynn, Norfolk, and Crayford, Kent, England",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S428)",
+     "Merchant and mayor of King's Lynn."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    116
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sara-smyth-cleyborne"
+   ],
+   "summary": "Thomas Cleyborne was a merchant and mayor of King's Lynn before he moved to Crayford.",
+   "linkNotes": []
+  },
+  "sara-smyth-cleyborne": {
+   "id": "sara-smyth-cleyborne",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sara (Smyth) Cleyborne",
+   "branch": "hort",
+   "relation": "William Claiborne's mother",
+   "note": "of Crayford, Kent, England",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-cleyborne"
+   ],
+   "summary": "Sara was the widow of a man named James when she married Thomas Cleyborne.",
    "linkNotes": []
   }
  },
@@ -42810,6 +43089,49 @@
    ],
    "url": null,
    "num": 426
+  },
+  "S427": {
+   "person": "The Claypooles, Wingfields and Cecils",
+   "relatedPerson": "Adam Claypoole; Dorothy Wingfield; James Claypoole; Joan Henson; John Claypoole; Robert Wingfield; Elizabeth Cecil; Richard Cecil; Mary Angell; William Angell",
+   "clue": "The Claypoole genealogy begins with John Claypoole of King's Cliffe, Northamptonshire. His son James married Joan Henson, bought Northborough manor in 1572, received a grant of arms on 17 June 1583 and was buried in Northborough church in October 1599. James's son Adam married Dorothy Wingfield, daughter of Robert Wingfield of Upton and Elizabeth Cecil. Elizabeth's brother William Cecil, Lord Burghley, was Queen Elizabeth I's chief minister for forty years. Their father Richard Cecil of Burghley was sheriff of Northamptonshire. A biography of Adam's son John gives the same parents.",
+   "type": "Published genealogy and a biography",
+   "citation": "Evelyn Claypool Bracken, 'The Claypoole Family in America', vols. 1 and 3: https://archive.org/details/claypoolefamilyi01brac . Biography: https://en.wikipedia.org/wiki/John_Claypole,_senior . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The same book prints a longer line from the Wingfields back to medieval kings, copied from older books and not checked here, so it is not entered.",
+   "personRefs": [
+    "adam-claypoole",
+    "dorothy-wingfield-claypoole",
+    "mary-angell-claypoole",
+    "john-claypoole-kingscliffe",
+    "james-claypoole-1599",
+    "joan-henson-claypoole",
+    "richard-cecil",
+    "robert-wingfield-upton",
+    "elizabeth-cecil-wingfield",
+    "william-angell-london"
+   ],
+   "url": null,
+   "num": 427
+  },
+  "S428": {
+   "person": "William Claiborne's baptism and parents",
+   "relatedPerson": "William Claiborne; Thomas Cleyborne; Sarah Smith",
+   "clue": "The parish register of Crayford in Kent records the baptism of William, son of Thomas Cleyborn, gentleman, on 10 August 1600. The Dictionary of Virginia Biography says his mother was Sara Smyth James and that Thomas was a merchant and former mayor of King's Lynn in Norfolk. William entered Pembroke College, Cambridge, on 31 May 1617, was hired as surveyor of Virginia four years later, and arrived in October 1621. He died in 1679.",
+   "type": "Biographical dictionary citing a parish register",
+   "citation": "Warren M. Billings, 'William Claiborne (1600-1679)', Encyclopedia Virginia: https://encyclopediavirginia.org/entries/claiborne-william-1600-1679/ . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Older family books, including the one used here before, say he was born about 1587 at Cliburn Hall in Westmorland, a son of Edmund Cleburne. The Crayford register replaces that story, and his card has been corrected.",
+   "personRefs": [
+    "william-claiborne-secretary",
+    "thomas-cleyborne",
+    "sara-smyth-cleyborne"
+   ],
+   "url": null,
+   "num": 428
   }
  },
  "businesses": {
@@ -45511,6 +45833,25 @@
     "james-cunningham-1725"
    ],
    "summary": "More of Jessica's probable lines went back a step. The curved border of Delaware was measured to a spot beside Nathaniel Lampley's old house on the river (S425). Edward Bezer sat as a justice, then was charged in the same county for marrying without a license (S425). James Cunningham Burney carries the name of a Guilford County farmer who left a will the year he was born (S426)."
+  },
+  "116": {
+   "number": 116,
+   "date": "2026-12-29",
+   "title": "Lord Burghley's sister and a corrected birth",
+   "sourceRefs": [
+    "S427",
+    "S428"
+   ],
+   "personRefs": [
+    "adam-claypoole",
+    "dorothy-wingfield-claypoole",
+    "elizabeth-cecil-wingfield",
+    "richard-cecil",
+    "james-claypoole-1599",
+    "william-claiborne-secretary",
+    "thomas-cleyborne"
+   ],
+   "summary": "On Jessica's probable Claypoole line, Dorothy Wingfield's mother was Elizabeth Cecil, sister of the man who ran Queen Elizabeth's government (S427). William Claiborne of Virginia turns out to have been baptized at Crayford in Kent in 1600; the older story of a birth in Westmorland in 1587 was wrong (S428)."
   }
  }
 }
