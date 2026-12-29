@@ -27301,7 +27301,7 @@
    "name": "Abigail (Ford) Strong",
    "branch": "other",
    "relation": "Elder John Strong's wife",
-   "note": "of Northampton, Massachusetts",
+   "note": "b. about 1619, Dorset, England · d. 6 Jul 1688, Northampton, Massachusetts",
    "prob": true,
    "facts": [
     [
@@ -27316,7 +27316,8 @@
     97
    ],
    "parents": [
-    "thomas-ford-windsor"
+    "thomas-ford-windsor",
+    "elizabeth-charde-ford"
    ],
    "sameAs": null,
    "spouses": [
@@ -27328,6 +27329,12 @@
      "parent": "thomas-ford-windsor",
      "rule": "Named as parents in a published genealogy",
      "from": "S422",
+     "added": "2026-12-29"
+    },
+    {
+     "parent": "elizabeth-charde-ford",
+     "rule": "compiled genealogy citing parish registers; probable",
+     "from": "S467",
      "added": "2026-12-29"
     }
    ]
@@ -32953,13 +32960,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "john-bent-weyhill",
+    "edith-bent-weyhill"
+   ],
    "sameAs": null,
    "spouses": [
     "agnes-gosling-bent"
    ],
    "summary": "Robert Bent lived and died in the Hampshire village of Penton-Grafton.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-bent-weyhill + edith-bent-weyhill",
+     "rule": "compiled genealogy citing parish registers; probable",
+     "from": "S467",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "agnes-gosling-bent": {
    "id": "agnes-gosling-bent",
@@ -34547,18 +34564,30 @@
    "name": "Thomas Ford",
    "branch": "other",
    "relation": "Lucy Bentley Skerry's 7th-great-grandfather",
-   "note": "on the Mary and John, 1630 · Dorchester, Windsor and Northampton",
+   "note": "bapt. 6 Jan 1590, Powerstock, Dorset, England · on the Mary and John, 1630 · d. 28 Nov 1676, Northampton, Massachusetts",
    "prob": false,
    "facts": [],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "john-ford-powerstock",
+    "ellynor-waldron-ford"
+   ],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "elizabeth-charde-ford"
+   ],
    "summary": "Thomas Ford came on the Mary and John in 1630. His four daughters married Roger Clap, Richard Lyman, Aaron Cook and John Strong.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-ford-powerstock + ellynor-waldron-ford",
+     "rule": "compiled genealogy citing parish registers; probable",
+     "from": "S467",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "thomas-bascom": {
    "id": "thomas-bascom",
@@ -34700,18 +34729,28 @@
    "name": "Edward Griswold",
    "branch": "other",
    "relation": "Lucy Bentley Skerry's 6th-great-grandfather",
-   "note": "of Windsor and Killingworth, Connecticut",
+   "note": "bapt. 26 Jul 1607, Wootton Wawen, England · to Windsor, 1639 · d. 30 Aug 1691, Killingworth, Connecticut",
    "prob": false,
    "facts": [],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "george-griswold-wootton",
+    "dousabel-griswold"
+   ],
    "sameAs": null,
    "spouses": [],
    "summary": "Edward Griswold was an early settler of Windsor and Killingworth.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "george-griswold-wootton + dousabel-griswold",
+     "rule": "compiled genealogy citing parish registers; probable",
+     "from": "S467",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "samuel-buell": {
    "id": "samuel-buell",
@@ -39956,6 +39995,202 @@
     "hans-peter-olsson"
    ],
    "summary": "Maria Nöjman raised two sons in southern Sweden. The elder, Gustave, left for America at 21.",
+   "linkNotes": []
+  },
+  "john-ford-powerstock": {
+   "id": "john-ford-powerstock",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Ford",
+   "branch": "other",
+   "relation": "Thomas Ford's father",
+   "note": "of Powerstock, Dorset, England, 1590",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S467)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ellynor-waldron-ford"
+   ],
+   "summary": "John Ford's son Thomas sailed on the Mary and John in 1630.",
+   "linkNotes": []
+  },
+  "ellynor-waldron-ford": {
+   "id": "ellynor-waldron-ford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ellynor (Waldron) Ford",
+   "branch": "other",
+   "relation": "Thomas Ford's mother",
+   "note": "of Powerstock, Dorset, England, 1590",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S467)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-ford-powerstock"
+   ],
+   "summary": "Ellynor Waldron married John Ford of Powerstock.",
+   "linkNotes": []
+  },
+  "elizabeth-charde-ford": {
+   "id": "elizabeth-charde-ford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Charde) Ford",
+   "branch": "other",
+   "relation": "Abigail Ford Strong's mother",
+   "note": "b. 1589, Bridport, Dorset, England · d. 16 Apr 1643, Windsor, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S467)",
+     "Second wife of Thomas Ford, married 19 June 1616."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-ford-windsor"
+   ],
+   "summary": "Elizabeth Charde crossed on the Mary and John in 1630 with her daughters.",
+   "linkNotes": []
+  },
+  "george-griswold-wootton": {
+   "id": "george-griswold-wootton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Griswold",
+   "branch": "other",
+   "relation": "Edward Griswold's father",
+   "note": "of Wootton Wawen, Warwickshire, England, 1607",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S467)",
+     "In the compiled genealogy, as Greswold."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "dousabel-griswold"
+   ],
+   "summary": "George Griswold lived at Wootton Wawen, a few miles from Stratford-upon-Avon.",
+   "linkNotes": []
+  },
+  "dousabel-griswold": {
+   "id": "dousabel-griswold",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Dousabel Griswold",
+   "branch": "other",
+   "relation": "Edward Griswold's mother",
+   "note": "of Wootton Wawen, Warwickshire, England, 1607",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S467)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-griswold-wootton"
+   ],
+   "summary": "Dousabel was George Griswold's wife. Her maiden name is not given.",
+   "linkNotes": []
+  },
+  "john-bent-weyhill": {
+   "id": "john-bent-weyhill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Bent the elder",
+   "branch": "other",
+   "relation": "Robert Bent's father",
+   "note": "b. about 1539 · buried 27 Jul 1588, Weyhill, Hampshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S467)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "edith-bent-weyhill"
+   ],
+   "summary": "John Bent of Weyhill died in the summer of the Spanish Armada.",
+   "linkNotes": []
+  },
+  "edith-bent-weyhill": {
+   "id": "edith-bent-weyhill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edith Bent",
+   "branch": "other",
+   "relation": "Robert Bent's mother",
+   "note": "buried 20 Jun 1601, Calne, Wiltshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S467)",
+     "Her will, made five days before her burial, left money to the poor box."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-bent-weyhill"
+   ],
+   "summary": "Edith Bent outlived her husband by 13 years.",
    "linkNotes": []
   }
  },
@@ -48601,6 +48836,32 @@
    ],
    "url": null,
    "num": 466
+  },
+  "S467": {
+   "person": "English home parishes of Thomas Ford, Edward Griswold and Robert Bent",
+   "relatedPerson": "Thomas Ford; Elizabeth Charde; Abigail Ford Strong; John Ford; Ellynor Waldron; Edward Griswold; George Griswold; Robert Bent; John Bent; Edith Bent",
+   "clue": "(1) Thomas Ford was baptized at Powerstock, Dorset, on 6 January 1590, son of John Ford and Ellynor Waldron. He married Elizabeth Charde at Bridport, Dorset, on 19 June 1616. Their daughter Abigail, born about 1619, married John Strong and died on 6 July 1688. Thomas died at Northampton, Massachusetts, on 28 November 1676. (2) Edward Griswold was baptized at Wootton Wawen, Warwickshire, on 26 July 1607, son of George Griswold and his wife Dousabel, and died at Killingworth, Connecticut, on 30 August 1691. (3) Robert Bent was baptized at Weyhill, Hampshire, on 29 September 1566, son of John Bent, who was buried there on 27 July 1588, and Edith, whose will is dated 15 June 1601.",
+   "type": "Compiled genealogy with sources cited",
+   "citation": "Pane-Joyce Genealogy: (1) https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_470.html ; (2) https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_476.html ; (3) https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_231.html , https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_062.html . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "One compiler's work; the parish registers it cites were not read.",
+   "personRefs": [
+    "thomas-ford-windsor",
+    "abigail-ford-strong",
+    "edward-griswold",
+    "robert-bent",
+    "john-ford-powerstock",
+    "ellynor-waldron-ford",
+    "elizabeth-charde-ford",
+    "george-griswold-wootton",
+    "dousabel-griswold",
+    "john-bent-weyhill",
+    "edith-bent-weyhill"
+   ],
+   "url": null,
+   "num": 467
   }
  },
  "businesses": {
