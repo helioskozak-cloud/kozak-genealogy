@@ -7580,7 +7580,8 @@
    "childGroupInfo": null,
    "partRefs": [
     53,
-    56
+    56,
+    95
    ],
    "parents": [
     "charles-elliot-spaulding",
@@ -7674,8 +7675,8 @@
      "Widowed in 1890 at 52, she died in Proctorsville in 1926 — the same village her daughter Addie and son-in-law Merrill died in. She had moved in with, or near, the next generation."
     ],
     [
-     "Six children",
-     "Addie (1858), Ida J (1860-1863, died at three), Alice Jenny (1866), Frank Charles (1869), Lillian M (1875) and Gertrude Ina (1878) — S170"
+     "Seven children",
+     "Addie (1858), Ida J (1860-1863, died at three), Anna Emma (1862, S370), Alice Jenny (1866), Frank Charles (1869), Lillian M (1875) and Gertrude Ina (1878) — S170"
     ],
     [
      "Parents (S308)",
@@ -7689,7 +7690,8 @@
     53,
     56,
     58,
-    77
+    77,
+    95
    ],
    "parents": [
     "timothy-putnam-1802",
@@ -7699,7 +7701,7 @@
    "spouses": [
     "charles-elliot-spaulding"
    ],
-   "summary": "Addie Spaulding Cook's mother, born Amantha Putnam in Springfield, Vermont, on 9 September 1837. She married Charles Spaulding in 1856 and had six children, and was widowed in 1890. She died in Proctorsville on 30 May 1926. Her parents were Timothy Putnam and Emily Eaton.",
+   "summary": "Addie Spaulding Cook's mother, born Amantha Putnam in Springfield, Vermont, on 9 September 1837. She married Charles Spaulding in 1856 and had seven children, and was widowed in 1890. She died in Proctorsville on 30 May 1926. Her parents were Timothy Putnam and Emily Eaton.",
    "linkNotes": [
     {
      "parent": "timothy-putnam-1802 + emily-eaton-putnam",
@@ -14146,7 +14148,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    95
    ],
    "parents": [
     "timothy-putnam-1732",
@@ -14180,13 +14183,18 @@
     [
      "Name (S309)",
      "Sally in her children's birth records; the surname Hewitt is from her Find a Grave entry only."
+    ],
+    [
+     "Surname confirmed (S371)",
+     "Hewitt, in the Charlestown town history."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    95
    ],
    "parents": [],
    "sameAs": null,
@@ -14220,7 +14228,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    95
    ],
    "parents": [
     "timothy-putnam-1760",
@@ -14248,7 +14257,7 @@
    "name": "Betsey (Hall) Putnam",
    "branch": "other",
    "relation": "Timothy Putnam (1802-1887)'s mother",
-   "note": "b. about 1784 · d. 27 Aug 1833, Ludlow, Vermont",
+   "note": "b. 26 May 1784, Derryfield, New Hampshire · d. 27 Aug 1833, Ludlow, Vermont",
    "prob": false,
    "facts": [
     [
@@ -14258,21 +14267,36 @@
     [
      "Full name (S310)",
      "Betsy Dickey Hall of Charlestown; the marriage was published 23 August 1801, by the History of Charlestown, New Hampshire."
+    ],
+    [
+     "Family (S370)",
+     "Fourteen children. The Dickey genealogy calls her a woman of rare energy."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    95
    ],
-   "parents": [],
+   "parents": [
+    "john-hall-1758",
+    "jane-patten-hall"
+   ],
    "sameAs": null,
    "spouses": [
     "timothy-putnam-1781"
    ],
    "summary": "Betsey Hall married Timothy Putnam and had a dozen children at Ludlow, Vermont. She died six months before him.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-hall-1758 + jane-patten-hall",
+     "rule": "published genealogy",
+     "from": "S370",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "timothy-putnam-1802": {
    "id": "timothy-putnam-1802",
@@ -14298,7 +14322,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    95
    ],
    "parents": [
     "timothy-putnam-1781",
@@ -24795,6 +24820,314 @@
    ],
    "summary": "Hannah Births was among the first women in Billerica.",
    "linkNotes": []
+  },
+  "thomas-hall-londonderry": {
+   "id": "thomas-hall-londonderry",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Hall",
+   "branch": "other",
+   "relation": "John Hall of Derryfield's father",
+   "note": "of the north of Ireland · Londonderry, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S370)",
+     "In the Dickey genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mercy-hall-londonderry"
+   ],
+   "summary": "Thomas Hall brought his family from Ireland to the Scotch-Irish settlement at Londonderry, New Hampshire.",
+   "linkNotes": []
+  },
+  "mercy-hall-londonderry": {
+   "id": "mercy-hall-londonderry",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mercy Hall",
+   "branch": "other",
+   "relation": "John Hall of Derryfield's mother",
+   "note": "of the north of Ireland · Londonderry, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S370)",
+     "In the Dickey genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-hall-londonderry"
+   ],
+   "summary": "Mercy's maiden name is not known.",
+   "linkNotes": []
+  },
+  "william-dickey-1683": {
+   "id": "william-dickey-1683",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Dickey",
+   "branch": "other",
+   "relation": "Elisabeth Dickey Hall's father",
+   "note": "b. about 1683, north of Ireland · d. 9 Oct 1743, Londonderry, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Buried (S370)",
+     "The old hill graveyard, Londonderry."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elisabeth-dickey-1678"
+   ],
+   "summary": "William Dickey left Ulster with his wife and three children before 1730 and settled in Londonderry, New Hampshire.",
+   "linkNotes": []
+  },
+  "elisabeth-dickey-1678": {
+   "id": "elisabeth-dickey-1678",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elisabeth Dickey",
+   "branch": "other",
+   "relation": "Elisabeth Dickey Hall's mother",
+   "note": "b. about 1678, north of Ireland · d. 21 Oct 1748, Londonderry, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S370)",
+     "In the Dickey genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-dickey-1683"
+   ],
+   "summary": "Elisabeth crossed the Atlantic in her forties or fifties. Her maiden name is not known.",
+   "linkNotes": []
+  },
+  "john-hall-derryfield": {
+   "id": "john-hall-derryfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Hall",
+   "branch": "other",
+   "relation": "John Hall (b. 1758)'s father",
+   "note": "b. north of Ireland · of Derryfield, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Town clerk (S370)",
+     "The first under the charter, for fifteen years in a row."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [
+    "thomas-hall-londonderry",
+    "mercy-hall-londonderry"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elisabeth-dickey-hall"
+   ],
+   "summary": "John Hall kept an inn at Derryfield, now Manchester, and was the town's first clerk. Its first town meeting was held at his house.",
+   "linkNotes": [
+    {
+     "parent": "thomas-hall-londonderry + mercy-hall-londonderry",
+     "rule": "published genealogy",
+     "from": "S370",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elisabeth-dickey-hall": {
+   "id": "elisabeth-dickey-hall",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elisabeth (Dickey) Hall",
+   "branch": "other",
+   "relation": "John Hall (b. 1758)'s mother",
+   "note": "b. north of Ireland · m. 4 Jan 1741",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S370)",
+     "John Hall, 4 January 1741."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [
+    "william-dickey-1683",
+    "elisabeth-dickey-1678"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-hall-derryfield"
+   ],
+   "summary": "Elisabeth Dickey is said to have met her husband on the ship to America. They had ten children.",
+   "linkNotes": [
+    {
+     "parent": "william-dickey-1683 + elisabeth-dickey-1678",
+     "rule": "published genealogy",
+     "from": "S370",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-hall-1758": {
+   "id": "john-hall-1758",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Hall",
+   "branch": "other",
+   "relation": "Betsey Hall Putnam's father",
+   "note": "b. 22 Sep 1758, Derryfield, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Revolution (S370)",
+     "Entered as a cook, afterwards an active soldier."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [
+    "john-hall-derryfield",
+    "elisabeth-dickey-hall"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jane-patten-hall"
+   ],
+   "summary": "John Hall joined the Revolutionary army as a cook and later served as a soldier.",
+   "linkNotes": [
+    {
+     "parent": "john-hall-derryfield + elisabeth-dickey-hall",
+     "rule": "published genealogy",
+     "from": "S370",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "jane-patten-hall": {
+   "id": "jane-patten-hall",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Patten) Hall",
+   "branch": "other",
+   "relation": "Betsey Hall Putnam's mother",
+   "note": "of Chester, now Auburn, New Hampshire",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S370)",
+     "In the Dickey genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-hall-1758"
+   ],
+   "summary": "Jane Patten had at least six children. Betsey named her youngest son George Patten Putnam.",
+   "linkNotes": []
+  },
+  "anna-emma-spaulding": {
+   "id": "anna-emma-spaulding",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Emma Spaulding",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's sister",
+   "note": "b. 10 Sep 1862, Cavendish, Vermont",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S370)",
+     "In the Dickey genealogy. She is not in the gravestone list of the family (S170)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    95
+   ],
+   "parents": [
+    "charles-elliot-spaulding",
+    "amantha-putnam-spaulding"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Anna Emma was a seventh child of Charles and Amantha Spaulding. Nothing after her birth has been found.",
+   "linkNotes": [
+    {
+     "parent": "charles-elliot-spaulding + amantha-putnam-spaulding",
+     "rule": "published genealogy",
+     "from": "S370",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -31265,6 +31598,52 @@
    ],
    "url": null,
    "num": 369
+  },
+  "S370": {
+   "person": "Betsey Hall Putnam's parents: John Hall and Jane Patten, of a Scotch-Irish family",
+   "relatedPerson": "Betsey Hall; Timothy Putnam; John Hall; Jane Patten; Elisabeth Dickey; Thomas Hall; Mercy Hall; William Dickey; Elisabeth Dickey the elder",
+   "clue": "The Dickey genealogy lists Betsey Hall, born 26 May 1784 at Derryfield, now Manchester, New Hampshire. In 1801 she married Timothy Putnam of Charlestown, and they moved to Ludlow, Vermont, and had fourteen children. She died on 27 August 1833. Her parents were John Hall, a Revolutionary soldier, and Jane Patten. John's parents were John Hall and Elisabeth Dickey, who came from the north of Ireland with their families and by family tradition met on the ship. The book follows the line down through Timothy Putnam and Emily Eaton to Amantha Putnam, wife of Charles Elliot Spaulding, and their seven children, including Addie.",
+   "type": "Published genealogy, read directly",
+   "citation": "John Dickey, Genealogy of the Dickey Family (Worcester, Massachusetts, 1898), pages 9 on, 219-223, 231-232, 260 and 285, Internet Archive genealogyofdicke00dick, https://archive.org/details/genealogyofdicke00dick ; supported by David B. Hall, The Halls of New England (Albany, 1883), page 655, Internet Archive hallsofnewengl00hall, and Record of Deaths in the Town of Ludlow, Vermont, Internet Archive cu31924028838088. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Explains the name Betsy Dickey Hall in the Charlestown history (S310). Her death date matches the tree exactly, and the Ludlow death book gives her age as 49. The book's list of her children includes Timothy, born 28 August 1802, and Simon Spaulding Putnam. It says plainly that the Timothy of Ludlow came from Charlestown, which settles a step marked probable in S309.",
+   "personRefs": [
+    "betsey-hall-putnam",
+    "timothy-putnam-1781",
+    "timothy-putnam-1802",
+    "amantha-putnam-spaulding",
+    "addie-spaulding-cook",
+    "thomas-hall-londonderry",
+    "mercy-hall-londonderry",
+    "william-dickey-1683",
+    "elisabeth-dickey-1678",
+    "john-hall-derryfield",
+    "elisabeth-dickey-hall",
+    "john-hall-1758",
+    "jane-patten-hall",
+    "anna-emma-spaulding"
+   ],
+   "url": null,
+   "num": 370
+  },
+  "S371": {
+   "person": "Sarah Hewitt Putnam's surname confirmed",
+   "relatedPerson": "Sarah Hewitt; Timothy Putnam; John Hewitt",
+   "clue": "The Charlestown history names Susan Putnam, born 30 June 1809, as daughter of Timothy Putnam Jr. and Sarah Hewitt. A John Hewitt was a taxpayer in Charlestown in 1792, the only one of the name on the list.",
+   "type": "Published town history, read directly",
+   "citation": "Henry H. Saunderson, History of Charlestown, New-Hampshire, The Old No. 4 (Claremont, 1876), Smart family and page 711, Internet Archive. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Until now her surname came only from a grave memorial (S309). John Hewitt may be her father or brother. Nothing read so far says so. The Hewitt entries in the Stonington, Connecticut, history do not mention a Putnam marriage.",
+   "personRefs": [
+    "sarah-hewitt-putnam",
+    "timothy-putnam-1760"
+   ],
+   "url": null,
+   "num": 371
   }
  },
  "businesses": {
@@ -33437,6 +33816,34 @@
     "william-conwell"
    ],
    "summary": "Nathaniel Lightner was born in 1709 in a refugee camp near London, on the way from the Rhine to America (S367). Hannah Jefts was the first girl born in Billerica, Massachusetts (S368). Capt. William Conwell's daughter was born inside a log fort in 1774 (S369).\n\nMartin Light, an ancestor of Anna Herr Appel, was probably a son of John Light and grandson of Henry Light of Lancaster (S366)."
+  },
+  "95": {
+   "number": 95,
+   "date": "2026-12-28",
+   "title": "Betsey Hall's Scotch-Irish family",
+   "sourceRefs": [
+    "S370",
+    "S371"
+   ],
+   "personRefs": [
+    "addie-spaulding-cook",
+    "amantha-putnam-spaulding",
+    "anna-emma-spaulding",
+    "betsey-hall-putnam",
+    "elisabeth-dickey-1678",
+    "elisabeth-dickey-hall",
+    "jane-patten-hall",
+    "john-hall-1758",
+    "john-hall-derryfield",
+    "mercy-hall-londonderry",
+    "sarah-hewitt-putnam",
+    "thomas-hall-londonderry",
+    "timothy-putnam-1760",
+    "timothy-putnam-1781",
+    "timothy-putnam-1802",
+    "william-dickey-1683"
+   ],
+   "summary": "Betsey Hall Putnam's parents were John Hall and Jane Patten of Derryfield, now Manchester, New Hampshire (S370). John was a Revolutionary soldier. His parents both came from the north of Ireland as young people, and the family story is that they fell in love on the ship.\n\nThis is the first Ulster line found on the Skerry and Spaulding side. The book follows the family all the way to Addie Spaulding Cook, and adds a sister of hers nobody had listed, Anna Emma, born in 1862. It also proves that Timothy Putnam of Ludlow, Vermont, was the Timothy of Charlestown."
   }
  }
 }
