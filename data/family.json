@@ -881,6 +881,10 @@
     [
      "Her surname in Nicholas's own village (S447, S440)",
      "Byczkowski families lived at Downary, Nicholas's village, in 1815, 1823 and 1827, and at Hrabowo and Pacewicze near by. Pawel Byczkowsky of New London came from Hrabowo ('Graboo'). Anna probably came from the same few miles. No record yet names her birthplace."
+    ],
+    [
+     "Other Byczkowskis near her (S477)",
+     "Anastasia Byczkowska's daughter married a Woroniuk at Norwich in 1909. Pawel Byczkowski of New London came from Grabowo, or Hrabowo, near Nicholas's village. Their kinship to Anna is unproven."
     ]
    ],
    "confirm": null,
@@ -12752,6 +12756,10 @@
     [
      "Probable home village (S440, S441)",
      "Dewergi, beside Downary. About seventy Woroniuk babies were baptized from there between 1802 and 1837, and two Woroniuk women in Connecticut gave it as their birthplace."
+    ],
+    [
+     "Not a brother (S477)",
+     "Paul Woronink, who married at Norwich in 1909, was a son of Matthias and Magdaline."
     ]
    ],
    "confirm": null,
@@ -49614,6 +49622,23 @@
    ],
    "url": null,
    "num": 476
+  },
+  "S477": {
+   "person": "Woroniuk and Byczkowski join at Norwich, 1909, and Pawel Byczkowski's village",
+   "relatedPerson": "Anna Byczkowska Kozak; Michael Woroniuk; Paul Woronink; Julia Janowicz; Anastasia Byczkowska; Pawel Byczkowski",
+   "clue": "(1) In September 1909 Paul Woronink married Julia Janowicz at Norwich. His parents were Matthias Woronink and Magdaline, whose surname is typed 'Cewal'. Hers were John Janowicz and Anastasia Byczkowska, typed 'Ryozkowska'. So a Woroniuk groom married a Byczkowska's daughter in Norwich, 13 years before Nicholas Kozak, a Woroniuk's nephew, married Anna Byczkowska there. (2) Pawel Bychkowski of New London, a bartender of 37, had a daughter there one March, about 1916. The register gives his birthplace as 'Grabowo, Russia'. This agrees with the 'Graboo' in his citizenship papers (S441) and with Hrabowo, a Byczkowski village in the Bakszty church books (S447).",
+   "type": "Town registers, page images read",
+   "citation": "(1) Norwich marriages 1907-1915, film 007616168, image 89, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9V5-K9GK ; (2) New London births 1913-1918, film 007730351, image 135, https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BT-H8QN . Free FamilySearch sign-in. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This shows that the families of these neighboring villages kept marrying each other in Connecticut. It does not show how Anastasia or Pawel was related to Anna. Paul's parents were Matthias and Magdaline, so he was not a brother of Michael, whose parents were Andrew and Catherine. The register page for the birth does not show its full year.",
+   "personRefs": [
+    "grant-13",
+    "michael-woroniuk"
+   ],
+   "url": null,
+   "num": 477
   }
  },
  "businesses": {
