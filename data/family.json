@@ -20242,15 +20242,15 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Agnes (Stone) Adams",
+   "name": "Agnes Adams",
    "branch": "other",
    "relation": "Henry Adams's mother",
-   "note": "of Barton St. David, Somerset, England",
+   "note": "of Barton St. David, Somerset, England · buried 15 Jan 1615/16",
    "prob": false,
    "facts": [
     [
-     "Named (S349)",
-     "In Bartlett's genealogy."
+     "Maiden name (S349)",
+     "Unknown. Bartlett suggests Stone, with a question mark."
     ]
    ],
    "confirm": null,
@@ -20264,7 +20264,7 @@
    "spouses": [
     "john-adams-barton"
    ],
-   "summary": "Agnes Stone married John Adams of Barton St. David.",
+   "summary": "Agnes married John Adams about 1576 and outlived him by nearly twelve years. Her maiden name may have been Stone, but that is a guess.",
    "linkNotes": []
   },
   "henry-adams-braintree": {
@@ -20275,7 +20275,7 @@
    "name": "Henry Adams",
    "branch": "other",
    "relation": "Immigrant ancestor of the Adams family of Braintree",
-   "note": "b. about 1583, Barton St. David, England · d. 1646, Braintree, Massachusetts",
+   "note": "b. about 1583, Barton St. David, England · buried 8 Oct 1646, Braintree, Massachusetts",
    "prob": false,
    "facts": [
     [
@@ -26507,13 +26507,13 @@
   "S349": {
    "person": "Henry Adams of Barton St. David, Somerset, and Braintree, Massachusetts",
    "relatedPerson": "Henry Adams; Edith Squire; Samuel Adams; Esther Sparhawk; Nathaniel Sparhawk; Mary Angier",
-   "clue": "Henry Adams was born at Barton St. David, Somerset, about 1583, son of John and Agnes (Stone) Adams, and married Edith Squire on 19 October 1609. She was a daughter of Henry Squire of Charlton Mackrell. They came to Massachusetts in 1638. Their son Samuel married three times; his third wife, on 7 May 1668, was Esther Sparhawk, daughter of Deacon Nathaniel Sparhawk of Cambridge and Mary Angier.",
+   "clue": "Henry Adams was born at Barton St. David, Somerset, about 1583, son of John and Agnes Adams, and married Edith Squire on 19 October 1609. She was a daughter of Henry Squire of Charlton Mackrell. They came to Massachusetts in 1638. Their son Samuel married three times; his third wife, on 7 May 1668, was Esther Sparhawk, daughter of Deacon Nathaniel Sparhawk of Cambridge and Mary Angier.",
    "type": "Published genealogy, read directly, with linked memorials",
    "citation": "J. Gardner Bartlett, Henry Adams of Somersetshire, England, and Braintree, Mass. (New York, 1927), pages 47-49 and 77-78, Internet Archive henryadamsofsome00bart, https://archive.org/details/henryadamsofsome00bart ; Samuel https://www.findagrave.com/memorial/25943969 ; Esther https://www.findagrave.com/memorial/170195141 ; Joseph https://www.findagrave.com/memorial/18167849 ; Mary Jones https://www.findagrave.com/memorial/85651387 ; Henry https://www.findagrave.com/memorial/11014343 . Read 2026-12-28.",
    "date": "2026-12-28",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "Bartlett worked from English parish and court records and corrected older books. Joseph's wife appears only as Mary in the 1898 genealogy; her surname, Jones, and their marriage at Concord on 26 September 1696 come from her memorial and are probable.",
+   "notes": "Bartlett worked from English parish and court records and corrected older books. Joseph's wife appears only as Mary in the 1898 genealogy; her surname, Jones, and their marriage at Concord on 26 September 1696 come from her memorial and are probable. Agnes's maiden name is not known: Bartlett suggests Stone with a question mark, because John Adams stood surety for a John Stone's widow in 1597.",
    "personRefs": [
     "joseph-adams-chelmsford",
     "mary-adams-chelmsford",
