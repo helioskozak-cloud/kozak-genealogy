@@ -20224,6 +20224,10 @@
     [
      "Parents, by his memorial (S343)",
      "Robert Looney and Elizabeth Llewellyn."
+    ],
+    [
+     "Abb's Valley (S439)",
+     "The valley in Tazewell County, Virginia, is named for him. He hunted there about 1771 and hid in a cave."
     ]
    ],
    "confirm": null,
@@ -20231,7 +20235,8 @@
    "childGroupInfo": null,
    "partRefs": [
     84,
-    88
+    88,
+    121
    ],
    "parents": [
     "robert-looney",
@@ -20241,7 +20246,7 @@
    "spouses": [
     "margaret-moore-looney"
    ],
-   "summary": "Absalom Looney lived on the Virginia frontier.",
+   "summary": "Absalom Looney was a hunter who gave his name to Abb's Valley, Virginia.",
    "linkNotes": [
     {
      "parent": "robert-looney + elizabeth-llewellyn-looney",
@@ -20272,7 +20277,8 @@
    "childGroupInfo": null,
    "partRefs": [
     84,
-    88
+    88,
+    121
    ],
    "parents": [],
    "sameAs": null,
@@ -20296,13 +20302,18 @@
     [
      "Married (S343)",
      "1776, Botetourt County, Virginia."
+    ],
+    [
+     "Soldier (S439)",
+     "At the battle of Point Pleasant in 1774, by a family chart."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    121
    ],
    "parents": [
     "absalom-looney",
@@ -43749,6 +43760,25 @@
    ],
    "url": null,
    "num": 438
+  },
+  "S439": {
+   "person": "Absalom Looney and Abb's Valley, Virginia",
+   "relatedPerson": "Absalom Looney; Margaret Moore; Michael Looney; Temperance Cross; Peter Looney; James Moore",
+   "clue": "Abb's Valley in Tazewell County, Virginia, is named for Absalom Looney. A 1906 history says he came from Looney's Creek in 1771, hunted and trapped there for three or four years, and hid in a cave from attack. When he went home he described the valley to Captain James Moore, who moved there. In 1786 a Shawnee party killed Captain Moore and carried off his family, a well-known frontier story. A Looney family chart lists Absalom's wife as Margaret Moore and his son Michael, born 1750, as a soldier at the battle of Point Pleasant in 1774 who settled in Hawkins County, Tennessee and married Temperance Cross. Absalom's brother Peter was captured at Fort Vause in June 1756.",
+   "type": "Local history and a family chart",
+   "citation": "David E. Johnston, 'A History of Middle New River Settlements and Contiguous Territory' (1906): https://www.familysearch.org/ark:/61903/3:1:3QS7-99DL-F4JP . Looney chart: https://www.familysearch.org/ark:/61903/3:1:9392-2XKB-2 . Compiled Kentucky genealogies, chapter 5: https://www.familysearch.org/ark:/61903/3:1:3QHK-Q352-53J3 . Raid date: https://en.wikipedia.org/wiki/Abbs_Valley,_Virginia . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The accounts disagree on whether he first went there in 1766 or 1771. The chart says an Indian killed Margaret in 1796, by tradition; her memorial says 28 September 1791. Whether she was kin to Captain Moore was not found.",
+   "personRefs": [
+    "absalom-looney",
+    "margaret-moore-looney",
+    "michael-looney-1751",
+    "temperance-cross-looney"
+   ],
+   "url": null,
+   "num": 439
   }
  },
  "businesses": {
@@ -46545,6 +46575,20 @@
     "mary-dobson-ky"
    ],
    "summary": "John Ingrum's 1845 will and a court case over Dangerfield Rice's land prove two steps that had rested on gravestone pages (S437). Jane Sloan's mother was probably Agnes Dobson, who married Alexander Sloan in Kentucky in 1790. Alexander is on the list of proven soldiers of the Revolution (S438)."
+  },
+  "121": {
+   "number": 121,
+   "date": "2026-12-29",
+   "title": "The hunter of Abb's Valley",
+   "sourceRefs": [
+    "S439"
+   ],
+   "personRefs": [
+    "absalom-looney",
+    "margaret-moore-looney",
+    "michael-looney-1751"
+   ],
+   "summary": "A valley in southwest Virginia still carries the name of Absalom Looney, a probable ancestor of Jessica's. He hunted there around 1771 and hid in a cave (S439)."
   }
  }
 }
