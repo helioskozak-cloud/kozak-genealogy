@@ -28934,13 +28934,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "william-collier-merchant",
+    "jane-clark-collier"
+   ],
    "sameAs": null,
    "spouses": [
     "love-brewster"
    ],
    "summary": "Sarah Collier's father, William, was one of the London merchants who paid for the Plymouth colony. She came with him and her sisters in 1633 and married Love Brewster the next year.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-collier-merchant + jane-clark-collier",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "wrestling-brewster": {
    "id": "wrestling-brewster",
@@ -29032,13 +29042,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "thomas-stetson-1644",
+    "sarah-dodson-stetson"
+   ],
    "sameAs": null,
    "spouses": [
     "sarah-brewster-stetson"
    ],
    "summary": "Caleb Stetson was a shipwright from Scituate, Massachusetts, who married Sarah Brewster at Duxbury in 1706.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-stetson-1644 + sarah-dodson-stetson",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "sarah-brewster-stetson": {
    "id": "sarah-brewster-stetson",
@@ -29138,13 +29158,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "jacques-mahieu",
+    "jenne-mahieu"
+   ],
    "sameAs": null,
    "spouses": [
     "francis-cooke"
    ],
    "summary": "Hester Mahieu had lived at Canterbury, England, before she married Francis Cooke in Holland. She reached Plymouth on the ship Anne in 1623.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "jacques-mahieu + jenne-mahieu",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "stephen-hopkins": {
    "id": "stephen-hopkins",
@@ -29420,13 +29450,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "silas-sears-yarmouth",
+    "anna-bursell-sears"
+   ],
    "sameAs": null,
    "spouses": [
     "john-cooke-1683"
    ],
    "summary": "Elizabeth Sears was the daughter of Silas Sears of Yarmouth on Cape Cod. The name Silas passed down among the Cookes for five generations after her.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "silas-sears-yarmouth + anna-bursell-sears",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "silas-cooke-1708": {
    "id": "silas-cooke-1708",
@@ -30525,18 +30565,32 @@
    "relation": "Addie Spaulding Cook's 6th-great-grandmother",
    "note": "m. 1655, Boston · living 1697",
    "prob": true,
-   "facts": [],
+   "facts": [
+    [
+     "Dates (S464)",
+     "Born about 1634 at Watertown; married Samuel Sprague on 23 August 1655; died 8 July 1710."
+    ]
+   ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "winifred-crawford"
+   ],
    "sameAs": null,
    "spouses": [
     "samuel-sprague-1632"
    ],
    "summary": "Rebecca Crawford married Samuel Sprague in Boston in 1655.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "winifred-crawford",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "samuel-sprague-1662": {
    "id": "samuel-sprague-1662",
@@ -32945,7 +32999,7 @@
    "name": "William Randall",
    "branch": "other",
    "relation": "Addie Spaulding Cook's probable 6th-great-grandfather",
-   "note": "in Scituate, Massachusetts, before 1640",
+   "note": "b. 16 Mar 1599, Grantham, Lincolnshire, England · d. 13 Oct 1693, Scituate, Massachusetts",
    "prob": true,
    "facts": [
     [
@@ -32964,13 +33018,23 @@
     110,
     128
    ],
-   "parents": [],
+   "parents": [
+    "simon-randall-grantham",
+    "jane-stephens-randall"
+   ],
    "sameAs": null,
    "spouses": [
     "elizabeth-carver-randall"
    ],
    "summary": "William Randall farmed at Scituate and was often in court. He and his wife would not pay the minister's tax.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "simon-randall-grantham + jane-stephens-randall",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "thomas-chamberlain-woburn": {
    "id": "thomas-chamberlain-woburn",
@@ -33205,13 +33269,22 @@
    "partRefs": [
     112
    ],
-   "parents": [],
+   "parents": [
+    "augustine-walker"
+   ],
    "sameAs": null,
    "spouses": [
     "richard-warren"
    ],
    "summary": "Elizabeth Walker brought five girls across the Atlantic in 1623 to join her husband at Plymouth.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "augustine-walker",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "robert-bartlett-1623": {
    "id": "robert-bartlett-1623",
@@ -33377,19 +33450,33 @@
     [
      "Second husband (S417)",
      "Manasseh Kempton, in 1627."
+    ],
+    [
+     "Burial record (S464)",
+     "Died 19 February 1665 at 81, 'a faithfull servant of God'."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "alexander-carpenter",
+    "priscilla-dillon-carpenter"
+   ],
    "sameAs": null,
    "spouses": [
     "george-morton-1623"
    ],
    "summary": "Juliana Carpenter married George Morton in Holland and crossed on the Anne with their children.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "alexander-carpenter + priscilla-dillon-carpenter",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "ephraim-morton-1623": {
    "id": "ephraim-morton-1623",
@@ -36943,7 +37030,7 @@
    "name": "David Bentley",
    "branch": "other",
    "relation": "Asahel Bentley the elder's father",
-   "note": "b. about 1725, Connecticut · d. 13 Jun 1792, Cornwallis, Nova Scotia",
+   "note": "b. 21 Jan 1724, Connecticut · d. 13 Jun 1792, Cornwallis, Nova Scotia",
    "prob": false,
    "facts": [
     [
@@ -36955,13 +37042,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "william-bentley-1680",
+    "mary-elliot-bentley"
+   ],
    "sameAs": null,
    "spouses": [
     "ann-baldwin-bentley"
    ],
    "summary": "David Bentley was one of the New England Planters who took up former Acadian land at Cornwallis.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-bentley-1680 + mary-elliot-bentley",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "ann-baldwin-bentley": {
    "id": "ann-baldwin-bentley",
@@ -36971,7 +37068,7 @@
    "name": "Ann (Baldwin) Bentley",
    "branch": "other",
    "relation": "Asahel Bentley the elder's mother",
-   "note": "b. 3 Feb 1731, Norwich, Connecticut · m. 1 Dec 1748",
+   "note": "b. 3 Feb 1731, Norwich, Connecticut · m. 1 Dec 1748 · d. 8 Jan 1776, Halifax, Nova Scotia",
    "prob": false,
    "facts": [
     [
@@ -37395,25 +37492,38 @@
    "name": "William Barstow",
    "branch": "other",
    "relation": "Joseph Barstow's father",
-   "note": "of Dedham and Scituate, Massachusetts, 1639-1662",
+   "note": "b. about 1612, Shelf, Yorkshire, England · d. 1 Jan 1669",
    "prob": false,
    "facts": [
     [
      "The first bridge (S460)",
      "Authorized in October 1656 to build a bridge over the North River, fit for horse and foot. The next year he was allowed to sell wine and beer to the travellers who crossed it."
+    ],
+    [
+     "Crossing (S464)",
+     "On the Truelove from London, September 1635, aged 23, with his brother George."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "matthew-barstow-shelf"
+   ],
    "sameAs": null,
    "spouses": [
     "anna-hubbard-barstow"
    ],
    "summary": "William Barstow built the first bridge over the North River near Scituate.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "matthew-barstow-shelf",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "anna-hubbard-barstow": {
    "id": "anna-hubbard-barstow",
@@ -37423,7 +37533,7 @@
    "name": "Anna (Hubbard) Barstow",
    "branch": "other",
    "relation": "Joseph Barstow's mother",
-   "note": "of Dedham and Scituate, Massachusetts",
+   "note": "b. about 1614 · m. 8 May 1638, Dedham, Massachusetts · living 1674",
    "prob": false,
    "facts": [
     [
@@ -37435,13 +37545,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "james-hubbard-england",
+    "naomi-cocke-hubbard"
+   ],
    "sameAs": null,
    "spouses": [
     "william-barstow-1650s"
    ],
    "summary": "Anna Hubbard married William Barstow.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "james-hubbard-england + naomi-cocke-hubbard",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "elizabeth-carver-randall": {
    "id": "elizabeth-carver-randall",
@@ -37451,7 +37571,7 @@
    "name": "Elizabeth (Carver) Randall",
    "branch": "other",
    "relation": "Job Randall's mother",
-   "note": "of Scituate, Massachusetts, 1655",
+   "note": "bapt. 15 Oct 1618, Filby, Norfolk, England · of Scituate, Massachusetts",
    "prob": false,
    "facts": [
     [
@@ -37465,13 +37585,23 @@
    "partRefs": [
     128
    ],
-   "parents": [],
+   "parents": [
+    "richard-carver-watertown",
+    "margaret-skurrie-carver"
+   ],
    "sameAs": null,
    "spouses": [
     "william-randall-scituate"
    ],
    "summary": "Elizabeth Carver married William Randall of Scituate.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "richard-carver-watertown + margaret-skurrie-carver",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "joseph-barstow-1639": {
    "id": "joseph-barstow-1639",
@@ -37603,13 +37733,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "james-doughty-scituate",
+    "lydia-turner-doughty"
+   ],
    "sameAs": null,
    "spouses": [
     "job-randall-1655"
    ],
    "summary": "Elizabeth Doughty married Job Randall in 1679.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "james-doughty-scituate + lydia-turner-doughty",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "samuel-barstow-1684": {
    "id": "samuel-barstow-1684",
@@ -38726,6 +38866,908 @@
     "sarah-taintor-clark"
    ],
    "summary": "Noah Clark raised his sons at Colchester.",
+   "linkNotes": []
+  },
+  "henry-elliot-stonington": {
+   "id": "henry-elliot-stonington",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Elliot",
+   "branch": "other",
+   "relation": "David Bentley's grandfather",
+   "note": "b. 20 Nov 1650 · d. 1701, Stonington, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "deborah-bell-elliot"
+   ],
+   "summary": "Henry Elliot lived at Stonington.",
+   "linkNotes": []
+  },
+  "deborah-bell-elliot": {
+   "id": "deborah-bell-elliot",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deborah (Bell) Elliot",
+   "branch": "other",
+   "relation": "David Bentley's grandmother",
+   "note": "b. 29 Nov 1650, Boston · d. after 1720",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-elliot-stonington"
+   ],
+   "summary": "Deborah Bell was born in Boston and married Henry Elliot.",
+   "linkNotes": []
+  },
+  "william-bentley-1630": {
+   "id": "william-bentley-1630",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Bentley the elder",
+   "branch": "other",
+   "relation": "David Bentley's grandfather",
+   "note": "b. about 1630 · d. about 1691",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S464)",
+     "Mary Houghton, 20 January 1675, Dorchester, Massachusetts."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-houghton-bentley"
+   ],
+   "summary": "William Bentley married into the Houghton family of Lancaster, Massachusetts.",
+   "linkNotes": []
+  },
+  "mary-houghton-bentley": {
+   "id": "mary-houghton-bentley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Houghton) Bentley",
+   "branch": "other",
+   "relation": "David Bentley's grandmother",
+   "note": "b. 11 Apr 1653 · d. 19 Jan 1701 · Lancaster, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-bentley-1630"
+   ],
+   "summary": "Mary Houghton was one of the Houghtons of Lancaster, Massachusetts.",
+   "linkNotes": []
+  },
+  "william-bentley-1680": {
+   "id": "william-bentley-1680",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Bentley",
+   "branch": "other",
+   "relation": "David Bentley's father",
+   "note": "b. about 1680, Charlestown, Massachusetts · d. 1751, Lebanon, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-bentley-1630",
+    "mary-houghton-bentley"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-elliot-bentley"
+   ],
+   "summary": "William Bentley raised nine children in eastern Connecticut.",
+   "linkNotes": [
+    {
+     "parent": "william-bentley-1630 + mary-houghton-bentley",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-elliot-bentley": {
+   "id": "mary-elliot-bentley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Elliot) Bentley",
+   "branch": "other",
+   "relation": "David Bentley's mother",
+   "note": "b. 22 May 1687, Stonington, Connecticut · d. 1760",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S464)",
+     "William Bentley on 21 April 1703, aged 15."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "henry-elliot-stonington",
+    "deborah-bell-elliot"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "william-bentley-1680"
+   ],
+   "summary": "Mary Elliot had nine children between 1704 and 1726.",
+   "linkNotes": [
+    {
+     "parent": "henry-elliot-stonington + deborah-bell-elliot",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "cornet-robert-stetson": {
+   "id": "cornet-robert-stetson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Cornet Robert Stetson",
+   "branch": "other",
+   "relation": "Caleb Stetson's grandfather",
+   "note": "b. about 1615 · d. 1 Feb 1703, Scituate, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Land (S464)",
+     "In 1673 he deeded his son Thomas a farm on the river next to his own."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "honor-stetson"
+   ],
+   "summary": "Robert Stetson farmed on the North River at Scituate. A cornet was a junior officer of horse.",
+   "linkNotes": []
+  },
+  "honor-stetson": {
+   "id": "honor-stetson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Honor Stetson",
+   "branch": "other",
+   "relation": "Caleb Stetson's grandmother",
+   "note": "b. about 1612 · d. 1684",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S464)",
+     "Given as Tooker."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "cornet-robert-stetson"
+   ],
+   "summary": "Honor was Robert Stetson's wife.",
+   "linkNotes": []
+  },
+  "anthony-dodson-scituate": {
+   "id": "anthony-dodson-scituate",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anthony Dodson",
+   "branch": "other",
+   "relation": "Caleb Stetson's grandfather",
+   "note": "at Scituate, Massachusetts, by 1650",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S464)",
+     "Surveyor."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-williams-dodson"
+   ],
+   "summary": "Anthony Dodson surveyed land for the partners who owned the Conihasset tract.",
+   "linkNotes": []
+  },
+  "mary-williams-dodson": {
+   "id": "mary-williams-dodson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Williams) Dodson",
+   "branch": "other",
+   "relation": "Caleb Stetson's grandmother",
+   "note": "m. 12 Nov 1651, Scituate, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anthony-dodson-scituate"
+   ],
+   "summary": "Mary Williams married Anthony Dodson.",
+   "linkNotes": []
+  },
+  "thomas-stetson-1644": {
+   "id": "thomas-stetson-1644",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Stetson",
+   "branch": "other",
+   "relation": "Caleb Stetson's father",
+   "note": "b. 11 Dec 1644 · d. 2 Jul 1729 · Scituate, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "cornet-robert-stetson",
+    "honor-stetson"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "sarah-dodson-stetson"
+   ],
+   "summary": "Thomas Stetson farmed on the North River beside his father.",
+   "linkNotes": [
+    {
+     "parent": "cornet-robert-stetson + honor-stetson",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "sarah-dodson-stetson": {
+   "id": "sarah-dodson-stetson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Dodson) Stetson",
+   "branch": "other",
+   "relation": "Caleb Stetson's mother",
+   "note": "b. 26 Aug 1652, Scituate, Massachusetts · d. before 1729",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "anthony-dodson-scituate",
+    "mary-williams-dodson"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "thomas-stetson-1644"
+   ],
+   "summary": "Sarah Dodson was a surveyor's daughter.",
+   "linkNotes": [
+    {
+     "parent": "anthony-dodson-scituate + mary-williams-dodson",
+     "rule": "compiled genealogy that cites its sources; probable",
+     "from": "S464",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "william-collier-merchant": {
+   "id": "william-collier-merchant",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Collier",
+   "branch": "other",
+   "relation": "Sarah Collier's father",
+   "note": "b. about 1585 · d. about 1671, Duxbury, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Merchant (S464)",
+     "A London grocer who helped pay for the Plymouth colony, then came over himself in 1633."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-clark-collier"
+   ],
+   "summary": "William Collier served Plymouth as an Assistant in several years between 1635 and 1665.",
+   "linkNotes": []
+  },
+  "jane-clark-collier": {
+   "id": "jane-clark-collier",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Clark) Collier",
+   "branch": "other",
+   "relation": "Sarah Collier's mother",
+   "note": "living June 1666",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-collier-merchant"
+   ],
+   "summary": "Jane Clark married William Collier in England.",
+   "linkNotes": []
+  },
+  "jacques-mahieu": {
+   "id": "jacques-mahieu",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jacques Mahieu",
+   "branch": "other",
+   "relation": "Hester Mahieu's father",
+   "note": "1500s-1600s",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jenne-mahieu"
+   ],
+   "summary": "Jacques Mahieu's name is French; his daughter married an Englishman in Leiden.",
+   "linkNotes": []
+  },
+  "jenne-mahieu": {
+   "id": "jenne-mahieu",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jenne Mahieu",
+   "branch": "other",
+   "relation": "Hester Mahieu's mother",
+   "note": "1500s-1600s",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jacques-mahieu"
+   ],
+   "summary": "Jenne was Jacques Mahieu's wife.",
+   "linkNotes": []
+  },
+  "silas-sears-yarmouth": {
+   "id": "silas-sears-yarmouth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Silas Sears",
+   "branch": "other",
+   "relation": "Elizabeth Sears's father",
+   "note": "b. about 1641 · d. 13 Jan 1697, Yarmouth, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-bursell-sears"
+   ],
+   "summary": "Silas Sears's first name came down through the Cooke and Cook families.",
+   "linkNotes": []
+  },
+  "anna-bursell-sears": {
+   "id": "anna-bursell-sears",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna (Bursell) Sears",
+   "branch": "other",
+   "relation": "Elizabeth Sears's mother",
+   "note": "b. about 1642 · d. 4 Mar 1726",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "silas-sears-yarmouth"
+   ],
+   "summary": "Anna Bursell married Silas Sears of Yarmouth.",
+   "linkNotes": []
+  },
+  "winifred-crawford": {
+   "id": "winifred-crawford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Winifred Crawford",
+   "branch": "other",
+   "relation": "Rebecca Crawford's mother",
+   "note": "d. before 28 Feb 1675",
+   "prob": true,
+   "facts": [
+    [
+     "Widowed (S464)",
+     "Her husband, perhaps named John, died on 12 August 1634, about the time Rebecca was born."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Winifred was widowed at Watertown, Massachusetts, about the time her daughter was born.",
+   "linkNotes": []
+  },
+  "augustine-walker": {
+   "id": "augustine-walker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Augustine Walker",
+   "branch": "other",
+   "relation": "Elizabeth Walker's father",
+   "note": "d. Aug 1614, England",
+   "prob": true,
+   "facts": [
+    [
+     "Will (S416)",
+     "Made in 1613, it names Elizabeth Warren and her daughters."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Augustine Walker's will is what identified the wife of a Mayflower passenger.",
+   "linkNotes": []
+  },
+  "alexander-carpenter": {
+   "id": "alexander-carpenter",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alexander Carpenter",
+   "branch": "other",
+   "relation": "Juliana Carpenter's father",
+   "note": "of Wrington, Somerset, England · 1551-1612",
+   "prob": true,
+   "facts": [
+    [
+     "Daughters (S464)",
+     "Juliana, Agnes, Alice, Mary and Priscilla."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "priscilla-dillon-carpenter"
+   ],
+   "summary": "Alexander Carpenter's daughters were among the English families in Leiden and Plymouth.",
+   "linkNotes": []
+  },
+  "priscilla-dillon-carpenter": {
+   "id": "priscilla-dillon-carpenter",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Priscilla (Dillon) Carpenter",
+   "branch": "other",
+   "relation": "Juliana Carpenter's mother",
+   "note": "of Somerset, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "alexander-carpenter"
+   ],
+   "summary": "Priscilla Dillon married Alexander Carpenter.",
+   "linkNotes": []
+  },
+  "matthew-barstow-shelf": {
+   "id": "matthew-barstow-shelf",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Matthew Barstow",
+   "branch": "other",
+   "relation": "William Barstow's father",
+   "note": "b. 1565 · of Shelf, Yorkshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Matthew Barstow's sons sailed for New England in 1635.",
+   "linkNotes": []
+  },
+  "james-hubbard-england": {
+   "id": "james-hubbard-england",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Hubbard",
+   "branch": "other",
+   "relation": "Anna Hubbard's father",
+   "note": "England, 1600s",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "naomi-cocke-hubbard"
+   ],
+   "summary": "James Hubbard was Anna Hubbard's father.",
+   "linkNotes": []
+  },
+  "naomi-cocke-hubbard": {
+   "id": "naomi-cocke-hubbard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Naomi (Cocke) Hubbard",
+   "branch": "other",
+   "relation": "Anna Hubbard's mother",
+   "note": "b. about 1570 · d. about 1618",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-hubbard-england"
+   ],
+   "summary": "Naomi Cocke married James Hubbard.",
+   "linkNotes": []
+  },
+  "simon-randall-grantham": {
+   "id": "simon-randall-grantham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Simon Randall",
+   "branch": "other",
+   "relation": "William Randall's father",
+   "note": "b. about 1574 · of Grantham, Lincolnshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-stephens-randall"
+   ],
+   "summary": "Simon Randall was William Randall's father.",
+   "linkNotes": []
+  },
+  "jane-stephens-randall": {
+   "id": "jane-stephens-randall",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Stephens) Randall",
+   "branch": "other",
+   "relation": "William Randall's mother",
+   "note": "of Grantham, Lincolnshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "simon-randall-grantham"
+   ],
+   "summary": "Jane Stephens married Simon Randall.",
+   "linkNotes": []
+  },
+  "richard-carver-watertown": {
+   "id": "richard-carver-watertown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Carver",
+   "branch": "other",
+   "relation": "Elizabeth Carver's father",
+   "note": "of Filby, Norfolk, England, 1618 · Watertown, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-skurrie-carver"
+   ],
+   "summary": "Richard Carver brought his family from Norfolk to Watertown.",
+   "linkNotes": []
+  },
+  "margaret-skurrie-carver": {
+   "id": "margaret-skurrie-carver",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret (Skurrie) Carver",
+   "branch": "other",
+   "relation": "Elizabeth Carver's mother",
+   "note": "of Filby, Norfolk, England, 1618",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "richard-carver-watertown"
+   ],
+   "summary": "Margaret Skurrie was Richard Carver's first wife.",
+   "linkNotes": []
+  },
+  "james-doughty-scituate": {
+   "id": "james-doughty-scituate",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Doughty",
+   "branch": "other",
+   "relation": "Elizabeth Doughty's father",
+   "note": "b. about 1624 · of Scituate, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "lydia-turner-doughty"
+   ],
+   "summary": "James Doughty settled at Scituate.",
+   "linkNotes": []
+  },
+  "lydia-turner-doughty": {
+   "id": "lydia-turner-doughty",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lydia (Turner) Doughty",
+   "branch": "other",
+   "relation": "Elizabeth Doughty's mother",
+   "note": "b. about 1630 · of Scituate, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S464)",
+     "In the compiled genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-doughty-scituate"
+   ],
+   "summary": "Lydia Turner married James Doughty.",
    "linkNotes": []
   }
  },
@@ -47269,6 +48311,67 @@
    ],
    "url": null,
    "num": 463
+  },
+  "S464": {
+   "person": "Another step back for eleven early New England families",
+   "relatedPerson": "David Bentley; William Bentley; Mary Elliot; Caleb Stetson; Sarah Collier; Hester Mahieu; Elizabeth Sears; Rebecca Crawford; Elizabeth Walker; Juliana Carpenter; William Barstow; Anna Hubbard; William Randall; Elizabeth Carver; Elizabeth Doughty",
+   "clue": "A compiled genealogy that cites a source for most events names the parents of people who were dead ends here. (1) David Bentley, the Planter, was born on 21 January 1724 to William Bentley and Mary Elliot of Stonington, Connecticut, who married when she was 15. His wife Ann Baldwin died at Halifax on 8 January 1776. (2) Caleb Stetson's parents were Thomas Stetson and Sarah Dodson; her father Anthony Dodson was a surveyor at Scituate. (3) William Collier, the London grocer who helped pay for the Plymouth colony, had his daughter Sarah baptized in Southwark on 30 April 1616; her mother was Jane Clark. (4) Hester Mahieu's parents were Jacques and Jenne Mahieu, and Hester is said to have come from Canterbury. (5) Elizabeth Sears was a daughter of Silas Sears and Anna Bursell of Yarmouth. (6) Juliana Carpenter's parents were Alexander Carpenter of Wrington, Somerset, and Priscilla Dillon. Her burial record at Plymouth says that she 'was a faithfull servant of God'. (7) William Barstow came from Shelf, Yorkshire, on the Truelove in 1635, aged 23. (8) William Randall was born at Grantham, Lincolnshire, in 1599, and Elizabeth Carver at Filby, Norfolk, in 1618.",
+   "type": "Compiled genealogy with sources cited",
+   "citation": "Pane-Joyce Genealogy: (1) https://mathcs.clarku.edu/~djoyce/gen/report/rr14/rr14_431.html , https://mathcs.clarku.edu/~djoyce/gen/report/rr07/rr07_097.html , https://mathcs.clarku.edu/~djoyce/gen/report/rr03/rr03_282.html ; (2) https://mathcs.clarku.edu/~djoyce/gen/report/rr10/rr10_115.html , https://mathcs.clarku.edu/~djoyce/gen/report/rr04/rr04_358.html , https://mathcs.clarku.edu/~djoyce/gen/report/rr02/rr02_395.html ; (3) https://mathcs.clarku.edu/~djoyce/gen/report/rr02/rr02_430.html , https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_152.html ; (4) https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_332.html ; (5) https://mathcs.clarku.edu/~djoyce/gen/report/rr08/rr08_466.html ; (6) https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_236.html , https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_067.html ; (7) https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_434.html , https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_482.html ; (8) https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_448.html ; Rebecca Crawford https://mathcs.clarku.edu/~djoyce/gen/report/rr06/rr06_089.html ; Elizabeth Walker https://mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_422.html ; Elizabeth Doughty https://mathcs.clarku.edu/~djoyce/gen/report/rr02/rr02_438.html . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "This is one compiler's work, so the original records it cites should be read before anyone relies on it. It explains why Elizabeth Carver, not a Barstow, was probably William Randall's wife. Rebecca Crawford's father's first name is uncertain.",
+   "personRefs": [
+    "david-bentley-planter",
+    "ann-baldwin-bentley",
+    "henry-elliot-stonington",
+    "deborah-bell-elliot",
+    "william-bentley-1630",
+    "mary-houghton-bentley",
+    "william-bentley-1680",
+    "mary-elliot-bentley",
+    "david-bentley-planter",
+    "cornet-robert-stetson",
+    "honor-stetson",
+    "anthony-dodson-scituate",
+    "mary-williams-dodson",
+    "thomas-stetson-1644",
+    "sarah-dodson-stetson",
+    "caleb-stetson",
+    "william-collier-merchant",
+    "jane-clark-collier",
+    "sarah-collier-brewster",
+    "jacques-mahieu",
+    "jenne-mahieu",
+    "hester-mahieu-cooke",
+    "silas-sears-yarmouth",
+    "anna-bursell-sears",
+    "elizabeth-sears-cooke",
+    "winifred-crawford",
+    "rebecca-crawford-sprague",
+    "augustine-walker",
+    "elizabeth-walker-warren",
+    "alexander-carpenter",
+    "priscilla-dillon-carpenter",
+    "juliana-carpenter-morton",
+    "matthew-barstow-shelf",
+    "william-barstow-1650s",
+    "james-hubbard-england",
+    "naomi-cocke-hubbard",
+    "anna-hubbard-barstow",
+    "simon-randall-grantham",
+    "jane-stephens-randall",
+    "william-randall-scituate",
+    "richard-carver-watertown",
+    "margaret-skurrie-carver",
+    "elizabeth-carver-randall",
+    "james-doughty-scituate",
+    "lydia-turner-doughty",
+    "elizabeth-doughty-randall"
+   ],
+   "url": null,
+   "num": 464
   }
  },
  "businesses": {
