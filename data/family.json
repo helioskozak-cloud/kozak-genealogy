@@ -9964,6 +9964,10 @@
     [
      "1950 name search (S297)",
      "Not found by name in the 1950 census index for Los Angeles or Cook counties."
+    ],
+    [
+     "Her Polish grandparents (S304, S305)",
+     "On her father's side Frank and Anna Orwat, who came from Austrian Poland to Chicago in the 1890s; on her mother's side Mathias Bator and Marianna Ciombor of Bagienica, near Dabrowa Tarnowska."
     ]
    ],
    "parents": [
@@ -9991,7 +9995,8 @@
     "Stella Orwat"
    ],
    "partRefs": [
-    73
+    73,
+    75
    ]
   },
   "phillip-horton": {
@@ -10117,7 +10122,7 @@
    "name": "George Orwat",
    "branch": "hort",
    "relation": "Probable father of Estelle (Orwat) Horton; Cicero, Illinois",
-   "note": "b. 1888 · d. 1955 · Cicero, Cook County, Illinois, 1930 and 1940 · buried Resurrection Cemetery, Justice IL",
+   "note": "b. about 1887-1889, Austrian Poland, as Wojciech · d. 24 Feb 1955, Chicago · Cicero, Illinois · buried Resurrection Cemetery, Justice IL",
    "prob": true,
    "facts": [
     [
@@ -10135,13 +10140,36 @@
     [
      "1950 census (S230)",
      "Still in Cicero in April 1950 with son Raymond and his wife Loretta; Estelle no longer at home."
+    ],
+    [
+     "Birth name Wojciech (S304)",
+     "His marriage record and his first child's 1914 birth record call him Wojciech; his son's 1921 record says Albert; the censuses say George."
+    ],
+    [
+     "Family (S304)",
+     "Son of Frank and Anna Orwat. He came to Chicago as a child in the mid-1890s and lost his mother in 1902."
+    ],
+    [
+     "Died (S304)",
+     "24 February 1955, Chicago; a railroad car inspector living in Cicero. The record gives his birth as 1 May 1887, his grave 1888."
     ]
    ],
-   "parents": [],
+   "parents": [
+    "frank-orwat",
+    "anna-orwat"
+   ],
    "spouses": [
     "emily-orwat"
    ],
-   "summary": "George Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton. Very probably the George Orwat (1888-1955) buried at Resurrection Cemetery in Justice, Illinois, beside Emily."
+   "summary": "George Orwat was born Wojciech Orwat in Austrian Poland and came to Chicago as a boy. He married Emily Bator, worked as a railroad car inspector, and raised four children in Cicero, among them Estelle.",
+   "linkNotes": [
+    {
+     "parent": "frank-orwat + anna-orwat",
+     "rule": "father stated in the 1920 census; mother from the 1900 census household, probable, 2026-12-28",
+     "from": "S304",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "emily-orwat": {
    "id": "emily-orwat",
@@ -10151,7 +10179,7 @@
    "name": "Emily (Bator) Orwat",
    "branch": "hort",
    "relation": "Probable mother of Estelle (Orwat) Horton; Cicero, Illinois; born Emily BATOR",
-   "note": "b. 1892 · d. 1975 · Cicero, Cook County, Illinois, 1930 and 1940 · buried Resurrection Cemetery, Justice IL",
+   "note": "b. 23 Dec 1892, Bagienica, near Dabrowa Tarnowska, Poland · d. 1975 · Cicero, Illinois · buried Resurrection Cemetery, Justice IL",
    "prob": true,
    "facts": [
     [
@@ -10169,15 +10197,34 @@
     [
      "1950 census (S230)",
      "Still in Cicero in April 1950 with son Raymond and his wife Loretta; Estelle no longer at home."
+    ],
+    [
+     "Born (S305)",
+     "23 December 1892 at Bagienica, near Dabrowa Tarnowska in southern Poland, daughter of Mathias Bator and Marianna Ciombor."
+    ],
+    [
+     "Married (S304)",
+     "Wojciech (George) Orwat, in Cook County, when she was 19 and he 23, about 1912-1913."
     ]
    ],
-   "parents": [],
+   "parents": [
+    "mathias-bator",
+    "marianna-ciombor-bator"
+   ],
    "spouses": [
     "george-orwat"
    ],
-   "summary": "Emily Orwat of Cicero, Illinois, in the 1930 and 1940 censuses with a daughter Estelle (Stella), born about 1925. Probably Jessica's great-grandparent through Estelle Horton; not yet proven by a record that names Estelle as both Orwat and Horton. Very probably the Emily Orwat (1892-1975) buried at Resurrection Cemetery in Justice, Illinois, beside George. Her 1975 death notice gives her maiden name, Bator, and names her children Helen, Genevieve, Raymond and Estelle, who by then was Mrs. Sykes.",
+   "summary": "Emily Bator was born at Bagienica in southern Poland in 1892, came to America about 1908-1910, and married George Orwat in Cook County. She raised four children in Cicero, Illinois, and died in 1975.",
    "altNames": [
     "Emily Orwat"
+   ],
+   "linkNotes": [
+    {
+     "parent": "mathias-bator + marianna-ciombor-bator",
+     "rule": "proved through her sister Sophie's death record and baptism, 2026-12-28",
+     "from": "S305",
+     "added": "2026-12-28"
+    }
    ]
   },
   "jane-m-ustaseski": {
@@ -12825,6 +12872,412 @@
      "parent": "john-staus",
      "rule": "father named on her death record, 2026-12-28",
      "from": "S303",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "frank-orwat": {
+   "id": "frank-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Frank (Franciszek) Orwat",
+   "branch": "hort",
+   "relation": "George Orwat's father; Jessica's great-great-grandfather",
+   "note": "b. 1865, Austrian Poland · in Chicago by 1900 · living 1920, Cicero, Illinois",
+   "prob": true,
+   "facts": [
+    [
+     "George's father (S304)",
+     "The 1920 Cicero census lists Frank Orwat, 54, in George's household as his father."
+    ],
+    [
+     "Chicago, 1900 (S304), probable",
+     "Born May 1865 in Austrian Poland; with his wife Annie and sons George, John and Joseph."
+    ],
+    [
+     "Married again (S304), probable",
+     "After Anna's death in 1902 he married Maryanna Pacanowska and had more children, among them John Stanislaus (1904) and Joseph Frank (1908-1969)."
+    ],
+    [
+     "Next to find",
+     "His death, and his baptism in Poland. One candidate was baptized at Dabrowa Tarnowska on 16 July 1865, son of Michael and Anna."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-orwat"
+   ],
+   "summary": "Frank Orwat brought his family from Austrian Poland to Chicago in the mid-1890s. He was widowed in 1902 and was living with his son George in Cicero in 1920.",
+   "linkNotes": []
+  },
+  "anna-orwat": {
+   "id": "anna-orwat",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Orwat",
+   "branch": "hort",
+   "relation": "George Orwat's mother; Jessica's great-great-grandmother",
+   "note": "b. about 1863-1865, Austrian Poland · d. 17 Dec 1902, Chicago",
+   "prob": true,
+   "facts": [
+    [
+     "Chicago, 1900 (S304), probable",
+     "Annie, wife of Frank, 35, born in Austrian Poland, with sons George, John and Joseph."
+    ],
+    [
+     "Died (S304)",
+     "17 December 1902, Chicago, aged 39."
+    ],
+    [
+     "Still open",
+     "Her maiden name."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "frank-orwat"
+   ],
+   "summary": "Anna came to Chicago from Austrian Poland with her husband Frank Orwat and died there in 1902, when her son George was in his teens.",
+   "linkNotes": []
+  },
+  "john-orwat-1895": {
+   "id": "john-orwat-1895",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Orwat",
+   "branch": "hort",
+   "relation": "George Orwat's brother",
+   "note": "b. Aug 1895, Illinois",
+   "prob": true,
+   "facts": [
+    [
+     "Census (S304)",
+     "In Frank and Annie Orwat's household in Chicago in 1900, born Aug 1895 in Illinois."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [
+    "frank-orwat",
+    "anna-orwat"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Orwat, born in Illinois in 1895, was a younger brother of George Orwat.",
+   "linkNotes": [
+    {
+     "parent": "frank-orwat + anna-orwat",
+     "rule": "1900 census household, probable, 2026-12-28",
+     "from": "S304",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "joseph-orwat-1897": {
+   "id": "joseph-orwat-1897",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Orwat",
+   "branch": "hort",
+   "relation": "George Orwat's brother",
+   "note": "b. May 1897, Illinois",
+   "prob": true,
+   "facts": [
+    [
+     "Census (S304)",
+     "In Frank and Annie Orwat's household in Chicago in 1900, born May 1897 in Illinois."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [
+    "frank-orwat",
+    "anna-orwat"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Joseph Orwat, born in Illinois in 1897, was a younger brother of George Orwat.",
+   "linkNotes": [
+    {
+     "parent": "frank-orwat + anna-orwat",
+     "rule": "1900 census household, probable, 2026-12-28",
+     "from": "S304",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "adam-bator": {
+   "id": "adam-bator",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Bator",
+   "branch": "hort",
+   "relation": "Mathias Bator's father; Jessica's 3rd-great-grandfather",
+   "note": "Dabrowa Tarnowska district, Poland",
+   "prob": false,
+   "facts": [
+    [
+     "Named as father (S305)",
+     "On Mathias Bator's marriage record, about 1891."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "marianna-chrzaszcz-bator"
+   ],
+   "summary": "Adam Bator and Marianna Chrzaszcz were the parents of Mathias Bator, near Dabrowa Tarnowska in southern Poland.",
+   "linkNotes": []
+  },
+  "marianna-chrzaszcz-bator": {
+   "id": "marianna-chrzaszcz-bator",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Marianna (Chrząszcz) Bator",
+   "branch": "hort",
+   "relation": "Mathias Bator's mother; Jessica's 3rd-great-grandmother",
+   "note": "Dabrowa Tarnowska district, Poland",
+   "prob": false,
+   "facts": [
+    [
+     "Named as mother (S305)",
+     "Indexed as 'Chrzaszez' on Mathias Bator's marriage record, about 1891."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "adam-bator"
+   ],
+   "summary": "Marianna Chrząszcz was the mother of Mathias Bator.",
+   "linkNotes": []
+  },
+  "walenty-ciombor": {
+   "id": "walenty-ciombor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Walenty (Valentine) Ciombor",
+   "branch": "hort",
+   "relation": "Marianna Ciombor's father; Jessica's 3rd-great-grandfather",
+   "note": "Bagienica, Poland · children baptized 1870-1890",
+   "prob": false,
+   "facts": [
+    [
+     "Family (S305)",
+     "He and Anna Wajda had children baptized at Bagienica from 1870 to 1890, Marianna the earliest found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-wajda-ciombor"
+   ],
+   "summary": "Walenty Ciombor and Anna Wajda raised their family at Bagienica, near Dabrowa Tarnowska, between 1870 and 1890.",
+   "linkNotes": []
+  },
+  "anna-wajda-ciombor": {
+   "id": "anna-wajda-ciombor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna (Wajda) Ciombor",
+   "branch": "hort",
+   "relation": "Marianna Ciombor's mother; Jessica's 3rd-great-grandmother",
+   "note": "Bagienica, Poland · children baptized 1870-1890",
+   "prob": false,
+   "facts": [
+    [
+     "Named as mother (S305)",
+     "On Marianna's 1870 baptism and on her marriage record of about 1891."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "walenty-ciombor"
+   ],
+   "summary": "Anna Wajda was the mother of Marianna Ciombor and at least six other children at Bagienica.",
+   "linkNotes": []
+  },
+  "mathias-bator": {
+   "id": "mathias-bator",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mathias (Maciej) Bator",
+   "branch": "hort",
+   "relation": "Emily Bator Orwat's father; Jessica's great-great-grandfather",
+   "note": "b. about 1862 · Bagienica, near Dabrowa Tarnowska, Poland",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S305)",
+     "Marianna Ciombor, about 1891, when he was 29 and she was 21."
+    ],
+    [
+     "Children (S305)",
+     "Emilia (1892), Jozef (1895), Wiktoria (1899), Zofia (1905), Stanislaw (1907) and Stefania (1911), all baptized at Bagienica."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [
+    "adam-bator",
+    "marianna-chrzaszcz-bator"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "marianna-ciombor-bator"
+   ],
+   "summary": "Mathias Bator married Marianna Ciombor about 1891 and raised at least six children at Bagienica in southern Poland. Two daughters, Emily and Sophie, settled in Cicero, Illinois.",
+   "linkNotes": [
+    {
+     "parent": "adam-bator + marianna-chrzaszcz-bator",
+     "rule": "named on his marriage record, 2026-12-28",
+     "from": "S305",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "marianna-ciombor-bator": {
+   "id": "marianna-ciombor-bator",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Marianna (Ciombor) Bator",
+   "branch": "hort",
+   "relation": "Emily Bator Orwat's mother; Jessica's great-great-grandmother",
+   "note": "b. 4 Jan 1870, Bagienica, near Dabrowa Tarnowska, Poland",
+   "prob": false,
+   "facts": [
+    [
+     "Born (S305)",
+     "4 January 1870, baptized two days later, daughter of Walenty Ciombor and Anna Wajda."
+    ],
+    [
+     "Married (S305)",
+     "Mathias Bator, about 1891, aged 21."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [
+    "walenty-ciombor",
+    "anna-wajda-ciombor"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mathias-bator"
+   ],
+   "summary": "Marianna Ciombor was born at Bagienica in 1870 and married Mathias Bator there about 1891.",
+   "linkNotes": [
+    {
+     "parent": "walenty-ciombor + anna-wajda-ciombor",
+     "rule": "baptism and marriage records, 2026-12-28",
+     "from": "S305",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "sophie-bator-ksiazkiewicz": {
+   "id": "sophie-bator-ksiazkiewicz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sophie (Bator) Ksiazkiewicz",
+   "branch": "hort",
+   "relation": "Emily Bator Orwat's sister",
+   "note": "b. 18 Apr 1905, Bagienica, Poland · d. 27 Sep 1993, Berwyn, Illinois",
+   "prob": false,
+   "facts": [
+    [
+     "Emily's sister (S205)",
+     "Named in Emily Orwat's 1975 death notice."
+    ],
+    [
+     "The key record (S305)",
+     "Her 1993 death record names her parents, Mathias Bator and Maria Ciombor, and gives the same birth date as her baptism at Bagienica. That is what proves which Bator family Emily came from."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    75
+   ],
+   "parents": [
+    "mathias-bator",
+    "marianna-ciombor-bator"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Sophie Bator followed her older sister Emily to Cicero, Illinois. Her death record in 1993 is the one that led back to the family's village in Poland.",
+   "linkNotes": [
+    {
+     "parent": "mathias-bator + marianna-ciombor-bator",
+     "rule": "death record and baptism agree on date and parents, 2026-12-28",
+     "from": "S305",
      "added": "2026-12-28"
     }
    ]
@@ -17834,6 +18287,51 @@
    ],
    "url": null,
    "num": 303
+  },
+  "S304": {
+   "person": "George (Wojciech) Orwat's marriage, death and father: Frank Orwat, in Chicago by 1900",
+   "relatedPerson": "George Orwat; Frank Orwat; Anna Orwat; Emily (Bator) Orwat; Estelle (Orwat) Horton Sykes",
+   "clue": "George's birth name was Wojciech: the Cook County marriage index has Wojciech Orwat, 23, and Emily 'Vator' (Bator), 19, and their first child's 1914 birth record names Wojciech Orwat and Emilia Bator, both born in Galicia, Austria. On Raymond's 1921 record he is Albert, and in every census George; Albert and George were common English stand-ins for Wojciech. The 1920 census of Cicero puts Frank Orwat, 54, born Poland, in George's household as his father. In 1900 Frank (born May 1865, Austrian Poland), wife Annie and sons George (14), John (5) and Joseph (3) were in Chicago; George had come from Poland as a child in the mid-1890s and his brothers were born in Illinois. Anna Orwat died in Chicago on 17 December 1902, aged 39. A Franciszek Orwat, 35, later married Maryanna Pacanowska, 25, in Cook County; their children include John Stanislaus (baptized November 1904) and Joseph Frank (1908-1969). George died in Chicago on 24 February 1955, a railroad car inspector living in Cicero, with a birth date of 1 May 1887.",
+   "type": "Marriage, birth and death records; 1900, 1920 and 1930 censuses (indexes read)",
+   "citation": "Marriage https://www.familysearch.org/ark:/61903/1:1:N7CG-RVH ; 1914 birth https://www.familysearch.org/ark:/61903/1:1:NQ17-2J7 ; 1921 birth https://www.familysearch.org/ark:/61903/1:1:N73V-9P8 ; 1900 census https://www.familysearch.org/ark:/61903/1:1:MS3T-MFL ; 1920 census https://www.familysearch.org/ark:/61903/1:1:MJWH-HXS ; 1930 census https://www.familysearch.org/ark:/61903/1:1:XS5B-YYZ ; Anna's death https://www.familysearch.org/ark:/61903/1:1:Q2MQ-HDQL ; Frank's second marriage https://www.familysearch.org/ark:/61903/1:1:N7DS-X6D ; George's death https://www.familysearch.org/ark:/61903/1:1:QVRN-FB1S . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Frank as George's father is stated in the 1920 census. That the 1900 family is the same one is probable (names, ages and origin agree; George's age wanders between records, born 1886 to 1891, and so does the arrival year, 1894 to 1896). Frank's second marriage is probable. LEAD, not used: a Franciszek Orwat was baptized at Dabrowa Tarnowska on 16 July 1865, son of Michael and Anna, https://www.familysearch.org/ark:/61903/1:1:6VQ2-G7J9 , in the same district as the Bators; no baptism of a Wojciech Orwat, 1885-1890, turned up in the index.",
+   "personRefs": [
+    "george-orwat",
+    "frank-orwat",
+    "anna-orwat",
+    "emily-orwat",
+    "estelle-horton",
+    "john-orwat-1895",
+    "joseph-orwat-1897"
+   ],
+   "url": null,
+   "num": 304
+  },
+  "S305": {
+   "person": "Emily (Bator) Orwat's parents and grandparents: the Bators and Ciombors of Bagienica, near Dabrowa Tarnowska",
+   "relatedPerson": "Emily (Bator) Orwat; Mathias Bator; Marianna Ciombor; Sophie (Bator) Ksiazkiewicz; Adam Bator; Marianna Chrzaszcz; Walenty Ciombor; Anna Wajda",
+   "clue": "Emilia Bator was born on 23 December 1892 and baptized the next day at Bagienica, Dabrowa Tarnowska parish, daughter of Mathias (Maciej) Bator and Marianna Ciombor, house 104. Two records tie that family to Cicero. Emily's 1975 death notice calls her the sister of Sophie Ksiazkiewicz (S205). Sophia Ksiazkiewicz of Cicero, born in Poland on 18 April 1905, died at Berwyn on 27 September 1993, and her death record names her parents Mathias Bator and Maria Ciombor. Sophia Bator's baptism at Bagienica gives the same birth date, 18 April 1905, and the same parents. Mathias and Marianna's own marriage record, about 1891, gives him as 29, son of Adam and Marianna Chrzaszcz, and her as 21, daughter of Valentine (Walenty) and Anna Wajda. Marianna's baptism is there too: born 4 January 1870, daughter of Valentine Ciombor and Anna Wajda.",
+   "type": "Roman Catholic parish registers, Tarnow diocese; Cook County death record (indexes read)",
+   "citation": "Emilia's baptism https://www.familysearch.org/ark:/61903/1:1:6VQV-T76J and https://www.familysearch.org/ark:/61903/1:1:X5M5-JLC ; Sophia's death https://www.familysearch.org/ark:/61903/1:1:Q2MV-Y7ZM ; Sophia's baptism https://www.familysearch.org/ark:/61903/1:1:6VQV-BZFF ; parents' marriage https://www.familysearch.org/ark:/61903/1:1:6VQJ-348S ; Marianna's baptism https://www.familysearch.org/ark:/61903/1:1:6VQ2-8BZH . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The surname is spelled Ciombor, Ciobor and Ciabor in the registers. Emily's ages in the American censuses (born 1893-1898) run younger than the baptism; her grave says 1892. Other children of the couple in the registers: Jozef (1895), Wiktoria (1899), Stanislaw (1907) and Stefania (1911).",
+   "personRefs": [
+    "emily-orwat",
+    "mathias-bator",
+    "marianna-ciombor-bator",
+    "sophie-bator-ksiazkiewicz",
+    "adam-bator",
+    "marianna-chrzaszcz-bator",
+    "walenty-ciombor",
+    "anna-wajda-ciombor"
+   ],
+   "url": null,
+   "num": 305
   }
  },
  "businesses": {
@@ -19281,6 +19779,32 @@
     "john-staus"
    ],
    "summary": "Records read on FamilySearch tonight name the parents of five people on Jessica's Lindsey line. Helen Chandler's were Elbert Edwin Chandler and Minnie Ingrum, both from Cass County, Missouri, and their own parents are named too (S300, S301). William Albert Lindsey's were Robert Lindsey and Harriette Dawson, and his wife Anna Eliza Morrison's were Alexander Morrison and Margaret McKay, both born in Scotland (S299).\n\nThe Bernards turn out to be Swedish: Edgar, born in St. Paul in 1892, was the son of Swen Bernard and Hilda Julin (S302). His wife Alma's father, Gustave Ohlsson, was also Swedish; her mother Cora Staus was half German and half Norwegian (S303). Their daughter Jeanne died in 1993 as Jeanne Jacoby.\n\nEach record names its own people clearly. The line as a whole stays probable, because Jessica's link runs through her grandmother Dianne."
+  },
+  "75": {
+   "number": 75,
+   "date": "2026-12-28",
+   "title": "Estelle's family traced to a village in Poland",
+   "sourceRefs": [
+    "S304",
+    "S305"
+   ],
+   "personRefs": [
+    "estelle-horton",
+    "george-orwat",
+    "emily-orwat",
+    "frank-orwat",
+    "anna-orwat",
+    "john-orwat-1895",
+    "joseph-orwat-1897",
+    "mathias-bator",
+    "marianna-ciombor-bator",
+    "sophie-bator-ksiazkiewicz",
+    "adam-bator",
+    "marianna-chrzaszcz-bator",
+    "walenty-ciombor",
+    "anna-wajda-ciombor"
+   ],
+   "summary": "Estelle Orwat's mother Emily came from Bagienica, a village near Dabrowa Tarnowska in southern Poland. The proof runs through Emily's sister Sophie: Emily's 1975 death notice names her, Sophie's 1993 death record names their parents, and the parish register at Bagienica has both girls' baptisms with the same parents, Mathias Bator and Marianna Ciombor. The registers go back one more generation, to Adam Bator and Marianna Chrzaszcz and to Walenty Ciombor and Anna Wajda (S305).\n\nEstelle's father George was born Wojciech Orwat. The 1920 census has his father Frank living with him in Cicero, and the 1900 census shows the family in Chicago with his mother Anna, who died in 1902 (S304).\n\nStill open: Anna Orwat's maiden name and the Orwats' own village."
   }
  }
 }
