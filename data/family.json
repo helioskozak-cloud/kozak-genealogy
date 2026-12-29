@@ -20179,13 +20179,18 @@
     [
      "Married twice (S343)",
      "Margaret Looney in 1796, then Nancy Brown in 1808."
+    ],
+    [
+     "Land (S437)",
+     "80 acres in Lafayette County, divided among his children by the court in 1837."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    120
    ],
    "parents": [
     "john-rice-1740",
@@ -20406,19 +20411,24 @@
    "name": "John Ingrum",
    "branch": "hort",
    "relation": "John Ingrum's father",
-   "note": "b. 1795 · d. 1846, Lexington, Missouri",
+   "note": "b. 1795 · d. between Oct and Dec 1845, Lafayette County, Missouri",
    "prob": true,
    "facts": [
     [
      "Buried (S343)",
      "Machpelah Cemetery, Lexington."
+    ],
+    [
+     "His will (S437)",
+     "Made 16 October 1845 and proved 8 December 1845. It names Prudence and nine children."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    120
    ],
    "parents": [],
    "sameAs": null,
@@ -20442,13 +20452,18 @@
     [
      "Newspaper (S343)",
      "The Lexington Intelligencer called her well known and highly respected."
+    ],
+    [
+     "Named as an heir (S437)",
+     "She and her husband shared in Dangerfield Rice's land in 1837."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    120
    ],
    "parents": [
     "dangerfield-rice",
@@ -20480,12 +20495,20 @@
    "prob": true,
    "facts": [
     [
-     "Wives (S343)",
-     "Margaret Miller and Catherine Carson are both named; which was Jane's mother is disputed."
-    ],
-    [
      "Cooper County (S364)",
      "One of the first settlers at New Lebanon, Missouri. Father of the Rev. Robert Sloan."
+    ],
+    [
+     "Wives (S438)",
+     "Agnes Dobson, married 1790, is the likely mother of Jane. Memorials also name Margaret Miller and Catherine Carson."
+    ],
+    [
+     "Soldier (S438)",
+     "A private in Robert Cluggage's Pennsylvania company in the Revolution, by the national list of proven soldiers."
+    ],
+    [
+     "Birth (S438)",
+     "Another account says Belfast, Ireland, 2 February 1760."
     ]
    ],
    "confirm": null,
@@ -20493,11 +20516,14 @@
    "childGroupInfo": null,
    "partRefs": [
     84,
-    93
+    93,
+    120
    ],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "agnes-dobson-sloan"
+   ],
    "summary": "Alexander Sloan was born in Pennsylvania and died in Missouri at 81.",
    "linkNotes": []
   },
@@ -20573,10 +20599,12 @@
    "childGroupInfo": null,
    "partRefs": [
     84,
-    93
+    93,
+    120
    ],
    "parents": [
-    "alexander-sloan-1765"
+    "alexander-sloan-1765",
+    "agnes-dobson-sloan"
    ],
    "sameAs": null,
    "spouses": [
@@ -20589,6 +20617,12 @@
      "rule": "linked memorials; probable",
      "from": "S343",
      "added": "2026-12-28"
+    },
+    {
+     "parent": "agnes-dobson-sloan",
+     "rule": "Named in lineage papers; married two years before the birth; probable",
+     "from": "S438",
+     "added": "2026-12-29"
     }
    ]
   },
@@ -35624,6 +35658,91 @@
    "spouses": [],
    "summary": "This Adam is the earliest Armstrong that Neil Armstrong's biographer could name.",
    "linkNotes": []
+  },
+  "agnes-dobson-sloan": {
+   "id": "agnes-dobson-sloan",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Agnes (Dobson) Sloan",
+   "branch": "hort",
+   "relation": "Jane Sloan Burney's probable mother",
+   "note": "b. about 1774, Virginia · m. 1790, Lincoln County, Kentucky · d. about 1845, Missouri",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    120
+   ],
+   "parents": [
+    "robert-dobson-ky",
+    "mary-dobson-ky"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "alexander-sloan-1765"
+   ],
+   "summary": "Agnes Dobson married Alexander Sloan in Kentucky in 1790 and died in Missouri.",
+   "linkNotes": [
+    {
+     "parent": "robert-dobson-ky + mary-dobson-ky",
+     "rule": "Named with the bride in the marriage index; probable",
+     "from": "S438",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "robert-dobson-ky": {
+   "id": "robert-dobson-ky",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Dobson",
+   "branch": "hort",
+   "relation": "Agnes Dobson Sloan's probable father",
+   "note": "of Lincoln County, Kentucky, 1790",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    120
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-dobson-ky"
+   ],
+   "summary": "Robert Dobson is named with his daughter Agnes in her marriage record.",
+   "linkNotes": []
+  },
+  "mary-dobson-ky": {
+   "id": "mary-dobson-ky",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Dobson",
+   "branch": "hort",
+   "relation": "Agnes Dobson Sloan's probable mother",
+   "note": "of Lincoln County, Kentucky, 1790",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    120
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-dobson-ky"
+   ],
+   "summary": "Mary Dobson is named with Agnes in the marriage record.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -41473,7 +41592,7 @@
    "date": "2026-12-28",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "Phebe's unusual full name matches a daughter's marriage record, so the couple is a strong match, though Minnie is not among the linked children. The 1880 census says John's parents were born in Tennessee, and Prudence was. Earlier generations rest on contributors' links and are probable. Which wife of Alexander Sloan was Jane's mother is disputed.",
+   "notes": "Phebe's unusual full name matches a daughter's marriage record, so the couple is a strong match, though Minnie is not among the linked children. The 1880 census says John's parents were born in Tennessee, and Prudence was. Earlier generations rest on contributors' links and are probable. Which wife of Alexander Sloan was Jane's mother was unclear until his 1790 marriage to Agnes Dobson was found (S438).",
    "personRefs": [
     "john-ingrum",
     "phoebe-burney-ingrum",
@@ -43590,6 +43709,46 @@
    ],
    "url": null,
    "num": 436
+  },
+  "S437": {
+   "person": "John Ingrum's will and the Rice land case, Lafayette County, Missouri",
+   "relatedPerson": "John Ingrum; Prudence Rice; Dangerfield Rice; Pleasant Rice; Mary Grant; Melissa Gilleland; Sally Brown; James P. Rice; John M. Rice; Hugh F. Rice; Nancy Helen Rice; Anna Whitehead; Martha Hall",
+   "clue": "John Ingram, as the county wrote it, made his will on 16 October 1845, and it was proved on 8 December 1845. He named his wife Prudence and nine children, among them John and Sarah E. In April 1837 the county court had divided 80 acres that belonged to Dangerfield Rice, deceased. John Ingram and Prudence, his wife, shared in it as one of the heirs, with Pleasant Rice, Mary Grant, Melissa Gilleland, Sally Brown, Anna Whitehead, James, John and Hugh Rice, Nancy Helen Rice and one or two more.",
+   "type": "Will abstract and county court record",
+   "citation": "Will, 1845: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSS6-49HX-Z . Rice partition, 11 April 1837: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLK-6CJM . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The will was proved in December 1845, so the 1846 death date on his memorial is wrong. The son John, born in 1839, matches Phebe Burney's husband.",
+   "personRefs": [
+    "john-ingrum-1795",
+    "prudence-rice-ingrum",
+    "john-ingrum",
+    "dangerfield-rice"
+   ],
+   "url": null,
+   "num": 437
+  },
+  "S438": {
+   "person": "Alexander Sloan and Agnes Dobson, married 1790 in Kentucky",
+   "relatedPerson": "Alexander Sloan; Agnes Dobson; Jane Sloan Burney; Robert Dobson; Mary Dobson; James Cunningham Burney",
+   "clue": "The marriage index of Lincoln County, Kentucky, lists Alexander Sloan to Agnes Dobson in 1790. A second index entry names Robert and Mary Dobson with the bride. Papers filed by two descendants of James Cunningham Burney say Jane Sloan, born 3 March 1792, was their child. They say Alexander was born in Belfast, Ireland, on 2 February 1760, that Agnes was born on 6 June 1774 in Virginia, and that both died in Lafayette County, Missouri, about 1844 and 1845. The national list of proven Revolutionary soldiers has the same man, a private in Robert Cluggage's company of Pennsylvania troops, with Agnes as his wife and Jane as his child.",
+   "type": "Marriage index, lineage papers and a published list of soldiers",
+   "citation": "Marriage: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PK-N9YR-J and https://www.familysearch.org/ark:/61903/1:1:QG1D-5WS3 . Lineage papers: https://www.familysearch.org/ark:/61903/3:1:3QHV-13R2-ZSJP and https://www.familysearch.org/ark:/61903/3:1:3QHV-13R2-7F9J . Soldier list: https://www.familysearch.org/ark:/61903/3:1:3QHV-L3JS-QDFK . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The memorials name other wives, Margaret Miller and Catherine Carson, and give a different birth, 13 March 1765 in Pennsylvania, and death, 13 December 1846. Two men named Alexander Sloan may have been mixed together. Agnes Dobson is the best supported mother for Jane because the marriage came two years before her birth.",
+   "personRefs": [
+    "alexander-sloan-1765",
+    "jane-sloan-burney",
+    "james-cunningham-burney",
+    "agnes-dobson-sloan",
+    "robert-dobson-ky",
+    "mary-dobson-ky"
+   ],
+   "url": null,
+   "num": 438
   }
  },
  "businesses": {
@@ -46366,6 +46525,26 @@
     "robert-morrison-lindsey"
    ],
    "summary": "Jessica's probable ancestor Abraham Armstrong was born on Muddy Creek, Pennsylvania, when it was still wilderness. Court papers of 1848 name his daughter Alice and her husband Isaac Chandler (S433), and portraits of Abraham and his wife survive (S434). His parents, John Armstrong and Mary Kennedy, lived in a log cabin called Fort Armstrong (S435). They were also Neil Armstrong's ancestors, through Abraham's brother John (S436). That would make Jessica's probable great-grandfather Robert Lindsey and the astronaut fifth cousins."
+  },
+  "120": {
+   "number": 120,
+   "date": "2026-12-29",
+   "title": "Wills and weddings on Jessica's Missouri lines",
+   "sourceRefs": [
+    "S437",
+    "S438"
+   ],
+   "personRefs": [
+    "john-ingrum-1795",
+    "prudence-rice-ingrum",
+    "dangerfield-rice",
+    "jane-sloan-burney",
+    "alexander-sloan-1765",
+    "agnes-dobson-sloan",
+    "robert-dobson-ky",
+    "mary-dobson-ky"
+   ],
+   "summary": "John Ingrum's 1845 will and a court case over Dangerfield Rice's land prove two steps that had rested on gravestone pages (S437). Jane Sloan's mother was probably Agnes Dobson, who married Alexander Sloan in Kentucky in 1790. Alexander is on the list of proven soldiers of the Revolution (S438)."
   }
  }
 }
