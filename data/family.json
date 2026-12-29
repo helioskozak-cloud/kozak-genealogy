@@ -11414,7 +11414,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    73
+    73,
+    108
    ],
    "parents": [
     "william-albert-lindsey",
@@ -11660,6 +11661,10 @@
     [
      "Parents (S299)",
      "Alexander Morrison and Margaret McKay, on her 1943 Los Angeles death record."
+    ],
+    [
+     "Childhood, probable (S408)",
+     "She grew up at Port Burwell, Ontario, on Lake Erie, with at least five brothers and sisters."
     ]
    ],
    "confirm": null,
@@ -11667,7 +11672,8 @@
    "childGroupInfo": null,
    "partRefs": [
     73,
-    74
+    74,
+    108
    ],
    "parents": [
     "alexander-morrison-on",
@@ -12856,7 +12862,7 @@
    "name": "Alexander Morrison",
    "branch": "hort",
    "relation": "Anna Eliza Morrison's father; Jessica's probable 4th-great-grandfather",
-   "note": "born Scotland · Canada, 1857",
+   "note": "b. 28 Jun 1811, Scotland · d. 20 Feb 1892, Port Burwell, Ontario",
    "prob": true,
    "facts": [
     [
@@ -12866,20 +12872,25 @@
     [
      "A possible marriage (S299)",
      "Ontario's marriage records include an Alexander Morrison and a Margaret McKay; not proven to be this couple."
+    ],
+    [
+     "Port Burwell, probable (S408)",
+     "In 1871 he and Margaret had six children at home, Anna, 14, among them. He is buried at Trinity Anglican Cemetery."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    108
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "margaret-mckay-morrison"
    ],
-   "summary": "Alexander Morrison, born in Scotland, was in Canada by 1857, when his daughter Anna Eliza was born.",
+   "summary": "Alexander Morrison came from Scotland to Port Burwell, a harbor village on Lake Erie in Ontario, and raised a large family there.",
    "linkNotes": []
   },
   "margaret-mckay-morrison": {
@@ -12890,26 +12901,31 @@
    "name": "Margaret (McKay) Morrison",
    "branch": "hort",
    "relation": "Anna Eliza Morrison's mother; Jessica's probable 4th-great-grandmother",
-   "note": "born Scotland · Canada, 1857",
+   "note": "b. 23 Nov 1823, Scotland · d. 24 Dec 1891, Port Burwell, Ontario",
    "prob": true,
    "facts": [
     [
      "Named as mother (S299)",
      "'Margaret McKay' on Anna Eliza Lindsey's 1943 Los Angeles death record. Her granddaughter Cora McKay Lindsey carried the name."
+    ],
+    [
+     "Port Burwell, probable (S408)",
+     "She died on Christmas Eve 1891. Alexander died eight weeks later."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    74
+    74,
+    108
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "alexander-morrison-on"
    ],
-   "summary": "Margaret McKay, born in Scotland, was the mother of Anna Eliza Morrison. Her surname was passed on to her granddaughter Cora McKay Lindsey.",
+   "summary": "Margaret McKay came from Scotland and raised her family at Port Burwell, Ontario. She and her husband died eight weeks apart.",
    "linkNotes": []
   },
   "william-j-chandler": {
@@ -14674,7 +14690,7 @@
    "name": "Deborah (Bailey) Marble",
    "branch": "other",
    "relation": "Deborah Marble Eaton's mother",
-   "note": "of Stow, Massachusetts",
+   "note": "probably b. 27 Feb 1761, Stow, Massachusetts · m. 30 May 1780",
    "prob": false,
    "facts": [
     [
@@ -14687,15 +14703,26 @@
    "childGroupInfo": null,
    "partRefs": [
     77,
-    80
+    80,
+    107
    ],
-   "parents": [],
+   "parents": [
+    "benoni-bailey",
+    "elizabeth-witt-bailey"
+   ],
    "sameAs": null,
    "spouses": [
     "oliver-marble-stow"
    ],
-   "summary": "Deborah Bailey married Oliver Marble of Stow.",
-   "linkNotes": []
+   "summary": "Deborah Bailey married Oliver Marble of Stow in 1780. She was probably the eldest daughter of Benoni Bailey and Elizabeth Witt.",
+   "linkNotes": [
+    {
+     "parent": "benoni-bailey + elizabeth-witt-bailey",
+     "rule": "The only Deborah Bailey of the right age in Stow",
+     "from": "S406",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "asa-eaton": {
    "id": "asa-eaton",
@@ -18760,18 +18787,28 @@
     [
      "Chelmsford (S337)",
      "One of the founders of the town."
+    ],
+    [
+     "His stone (S405)",
+     "The original slate marker at Chelmsford survives, set into a granite memorial in 1909."
+    ],
+    [
+     "Two lines (S405)",
+     "His daughter Jane married Robert Proctor, so Addie Spaulding Cook descends from him through both her Spaulding and her Swift grandparents."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    82
+    82,
+    107
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
-    "elizabeth-hildreth-wife"
+    "elizabeth-hildreth-wife",
+    "sarah-hildreth"
    ],
    "summary": "Richard Hildreth was an early settler who helped found Chelmsford, Massachusetts.",
    "linkNotes": []
@@ -24289,7 +24326,7 @@
    "name": "Caleb Rand",
    "branch": "other",
    "relation": "Elizabeth Rand Eaton's father",
-   "note": "b. Charlestown, Massachusetts · d. before 1780, Cornwallis, Nova Scotia",
+   "note": "b. 10 Jan 1730, Charlestown, Massachusetts · d. before 1780, Cornwallis, Nova Scotia",
    "prob": false,
    "facts": [
     [
@@ -24301,15 +24338,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    109
    ],
-   "parents": [],
+   "parents": [
+    "caleb-rand-1703",
+    "katherine-kettell-rand"
+   ],
    "sameAs": null,
    "spouses": [
     "mary-mayhew-rand"
    ],
    "summary": "Caleb Rand was one of three brothers who took up grants at Cornwallis.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "caleb-rand-1703 + katherine-kettell-rand",
+     "rule": "Named as parents in the Kings County history",
+     "from": "S409",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "mary-mayhew-rand": {
    "id": "mary-mayhew-rand",
@@ -25574,15 +25622,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    96
+    96,
+    109
    ],
-   "parents": [],
+   "parents": [
+    "bernard-capen",
+    "joan-purchase-capen"
+   ],
    "sameAs": null,
    "spouses": [
     "william-rockwell-dorchester"
    ],
    "summary": "Susanna Capen was widowed in 1640 and married Matthew Grant, the founder of President Grant's family.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "bernard-capen + joan-purchase-capen",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S409",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "samuel-rockwell-1631": {
    "id": "samuel-rockwell-1631",
@@ -26329,7 +26388,7 @@
    "name": "Mary (Howe) Barnes",
    "branch": "other",
    "relation": "Mother of Lydia Barnes Gilbert and Martha Barnes Gilbert",
-   "note": "m. 1685, Marlborough, Massachusetts",
+   "note": "b. 2 Mar 1665 · m. 14 Apr 1685, Marlborough, Massachusetts",
    "prob": false,
    "facts": [
     [
@@ -26343,13 +26402,23 @@
    "partRefs": [
     96
    ],
-   "parents": [],
+   "parents": [
+    "samuel-howe-1642",
+    "martha-bent-howe"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-barnes-1662"
    ],
    "summary": "Two of Mary's daughters married into the Gilbert family.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "samuel-howe-1642 + martha-bent-howe",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S407",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "martha-barnes-gilbert": {
    "id": "martha-barnes-gilbert",
@@ -28902,10 +28971,14 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    109
+   ],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "joan-purchase-capen"
+   ],
    "summary": "Bernard Capen came from Dorchester in England to Dorchester in Massachusetts and died in 1638. His gravestone is thought to be the oldest in New England.",
    "linkNotes": []
   },
@@ -28917,31 +28990,44 @@
    "name": "Elizabeth (Capen) Swift",
    "branch": "other",
    "relation": "Addie Spaulding Cook's 7th-great-grandmother",
-   "note": "of Dorchester, Massachusetts · living 1636",
+   "note": "m. 18 Oct 1634, Dorchester, England · d. 26 Jan 1677/8, Dorchester, Massachusetts",
    "prob": true,
    "facts": [
     [
      "Her surname, probably (S399)",
      "Thomas Swift's will calls John Capen his brother-in-law, and Capen wrote of his 'sister Swift'."
+    ],
+    [
+     "Sister of Dorothy Upsall (S409)",
+     "Dorothy's will names her sister Elizabeth Swift, which settles that she was a Capen."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    109
+   ],
    "parents": [
-    "bernard-capen"
+    "bernard-capen",
+    "joan-purchase-capen"
    ],
    "sameAs": null,
    "spouses": [
     "thomas-swift-dorchester"
    ],
-   "summary": "Elizabeth was the wife of Thomas Swift of Dorchester and very probably the daughter of Bernard Capen.",
+   "summary": "Elizabeth Capen married Thomas Swift at Dorchester, England, in 1634 and sailed to the new Dorchester with him.",
    "linkNotes": [
     {
      "parent": "bernard-capen",
      "rule": "Inferred from a will and a letter",
      "from": "S399",
+     "added": "2026-12-29"
+    },
+    {
+     "parent": "joan-purchase-capen",
+     "rule": "Published genealogy",
+     "from": "S409",
      "added": "2026-12-29"
     }
    ]
@@ -29105,20 +29191,30 @@
    "name": "Abigail (Blake) Swift",
    "branch": "other",
    "relation": "Addie Spaulding Cook's 5th-great-grandmother",
-   "note": "m. 31 Dec 1695 · d. 19 Mar 1737/8",
+   "note": "b. 10 Nov 1663, Boston · m. 31 Dec 1695 · d. 19 Mar 1737/8",
    "prob": true,
    "facts": [],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "edward-blake",
+    "patience-pope-blake"
+   ],
    "sameAs": null,
    "spouses": [
     "obadiah-swift-1670"
    ],
    "summary": "Abigail Blake married Obadiah Swift on the last day of 1695.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "edward-blake + patience-pope-blake",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S403",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "james-swift-1696": {
    "id": "james-swift-1696",
@@ -29405,13 +29501,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "eleazer-dowse",
+    "mary-edmands-dowse"
+   ],
    "sameAs": null,
    "spouses": [
     "barnabas-davis-1692"
    ],
    "summary": "Elizabeth Dowse was the daughter of Captain Eleazer Dowse of Charlestown. She married Barnabas Davis, a shipwright.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "eleazer-dowse + mary-edmands-dowse",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S404",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "barnabas-davis-1719": {
    "id": "barnabas-davis-1719",
@@ -29651,7 +29757,7 @@
    "name": "Ralph Sprague",
    "branch": "other",
    "relation": "Addie Spaulding Cook's 7th-great-grandfather",
-   "note": "b. about 1603, Upwey, Dorset, England · Charlestown and Malden, Massachusetts",
+   "note": "b. about 1603, Upwey, Dorset, England · d. Nov 1650, Malden, Massachusetts",
    "prob": true,
    "facts": [
     [
@@ -29667,13 +29773,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    106
+    106,
+    107
    ],
-   "parents": [],
+   "parents": [
+    "edward-sprague-upwey"
+   ],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "joan-corbin-sprague"
+   ],
    "summary": "Ralph Sprague came to New England with two brothers about 1628, two years before Boston was founded. Their father had run a cloth mill at Upwey in Dorset.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "edward-sprague-upwey",
+     "rule": "Father's will and a published genealogy",
+     "from": "S404",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "samuel-sprague-1632": {
    "id": "samuel-sprague-1632",
@@ -29683,7 +29801,7 @@
    "name": "Lieutenant Samuel Sprague",
    "branch": "other",
    "relation": "Addie Spaulding Cook's 6th-great-grandfather",
-   "note": "b. about 1631 · d. 3 Oct 1696, Malden, Massachusetts",
+   "note": "bp. 3 Jun 1632, Boston · d. 3 Oct 1696, Malden, Massachusetts",
    "prob": true,
    "facts": [
     [
@@ -29696,7 +29814,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [
-    "ralph-sprague"
+    "ralph-sprague",
+    "joan-corbin-sprague"
    ],
    "sameAs": null,
    "spouses": [
@@ -29708,6 +29827,12 @@
      "parent": "ralph-sprague",
      "rule": "Named as parents in a published genealogy",
      "from": "S400",
+     "added": "2026-12-29"
+    },
+    {
+     "parent": "joan-corbin-sprague",
+     "rule": "Published genealogy",
+     "from": "S404",
      "added": "2026-12-29"
     }
    ]
@@ -29967,7 +30092,7 @@
    "name": "Jane (Hildreth) Proctor",
    "branch": "other",
    "relation": "Addie Spaulding Cook's 5th-great-grandmother",
-   "note": "m. 31 Dec 1645",
+   "note": "b. about 1628, probably England · d. 28 Apr 1697, Chelmsford",
    "prob": true,
    "facts": [
     [
@@ -29979,13 +30104,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "richard-hildreth",
+    "sarah-hildreth"
+   ],
    "sameAs": null,
    "spouses": [
     "robert-proctor"
    ],
    "summary": "Jane Hildreth was the eldest daughter of Richard Hildreth, one of the first settlers of Chelmsford.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "richard-hildreth + sarah-hildreth",
+     "rule": "Named as parents in a published family history",
+     "from": "S405",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "john-proctor-1663": {
    "id": "john-proctor-1663",
@@ -30225,6 +30360,1257 @@
      "parent": "benjamin-proctor-1738 + rachel-pierce-proctor",
      "rule": "Named as parents in a published genealogy",
      "from": "S401",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "william-blake-1594": {
+   "id": "william-blake-1594",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Blake",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 7th-great-grandfather",
+   "note": "bp. 10 Jul 1594, Pitminster, Somerset, England · Dorchester, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Springfield (S403)",
+     "He was one of eight men who signed the town's founding agreement on 14 May 1636."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "agnes-band-blake"
+   ],
+   "summary": "William Blake came from Somerset about 1636. He helped found Springfield, Massachusetts, then settled at Dorchester.",
+   "linkNotes": []
+  },
+  "agnes-band-blake": {
+   "id": "agnes-band-blake",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Agnes (Band) Blake",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 7th-great-grandmother",
+   "note": "m. 23 Sep 1617, Pitminster, Somerset, England",
+   "prob": true,
+   "facts": [
+    [
+     "Widow (S403)",
+     "She was the widow Band when she married. She may have been born Agnes Thorne, baptized at Pitminster in 1594."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-blake-1594"
+   ],
+   "summary": "Agnes was a widow when she married William Blake in Somerset in 1617. They crossed the ocean with five children.",
+   "linkNotes": []
+  },
+  "edward-blake": {
+   "id": "edward-blake",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward Blake",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandfather",
+   "note": "probably b. England · d. 3 Sep 1692, Milton, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S403)",
+     "Cooper in Boston; approved to sell beer in 1669."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107
+   ],
+   "parents": [
+    "william-blake-1594",
+    "agnes-band-blake"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "patience-pope-blake"
+   ],
+   "summary": "Edward Blake made barrels and kept a public house in Boston, then moved to Milton, where he helped found the church.",
+   "linkNotes": [
+    {
+     "parent": "william-blake-1594 + agnes-band-blake",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S403",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "patience-pope-blake": {
+   "id": "patience-pope-blake",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Patience (Pope) Blake",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandmother",
+   "note": "d. 11 Aug 1690",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S403)",
+     "John and Jane Pope of Dorchester."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "edward-blake"
+   ],
+   "summary": "Patience Pope of Dorchester married Edward Blake and had nine children.",
+   "linkNotes": []
+  },
+  "robert-rand": {
+   "id": "robert-rand",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Rand",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 7th-great-grandfather",
+   "note": "at Charlestown, Massachusetts, about 1635 · d. about 1639",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    109
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "alice-sharp-rand"
+   ],
+   "summary": "Robert Rand came to Charlestown, Massachusetts, about 1635 and died within a few years.",
+   "linkNotes": []
+  },
+  "alice-sharp-rand": {
+   "id": "alice-sharp-rand",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alice (Sharp) Rand",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 7th-great-grandmother",
+   "note": "b. about 1594, England · d. 1691, Charlestown, aged 97",
+   "prob": true,
+   "facts": [
+    [
+     "Father (S404)",
+     "Nicholas Sharp. Her sister Mary married Captain Richard Sprague, Ralph's brother."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    109
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-rand"
+   ],
+   "summary": "Alice Sharp Rand was widowed about 1639 and lived on at Charlestown for another fifty years, to 97.",
+   "linkNotes": []
+  },
+  "lawrence-dows": {
+   "id": "lawrence-dows",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lawrence Dows",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandfather",
+   "note": "b. about 1613, England · d. 14 Mar 1692, Charlestown, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S404)",
+     "Carpenter."
+    ],
+    [
+     "Will (S404)",
+     "He left his house to Eleazer because the boy was 'like to have no Trade' and had been helpful and dutiful."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margery-rand-dows"
+   ],
+   "summary": "Lawrence Dows was a carpenter who came to Boston by 1642 and settled at Charlestown.",
+   "linkNotes": []
+  },
+  "margery-rand-dows": {
+   "id": "margery-rand-dows",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margery (Rand) Dows",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandmother",
+   "note": "b. about 1625, England · d. 12 Apr 1714, Charlestown",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107,
+    109
+   ],
+   "parents": [
+    "robert-rand",
+    "alice-sharp-rand"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "lawrence-dows"
+   ],
+   "summary": "Margery Rand came from England as a child and married Lawrence Dows, a Charlestown carpenter.",
+   "linkNotes": [
+    {
+     "parent": "robert-rand + alice-sharp-rand",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S404",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "eleazer-dowse": {
+   "id": "eleazer-dowse",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Captain Eleazer Dowse",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 5th-great-grandfather",
+   "note": "of Charlestown, Massachusetts · d. 21 Jul 1725",
+   "prob": true,
+   "facts": [
+    [
+     "Town duty (S404)",
+     "In 1708 he was chosen to renew the boundary marks between Boston and Charlestown."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "lawrence-dows",
+    "margery-rand-dows"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-edmands-dowse"
+   ],
+   "summary": "Eleazer Dowse inherited his father's house at Charlestown for being the most helpful son.",
+   "linkNotes": [
+    {
+     "parent": "lawrence-dows + margery-rand-dows",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S404",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "edward-sprague-upwey": {
+   "id": "edward-sprague-upwey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward Sprague",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 8th-great-grandfather",
+   "note": "of Upwey, Dorset, England · d. 1614",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S404)",
+     "Fuller. His will left ten shillings to the poor of the village and ten to the church."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Edward Sprague fulled cloth at Upwey in Dorset. Three of his sons were among the first settlers of Massachusetts.",
+   "linkNotes": []
+  },
+  "joan-corbin-sprague": {
+   "id": "joan-corbin-sprague",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joan (Corbin) Sprague",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 7th-great-grandmother",
+   "note": "in New England by 1629",
+   "prob": true,
+   "facts": [
+    [
+     "Second husband (S404)",
+     "Edward Converse, after Ralph died in 1650."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ralph-sprague"
+   ],
+   "summary": "Joan Corbin came to Massachusetts with Ralph Sprague and two small sons before Boston was founded.",
+   "linkNotes": []
+  },
+  "mary-sprague-edmands": {
+   "id": "mary-sprague-edmands",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Sprague) Edmands",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandmother",
+   "note": "bp. 14 Sep 1634, Charlestown, Massachusetts · d. 26 Nov 1717",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107
+   ],
+   "parents": [
+    "ralph-sprague",
+    "joan-corbin-sprague"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "daniel-edmands"
+   ],
+   "summary": "Mary Sprague was born at Charlestown when the town was five years old. Her brother Samuel is also an ancestor, so this family appears twice.",
+   "linkNotes": [
+    {
+     "parent": "ralph-sprague + joan-corbin-sprague",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S404",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "walter-edmands": {
+   "id": "walter-edmands",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Walter Edmands",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 7th-great-grandfather",
+   "note": "at Concord, Massachusetts, 1639 · d. 13 Jul 1667, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S404)",
+     "He was apprenticed in England to 'the distilling of strong liquors' and had a still-house at Charlestown."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Walter Edmands learned distilling in England and ran a still-house at Charlestown.",
+   "linkNotes": []
+  },
+  "daniel-edmands": {
+   "id": "daniel-edmands",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Daniel Edmands",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandfather",
+   "note": "b. about 1630 · Charlestown, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S404)",
+     "Felt maker."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "walter-edmands"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-sprague-edmands"
+   ],
+   "summary": "Daniel Edmands made felt at Charlestown.",
+   "linkNotes": [
+    {
+     "parent": "walter-edmands",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S404",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-edmands-dowse": {
+   "id": "mary-edmands-dowse",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Edmands) Dowse",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 5th-great-grandmother",
+   "note": "b. 28 Oct 1673, Charlestown · d. about 1733",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "daniel-edmands",
+    "mary-sprague-edmands"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "eleazer-dowse"
+   ],
+   "summary": "Mary Edmands married Eleazer Dowse of Charlestown in 1693.",
+   "linkNotes": [
+    {
+     "parent": "daniel-edmands + mary-sprague-edmands",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S404",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "sarah-hildreth": {
+   "id": "sarah-hildreth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah Hildreth",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandmother",
+   "note": "d. 1644, Cambridge, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S405)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "richard-hildreth"
+   ],
+   "summary": "Sarah was the first wife of Richard Hildreth. She died at Cambridge, Massachusetts, in 1644.",
+   "linkNotes": []
+  },
+  "william-ward-marlborough": {
+   "id": "william-ward-marlborough",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Ward",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 7th-great-grandfather",
+   "note": "father of Hannah (Ward) Howe",
+   "prob": true,
+   "facts": [
+    [
+     "Named in (S407)",
+     "The 1657 Watertown marriage of his daughter Hannah."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-ward-marlborough"
+   ],
+   "summary": "William Ward and his wife Elizabeth were the parents of Hannah, who married Abraham Howe in 1657.",
+   "linkNotes": []
+  },
+  "elizabeth-ward-marlborough": {
+   "id": "elizabeth-ward-marlborough",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Ward",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 7th-great-grandmother",
+   "note": "mother of Hannah (Ward) Howe",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S407)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-ward-marlborough"
+   ],
+   "summary": "Elizabeth was the wife of William Ward and mother of Hannah.",
+   "linkNotes": []
+  },
+  "hannah-ward-howe": {
+   "id": "hannah-ward-howe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Ward) Howe",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandmother",
+   "note": "m. 26 Mar 1657, Watertown, Massachusetts",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-ward-marlborough",
+    "elizabeth-ward-marlborough"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abraham-howe-marlborough"
+   ],
+   "summary": "Hannah Ward married Abraham Howe in 1657 and moved with him to the new town of Marlborough.",
+   "linkNotes": [
+    {
+     "parent": "william-ward-marlborough + elizabeth-ward-marlborough",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S407",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "abraham-howe-marlborough": {
+   "id": "abraham-howe-marlborough",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abraham Howe",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandfather",
+   "note": "in Watertown, Massachusetts, 1657 · Marlborough by 1661",
+   "prob": true,
+   "facts": [
+    [
+     "Innkeeper (S407)",
+     "In 1694 commissioners on their way to treat with the Mohawks spent their first night at his inn."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hannah-ward-howe"
+   ],
+   "summary": "Abraham Howe was one of the first owners of land at Marlborough, Massachusetts, and kept an inn there.",
+   "linkNotes": []
+  },
+  "john-howe-marlborough": {
+   "id": "john-howe-marlborough",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Howe",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandfather",
+   "note": "in Sudbury, Massachusetts, by 1639 · first settler of Marlborough, about 1657",
+   "prob": true,
+   "facts": [
+    [
+     "Tavern (S407)",
+     "He kept the first public house in Marlborough."
+    ],
+    [
+     "The pumpkin (S407)",
+     "Asked to settle who owned a pumpkin that grew across a boundary, he cut it in two and gave each man half."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-howe-marlborough"
+   ],
+   "summary": "John Howe was the first English settler of Marlborough, Massachusetts, and its first tavern keeper. He was remembered for settling a quarrel between two Indian neighbors by cutting a pumpkin in half.",
+   "linkNotes": []
+  },
+  "mary-howe-marlborough": {
+   "id": "mary-howe-marlborough",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Howe",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandmother",
+   "note": "of Sudbury and Marlborough, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S407)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-howe-marlborough"
+   ],
+   "summary": "Mary was the wife of John Howe, the first settler of Marlborough.",
+   "linkNotes": []
+  },
+  "eleazer-howe": {
+   "id": "eleazer-howe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Captain Eleazer Howe",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 5th-great-grandfather",
+   "note": "b. 18 Jan 1662, Marlborough, Massachusetts · d. 17 Mar 1737",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-howe-marlborough",
+    "mary-howe-marlborough"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "hannah-howe-howe"
+   ],
+   "summary": "Eleazer Howe, a militia captain, was one of the wealthier men of Marlborough.",
+   "linkNotes": [
+    {
+     "parent": "john-howe-marlborough + mary-howe-marlborough",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S407",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "hannah-howe-howe": {
+   "id": "hannah-howe-howe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Howe) Howe",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 5th-great-grandmother",
+   "note": "b. 9 Nov 1663, Marlborough · d. 24 Jun 1735",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "abraham-howe-marlborough",
+    "hannah-ward-howe"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "eleazer-howe"
+   ],
+   "summary": "Hannah Howe was born a Howe and married a Howe. The two families are not known to be related.",
+   "linkNotes": [
+    {
+     "parent": "abraham-howe-marlborough + hannah-ward-howe",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S407",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "deborah-howe-bailey": {
+   "id": "deborah-howe-bailey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deborah (Howe) Bailey",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 4th-great-grandmother",
+   "note": "b. 6 Jun 1688, Marlborough · d. 17 Mar 1718",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "eleazer-howe",
+    "hannah-howe-howe"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "benjamin-bailey-1682"
+   ],
+   "summary": "Deborah Howe died at 29, three months after her son Benoni was born.",
+   "linkNotes": [
+    {
+     "parent": "eleazer-howe + hannah-howe-howe",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S407",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "benjamin-bailey-1682": {
+   "id": "benjamin-bailey-1682",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benjamin Bailey",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 4th-great-grandfather",
+   "note": "b. about 1682 · d. 1726, Lancaster, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S406)",
+     "He bought large tracts of pine woods to make pitch and turpentine."
+    ],
+    [
+     "Parents, a lead (S406)",
+     "The Bailey genealogy makes him the son of John Bailey and Sarah White of Scituate. Marlborough's printed records put a question mark on it."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "deborah-howe-bailey"
+   ],
+   "summary": "Benjamin Bailey made pitch and turpentine from the pine woods west of Marlborough, Massachusetts. He died at 44.",
+   "linkNotes": []
+  },
+  "benoni-bailey": {
+   "id": "benoni-bailey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benoni Bailey",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 3rd-great-grandfather",
+   "note": "b. 15 Dec 1717, Marlborough, Massachusetts · living 1776",
+   "prob": true,
+   "facts": [
+    [
+     "Revolution (S406)",
+     "On the alarm list of Captain Munroe's company in 1776, in his late fifties."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    107
+   ],
+   "parents": [
+    "benjamin-bailey-1682",
+    "deborah-howe-bailey"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-witt-bailey"
+   ],
+   "summary": "Benoni Bailey lost his mother at three months. He owned land at Bolton and Stow and was on the militia's reserve list in the Revolution.",
+   "linkNotes": [
+    {
+     "parent": "benjamin-bailey-1682 + deborah-howe-bailey",
+     "rule": "Birth record and published genealogy",
+     "from": "S406",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-witt-bailey": {
+   "id": "elizabeth-witt-bailey",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Witt) Bailey",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 3rd-great-grandmother",
+   "note": "m. 6 Mar 1760, Marlborough, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, a lead (S406)",
+     "Perhaps Thomas Witt, whose daughter Elizabeth was baptized at Marlborough on 9 May 1725."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "benoni-bailey"
+   ],
+   "summary": "Elizabeth Witt married Benoni Bailey at Marlborough in 1760. They had three daughters at Stow.",
+   "linkNotes": []
+  },
+  "oliver-purchase": {
+   "id": "oliver-purchase",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Oliver Purchase",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 9th-great-grandfather",
+   "note": "England · late 1500s",
+   "prob": true,
+   "facts": [
+    [
+     "Named in (S409)",
+     "The Capen genealogy, as Joan's father."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Oliver Purchase was the father of Joan, who married Bernard Capen in 1596.",
+   "linkNotes": []
+  },
+  "joan-purchase-capen": {
+   "id": "joan-purchase-capen",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joan (Purchase) Capen",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 8th-great-grandmother",
+   "note": "b. about 1578, England · d. 26 Mar 1653, Dorchester, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S409)",
+     "Bernard Capen, on the Monday of Whitsun week, 1596."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    109
+   ],
+   "parents": [
+    "oliver-purchase"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "bernard-capen"
+   ],
+   "summary": "Joan Purchase married Bernard Capen in 1596 and crossed the ocean with him in old age. She died at Dorchester, Massachusetts, at 75.",
+   "linkNotes": [
+    {
+     "parent": "oliver-purchase",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S409",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "thomas-rand-1627": {
+   "id": "thomas-rand-1627",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Rand",
+   "branch": "other",
+   "relation": "Caleb Rand's great-grandfather",
+   "note": "b. about 1627, England · d. 4 Aug 1683, Charlestown, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S409)",
+     "Shoemaker, and town cowherd in his teens."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    109
+   ],
+   "parents": [
+    "robert-rand",
+    "alice-sharp-rand"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "sarah-edenden-rand"
+   ],
+   "summary": "Thomas Rand came to Charlestown as a boy. He minded the town's cows, became a shoemaker and served as a militia sergeant.",
+   "linkNotes": [
+    {
+     "parent": "robert-rand + alice-sharp-rand",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S409",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "sarah-edenden-rand": {
+   "id": "sarah-edenden-rand",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Edenden) Rand",
+   "branch": "other",
+   "relation": "Caleb Rand's great-grandmother",
+   "note": "b. about 1636 · d. 26 Jun 1699, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S409)",
+     "Edmund Edenden and Elizabeth Whitman."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-rand-1627"
+   ],
+   "summary": "Sarah Edenden married Thomas Rand of Charlestown in 1656 and had twelve children.",
+   "linkNotes": []
+  },
+  "john-rand-1664": {
+   "id": "john-rand-1664",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Rand",
+   "branch": "other",
+   "relation": "Caleb Rand's grandfather",
+   "note": "b. 25 May 1664, Charlestown · d. 24 Sep 1737",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S409)",
+     "Maltster."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-rand-1627",
+    "sarah-edenden-rand"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mehetabel-call-rand"
+   ],
+   "summary": "John Rand made malt at Charlestown and had at least fourteen children.",
+   "linkNotes": [
+    {
+     "parent": "thomas-rand-1627 + sarah-edenden-rand",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S409",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mehetabel-call-rand": {
+   "id": "mehetabel-call-rand",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mehetabel (Call) Rand",
+   "branch": "other",
+   "relation": "Caleb Rand's grandmother",
+   "note": "b. about 1668 · d. 25 Mar 1727, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S409)",
+     "John Call and Hannah Kettell."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-rand-1664"
+   ],
+   "summary": "Mehetabel Call married John Rand of Charlestown in 1685.",
+   "linkNotes": []
+  },
+  "caleb-rand-1703": {
+   "id": "caleb-rand-1703",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Caleb Rand",
+   "branch": "other",
+   "relation": "Caleb Rand's father",
+   "note": "b. 6 Dec 1703, Charlestown · d. about 1768, Nantucket, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S409)",
+     "Mason. He moved from Charlestown to Martha's Vineyard and Nantucket."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    109
+   ],
+   "parents": [
+    "john-rand-1664",
+    "mehetabel-call-rand"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "katherine-kettell-rand"
+   ],
+   "summary": "Caleb Rand was a mason who left Charlestown for the islands. Several of his sons went on to Nova Scotia about 1760.",
+   "linkNotes": [
+    {
+     "parent": "john-rand-1664 + mehetabel-call-rand",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S409",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "katherine-kettell-rand": {
+   "id": "katherine-kettell-rand",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Katherine (Kettell) Rand",
+   "branch": "other",
+   "relation": "Caleb Rand's mother",
+   "note": "b. 14 Feb 1708, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S409)",
+     "Deacon Jonathan Kettell and Katherine Waters."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "caleb-rand-1703"
+   ],
+   "summary": "Katherine Kettell, a deacon's daughter, married Caleb Rand in 1726.",
+   "linkNotes": []
+  },
+  "john-bent": {
+   "id": "john-bent",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Bent",
+   "branch": "other",
+   "relation": "Martha Bent Howe's father",
+   "note": "of Sudbury, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named in (S407)",
+     "The Howe genealogy, as Martha's father."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Bent and his wife Martha were the parents of Martha, who married Samuel Howe in 1663.",
+   "linkNotes": []
+  },
+  "martha-bent-howe": {
+   "id": "martha-bent-howe",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Martha (Bent) Howe",
+   "branch": "other",
+   "relation": "Mary Howe Barnes's mother",
+   "note": "m. 5 Jun 1663 · d. 29 Aug 1680",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-bent"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "samuel-howe-1642"
+   ],
+   "summary": "Martha Bent married Samuel Howe of Sudbury in 1663 and died in 1680.",
+   "linkNotes": [
+    {
+     "parent": "john-bent",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S407",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "samuel-howe-1642": {
+   "id": "samuel-howe-1642",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Howe",
+   "branch": "other",
+   "relation": "Mary Howe Barnes's father",
+   "note": "b. 20 Oct 1642, Sudbury, Massachusetts · d. 13 Apr 1713",
+   "prob": true,
+   "facts": [
+    [
+     "Innkeeper (S407)",
+     "In 1692 a Sudbury selectman recommended him as the best man to license, as travelers' inns were needed, 'not town drunkards'."
+    ],
+    [
+     "Land (S407)",
+     "In 1682 he and Samuel Gookin bought about 1,700 acres at Framingham from the Natick Indians."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-howe-marlborough",
+    "mary-howe-marlborough"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "martha-bent-howe"
+   ],
+   "summary": "Samuel Howe of Sudbury built a bridge, fought in King Philip's War, bought a tract of Framingham from the Natick Indians, and kept an inn.",
+   "linkNotes": [
+    {
+     "parent": "john-howe-marlborough + mary-howe-marlborough",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S407",
      "added": "2026-12-29"
     }
    ]
@@ -37441,6 +38827,163 @@
    ],
    "url": null,
    "num": 402
+  },
+  "S403": {
+   "person": "The Blakes and Popes of Dorchester",
+   "relatedPerson": "Abigail Blake Swift; Edward Blake; William Blake; Patience Pope",
+   "clue": "The Blake genealogy gives Abigail, who married Obadiah Swift on 31 December 1695, as a daughter of Edward Blake and Patience Pope. Edward was a cooper in Boston, was approved in 1669 to sell beer, and later moved to Milton. His father William was baptized at Pitminster in Somerset on 10 July 1594. William was one of the eight men who signed the founding agreement of Springfield, Massachusetts, on 14 May 1636, but soon settled at Dorchester.",
+   "type": "Published genealogy",
+   "citation": "Francis E. Blake, 'Increase Blake of Boston, his ancestors and descendants' (1898): https://archive.org/details/increaseblakeofb00blak . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The author found no baptism for Edward and calls him 'probably the youngest son' of William and Agnes. He also rejects an older claim that the family descends from Giles Blake of Essex.",
+   "personRefs": [
+    "abigail-blake-swift",
+    "edward-blake",
+    "patience-pope-blake",
+    "william-blake-1594",
+    "agnes-band-blake"
+   ],
+   "url": null,
+   "num": 403
+  },
+  "S404": {
+   "person": "The Dowse, Rand and Edmands families of Charlestown",
+   "relatedPerson": "Elizabeth Dowse Davis; Eleazer Dowse; Lawrence Dows; Margery Rand; Daniel Edmands; Mary Sprague",
+   "clue": "The Dows genealogy gives Elizabeth, born 10 February 1699, as a daughter of Captain Eleazer Dowse and Mary Edmands, and names her as Elizabeth Davis when the family land was divided. Eleazer's father Lawrence Dows, a carpenter, came to Boston by 1642. His will leaves Eleazer the house, partly for the 'helpfullness & Dutifulness' he had shown. Lawrence's wife was Margery Rand, daughter of Robert Rand and Alice Sharp. Mary Edmands's mother was Mary Sprague, daughter of Ralph Sprague, so Winifred Davis descends from Ralph on both sides.",
+   "type": "Two published genealogies, one quoting the will",
+   "citation": "Azro M. Dows, 'The Dows or Dowse Family in America' (1890): https://archive.org/details/dowsordowsefamil00dows . Edmands and Sprague families in Wyman's Charlestown genealogies: https://archive.org/details/genealogiesestat01wyma and https://archive.org/details/genealogiesestat02wyma . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The Dows book thinks Lawrence probably came from Broughton in Hampshire. Ralph Sprague's wife is named as Joan Corbin from a letter of 1651.",
+   "personRefs": [
+    "elizabeth-dowse-davis",
+    "eleazer-dowse",
+    "mary-edmands-dowse",
+    "lawrence-dows",
+    "margery-rand-dows",
+    "robert-rand",
+    "alice-sharp-rand",
+    "daniel-edmands",
+    "mary-sprague-edmands",
+    "walter-edmands",
+    "ralph-sprague",
+    "joan-corbin-sprague",
+    "edward-sprague-upwey"
+   ],
+   "url": null,
+   "num": 404
+  },
+  "S405": {
+   "person": "Richard Hildreth of Cambridge and Chelmsford",
+   "relatedPerson": "Jane Hildreth Proctor; Richard Hildreth",
+   "clue": "The Hildreth Family Association's history gives Jane as the eldest child of Richard Hildreth and his first wife Sarah, born about 1628, probably in England. She died on 28 April 1697. Richard was a freeman of Massachusetts in 1643, a townsman of Cambridge in 1645, and later a founder of Chelmsford. His slate gravestone at Chelmsford says he died on 23 February 1693, aged 88. The family set the old stone into a granite memorial in 1909.",
+   "type": "Published family history quoting town records",
+   "citation": "'First Publication of the Hildreth Family Association' (1915): https://archive.org/details/firstpublication11915hild . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book says Richard was by many accounts from northern England, near Gainford in County Durham, but it has no proof.",
+   "personRefs": [
+    "jane-hildreth-proctor",
+    "richard-hildreth",
+    "sarah-hildreth"
+   ],
+   "url": null,
+   "num": 405
+  },
+  "S406": {
+   "person": "Deborah Bailey's parents, Benoni Bailey and Elizabeth Witt",
+   "relatedPerson": "Deborah Bailey Marble; Benoni Bailey; Elizabeth Witt Bailey; Benjamin Bailey; Deborah Howe",
+   "clue": "Stow's printed birth record has Deborah, daughter of Benoni and Elizabeth Bayley, born 27 February 1761. She was baptized at Marlborough on 15 March. No other Deborah Bailey of the right age appears in the Stow records, and she was 19 when Deborah Bailey married Oliver Marble there on 30 May 1780. Benoni married Elizabeth Witt at Marlborough on 6 March 1760. He was born there on 15 December 1717, son of Benjamin Bailey and Deborah Howe, and his mother died three months later. The Bailey genealogy says he served in the alarm list, the home guard, in the Revolution, in his late fifties.",
+   "type": "Printed town records and a published genealogy",
+   "citation": "Vital Records of Stow: https://archive.org/details/vitalrecordsofst00stow . Vital Records of Marlborough: https://archive.org/details/vitalrecordsofma01marl . 'Bailey Genealogy: James, John and Thomas', part 3, nos. 28 and 79: https://archive.org/details/baileygenealogyj00bail . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No record says outright that the bride of 1780 was Benoni's daughter; the match is by name, age and town. Elizabeth Witt may be the daughter of Thomas Witt baptized at Marlborough in 1725, not proven.",
+   "personRefs": [
+    "deborah-bailey-marble",
+    "benoni-bailey",
+    "elizabeth-witt-bailey",
+    "benjamin-bailey-1682",
+    "deborah-howe-bailey"
+   ],
+   "url": null,
+   "num": 406
+  },
+  "S407": {
+   "person": "The Howes of Marlborough, Massachusetts",
+   "relatedPerson": "Deborah Howe Bailey; Eleazer Howe; John Howe; Abraham Howe; Hannah Ward; William Ward",
+   "clue": "The Howe genealogy names Deborah, born 6 June 1688, who married Benjamin Bailey in 1710 and died on 17 March 1718, as a daughter of Captain Eleazer Howe and Hannah Howe. Eleazer was a son of John Howe, the first English settler of Marlborough, who built a cabin there about 1657 and kept its first tavern. A story told of John has two Indian neighbors disputing a pumpkin that grew from one man's vine on the other's land; he cut it in half. In 1662 he asked to be let off militia training because of illness and deafness, and because he already kept three soldiers in his family. Hannah was the daughter of Abraham Howe, not known to be related, and Hannah Ward. John's son Samuel, an innkeeper at Sudbury, was the father of Mary, who married Thomas Barnes in 1685, so Addie's husband, Merrill Cook, descends from John Howe as well.",
+   "type": "Two volumes of a published genealogy",
+   "citation": "'Howe Genealogies', John of Sudbury and Marlborough: https://archive.org/details/howegenealogies00howe ; Abraham of Marlborough: https://archive.org/details/howegenealogiest00howe . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book gives conflicting dates for John's death, 1678 and later, and could not trace his English family. The Bailey genealogy says Deborah was born on 6 July, not 6 June. This gives Mary Howe Barnes's parents, which S373 had left out.",
+   "personRefs": [
+    "deborah-howe-bailey",
+    "eleazer-howe",
+    "hannah-howe-howe",
+    "john-howe-marlborough",
+    "mary-howe-marlborough",
+    "abraham-howe-marlborough",
+    "hannah-ward-howe",
+    "william-ward-marlborough",
+    "elizabeth-ward-marlborough",
+    "samuel-howe-1642",
+    "martha-bent-howe",
+    "mary-howe-barnes",
+    "john-bent"
+   ],
+   "url": null,
+   "num": 407
+  },
+  "S408": {
+   "person": "The Morrisons of Port Burwell, Ontario",
+   "relatedPerson": "Anna Eliza Morrison Lindsey; Alexander Morrison; Margaret McKay Morrison",
+   "clue": "The 1871 census of Bayham township, Elgin County, lists Alexander Morrison, 55, and Margaret, 49, both born in Scotland and Presbyterian, with Alex, 19, Christina, 17, Anna, 14, Elizabeth, 12, Elspeth, 10, and Ellen, 3. Anna is the right age for Anna Eliza, born in December 1857. Two unmarried sisters who died in Detroit, Helen in 1921 and Elizabeth in 1932, have Alexander Morrison and Margaret McKay as parents, and Helen was born at Port Burwell, in that township. Anna Eliza's sons George and William were living in Detroit in 1920. Alexander (28 June 1811 to 20 February 1892) and Margaret (23 November 1823 to 24 December 1891) lie in Trinity Anglican Cemetery at Port Burwell. They died eight weeks apart.",
+   "type": "Canadian census, Michigan death certificates and gravestones",
+   "citation": "1871 census: https://www.familysearch.org/ark:/61903/1:1:M4QL-SPV . Helen: https://www.familysearch.org/ark:/61903/1:1:KFWR-SY8 . Elizabeth: https://www.familysearch.org/ark:/61903/1:1:KF4D-FT5 . Daughters' Ontario marriages: https://www.familysearch.org/ark:/61903/1:1:FMJK-WWX and https://www.familysearch.org/ark:/61903/1:1:FMJF-RQH . Graves: Alexander https://www.findagrave.com/memorial/236168320 , Margaret https://www.findagrave.com/memorial/236170076 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No single record says that the Anna of 1871 became Anna Eliza Lindsey. Her parents' names, her age, Canada, Scottish parents and the Detroit connection all agree. Alexander's stone makes him five years older than the census does. This moves the Port Burwell family in S299 from a lead to probable.",
+   "personRefs": [
+    "anna-eliza-morrison-lindsey",
+    "alexander-morrison-on",
+    "margaret-mckay-morrison",
+    "george-morrison-lindsey"
+   ],
+   "url": null,
+   "num": 408
+  },
+  "S409": {
+   "person": "Clarence Skerry and Marian Cook were distant cousins twice over",
+   "relatedPerson": "Pauline Rockwell Skerry; Addie Spaulding Cook; Bernard Capen; Robert Rand; Caleb Rand; Susanna Capen Rockwell",
+   "clue": "Clarence Skerry's mother Pauline Rockwell and Marian Cook's mother Addie Spaulding share two sets of early Massachusetts ancestors. The Capen genealogy lists Susanna, born 11 April 1602, who married William Rockwell, and Elizabeth, who married Thomas Swift at Dorchester, England, on 18 October 1634, as daughters of Bernard Capen and Joan Purchase. Pauline descends from Susanna and Addie, probably, from Elizabeth. The Rand genealogy traces Caleb Rand of Nova Scotia's father, also Caleb, born at Charlestown in 1703, through John (1664) and Thomas (about 1627) to Robert and Alice Rand. Addie descends, probably, from Robert's daughter Margery.",
+   "type": "Two published genealogies",
+   "citation": "Charles A. Hayden, 'The Capen Family': https://archive.org/details/capenfamilydesce00hayd_0 . Florence O. Rand, 'A Genealogy of the Rand Family': https://archive.org/details/genealogyofrandf00rand . Caleb Rand also in Wyman's Charlestown genealogies: https://archive.org/details/genealogiesestat02wyma . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Addie's side of both links runs through Anna Swift, whose parents are probable, not proven. The Rand book does not follow the younger Caleb, born 1730, to Nova Scotia, but says his brothers went there about 1760; the Kings County history names his parents as Caleb Rand and Katherine Kettell (S360). The Capen book prints its list of Bernard's children as probable, but John Capen's letters and Dorothy's will name Elizabeth Swift as their sister.",
+   "personRefs": [
+    "pauline-skerry",
+    "addie-spaulding-cook",
+    "bernard-capen",
+    "elizabeth-capen-swift",
+    "susanna-capen-rockwell",
+    "robert-rand",
+    "alice-sharp-rand",
+    "caleb-rand",
+    "caleb-rand-1703"
+   ],
+   "url": null,
+   "num": 409
   }
  },
  "businesses": {
@@ -39940,6 +41483,69 @@
     "robert-proctor"
    ],
    "summary": "Anna Swift was born at Cavendish, Vermont, in 1802, and nobody had recorded her parents. The two Swift men living there turn out to be brothers from Boston, sons of James Swift and Winifred Davis (S398). So her grandparents are safe, and John Swift and Annie Proctor are her probable parents. The Swifts go back to Thomas Swift of Dorchester in 1634, with Major General Humphrey Atherton on the way (S399). Winifred's side goes back to some of the first families of Charlestown (S400). Annie Proctor's oldest brother died at Bunker Hill at fourteen (S401)."
+  },
+  "107": {
+   "number": 107,
+   "date": "2026-12-29",
+   "title": "Deeper roots: a pumpkin, a tavern and a still-house",
+   "sourceRefs": [
+    "S403",
+    "S404",
+    "S405",
+    "S406",
+    "S407"
+   ],
+   "personRefs": [
+    "deborah-bailey-marble",
+    "benoni-bailey",
+    "john-howe-marlborough",
+    "abraham-howe-marlborough",
+    "william-blake-1594",
+    "edward-blake",
+    "lawrence-dows",
+    "margery-rand-dows",
+    "ralph-sprague",
+    "mary-sprague-edmands",
+    "walter-edmands",
+    "richard-hildreth"
+   ],
+   "summary": "Several of the lines behind Addie Spaulding Cook went back further tonight. Deborah Bailey of Stow now has parents (S406), and through them she descends from John Howe, who opened the first tavern in Marlborough and settled a quarrel by cutting a pumpkin in half (S407). The Blakes came from Somerset (S403), and Richard Hildreth's gravestone still stands at Chelmsford (S405). At Charlestown, the Sprague family turns up twice (S404)."
+  },
+  "108": {
+   "number": 108,
+   "date": "2026-12-29",
+   "title": "The Morrisons of Lake Erie",
+   "sourceRefs": [
+    "S408"
+   ],
+   "personRefs": [
+    "anna-eliza-morrison-lindsey",
+    "alexander-morrison-on",
+    "margaret-mckay-morrison",
+    "george-morrison-lindsey"
+   ],
+   "summary": "Anna Eliza Morrison, mother and grandmother of Los Angeles architects, was known only as Canadian. She very probably grew up at Port Burwell, Ontario, a harbor village on Lake Erie. Her Scottish parents are buried there, and the 1871 census shows her at 14 with five of her brothers and sisters (S408)."
+  },
+  "109": {
+   "number": 109,
+   "date": "2026-12-29",
+   "title": "Clarence and Marian: cousins twice over",
+   "sourceRefs": [
+    "S409"
+   ],
+   "personRefs": [
+    "bernard-capen",
+    "joan-purchase-capen",
+    "susanna-capen-rockwell",
+    "elizabeth-capen-swift",
+    "robert-rand",
+    "alice-sharp-rand",
+    "thomas-rand-1627",
+    "caleb-rand-1703",
+    "caleb-rand",
+    "margery-rand-dows"
+   ],
+   "summary": "When Clarence Skerry married Marian Cook, they probably did not know that their mothers' families had met before. Clarence's mother, Pauline Rockwell, descends from Susanna Capen. Marian's mother, Addie Spaulding, very probably descends from Susanna's sister Elizabeth. Their father, Bernard Capen, sailed to Massachusetts in his seventies. Both families also lead back to Robert and Alice Rand of Charlestown (S409)."
   }
  }
 }
