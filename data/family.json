@@ -19999,6 +19999,10 @@
     [
      "Children (S342)",
      "Eight."
+    ],
+    [
+     "Home (S425)",
+     "Near Smyrna, Harrison County, Ohio, by 1865."
     ]
    ],
    "confirm": null,
@@ -20467,15 +20471,26 @@
    "childGroupInfo": null,
    "partRefs": [
     84,
-    93
+    93,
+    115
    ],
-   "parents": [],
+   "parents": [
+    "adam-burney",
+    "elizabeth-cunningham-burney"
+   ],
    "sameAs": null,
    "spouses": [
     "jane-sloan-burney"
    ],
    "summary": "James Burney moved from North Carolina to Missouri.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "adam-burney + elizabeth-cunningham-burney",
+     "rule": "Probable, from his full name, birthplace and birth year",
+     "from": "S426",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "jane-sloan-burney": {
    "id": "jane-sloan-burney",
@@ -23141,15 +23156,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    89
+    89,
+    115
    ],
-   "parents": [],
+   "parents": [
+    "edward-bezer"
+   ],
    "sameAs": null,
    "spouses": [
     "george-chandler-1671"
    ],
    "summary": "Ruth was a daughter of Edward Bezer, who also came from Wiltshire.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "edward-bezer",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S425",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "george-chandler-1700": {
    "id": "george-chandler-1700",
@@ -23588,15 +23613,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    89
+    89,
+    115
    ],
-   "parents": [],
+   "parents": [
+    "nathaniel-lampley",
+    "susanna-bezer-lampley"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-hollingsworth-1698"
    ],
    "summary": "Judith was a daughter of Nathaniel and Susanna (Bezer) Lampley.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "nathaniel-lampley + susanna-bezer-lampley",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S425",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "thomas-hollingsworth-1729": {
    "id": "thomas-hollingsworth-1729",
@@ -23653,6 +23689,10 @@
     [
      "Named (S357)",
      "In the published genealogy."
+    ],
+    [
+     "Birth",
+     "6 July 1736, on her memorial (https://www.findagrave.com/memorial/170575744). It gives her death as 5 June 1825; the family book says 6 May."
     ]
    ],
    "confirm": null,
@@ -27993,13 +28033,22 @@
    "partRefs": [
     100
    ],
-   "parents": [],
+   "parents": [
+    "robert-green-md"
+   ],
    "sameAs": null,
    "spouses": [
     "nathaniel-hollingsworth-1755"
    ],
    "summary": "Abigail was a daughter of Robert Green.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "robert-green-md",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S425",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "andrew-woroniuk": {
    "id": "andrew-woroniuk",
@@ -34773,6 +34822,221 @@
     "thomas-norton-guilford"
    ],
    "summary": "Grace Wells is named as Thomas Norton's wife in the Rockwell genealogy.",
+   "linkNotes": []
+  },
+  "susanna-bezer-lampley": {
+   "id": "susanna-bezer-lampley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Susanna (Bezer) Lampley",
+   "branch": "hort",
+   "relation": "Judith Lampley Hollingsworth's mother",
+   "note": "of Chichester, Chester County, Pennsylvania",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-lampley"
+   ],
+   "summary": "Susanna Bezer came from a Quaker family of Wiltshire, England, that settled at Chichester.",
+   "linkNotes": []
+  },
+  "nathaniel-lampley": {
+   "id": "nathaniel-lampley",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nathaniel Lampley",
+   "branch": "hort",
+   "relation": "Judith Lampley Hollingsworth's father",
+   "note": "of Chichester, Chester County, Pennsylvania, by 1682",
+   "prob": true,
+   "facts": [
+    [
+     "Landmark (S425)",
+     "The curved border between Delaware and Pennsylvania was measured to the river beside his old house."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    115
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "susanna-bezer-lampley"
+   ],
+   "summary": "Nathaniel Lampley was in Pennsylvania the year William Penn arrived. His house marked one end of the Delaware border survey.",
+   "linkNotes": []
+  },
+  "edward-bezer": {
+   "id": "edward-bezer",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward Bezer",
+   "branch": "hort",
+   "relation": "Ruth Bezer Chandler's father",
+   "note": "from Wiltshire, England · of Chichester, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Offices (S425)",
+     "A county justice and a member of the Pennsylvania Assembly in 1687."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    115
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Edward Bezer was a justice who later had to answer in his own court for marrying without a license.",
+   "linkNotes": []
+  },
+  "robert-green-md": {
+   "id": "robert-green-md",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Green",
+   "branch": "hort",
+   "relation": "Abigail Green Hollingsworth's father",
+   "note": "living 1760s · daughter married 1783",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Robert Green was the father of Abigail Hollingsworth.",
+   "linkNotes": []
+  },
+  "james-cunningham-1725": {
+   "id": "james-cunningham-1725",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Cunningham",
+   "branch": "hort",
+   "relation": "James Cunningham Burney's probable grandfather",
+   "note": "b. about 1725, Ireland · d. Oct 1791, Guilford County, North Carolina",
+   "prob": true,
+   "facts": [
+    [
+     "Will (S426)",
+     "Dated 24 September 1791. His land went to his sons Jeremiah and Matthew."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    115
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-cunningham-guilford"
+   ],
+   "summary": "James Cunningham came from Ireland and farmed in Guilford County, North Carolina.",
+   "linkNotes": []
+  },
+  "jane-cunningham-guilford": {
+   "id": "jane-cunningham-guilford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane Cunningham",
+   "branch": "hort",
+   "relation": "James Cunningham Burney's probable grandmother",
+   "note": "b. about 1724, Ireland · d. 14 Oct 1789, Guilford County, North Carolina",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-cunningham-1725"
+   ],
+   "summary": "Jane was a wife of James Cunningham of Guilford County.",
+   "linkNotes": []
+  },
+  "elizabeth-cunningham-burney": {
+   "id": "elizabeth-cunningham-burney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Cunningham) Burney",
+   "branch": "hort",
+   "relation": "James Cunningham Burney's probable mother",
+   "note": "b. 17 Apr 1763, North Carolina · d. Limestone County, Alabama",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    115
+   ],
+   "parents": [
+    "james-cunningham-1725",
+    "jane-cunningham-guilford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "adam-burney"
+   ],
+   "summary": "Elizabeth Burney is named in her father's will of 1791.",
+   "linkNotes": [
+    {
+     "parent": "james-cunningham-1725 + jane-cunningham-guilford",
+     "rule": "Named in his will as a daughter",
+     "from": "S426",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "adam-burney": {
+   "id": "adam-burney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Adam Burney",
+   "branch": "hort",
+   "relation": "James Cunningham Burney's probable father",
+   "note": "b. about 1764, North Carolina · d. 5 Apr 1849, Limestone County, Alabama",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    115
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-cunningham-burney"
+   ],
+   "summary": "Adam Burney moved from North Carolina to northern Alabama.",
    "linkNotes": []
   }
  },
@@ -42503,6 +42767,49 @@
    ],
    "url": null,
    "num": 424
+  },
+  "S425": {
+   "person": "Lampley, Bezer and Green: wives of the Hollingsworths and Chandlers",
+   "relatedPerson": "Judith Lampley Hollingsworth; Nathaniel Lampley; Susanna Bezer; Ruth Bezer Chandler; Edward Bezer; Abigail Green Hollingsworth; Robert Green; Josiah Brown",
+   "clue": "The Hollingsworth genealogy calls Judith Lampley, who married Thomas Hollingsworth in 1723, a daughter of Nathaniel and Susanna (Bezer) Lampley, and Abigail Green, who married Nathaniel Hollingsworth in 1783, a daughter of Robert Green. The Chandler genealogy calls Ruth Bezer, who married George Chandler in 1698, a daughter of Edward Bezer from Wiltshire. The Chester County history shows Nathaniel Lampley there by 1682. The surveyors who drew the curved border of Delaware ended one arm of it 'on the upper side of Nathaniel Lampley's old house at Chichester'. Edward Bezer was a justice and an assemblyman in the 1680s. In December 1697 the court charged him with an unlawful second marriage; he pleaded ignorance and paid costs.",
+   "type": "Published genealogies and a county history quoting court records",
+   "citation": "J. Adger Stewart, 'Descendants of Valentine Hollingsworth, Sr.' (1925), pages 50 and 51; the Chandler family genealogy; J. Smith Futhey and Gilbert Cope, 'History of Chester County, Pennsylvania' (1881). Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The county history spells the name Lampley, Lamplugh and Lamplew. Susanna Bezer's own father is not named; Edward or John Bezer, who both lived at Chichester, are the likely men. The Chandler book adds that Josiah and Mary Brown lived near Smyrna in Harrison County, Ohio, when their daughter married in 1865.",
+   "personRefs": [
+    "judith-lampley-hollingsworth",
+    "ruth-bezer-chandler",
+    "abigail-green-hollingsworth",
+    "josiah-brown-md",
+    "nathaniel-lampley",
+    "susanna-bezer-lampley",
+    "edward-bezer",
+    "robert-green-md"
+   ],
+   "url": null,
+   "num": 425
+  },
+  "S426": {
+   "person": "James Cunningham Burney's probable parents, Adam Burney and Elizabeth Cunningham",
+   "relatedPerson": "James Cunningham Burney; Adam Burney; Elizabeth Cunningham; James Cunningham; Jane Cunningham",
+   "clue": "James Cunningham Burney was born in Guilford County, North Carolina, in 1791. On 24 September of that year an older James Cunningham of Guilford County made a will naming his children William, Elizabeth Burney, Jeremiah, Matthew and Isabelle. Elizabeth, born 17 April 1763, was the wife of Adam Burney, and the couple later moved to Limestone County, Alabama. The baby seems to have been named for his grandfather in the year the old man died. James Burney's daughter Phoebe told the 1880 census taker that her father was born in Alabama, which fits a family that had moved there.",
+   "type": "Linked memorials and a published abstract of a will",
+   "citation": "Elizabeth Burney: https://www.findagrave.com/memorial/93849100 . James Cunningham: https://www.findagrave.com/memorial/93821016 . James C. Burney: https://www.findagrave.com/memorial/94210275 . Will abstract from Donald R. Simpson, 'Guilford County Pioneers: The Cunningham Family', The Guilford Genealogist 27:4 (2000), quoted at https://cunninghamlair.blogspot.com/ . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No record found yet calls James a son of Adam and Elizabeth. The link rests on his full name, the place and the year. Elizabeth's memorial links only one son, the Rev. William Sidney Burney, born 1801. The memorials also disagree with a 1780 marriage record about which wife was the mother, so the older Jane is entered as probable.",
+   "personRefs": [
+    "james-cunningham-burney",
+    "adam-burney",
+    "elizabeth-cunningham-burney",
+    "james-cunningham-1725",
+    "jane-cunningham-guilford"
+   ],
+   "url": null,
+   "num": 426
   }
  },
  "businesses": {
@@ -45184,6 +45491,26 @@
     "thomas-norton-guilford"
    ],
    "summary": "One family line carries a letter from a soldier who never came home: Jedediah Strong Jr. wrote to his son in July 1709 and was killed that October (S422). Mary Buell's gravestone counts 410 descendants. These are forebears of Lucy Bentley, who married a Clarence Skerry in 1895 and was probably his first wife; the Appels do not descend from her. Lucy's forebear Mary White and Pauline Rockwell's forebear Elder John White were sister and brother, so both women descend from Robert White of Messing in Essex (S423). On Pauline's side, John Drake of Windsor was killed by his own corn cart in 1659 (S424)."
+  },
+  "115": {
+   "number": 115,
+   "date": "2026-12-29",
+   "title": "A border marker, a justice and a namesake",
+   "sourceRefs": [
+    "S425",
+    "S426"
+   ],
+   "personRefs": [
+    "nathaniel-lampley",
+    "edward-bezer",
+    "judith-lampley-hollingsworth",
+    "ruth-bezer-chandler",
+    "james-cunningham-burney",
+    "adam-burney",
+    "elizabeth-cunningham-burney",
+    "james-cunningham-1725"
+   ],
+   "summary": "More of Jessica's probable lines went back a step. The curved border of Delaware was measured to a spot beside Nathaniel Lampley's old house on the river (S425). Edward Bezer sat as a justice, then was charged in the same county for marrying without a license (S425). James Cunningham Burney carries the name of a Guilford County farmer who left a will the year he was born (S426)."
   }
  }
 }
