@@ -13846,15 +13846,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "lt-thomas-putnam",
+    "ann-holyoke-putnam"
+   ],
    "sameAs": null,
    "spouses": [
     "ann-carr-putnam"
    ],
    "summary": "Sergeant Thomas Putnam of Salem Village married Ann Carr in 1678. The family were leading accusers in the witch trials of 1692. Seth, their youngest, was born three years later.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "lt-thomas-putnam + ann-holyoke-putnam",
+     "rule": "linked memorials; probable",
+     "from": "S353",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "ann-carr-putnam": {
    "id": "ann-carr-putnam",
@@ -13876,15 +13887,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "george-carr-salisbury",
+    "elizabeth-carr-salisbury"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-putnam-salem"
    ],
    "summary": "Ann Carr, born at Salisbury in 1661, married Thomas Putnam of Salem Village and died there in 1699, when her son Seth was four.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "george-carr-salisbury + elizabeth-carr-salisbury",
+     "rule": "linked memorials; probable",
+     "from": "S353",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "seth-putnam-1695": {
    "id": "seth-putnam-1695",
@@ -17396,7 +17418,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    88
    ],
    "parents": [],
    "sameAs": null,
@@ -17566,15 +17589,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "john-leonard-ellmaker",
+    "anna-hornberger-ellmaker"
+   ],
    "sameAs": null,
    "spouses": [
     "mary-lightner-ellmaker"
    ],
    "summary": "Anthony Ellmaker lived to 88 in Earl Township, Lancaster County. His grandson the congressman carried his name.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-leonard-ellmaker + anna-hornberger-ellmaker",
+     "rule": "linked memorials; probable",
+     "from": "S352",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "mary-lightner-ellmaker": {
    "id": "mary-lightner-ellmaker",
@@ -17596,15 +17630,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "nathaniel-lightner",
+    "margaret-la-rue-lightner"
+   ],
    "sameAs": null,
    "spouses": [
     "anthony-ellmaker"
    ],
    "summary": "Mary Elizabeth Lightner married Anthony Ellmaker.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "nathaniel-lightner + margaret-la-rue-lightner",
+     "rule": "linked memorials; probable",
+     "from": "S352",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "johannes-appel": {
    "id": "johannes-appel",
@@ -17726,15 +17771,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "ludwig-nusbickel",
+    "anna-nusbickel"
+   ],
    "sameAs": null,
    "spouses": [
     "andreas-appel"
    ],
    "summary": "Catharine Nusbickel married Andreas Appel.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "ludwig-nusbickel + anna-nusbickel",
+     "rule": "linked memorials; probable",
+     "from": "S352",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "thomas-gilmore-1758": {
    "id": "thomas-gilmore-1758",
@@ -17855,15 +17911,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "john-badger-newbury",
+    "rebecca-browne-badger"
+   ],
    "sameAs": null,
    "spouses": [
     "susannah-putnam-badger"
    ],
    "summary": "Benjamin Badger married Susannah Putnam of Salem Village.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-badger-newbury + rebecca-browne-badger",
+     "rule": "linked memorials; probable",
+     "from": "S353",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "susannah-putnam-badger": {
    "id": "susannah-putnam-badger",
@@ -19596,15 +19663,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "robert-looney",
+    "elizabeth-llewellyn-looney"
+   ],
    "sameAs": null,
    "spouses": [
     "margaret-moore-looney"
    ],
    "summary": "Absalom Looney lived on the Virginia frontier.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "robert-looney + elizabeth-llewellyn-looney",
+     "rule": "linked memorials; probable",
+     "from": "S355",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "margaret-moore-looney": {
    "id": "margaret-moore-looney",
@@ -19626,7 +19704,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    88
    ],
    "parents": [],
    "sameAs": null,
@@ -20340,15 +20419,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    86
+    86,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "henry-squire"
+   ],
    "sameAs": null,
    "spouses": [
     "henry-adams-braintree"
    ],
    "summary": "Edith Squire married Henry Adams in 1609 and crossed the ocean with him.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "henry-squire",
+     "rule": "linked memorials; probable",
+     "from": "S354",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "nathaniel-sparhawk": {
    "id": "nathaniel-sparhawk",
@@ -20400,15 +20489,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    86
+    86,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "john-angier-dedham",
+    "ann-sherman-angier"
+   ],
    "sameAs": null,
    "spouses": [
     "nathaniel-sparhawk"
    ],
    "summary": "Mary Angier married Nathaniel Sparhawk.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-angier-dedham + ann-sherman-angier",
+     "rule": "linked memorials; probable",
+     "from": "S354",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "samuel-adams-chelmsford": {
    "id": "samuel-adams-chelmsford",
@@ -20510,15 +20610,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    86
+    86,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "john-jones-concord",
+    "dorcas-jones-concord"
+   ],
    "sameAs": null,
    "spouses": [
     "ruth-wheeler-jones"
    ],
    "summary": "Ephraim Jones died in the year after his daughter Mary was born.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-jones-concord + dorcas-jones-concord",
+     "rule": "linked memorials; probable",
+     "from": "S354",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "ruth-wheeler-jones": {
    "id": "ruth-wheeler-jones",
@@ -20540,15 +20651,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    86
+    86,
+    88
    ],
-   "parents": [],
+   "parents": [
+    "thomas-wheeler-concord",
+    "ruth-wood-wheeler"
+   ],
    "sameAs": null,
    "spouses": [
     "ephraim-jones-concord"
    ],
    "summary": "Ruth Wheeler was widowed young and lived to about 90.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-wheeler-concord + ruth-wood-wheeler",
+     "rule": "linked memorials; probable",
+     "from": "S354",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "samuel-gilbert-1689": {
    "id": "samuel-gilbert-1689",
@@ -21560,6 +21682,704 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "john-leonard-ellmaker": {
+   "id": "john-leonard-ellmaker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Leonard Ellmaker",
+   "branch": "other",
+   "relation": "Anthony Ellmaker's father",
+   "note": "b. 21 Dec 1697, Nuremberg, Germany · d. 1782, Earl Township, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Trade (S352)",
+     "Baker."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-hornberger-ellmaker"
+   ],
+   "summary": "John Leonard Ellmaker was a baker at Frankenthal before he left for Pennsylvania.",
+   "linkNotes": []
+  },
+  "anna-hornberger-ellmaker": {
+   "id": "anna-hornberger-ellmaker",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Margaretta (Hornberger) Ellmaker",
+   "branch": "other",
+   "relation": "Anthony Ellmaker's mother",
+   "note": "b. 1703, Frankenthal, Germany · d. 1779, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S352)",
+     "Twelve, by her memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-leonard-ellmaker"
+   ],
+   "summary": "Anna Margaretta is remembered as unusually well educated, and as a founding member of a Reformed church in Lancaster County.",
+   "linkNotes": []
+  },
+  "nathaniel-lightner": {
+   "id": "nathaniel-lightner",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nathaniel Lightner",
+   "branch": "other",
+   "relation": "Mary Lightner Ellmaker's father",
+   "note": "b. 1709 · d. 1782, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S352)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-la-rue-lightner"
+   ],
+   "summary": "Nathaniel Lightner's family lived at Leacock in Lancaster County.",
+   "linkNotes": []
+  },
+  "margaret-la-rue-lightner": {
+   "id": "margaret-la-rue-lightner",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret (La Rue) Lightner",
+   "branch": "other",
+   "relation": "Mary Lightner Ellmaker's mother",
+   "note": "b. 1712 · d. 1794, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S352)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-lightner"
+   ],
+   "summary": "Margaret La Rue married Nathaniel Lightner.",
+   "linkNotes": []
+  },
+  "ludwig-nusbickel": {
+   "id": "ludwig-nusbickel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ludwig Nusbickel",
+   "branch": "other",
+   "relation": "Catharine Nusbickel Appel's father",
+   "note": "b. 14 Apr 1730 · d. 10 Jan 1818, Springfield Township, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Arrived (S352)",
+     "22 November 1752."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-nusbickel"
+   ],
+   "summary": "Ludwig Nusbickel reached America in 1752.",
+   "linkNotes": []
+  },
+  "anna-nusbickel": {
+   "id": "anna-nusbickel",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Nusbickel",
+   "branch": "other",
+   "relation": "Catharine Nusbickel Appel's mother",
+   "note": "b. 13 Apr 1736 · d. 1 Dec 1795, Springfield Township, Pennsylvania",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S352)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ludwig-nusbickel"
+   ],
+   "summary": "Anna's maiden name is not known.",
+   "linkNotes": []
+  },
+  "lt-thomas-putnam": {
+   "id": "lt-thomas-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lt. Thomas Putnam",
+   "branch": "other",
+   "relation": "Thomas Putnam's father",
+   "note": "b. 1615 · d. 1686, Salem Village, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S353)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-holyoke-putnam"
+   ],
+   "summary": "Thomas Putnam the elder was a settler of Salem Village.",
+   "linkNotes": []
+  },
+  "ann-holyoke-putnam": {
+   "id": "ann-holyoke-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Holyoke) Putnam",
+   "branch": "other",
+   "relation": "Thomas Putnam's mother",
+   "note": "b. 1621 · d. 1665, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S353)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "lt-thomas-putnam"
+   ],
+   "summary": "Ann Holyoke married Lt. Thomas Putnam.",
+   "linkNotes": []
+  },
+  "george-carr-salisbury": {
+   "id": "george-carr-salisbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "George Carr",
+   "branch": "other",
+   "relation": "Ann Carr Putnam's father",
+   "note": "b. by 1613, England · d. 4 Apr 1682, Salisbury, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Trade (S353)",
+     "Shipwright and ferryman."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-carr-salisbury"
+   ],
+   "summary": "George Carr built ships and ran a ferry at Salisbury.",
+   "linkNotes": []
+  },
+  "elizabeth-carr-salisbury": {
+   "id": "elizabeth-carr-salisbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Carr",
+   "branch": "other",
+   "relation": "Ann Carr Putnam's mother",
+   "note": "d. about 6 May 1691, Salisbury, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S353)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "george-carr-salisbury"
+   ],
+   "summary": "Elizabeth had ten children. Her maiden name is not proved.",
+   "linkNotes": []
+  },
+  "john-badger-newbury": {
+   "id": "john-badger-newbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Badger",
+   "branch": "other",
+   "relation": "Benjamin Badger's father",
+   "note": "b. 29 Apr 1665, Newbury, Massachusetts · d. 1740",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S353)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "rebecca-browne-badger"
+   ],
+   "summary": "John Badger married Rebecca Browne at Newbury in 1691.",
+   "linkNotes": []
+  },
+  "rebecca-browne-badger": {
+   "id": "rebecca-browne-badger",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rebecca (Browne) Badger",
+   "branch": "other",
+   "relation": "Benjamin Badger's mother",
+   "note": "b. 15 Mar 1667, Newbury, Massachusetts · d. 1701",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S353)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-badger-newbury"
+   ],
+   "summary": "Rebecca Browne died when Benjamin was about a year old.",
+   "linkNotes": []
+  },
+  "john-jones-concord": {
+   "id": "john-jones-concord",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Jones",
+   "branch": "other",
+   "relation": "Ephraim Jones's father",
+   "note": "d. 22 Jun 1673, Concord, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S354)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "dorcas-jones-concord"
+   ],
+   "summary": "John Jones was an early settler of Concord.",
+   "linkNotes": []
+  },
+  "dorcas-jones-concord": {
+   "id": "dorcas-jones-concord",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Dorcas Jones",
+   "branch": "other",
+   "relation": "Ephraim Jones's mother",
+   "note": "d. 22 Nov 1709, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S354)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-jones-concord"
+   ],
+   "summary": "Dorcas later married William Buss. Her maiden name is not known.",
+   "linkNotes": []
+  },
+  "william-wood-concord": {
+   "id": "william-wood-concord",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Wood",
+   "branch": "other",
+   "relation": "Ruth Wood Wheeler's father",
+   "note": "b. about 1582, Derbyshire, England · d. 14 May 1671, Concord, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S354)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-gibbens-wood"
+   ],
+   "summary": "William Wood came from Derbyshire to Concord in 1638, already in his fifties.",
+   "linkNotes": []
+  },
+  "margaret-gibbens-wood": {
+   "id": "margaret-gibbens-wood",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret (Gibbens) Wood",
+   "branch": "other",
+   "relation": "Ruth Wood Wheeler's mother",
+   "note": "b. about 1585, England · d. 1659, Concord, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S354)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-wood-concord"
+   ],
+   "summary": "Margaret Gibbens married William Wood at South Wingfield on 9 August 1612.",
+   "linkNotes": []
+  },
+  "thomas-wheeler-concord": {
+   "id": "thomas-wheeler-concord",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Capt. Thomas Wheeler",
+   "branch": "other",
+   "relation": "Ruth Wheeler Jones's father",
+   "note": "b. about 1620, England · d. 10 Dec 1676, Concord, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S354)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ruth-wood-wheeler"
+   ],
+   "summary": "Thomas Wheeler was a militia captain at Concord.",
+   "linkNotes": []
+  },
+  "ruth-wood-wheeler": {
+   "id": "ruth-wood-wheeler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ruth (Wood) Wheeler",
+   "branch": "other",
+   "relation": "Ruth Wheeler Jones's mother",
+   "note": "b. 1615, England · d. 1677, Concord, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S354)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [
+    "william-wood-concord",
+    "margaret-gibbens-wood"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "thomas-wheeler-concord"
+   ],
+   "summary": "Ruth Wood came to Concord with her parents.",
+   "linkNotes": [
+    {
+     "parent": "william-wood-concord + margaret-gibbens-wood",
+     "rule": "linked memorials; probable",
+     "from": "S354",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "john-angier-dedham": {
+   "id": "john-angier-dedham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Angier",
+   "branch": "other",
+   "relation": "Mary Angier Sparhawk's father",
+   "note": "b. 1576, Dedham, England · d. about 1623, Dedham",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S354)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-sherman-angier"
+   ],
+   "summary": "John Angier lived at Dedham in Essex.",
+   "linkNotes": []
+  },
+  "ann-sherman-angier": {
+   "id": "ann-sherman-angier",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Sherman) Angier",
+   "branch": "other",
+   "relation": "Mary Angier Sparhawk's mother",
+   "note": "b. 1581, Dedham, England · d. about 1625, Dedham",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S354)",
+     "5 May 1601."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-angier-dedham"
+   ],
+   "summary": "Ann came from the Sherman family of clothiers at Dedham.",
+   "linkNotes": []
+  },
+  "henry-squire": {
+   "id": "henry-squire",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Squire",
+   "branch": "other",
+   "relation": "Edith Squire Adams's father",
+   "note": "of Charlton Mackrell, Somerset, England",
+   "prob": true,
+   "facts": [
+    [
+     "Trade (S354)",
+     "Husbandman and blacksmith (S349)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Henry Squire was a farmer and blacksmith. Two of his daughters married men who planned to leave for Massachusetts.",
+   "linkNotes": []
+  },
+  "robert-looney": {
+   "id": "robert-looney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Looney",
+   "branch": "hort",
+   "relation": "Absalom Looney's father",
+   "note": "b. about 1692 · d. 1769, Botetourt County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "On record (S355)",
+     "A witness in 1714 and taxed at Nantmeal from 1724, by his memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-llewellyn-looney"
+   ],
+   "summary": "Robert Looney moved from Pennsylvania to the Virginia frontier.",
+   "linkNotes": []
+  },
+  "elizabeth-llewellyn-looney": {
+   "id": "elizabeth-llewellyn-looney",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Llewellyn) Looney",
+   "branch": "hort",
+   "relation": "Absalom Looney's mother",
+   "note": "b. about 1696 · d. about 1770, Botetourt County, Virginia",
+   "prob": true,
+   "facts": [
+    [
+     "Source (S355)",
+     "Linked memorials."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    88
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-looney"
+   ],
+   "summary": "Elizabeth Llewellyn married Robert Looney about 1715.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -27616,6 +28436,102 @@
    ],
    "url": null,
    "num": 351
+  },
+  "S352": {
+   "person": "Parents of five Pennsylvania ancestors: Ellmaker, Lightner and Nusbickel",
+   "relatedPerson": "Anthony Ellmaker; Mary Lightner; Catharine Nusbickel",
+   "clue": "Linked memorials name Anthony Ellmaker's parents as John Leonard Ellmaker, born at Nuremberg in 1697, and Anna Margaretta Hornberger of Frankenthal. Mary Lightner's are Nathaniel Lightner and Margaret La Rue. Catharine Nusbickel's are Ludwig, who arrived on 22 November 1752, and Anna.",
+   "type": "Find a Grave memorials",
+   "citation": "John Leonard Ellmaker https://www.findagrave.com/memorial/32151960 ; Anna Margaretta https://www.findagrave.com/memorial/32152047 ; Mary Lightner https://www.findagrave.com/memorial/32143265 ; Nathaniel Lightner https://www.findagrave.com/memorial/32147233 ; Margaret La Rue https://www.findagrave.com/memorial/32147266 ; Ludwig Nusbickel https://www.findagrave.com/memorial/70434573 ; Anna Nusbickel https://www.findagrave.com/memorial/70434606 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Family links on Find a Grave are made by contributors, so these are probable. The memorial for Elizabeth Rutter Bushong links Andrew Rutter (born 1741) and Anna Maria Rudisill (born 1762) as her parents. Elizabeth was born in 1774, so Anna Maria cannot be her mother, and that link was not used.",
+   "personRefs": [
+    "anthony-ellmaker",
+    "mary-lightner-ellmaker",
+    "catharine-nusbickel-appel",
+    "elizabeth-rutter-bushong",
+    "john-leonard-ellmaker",
+    "anna-hornberger-ellmaker",
+    "nathaniel-lightner",
+    "margaret-la-rue-lightner",
+    "ludwig-nusbickel",
+    "anna-nusbickel"
+   ],
+   "url": null,
+   "num": 352
+  },
+  "S353": {
+   "person": "Parents of Thomas Putnam, Ann Carr and Benjamin Badger",
+   "relatedPerson": "Thomas Putnam; Ann Holyoke; George Carr; John Badger; Rebecca Browne",
+   "clue": "Thomas Putnam of Salem Village was a son of Lieutenant Thomas Putnam and Ann Holyoke. Ann Carr was a daughter of George Carr, a shipwright and ferryman who came in 1634 and settled at Salisbury, and his wife Elizabeth. Benjamin Badger was a son of John Badger and Rebecca Browne of Newbury, who married on 5 October 1691.",
+   "type": "Find a Grave memorials",
+   "citation": "Thomas Putnam Jr. https://www.findagrave.com/memorial/167380227 ; Thomas Putnam Sr. https://www.findagrave.com/memorial/143913047 ; Ann Holyoke https://www.findagrave.com/memorial/16968023 ; Ann Carr https://www.findagrave.com/memorial/9071810 ; George Carr https://www.findagrave.com/memorial/37471154 ; Elizabeth Carr https://www.findagrave.com/memorial/37471164 ; Benjamin Badger https://www.findagrave.com/memorial/176902754 ; John Badger https://www.findagrave.com/memorial/176903624 ; Rebecca Browne https://www.findagrave.com/memorial/176903735 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Elizabeth Carr's maiden name is given as Dexter on her memorial, but the same page quotes The Great Migration, which leaves it unknown. It is left unknown here.",
+   "personRefs": [
+    "thomas-putnam-salem",
+    "ann-carr-putnam",
+    "benjamin-badger",
+    "lt-thomas-putnam",
+    "ann-holyoke-putnam",
+    "george-carr-salisbury",
+    "elizabeth-carr-salisbury",
+    "john-badger-newbury",
+    "rebecca-browne-badger"
+   ],
+   "url": null,
+   "num": 353
+  },
+  "S354": {
+   "person": "Mary Jones Adams's grandparents at Concord, and the Dedham families behind Esther Sparhawk",
+   "relatedPerson": "Ephraim Jones; Ruth Wheeler; Thomas Wheeler; John Jones; Mary Angier; Edith Squire",
+   "clue": "Ephraim Jones was a son of John Jones of Concord and his wife Dorcas. Ruth Wheeler was a daughter of Captain Thomas Wheeler and Ruth Wood, whose parents William Wood and Margaret Gibbens came from Derbyshire. Mary Angier was a daughter of John Angier and Ann Sherman of Dedham, Essex, by a study in the New England Historical and Genealogical Register, volumes 167 and 168.",
+   "type": "Find a Grave memorials",
+   "citation": "Ephraim https://www.findagrave.com/memorial/186635587 ; Ruth Wheeler https://www.findagrave.com/memorial/54845885 ; John Jones https://www.findagrave.com/memorial/119944848 ; Dorcas https://www.findagrave.com/memorial/123756986 ; Thomas Wheeler https://www.findagrave.com/memorial/32747395 ; Ruth Wood https://www.findagrave.com/memorial/208119488 ; William Wood https://www.findagrave.com/memorial/105782537 ; Mary Angier https://www.findagrave.com/memorial/206861694 ; John Angier https://www.findagrave.com/memorial/130985873 ; Ann Sherman https://www.findagrave.com/memorial/130985815 ; Henry Squire https://www.findagrave.com/memorial/92431149 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Several men named Thomas Wheeler lived at early Concord, and which one was Ruth's father has not been checked in the records. The Register study was cited by the memorial and has not been read.",
+   "personRefs": [
+    "ephraim-jones-concord",
+    "ruth-wheeler-jones",
+    "mary-angier-sparhawk",
+    "edith-squire-adams",
+    "john-jones-concord",
+    "dorcas-jones-concord",
+    "william-wood-concord",
+    "margaret-gibbens-wood",
+    "thomas-wheeler-concord",
+    "ruth-wood-wheeler",
+    "john-angier-dedham",
+    "ann-sherman-angier",
+    "henry-squire"
+   ],
+   "url": null,
+   "num": 354
+  },
+  "S355": {
+   "person": "Parents of Absalom Looney and Margaret Moore",
+   "relatedPerson": "Absalom Looney; Robert Looney; Margaret Moore; James Moore; Jane Walker; John Walker",
+   "clue": "Absalom Looney was a son of Robert Looney, who was taxed at Nantmeal, Chester County, Pennsylvania, from 1724, and Elizabeth Llewellyn. Margaret Moore's memorial leads to James Moore and Jane Walker, who married in Chester County in April 1734 and later lived in what is now Rockbridge County, Virginia. Jane's parents were John Walker of Wigtown, Scotland, and Katherine Rutherford.",
+   "type": "Find a Grave memorials",
+   "citation": "Absalom https://www.findagrave.com/memorial/33862979 ; Robert https://www.findagrave.com/memorial/33862259 ; Elizabeth https://www.findagrave.com/memorial/55016353 ; James Moore https://www.findagrave.com/memorial/56355019 ; Jane Walker https://www.findagrave.com/memorial/56354906 ; John Walker https://www.findagrave.com/memorial/8647475 ; Katherine Rutherford https://www.findagrave.com/memorial/12886522 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "There is a conflict on the Moore side. Margaret's memorial says she was born about 1729, five years before James and Jane married. Either her birth year is wrong or she was not their daughter, so she is not joined to them in the tree.",
+   "personRefs": [
+    "absalom-looney",
+    "margaret-moore-looney",
+    "robert-looney",
+    "elizabeth-llewellyn-looney"
+   ],
+   "url": null,
+   "num": 355
   }
  },
  "businesses": {
@@ -29559,6 +30475,56 @@
     "zilpha-gilbert-allen"
    ],
    "summary": "Polly Allen, who married Silas Cook and lived in Brome, Quebec, was probably a daughter of William Allen and Zilpha Gilbert of Brookfield, Massachusetts. Polly named a daughter Achsah Allen Cook, and the Brookfield Polly had a sister named Achsah Allen (S350).\n\nIf that is right, her family goes back to the Pilgrims at Plymouth. Experience Mitchell came on the Ann in 1623. His son Jacob and Jacob's wife Susanna Pope were killed in 1675 in King Philip's War, the day after sending their children to safety (S351)."
+  },
+  "88": {
+   "number": 88,
+   "date": "2026-12-28",
+   "title": "More parents, from linked graves",
+   "sourceRefs": [
+    "S352",
+    "S353",
+    "S354",
+    "S355"
+   ],
+   "personRefs": [
+    "absalom-looney",
+    "ann-carr-putnam",
+    "ann-holyoke-putnam",
+    "ann-sherman-angier",
+    "anna-hornberger-ellmaker",
+    "anna-nusbickel",
+    "anthony-ellmaker",
+    "benjamin-badger",
+    "catharine-nusbickel-appel",
+    "dorcas-jones-concord",
+    "edith-squire-adams",
+    "elizabeth-carr-salisbury",
+    "elizabeth-llewellyn-looney",
+    "elizabeth-rutter-bushong",
+    "ephraim-jones-concord",
+    "george-carr-salisbury",
+    "henry-squire",
+    "john-angier-dedham",
+    "john-badger-newbury",
+    "john-jones-concord",
+    "john-leonard-ellmaker",
+    "lt-thomas-putnam",
+    "ludwig-nusbickel",
+    "margaret-gibbens-wood",
+    "margaret-la-rue-lightner",
+    "margaret-moore-looney",
+    "mary-angier-sparhawk",
+    "mary-lightner-ellmaker",
+    "nathaniel-lightner",
+    "rebecca-browne-badger",
+    "robert-looney",
+    "ruth-wheeler-jones",
+    "ruth-wood-wheeler",
+    "thomas-putnam-salem",
+    "thomas-wheeler-concord",
+    "william-wood-concord"
+   ],
+   "summary": "Linked grave memorials add probable parents for the Ellmaker, Lightner and Nusbickel families of Pennsylvania (S352), the Putnams, Carrs and Badgers of Massachusetts (S353), the Concord and Dedham families behind Capt. Joseph Adams and his wife (S354), and the Looneys on Jessica's side (S355).\n\nTwo links were left out because the dates do not work. Elizabeth Rutter's supposed mother was only twelve years older than she was, and Margaret Moore was born, by her memorial, five years before her supposed parents married."
   }
  }
 }
