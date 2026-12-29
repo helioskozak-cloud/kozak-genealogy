@@ -897,6 +897,10 @@
     [
      "A Byczkowski beside Norwich (S480)",
      "Nicolay Byczkowski, a cousin of a Bakszty man, lived at Fitchville in 1924 and later at Norwich. His parents were Fadei and Natalia. Anna's 1922 marriage record is still the one to get: it should name her parents."
+    ],
+    [
+     "Correction: the 1912 arrival was not hers (S483)",
+     "The 1912 passenger with a father named Konstanty was going to Central Falls, Rhode Island, and was probably Amelia. That leaves no record linking Konstanty to Anna. A Byczkowski family of the Bakszty parish, such as Feodora's at Dewergi, is now at least as likely."
     ]
    ],
    "confirm": null,
@@ -49830,6 +49834,22 @@
    ],
    "url": null,
    "num": 482
+  },
+  "S483": {
+   "person": "Correction: the 1912 passenger 'Aniela Buczkowska' was probably Amelia, not Anna",
+   "relatedPerson": "Anna (Byczkowska) Kozak; Amelia (Byczkowska) Bartoszewicz",
+   "clue": "The passenger list page has now been read. Aniela Buczkowska, 17, single, of Wilno, daughter of Konstanty, landed at New York on 3 September 1912 from the ship Patricia. She was going to her cousin Dominik Wojtkun, 42 Central Street, Central Falls, Rhode Island. This fits Amelia Byczkowska, who was born at Wilno, came in 1912, had a father named Konstanty and later lived in Rhode Island. It does not fit Anna, who said she came in 1913. A FamilySearch user has the record attached to Anna.",
+   "type": "Passenger list, both page images",
+   "citation": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TD-TS62-R and https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TD-TS65-B ; index entry https://www.familysearch.org/ark:/61903/1:1:JJRM-8J8 . Free FamilySearch sign-in. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "This replaces the reading in S249. Konstanty is now known only as Amelia's father, so the case for him as Anna's father is weaker. The city of Wilno is also about 60 miles from Bakszty, where Byczkowskis lived beside the Kozaks (S480). Anna's own 1913 arrival was searched again under four spellings and was not found.",
+   "personRefs": [
+    "grant-13"
+   ],
+   "url": null,
+   "num": 483
   }
  },
  "businesses": {
