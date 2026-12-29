@@ -6738,7 +6738,8 @@
    "partRefs": [
     47,
     51,
-    78
+    78,
+    114
    ],
    "parents": [
     "asahel-bentley",
@@ -7458,7 +7459,8 @@
     91,
     96,
     112,
-    113
+    113,
+    114
    ],
    "parents": [
     "noah-rockwell",
@@ -25770,13 +25772,23 @@
    "partRefs": [
     96
    ],
-   "parents": [],
+   "parents": [
+    "thomas-norton-guilford",
+    "grace-wells-norton"
+   ],
    "sameAs": null,
    "spouses": [
     "samuel-rockwell-1631"
    ],
    "summary": "Mary was a daughter of Thomas and Grace Norton of Guilford.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-norton-guilford + grace-wells-norton",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S424",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "joseph-rockwell-1670": {
    "id": "joseph-rockwell-1670",
@@ -25840,13 +25852,23 @@
    "partRefs": [
     96
    ],
-   "parents": [],
+   "parents": [
+    "job-drake-1651",
+    "elizabeth-alvord-drake"
+   ],
    "sameAs": null,
    "spouses": [
     "joseph-rockwell-1670"
    ],
    "summary": "Elizabeth was a daughter of Job Drake and Elizabeth Alvord.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "job-drake-1651 + elizabeth-alvord-drake",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S424",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "joseph-rockwell-1746": {
    "id": "joseph-rockwell-1746",
@@ -26859,13 +26881,22 @@
    "partRefs": [
     97
    ],
-   "parents": [],
+   "parents": [
+    "thomas-ford-windsor"
+   ],
    "sameAs": null,
    "spouses": [
     "elder-john-strong"
    ],
    "summary": "Abigail was a daughter of Thomas Ford.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-ford-windsor",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S422",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "jedediah-strong-1637": {
    "id": "jedediah-strong-1637",
@@ -26929,13 +26960,23 @@
    "partRefs": [
     97
    ],
-   "parents": [],
+   "parents": [
+    "henry-woodward",
+    "elizabeth-woodward-northampton"
+   ],
    "sameAs": null,
    "spouses": [
     "jedediah-strong-1637"
    ],
    "summary": "Freedom Woodward's first name was passed down for a century, to Freedom Strong Sanford in Nova Scotia.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "henry-woodward + elizabeth-woodward-northampton",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S422",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "jedediah-strong-1667": {
    "id": "jedediah-strong-1667",
@@ -26951,13 +26992,22 @@
     [
      "Letter (S376)",
      "The Strong genealogy prints a letter he wrote to his son Stephen a few months before he died."
+    ],
+    [
+     "Killed (S422)",
+     "At Wood Creek, New York, on 12 October 1709, during Queen Anne's War."
+    ],
+    [
+     "Last letter (S422)",
+     "He told his son: \"I daily mind you, and God forbid that I should cease to pray for you daily.\""
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    97
+    97,
+    114
    ],
    "parents": [
     "jedediah-strong-1637",
@@ -26999,13 +27049,23 @@
    "partRefs": [
     97
    ],
-   "parents": [],
+   "parents": [
+    "john-ingersoll-1615",
+    "abigail-bascom-ingersoll"
+   ],
    "sameAs": null,
    "spouses": [
     "jedediah-strong-1667"
    ],
    "summary": "Abiah was a daughter of John Ingersoll and Abigail Bascom.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-ingersoll-1615 + abigail-bascom-ingersoll",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S422",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "stephen-strong-1690": {
    "id": "stephen-strong-1690",
@@ -27027,7 +27087,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    97
+    97,
+    114
    ],
    "parents": [
     "jedediah-strong-1667",
@@ -27069,13 +27130,23 @@
    "partRefs": [
     97
    ],
-   "parents": [],
+   "parents": [
+    "john-buell-1671",
+    "mary-loomis-buell"
+   ],
    "sameAs": null,
    "spouses": [
     "stephen-strong-1690"
    ],
    "summary": "Abigail was a daughter of John Buell and Mary Loomis.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-buell-1671 + mary-loomis-buell",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S422",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "stephen-strong-jr": {
    "id": "stephen-strong-jr",
@@ -33205,13 +33276,24 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    113
+    113,
+    114
    ],
-   "parents": [],
+   "parents": [
+    "robert-white-messing",
+    "bridget-allgar-white"
+   ],
    "sameAs": null,
    "spouses": [],
    "summary": "John White came to Massachusetts in 1632 and was one of the first settlers of Hartford, Connecticut.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "robert-white-messing + bridget-allgar-white",
+     "rule": "Named as a son in his father's will; the identification is by later researchers",
+     "from": "S423",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "nathaniel-white-1629": {
    "id": "nathaniel-white-1629",
@@ -33486,7 +33568,7 @@
    "kind": "prose",
    "name": "John Sanford",
    "branch": "other",
-   "relation": "Benjamin Sanford's great-grandfather",
+   "relation": "Lucy Bentley Skerry's 5th-great-grandfather",
    "note": "in Boston, 1631 · d. 1653, Portsmouth, Rhode Island",
    "prob": false,
    "facts": [
@@ -33524,7 +33606,7 @@
    "kind": "prose",
    "name": "Elizabeth (Webb) Sanford",
    "branch": "other",
-   "relation": "Benjamin Sanford's great-grandmother",
+   "relation": "Lucy Bentley Skerry's 5th-great-grandmother",
    "note": "sister of Henry Webb of Boston · d. by about 1637",
    "prob": false,
    "facts": [],
@@ -33547,7 +33629,7 @@
    "kind": "prose",
    "name": "Samuel Sanford",
    "branch": "other",
-   "relation": "Benjamin Sanford's grandfather",
+   "relation": "Lucy Bentley Skerry's 4th-great-grandfather",
    "note": "b. 14 Jul 1635 · d. 18 Mar 1713, Portsmouth, Rhode Island",
    "prob": false,
    "facts": [],
@@ -33580,7 +33662,7 @@
    "kind": "prose",
    "name": "William Spatchurst",
    "branch": "other",
-   "relation": "Benjamin Sanford's great-grandfather",
+   "relation": "Lucy Bentley Skerry's 5th-great-grandfather",
    "note": "of Bermuda",
    "prob": false,
    "facts": [],
@@ -33601,7 +33683,7 @@
    "kind": "prose",
    "name": "Susanna (Spatchurst) Sanford",
    "branch": "other",
-   "relation": "Benjamin Sanford's grandmother",
+   "relation": "Lucy Bentley Skerry's 4th-great-grandmother",
    "note": "from Bermuda · d. 13 Nov 1723, Rhode Island",
    "prob": false,
    "facts": [],
@@ -33633,7 +33715,7 @@
    "kind": "prose",
    "name": "Mary (Woodward) Sanford",
    "branch": "other",
-   "relation": "Benjamin Sanford's mother",
+   "relation": "Lucy Bentley Skerry's 3rd-great-grandmother",
    "note": "of Newport, Rhode Island",
    "prob": false,
    "facts": [],
@@ -33783,6 +33865,914 @@
     "thomas-lowthroppe"
    ],
    "summary": "Mary, Thomas Lowthroppe's second wife, died when her son John was four.",
+   "linkNotes": []
+  },
+  "henry-woodward": {
+   "id": "henry-woodward",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Woodward",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 6th-great-grandfather",
+   "note": "from Lancashire, England · Dorchester by 1639 · d. 7 Apr 1683, Northampton, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Work (S422)",
+     "Innkeeper. The county court met at his house."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    114
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-woodward-northampton"
+   ],
+   "summary": "Henry Woodward kept the inn at Northampton where the court sat. The Strong genealogy says he was killed by lightning at the corn mill.",
+   "linkNotes": []
+  },
+  "elizabeth-woodward-northampton": {
+   "id": "elizabeth-woodward-northampton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Woodward",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 6th-great-grandmother",
+   "note": "of Dorchester and Northampton, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S422)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-woodward"
+   ],
+   "summary": "Elizabeth was the wife of Henry Woodward, the innkeeper.",
+   "linkNotes": []
+  },
+  "thomas-ford-windsor": {
+   "id": "thomas-ford-windsor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Ford",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 7th-great-grandfather",
+   "note": "on the Mary and John, 1630 · Dorchester, Windsor and Northampton",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Ford came on the Mary and John in 1630. His four daughters married Roger Clap, Richard Lyman, Aaron Cook and John Strong.",
+   "linkNotes": []
+  },
+  "thomas-bascom": {
+   "id": "thomas-bascom",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Bascom",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 6th-great-grandfather",
+   "note": "Windsor, 1635 · Northampton, 1656",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Bascom was an early settler of Windsor and moved to Northampton in 1656.",
+   "linkNotes": []
+  },
+  "abigail-bascom-ingersoll": {
+   "id": "abigail-bascom-ingersoll",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Bascom) Ingersoll",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 5th-great-grandmother",
+   "note": "bapt. 7 Jun 1640, Windsor · m. 12 Dec 1657 · d. April 1666, Westfield",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-bascom"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-ingersoll-1615"
+   ],
+   "summary": "Abigail Bascom married at 17 and died at 25, just after the family moved to Westfield. She left four small girls.",
+   "linkNotes": [
+    {
+     "parent": "thomas-bascom",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S422",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "john-ingersoll-1615": {
+   "id": "john-ingersoll-1615",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Ingersoll",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 5th-great-grandfather",
+   "note": "b. 1615, England · Salem, Hartford, Northampton and Westfield",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "abigail-bascom-ingersoll"
+   ],
+   "summary": "John Ingersoll came to Salem at about fourteen in his brother's household. He married three times.",
+   "linkNotes": []
+  },
+  "william-buell": {
+   "id": "william-buell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Buell",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 6th-great-grandfather",
+   "note": "from Wales, by tradition · Windsor, Connecticut, by 1640 · d. 23 Nov 1681",
+   "prob": false,
+   "facts": [
+    [
+     "Work (S422)",
+     "Joiner. He left half his tools to each of two sons."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-buell-windsor"
+   ],
+   "summary": "William Buell was a joiner at Windsor.",
+   "linkNotes": []
+  },
+  "mary-buell-windsor": {
+   "id": "mary-buell-windsor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Buell",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 6th-great-grandmother",
+   "note": "m. 18 Nov 1640, Windsor · d. 2 Sep 1684",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S422)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-buell"
+   ],
+   "summary": "Mary married William Buell at Windsor in 1640.",
+   "linkNotes": []
+  },
+  "edward-griswold": {
+   "id": "edward-griswold",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward Griswold",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 6th-great-grandfather",
+   "note": "of Windsor and Killingworth, Connecticut",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Edward Griswold was an early settler of Windsor and Killingworth.",
+   "linkNotes": []
+  },
+  "samuel-buell": {
+   "id": "samuel-buell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Buell",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 5th-great-grandfather",
+   "note": "b. 2 Sep 1641, Windsor · of Killingworth, Connecticut",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "william-buell",
+    "mary-buell-windsor"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "deborah-griswold-buell"
+   ],
+   "summary": "Samuel Buell moved from Windsor to Killingworth on the Connecticut shore.",
+   "linkNotes": [
+    {
+     "parent": "william-buell + mary-buell-windsor",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S422",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "deborah-griswold-buell": {
+   "id": "deborah-griswold-buell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deborah (Griswold) Buell",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 5th-great-grandmother",
+   "note": "m. 13 Nov 1662, Windsor",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "edward-griswold"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "samuel-buell"
+   ],
+   "summary": "Deborah Griswold had thirteen children.",
+   "linkNotes": [
+    {
+     "parent": "edward-griswold",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S422",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "john-buell-1671": {
+   "id": "john-buell-1671",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon John Buell",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 4th-great-grandfather",
+   "note": "b. 17 Feb 1671, Killingworth · d. 9 Apr 1746, Litchfield, Connecticut",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "samuel-buell",
+    "deborah-griswold-buell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-loomis-buell"
+   ],
+   "summary": "John Buell was a deacon and doctor who lived at Lebanon and later at Litchfield.",
+   "linkNotes": [
+    {
+     "parent": "samuel-buell + deborah-griswold-buell",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S422",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "robert-white-messing": {
+   "id": "robert-white-messing",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert White",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "note": "of Shalford and Messing, Essex, England · will 27 May 1617",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    114
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "bridget-allgar-white"
+   ],
+   "summary": "Robert White was a yeoman of Essex. Several of his children crossed to New England and helped found Hartford.",
+   "linkNotes": []
+  },
+  "bridget-allgar-white": {
+   "id": "bridget-allgar-white",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Bridget (Allgar) White",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "note": "of Shalford and Messing, Essex, England",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-white-messing"
+   ],
+   "summary": "Robert White's will gave Bridget a say in whom their younger children married.",
+   "linkNotes": []
+  },
+  "joseph-loomis": {
+   "id": "joseph-loomis",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Loomis",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 7th-great-grandfather",
+   "note": "b. about 1590 · Braintree, Essex, England · to Windsor, Connecticut, 1639 · d. 25 Nov 1658",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    114
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-white-loomis"
+   ],
+   "summary": "Joseph Loomis sold woolen cloth in Braintree. He took his family to Windsor, Connecticut, in 1639.",
+   "linkNotes": []
+  },
+  "mary-white-loomis": {
+   "id": "mary-white-loomis",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (White) Loomis",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 7th-great-grandmother",
+   "note": "m. 1614, Shalford, Essex, England",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "robert-white-messing",
+    "bridget-allgar-white"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joseph-loomis"
+   ],
+   "summary": "Mary White was the older sister of Elder John White of Hartford.",
+   "linkNotes": [
+    {
+     "parent": "robert-white-messing + bridget-allgar-white",
+     "rule": "Named as a daughter in her father's will",
+     "from": "S423",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "thomas-scott-hartford": {
+   "id": "thomas-scott-hartford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Scott",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 7th-great-grandfather",
+   "note": "sailed from Ipswich, England, April 1634 · of Hartford, Connecticut",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Scott and his wife Ann brought their nine-year-old daughter Elizabeth to New England in 1634.",
+   "linkNotes": []
+  },
+  "john-loomis-1622": {
+   "id": "john-loomis-1622",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon John Loomis",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 6th-great-grandfather",
+   "note": "b. 1622, Essex, England · d. 1 Sep 1688, Windsor",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "joseph-loomis",
+    "mary-white-loomis"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-scott-loomis"
+   ],
+   "summary": "John Loomis was a deacon at Windsor and sat in the Connecticut legislature. The abolitionist John Brown of Harpers Ferry descended from his daughter Elizabeth.",
+   "linkNotes": [
+    {
+     "parent": "joseph-loomis + mary-white-loomis",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S423",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-scott-loomis": {
+   "id": "elizabeth-scott-loomis",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Scott) Loomis",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 6th-great-grandmother",
+   "note": "b. about 1625, England · m. 3 Feb 1649 · d. 7 May 1696, Windsor",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-scott-hartford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-loomis-1622"
+   ],
+   "summary": "Elizabeth Scott sailed from Ipswich, England, at nine and had thirteen children at Windsor and Farmington.",
+   "linkNotes": [
+    {
+     "parent": "thomas-scott-hartford",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S423",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "john-loomis-1649": {
+   "id": "john-loomis-1649",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Loomis",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 5th-great-grandfather",
+   "note": "b. 9 Nov 1649, Windsor · d. 1715",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-loomis-1622",
+    "elizabeth-scott-loomis"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Loomis was a deacon like his father.",
+   "linkNotes": [
+    {
+     "parent": "john-loomis-1622 + elizabeth-scott-loomis",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S423",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-loomis-buell": {
+   "id": "mary-loomis-buell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Loomis) Buell",
+   "branch": "other",
+   "relation": "Lucy Bentley Skerry's 4th-great-grandmother",
+   "note": "m. 20 Nov 1695, Windsor · d. 4 Nov 1768 or 1769, Litchfield, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Gravestone (S423)",
+     "It counts 410 descendants, most of them living when she died."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    114
+   ],
+   "parents": [
+    "john-loomis-1649"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-buell-1671"
+   ],
+   "summary": "Mary Buell lived past 90. Her gravestone counts her descendants down to 22 great-great-grandchildren.",
+   "linkNotes": [
+    {
+     "parent": "john-loomis-1649",
+     "rule": "Named as a daughter in the Loomis genealogy",
+     "from": "S423",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "john-drake-windsor": {
+   "id": "john-drake-windsor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Drake",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "note": "to Boston, 1630 · d. 17 Aug 1659, Windsor, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Death (S424)",
+     "Run over by his own corn cart when the cattle took fright."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    114
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-drake-windsor"
+   ],
+   "summary": "John Drake settled at Windsor before 1639 and was killed there in a cart accident.",
+   "linkNotes": []
+  },
+  "elizabeth-drake-windsor": {
+   "id": "elizabeth-drake-windsor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Drake",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandmother",
+   "note": "d. 7 Oct 1681, Windsor, 'at 100th year of age'",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S424)",
+     "Rogers, according to the family histories."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-drake-windsor"
+   ],
+   "summary": "The church record calls her the Old Widow Drake. She lived 23 years after her husband was killed.",
+   "linkNotes": []
+  },
+  "thomas-moore-windsor": {
+   "id": "thomas-moore-windsor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Moore",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 6th-great-grandfather",
+   "note": "of Windsor by 1639 · d. 1645",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Moore was probably the father of Hannah Drake.",
+   "linkNotes": []
+  },
+  "john-drake-jr": {
+   "id": "john-drake-jr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Drake Jr.",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "note": "of Windsor and Simsbury, Connecticut · d. July 1689",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-drake-windsor",
+    "elizabeth-drake-windsor"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "hannah-moore-drake"
+   ],
+   "summary": "John Drake Jr. was one of the first settlers of Simsbury.",
+   "linkNotes": [
+    {
+     "parent": "john-drake-windsor + elizabeth-drake-windsor",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S424",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "hannah-moore-drake": {
+   "id": "hannah-moore-drake",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Moore) Drake",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
+   "note": "m. 30 Nov 1648, Windsor · d. 16 Feb 1686",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-moore-windsor"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-drake-jr"
+   ],
+   "summary": "Hannah Moore had eleven children at Windsor.",
+   "linkNotes": [
+    {
+     "parent": "thomas-moore-windsor",
+     "rule": "Probable, in the author's judgment",
+     "from": "S424",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "benedict-alvord": {
+   "id": "benedict-alvord",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benedict Alvord",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "note": "of Windsor, Connecticut",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joan-newton-alvord"
+   ],
+   "summary": "Benedict Alvord was an early settler of Windsor, probably from Somerset in England.",
+   "linkNotes": []
+  },
+  "joan-newton-alvord": {
+   "id": "joan-newton-alvord",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joan (Newton) Alvord",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
+   "note": "of Windsor, Connecticut",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "benedict-alvord"
+   ],
+   "summary": "Joan Newton's sister Hannah also married at Windsor.",
+   "linkNotes": []
+  },
+  "job-drake-1651": {
+   "id": "job-drake-1651",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Job Drake",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandfather",
+   "note": "b. 15 Jun 1651, Windsor · d. 19 Apr 1733",
+   "prob": false,
+   "facts": [
+    [
+     "Work (S424)",
+     "Tailor."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    114
+   ],
+   "parents": [
+    "john-drake-jr",
+    "hannah-moore-drake"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-alvord-drake"
+   ],
+   "summary": "Job Drake was a tailor and the first deacon of the second church at Windsor.",
+   "linkNotes": [
+    {
+     "parent": "john-drake-jr + hannah-moore-drake",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S424",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-alvord-drake": {
+   "id": "elizabeth-alvord-drake",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Alvord) Drake",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 4th-great-grandmother",
+   "note": "m. 20 Mar 1671, Windsor",
+   "prob": false,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "benedict-alvord",
+    "joan-newton-alvord"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "job-drake-1651"
+   ],
+   "summary": "Elizabeth Alvord married Job Drake in 1671.",
+   "linkNotes": [
+    {
+     "parent": "benedict-alvord + joan-newton-alvord",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S424",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "thomas-norton-guilford": {
+   "id": "thomas-norton-guilford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Norton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
+   "note": "to New Haven and Guilford, Connecticut, 1639 · d. 1648",
+   "prob": false,
+   "facts": [
+    [
+     "Work (S424)",
+     "The town miller, 1646 to 1648."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    114
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "grace-wells-norton"
+   ],
+   "summary": "Thomas Norton signed Guilford's founding covenant in 1639. Before that he was a church warden at Ockley in Surrey, England.",
+   "linkNotes": []
+  },
+  "grace-wells-norton": {
+   "id": "grace-wells-norton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Grace (Wells) Norton",
+   "branch": "other",
+   "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
+   "note": "of Guilford, Connecticut",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-norton-guilford"
+   ],
+   "summary": "Grace Wells is named as Thomas Norton's wife in the Rockwell genealogy.",
    "linkNotes": []
   }
  },
@@ -41429,6 +42419,90 @@
    ],
    "url": null,
    "num": 421
+  },
+  "S422": {
+   "person": "Strong, Ingersoll, Bascom, Buell and Woodward of Northampton and Lebanon",
+   "relatedPerson": "Jedediah Strong; Abiah Ingersoll; John Ingersoll; Abigail Bascom; Thomas Bascom; Henry Woodward; Thomas Ford; John Buell; Samuel Buell; William Buell",
+   "clue": "The Strong genealogy says Jedediah Strong Jr. was killed by Indians at Wood Creek, New York, on 12 October 1709, aged 42. It prints a letter he wrote home that July to his son Stephen, then 18, which the author had read in the original. His wife Abiah was the daughter of John Ingersoll and Abigail Bascom, whose father Thomas Bascom was an early settler of Windsor. Freedom Woodward was the daughter of Henry Woodward, who came from Much Woolton in Lancashire, kept the inn at Northampton, and was killed by lightning in 1683. Abigail Buell was the daughter of John Buell, a deacon at Litchfield, grandson of William Buell, a Welsh joiner at Windsor by 1640. Abigail Ford's father was Thomas Ford.",
+   "type": "Published genealogies",
+   "citation": "Benjamin W. Dwight, 'The History of the Descendants of Elder John Strong' (1871): https://archive.org/details/historyofdescend21dwig . L. V. Ripley, 'The Ingersolls of Hampshire' (1893): https://archive.org/details/ingersollsofhamp00ripl . Henry R. Stiles, 'The History and Genealogies of Ancient Windsor' (1892), vol. 2: https://archive.org/details/historygenealogi02stil . Memorial: https://www.findagrave.com/memorial/6967689 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The books give 1683 for Henry Woodward's death by lightning. Published compilers disagree on how he died, so treat the lightning as the family book's account.",
+   "personRefs": [
+    "stephen-strong-1690",
+    "jedediah-strong-1667",
+    "henry-woodward",
+    "elizabeth-woodward-northampton",
+    "thomas-ford-windsor",
+    "thomas-bascom",
+    "abigail-bascom-ingersoll",
+    "john-ingersoll-1615",
+    "william-buell",
+    "mary-buell-windsor",
+    "edward-griswold",
+    "samuel-buell",
+    "deborah-griswold-buell",
+    "john-buell-1671",
+    "mary-loomis-buell"
+   ],
+   "url": null,
+   "num": 422
+  },
+  "S423": {
+   "person": "Mary Loomis Buell, Joseph Loomis and Robert White of Messing",
+   "relatedPerson": "Mary Loomis Buell; John Loomis; Joseph Loomis; Mary White; Robert White; Bridget Allgar; Elder John White",
+   "clue": "Mary Buell's gravestone in Litchfield, Connecticut, counts 13 children, 101 grandchildren, 274 great-grandchildren and 22 great-great-grandchildren. She was a great-granddaughter of Joseph Loomis, a woolen draper of Braintree, Essex, who sailed on the Susan and Ellen in April 1638. The Loomis genealogy prints the 1617 will of Robert White of Messing, Essex. He leaves a pewter platter to his daughter Mary, wife of Joseph Loomis, forty marks to Elizabeth, wife of William Goodwin, and two hundred pounds to his son John. That son is identified as Elder John White of Hartford, who came on the same ship as his brother-in-law Goodwin.",
+   "type": "Published genealogy quoting a will, a gravestone and town records",
+   "citation": "Elisha S. Loomis, 'Descendants of Joseph Loomis in America' (1908): https://archive.org/details/descendantsofjos00loom . Mary Buell: https://www.findagrave.com/memorial/14867566 . John White: https://foundersofhartford.org/the-founders/elder-john-white . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Mary's stone says she was 90 in 1768 or 1769, which would make her born about 1678. The Loomis genealogy gives 20 March 1673 and names John Loomis as her father. Others have made her a daughter of a different Loomis, so that one step is probable. The 1860 White genealogy did not know Elder John White's English parents; later research placed him in Robert White's family.",
+   "personRefs": [
+    "abigail-buell-strong",
+    "elder-john-white",
+    "robert-white-messing",
+    "bridget-allgar-white",
+    "joseph-loomis",
+    "mary-white-loomis",
+    "thomas-scott-hartford",
+    "john-loomis-1622",
+    "elizabeth-scott-loomis",
+    "john-loomis-1649",
+    "mary-loomis-buell"
+   ],
+   "url": null,
+   "num": 423
+  },
+  "S424": {
+   "person": "Elizabeth Drake and Mary Norton, wives of the Windsor Rockwells",
+   "relatedPerson": "Elizabeth Drake Rockwell; Job Drake; Elizabeth Alvord; John Drake; Hannah Moore; Mary Norton; Thomas Norton; Grace Wells",
+   "clue": "Stiles's history of Windsor lists Elizabeth Drake, born 2 November 1675, as the wife of Joseph Rockwell. Her father Job was a tailor and the first deacon of the second church at Windsor. Job was a son of John Drake Jr. and Hannah Moore. The first John Drake was killed on 17 August 1659, when cattle pulling his corn cart took fright and the wheel ran over him. Elizabeth's mother was Elizabeth Alvord, daughter of Benedict Alvord and Joan Newton. Mary Norton was a daughter of Thomas Norton, who ran the mill at Guilford from 1646 until he died in 1648.",
+   "type": "Published town histories quoting church and town records",
+   "citation": "Henry R. Stiles, 'The History and Genealogies of Ancient Windsor' (1892), vol. 2: https://archive.org/details/historygenealogi02stil . Bernard C. Steiner, 'A History of the Plantation of Menunkatuck' (1897): https://archive.org/details/historyofplantat00steiuoft . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Windsor had two Job Drakes, first cousins. The other one descended from the Wolcotts; Elizabeth's father did not. Stiles corrects himself on Hannah Moore: she was a daughter of Thomas Moore, not of his son Deacon John.",
+   "personRefs": [
+    "elizabeth-drake-rockwell",
+    "mary-norton-rockwell",
+    "john-drake-windsor",
+    "elizabeth-drake-windsor",
+    "thomas-moore-windsor",
+    "john-drake-jr",
+    "hannah-moore-drake",
+    "benedict-alvord",
+    "joan-newton-alvord",
+    "job-drake-1651",
+    "elizabeth-alvord-drake",
+    "thomas-norton-guilford",
+    "grace-wells-norton"
+   ],
+   "url": null,
+   "num": 424
   }
  },
  "businesses": {
@@ -44084,7 +45158,32 @@
     "john-lothrop-scituate",
     "thomas-lowthroppe"
    ],
-   "summary": "The families that moved to Nova Scotia about 1760 had deep New England roots. Three of Pauline Rockwell Skerry's lines went back further tonight. Margaret Rockwell's lost maiden name was Bush (S419). Deborah White's great-grandfather was elected to the Connecticut legislature eighty-five times (S418). Simon Huntington died of smallpox at sea in 1633, and John Lothrop led an outlawed church in London (S421). The Sanfords, forebears of Clarence Skerry's first wife, Lucy Bentley, go back to a President of the Rhode Island towns whose second wife was Anne Hutchinson's daughter (S420)."
+   "summary": "The families that moved to Nova Scotia about 1760 had deep New England roots. Three of Pauline Rockwell Skerry's lines went back further tonight. Margaret Rockwell's lost maiden name was Bush (S419). Deborah White's great-grandfather was elected to the Connecticut legislature eighty-five times (S418). Simon Huntington died of smallpox at sea in 1633, and John Lothrop led an outlawed church in London (S421). The Sanfords, forebears of Lucy Bentley, who married a Clarence Skerry in 1895, go back to a President of the Rhode Island towns whose second wife was Anne Hutchinson's daughter (S420)."
+  },
+  "114": {
+   "number": 114,
+   "date": "2026-12-29",
+   "title": "Strongs, Buells, Loomises and Drakes",
+   "sourceRefs": [
+    "S422",
+    "S423",
+    "S424"
+   ],
+   "personRefs": [
+    "pauline-skerry",
+    "lucy-bentley-skerry",
+    "jedediah-strong-1667",
+    "stephen-strong-1690",
+    "henry-woodward",
+    "mary-loomis-buell",
+    "joseph-loomis",
+    "robert-white-messing",
+    "elder-john-white",
+    "john-drake-windsor",
+    "job-drake-1651",
+    "thomas-norton-guilford"
+   ],
+   "summary": "One family line carries a letter from a soldier who never came home: Jedediah Strong Jr. wrote to his son in July 1709 and was killed that October (S422). Mary Buell's gravestone counts 410 descendants. These are forebears of Lucy Bentley, who married a Clarence Skerry in 1895 and was probably his first wife; the Appels do not descend from her. Lucy's forebear Mary White and Pauline Rockwell's forebear Elder John White were sister and brother, so both women descend from Robert White of Messing in Essex (S423). On Pauline's side, John Drake of Windsor was killed by his own corn cart in 1659 (S424)."
   }
  }
 }
