@@ -12771,7 +12771,8 @@
    "partRefs": [
     74,
     84,
-    89
+    89,
+    100
    ],
    "parents": [
     "isaac-hollingsworth-chandler",
@@ -12817,7 +12818,8 @@
    "partRefs": [
     74,
     84,
-    89
+    89,
+    100
    ],
    "parents": [
     "josiah-brown-md",
@@ -19666,7 +19668,7 @@
    "name": "Robert T. Hollingsworth",
    "branch": "hort",
    "relation": "Mary Rebecca Hollingsworth Brown's father",
-   "note": "of Maryland",
+   "note": "b. 7 May 1784 · d. 16 Oct 1863 · of Harford County, Maryland",
    "prob": true,
    "facts": [
     [
@@ -19678,15 +19680,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    100
    ],
-   "parents": [],
+   "parents": [
+    "nathaniel-hollingsworth-1755",
+    "abigail-green-hollingsworth"
+   ],
    "sameAs": null,
    "spouses": [
     "elizabeth-west-hollingsworth"
    ],
    "summary": "Robert Hollingsworth lived in Maryland.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "nathaniel-hollingsworth-1755 + abigail-green-hollingsworth",
+     "rule": "published genealogy",
+     "from": "S384",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "elizabeth-west-hollingsworth": {
    "id": "elizabeth-west-hollingsworth",
@@ -19696,7 +19709,7 @@
    "name": "Elizabeth (West) Hollingsworth",
    "branch": "hort",
    "relation": "Mary Rebecca Hollingsworth Brown's mother",
-   "note": "of Maryland",
+   "note": "b. 17 Apr 1792 · d. 12 Mar 1861 · of Harford County, Maryland",
    "prob": true,
    "facts": [
     [
@@ -19708,7 +19721,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    100
    ],
    "parents": [],
    "sameAs": null,
@@ -19738,7 +19752,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    100
    ],
    "parents": [],
    "sameAs": null,
@@ -19768,7 +19783,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    100
    ],
    "parents": [
     "robert-t-hollingsworth",
@@ -23339,7 +23355,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    89
+    89,
+    100
    ],
    "parents": [
     "thomas-hollingsworth-1698",
@@ -23379,7 +23396,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    89
+    89,
+    100
    ],
    "parents": [],
    "sameAs": null,
@@ -27458,6 +27476,76 @@
     "william-claiborne-romancoke"
    ],
    "summary": "One of Elizabeth's sons was named Philip Whitehead Claiborne.",
+   "linkNotes": []
+  },
+  "nathaniel-hollingsworth-1755": {
+   "id": "nathaniel-hollingsworth-1755",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nathaniel Hollingsworth",
+   "branch": "hort",
+   "relation": "Robert Hollingsworth's father",
+   "note": "b. 4 Aug 1755 · d. 2 Sep 1834, Harford County, Maryland",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S384)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    100
+   ],
+   "parents": [
+    "thomas-hollingsworth-1729",
+    "jane-smith-hollingsworth"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abigail-green-hollingsworth"
+   ],
+   "summary": "Nathaniel Hollingsworth moved from Pennsylvania to Harford County, Maryland, in 1806. He had ten children.",
+   "linkNotes": [
+    {
+     "parent": "thomas-hollingsworth-1729 + jane-smith-hollingsworth",
+     "rule": "published genealogy",
+     "from": "S384",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "abigail-green-hollingsworth": {
+   "id": "abigail-green-hollingsworth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Green) Hollingsworth",
+   "branch": "hort",
+   "relation": "Robert Hollingsworth's mother",
+   "note": "m. 22 Oct 1783 · of Harford County, Maryland",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S384)",
+     "In the published genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    100
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-hollingsworth-1755"
+   ],
+   "summary": "Abigail was a daughter of Robert Green.",
    "linkNotes": []
   }
  },
@@ -34254,6 +34342,31 @@
    ],
    "url": null,
    "num": 383
+  },
+  "S384": {
+   "person": "Robert Hollingsworth's parents, and a cousin marriage",
+   "relatedPerson": "Robert Hollingsworth; Elizabeth West; Mary Hollingsworth Brown; Josiah Brown; Nathaniel Hollingsworth; Abigail Green; William James Chandler; Elizabeth Brown",
+   "clue": "The Hollingsworth genealogy lists Robert Hollingsworth of Harford County, Maryland, born 7 May 1784, who married Elizabeth West on 21 November 1809. Their daughter Mary, born 8 September 1810, married Josiah Brown on 6 January 1831. Robert was the oldest child of Nathaniel Hollingsworth and Abigail Green, and a grandson of Thomas Hollingsworth and Jane Smith, who were already in this tree.",
+   "type": "Published genealogy, read directly",
+   "citation": "J. Adger Stewart, Descendants of Valentine Hollingsworth, Sr. (Louisville, Kentucky, 1925), pages 49-51 and 126, Internet Archive descendantsofval00stew, https://archive.org/details/descendantsofval00stew . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Mary's birth and marriage dates match her memorial exactly (S342). Nathaniel's sister Mary married George Chandler, so William James Chandler and his wife Elizabeth Brown were second cousins once removed. The book prints Robert without a middle initial; the T. comes from his daughter's memorial. Whether this Chandler family is Jessica's is still marked probable.",
+   "personRefs": [
+    "robert-t-hollingsworth",
+    "elizabeth-west-hollingsworth",
+    "mary-hollingsworth-brown",
+    "josiah-brown-md",
+    "thomas-hollingsworth-1729",
+    "jane-smith-hollingsworth",
+    "william-j-chandler",
+    "elizabeth-brown-chandler",
+    "nathaniel-hollingsworth-1755",
+    "abigail-green-hollingsworth"
+   ],
+   "url": null,
+   "num": 384
   }
  },
  "businesses": {
@@ -36592,6 +36705,27 @@
     "william-claiborne-secretary"
    ],
    "summary": "Jessica's probable ancestor Capt. Nathaniel Pope, born in 1729, came from the Popes of Pope's Creek, Virginia (S382). Anne Pope of that family was George Washington's great-grandmother. If the line is right, the captain and the first President were third cousins.\n\nLucy Claiborne, who married Samuel DuVal, was a great-great-granddaughter of William Claiborne, who came to Virginia in 1621 and became its Secretary of State (S383).\n\nBoth lines are marked probable. They rest on family histories and memorials, not on wills or deeds."
+  },
+  "100": {
+   "number": 100,
+   "date": "2026-12-28",
+   "title": "Two Hollingsworth lines meet",
+   "sourceRefs": [
+    "S384"
+   ],
+   "personRefs": [
+    "robert-t-hollingsworth",
+    "elizabeth-west-hollingsworth",
+    "mary-hollingsworth-brown",
+    "josiah-brown-md",
+    "thomas-hollingsworth-1729",
+    "jane-smith-hollingsworth",
+    "william-j-chandler",
+    "elizabeth-brown-chandler",
+    "nathaniel-hollingsworth-1755",
+    "abigail-green-hollingsworth"
+   ],
+   "summary": "William James Chandler and Elizabeth Brown, a couple in Jessica's probable family, were distant cousins. His grandmother Mary Hollingsworth and her great-grandfather Nathaniel Hollingsworth were sister and brother (S384). Both descend from Valentine Hollingsworth, the Quaker who came from Ireland with his family in 1682."
   }
  }
 }
