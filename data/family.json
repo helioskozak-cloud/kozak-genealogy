@@ -13419,6 +13419,10 @@
     [
      "In court in 1944 (S450)",
      "Aged about 83, he swore as a citizenship witness for a neighbor."
+    ],
+    [
+     "Name at birth (S479)",
+     "Probably Sven Svensson. He used Bernard in America."
     ]
    ],
    "confirm": null,
@@ -13428,13 +13432,23 @@
     74,
     84
    ],
-   "parents": [],
+   "parents": [
+    "sven-bengtsson-farlov",
+    "anna-jonsdotter-farlov"
+   ],
    "sameAs": null,
    "spouses": [
     "hilda-julin-bernard"
    ],
    "summary": "Swen Bernard left Sweden about 1880 and lived in St. Paul for more than seventy years, dying there in 1954 at about 93.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "sven-bengtsson-farlov + anna-jonsdotter-farlov",
+     "rule": "another researcher's citation of the 1860 birth book; probable",
+     "from": "S479",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "hilda-julin-bernard": {
    "id": "hilda-julin-bernard",
@@ -40785,6 +40799,62 @@
    "spouses": [],
    "summary": "Thomas Medcalfe lived in Northamptonshire in the early 1500s.",
    "linkNotes": []
+  },
+  "sven-bengtsson-farlov": {
+   "id": "sven-bengtsson-farlov",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sven Bengtsson",
+   "branch": "hort",
+   "relation": "Swen Bernard's father",
+   "note": "b. 5 Dec 1810, Färlöv, Sweden · d. 18 Mar 1880, Färlöv",
+   "prob": true,
+   "facts": [
+    [
+     "Home (S479)",
+     "Krabbahus, at Roalöv in Färlöv parish."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-jonsdotter-farlov"
+   ],
+   "summary": "Sven Bengtsson lived his whole life in one parish. His children took the surname Svensson, 'son of Sven'.",
+   "linkNotes": []
+  },
+  "anna-jonsdotter-farlov": {
+   "id": "anna-jonsdotter-farlov",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna Jönsdotter",
+   "branch": "hort",
+   "relation": "Swen Bernard's mother",
+   "note": "b. 20 Sep 1815, Förslöv, Sweden · d. 2 Feb 1885, Färlöv, Sweden",
+   "prob": true,
+   "facts": [
+    [
+     "Home (S479)",
+     "Krabbahus, at Roalöv in Färlöv parish."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sven-bengtsson-farlov"
+   ],
+   "summary": "Anna Jönsdotter was 44 when Swen was born. She outlived her husband by five years.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -49668,6 +49738,24 @@
    ],
    "url": null,
    "num": 478
+  },
+  "S479": {
+   "person": "Swen Bernard was probably born Sven Svensson: his parents at Färlöv, Sweden",
+   "relatedPerson": "Swen Bernard; Sven Bengtsson; Anna Jönsdotter",
+   "clue": "(1) A FamilySearch tree says Swen Bernard's name at birth was Sven Svensson, born on 21 May 1860 at Karlstorp in Färlöv parish. It cites the Färlöv birth book for 1860, page 2. It names his parents as Sven Bengtsson and Anna Jonsdotter, who married at Färlöv on 8 January 1837 and had six children. (2) The church household books confirm that this couple existed. Sven Bengtsson was born at Färlöv on 5 December 1810 and died on 18 March 1880. Anna Jönsdotter was born at Förslöv on 20 September 1815 and died on 2 February 1885. Both are listed at Krabbahus, Roalöv, in Färlöv parish. Swen came to America in about 1880 or 1881, soon after Sven's death.",
+   "type": "Another researcher's tree with a cited birth book, and Swedish household books read as index entries",
+   "citation": "(1) https://www.familysearch.org/tree/person/sources/L2HP-G4Z ; (2) https://www.familysearch.org/ark:/61903/1:1:QLGK-3P1W ; https://www.familysearch.org/ark:/61903/1:1:QLGV-9QDM . Free FamilySearch sign-in. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The birth-book page itself was not seen, so his place in this family is probable. Another Sven Svensson was born at Färlöv on 4 May 1860 and was still in Sweden in the 1880s; the date tells them apart. The same tree's parents for Swen's wife, Hilda Julin, are rejected: it gives her an 1875 birth, but she married in 1887.",
+   "personRefs": [
+    "swen-bernard",
+    "sven-bengtsson-farlov",
+    "anna-jonsdotter-farlov"
+   ],
+   "url": null,
+   "num": 479
   }
  },
  "businesses": {
