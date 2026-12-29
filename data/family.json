@@ -723,6 +723,10 @@
     [
      "A citizen by 1929 (S478)",
      "A note on his father's 1929 passenger list appears to say so. The citizenship paper itself has not been found."
+    ],
+    [
+     "Citizenship paper not found yet (S484)",
+     "It should date from before August 1929 and would name his birthplace and his arrival. It is not in the New London County papers that can be searched by text."
     ]
    ],
    "confirm": null,
@@ -13941,6 +13945,10 @@
     [
      "Married again, probable (S451)",
      "Helena Swierczek, on 4 July 1900, when he was 62 and she was 61."
+    ],
+    [
+     "More children (S485)",
+     "Wladyslaw, Adam, Marcin, Jozef and a second Marianna are also in the church index."
     ]
    ],
    "confirm": null,
@@ -49850,6 +49858,39 @@
    ],
    "url": null,
    "num": 483
+  },
+  "S484": {
+   "person": "Nicholas Kozak's citizenship paper: searched, not found",
+   "relatedPerson": "Nicholas Kozak",
+   "clue": "His father's 1929 Ellis Island record says the son was a US citizen, so Nicholas should have a citizenship file from before August 1929. Searches of the machine-read New London County court papers for Kozak with Norwich (1916-1931), and for Norwich with Downary, did not find it.",
+   "type": "Full-text search of filmed court and town records, FamilySearch",
+   "citation": "https://www.familysearch.org/en/search/full-text , searched 2026-12-29. Pages read and set aside: Jewdocha Kozak, from Romanow in Galicia (3Q9M-CSMQ-K7C5-7); Anthony Kozak, born 1876, who came in 1896 under the name Pawlowski (3Q9M-CSMQ-LSRV-T); John Nizio, died 1917 at Norwich, whose mother was a Mary Kozak from Austria (3Q9M-CS42-KQ3C); and Stanislaw Lubszewicz, whose wife was born at Downary (3Q9M-CSMQ-23BM).",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The machine reading misses many handwritten names, so this does not show that no file exists. The federal court at Hartford is another place it could be.",
+   "personRefs": [
+    "grant-12"
+   ],
+   "url": null,
+   "num": 484
+  },
+  "S485": {
+   "person": "More children of Walenty Ciombor and Anna Wajda in the Polish church index",
+   "relatedPerson": "Walenty Ciombor; Anna Wajda",
+   "clue": "The FamilySearch index of Polish church books lists these further children of Walenty Ciombor and Anna Wajda: Wladyslaw, Adam, Marcin, Jozef and a second Marianna. They would be brothers and sisters of Marianna Ciombor Bator and Ludwig Ciomber.",
+   "type": "Index entries, Dabrowa Tarnowska area church books",
+   "citation": "https://www.familysearch.org : records X549-6Y9 and X596-C2S (Wladyslaw), X5MT-K4Q (Adam), X598-LZJ (Marcin), 6VQ2-YBXL and 6VQ4-P58X (Jozef), 6VQ2-8BZZ and X596-X7M (Marianna). Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Read as index entries only. No marriage of Walenty and Anna, no death of Anna, and no marriage of Marianna's father-in-law Adam Bator to Marianna Chrzaszcz was found in the same index.",
+   "personRefs": [
+    "walenty-ciombor",
+    "anna-wajda-ciombor"
+   ],
+   "url": null,
+   "num": 485
   }
  },
  "businesses": {
