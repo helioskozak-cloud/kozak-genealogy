@@ -19741,13 +19741,18 @@
     [
      "Married (S342)",
      "24 February 1768."
+    ],
+    [
+     "Possible mother (S431)",
+     "Elizabeth Prettyman Coulter, a widow in Sussex County by 1763. Not proven."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    117
    ],
    "parents": [],
    "sameAs": null,
@@ -20293,15 +20298,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    84
+    84,
+    117
    ],
-   "parents": [],
+   "parents": [
+    "william-cross-baltimore",
+    "alice-cole-cross"
+   ],
    "sameAs": null,
    "spouses": [
     "michael-looney-1751"
    ],
    "summary": "Temperance Cross married Michael Looney in 1776.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-cross-baltimore + alice-cole-cross",
+     "rule": "memorial and a family researcher agree; probable",
+     "from": "S429",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "margaret-looney-rice": {
    "id": "margaret-looney-rice",
@@ -20700,6 +20716,10 @@
     [
      "Parents, by her memorial (S346)",
      "Joseph Fox and Susannah Smith."
+    ],
+    [
+     "Doubt (S430)",
+     "An old family list of Joseph and Susannah's children has an Ann born in August 1732, but no Lucy."
     ]
    ],
    "confirm": null,
@@ -20707,7 +20727,8 @@
    "childGroupInfo": null,
    "partRefs": [
     85,
-    99
+    99,
+    117
    ],
    "parents": [],
    "sameAs": null,
@@ -35317,6 +35338,56 @@
    ],
    "summary": "Sara was the widow of a man named James when she married Thomas Cleyborne.",
    "linkNotes": []
+  },
+  "william-cross-baltimore": {
+   "id": "william-cross-baltimore",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Cross",
+   "branch": "hort",
+   "relation": "Temperance Cross Looney's father",
+   "note": "m. 1753, Baltimore County, Maryland",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    117
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "alice-cole-cross"
+   ],
+   "summary": "William Cross and Alice Cole married in Baltimore County, Maryland, in 1753.",
+   "linkNotes": []
+  },
+  "alice-cole-cross": {
+   "id": "alice-cole-cross",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alice (Cole) Cross",
+   "branch": "hort",
+   "relation": "Temperance Cross Looney's mother",
+   "note": "m. 1753, Baltimore County, Maryland",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    117
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-cross-baltimore"
+   ],
+   "summary": "Alice Cole married William Cross. By one account their son William was a drummer boy in the Revolution.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -43132,6 +43203,57 @@
    ],
    "url": null,
    "num": 428
+  },
+  "S429": {
+   "person": "Temperance Cross's parents",
+   "relatedPerson": "Temperance Cross; William Cross; Alice Cole; Michael Looney; John Looney",
+   "clue": "In 1880 John Looney, 81, a farmer of Hawkins County, Tennessee, told the census taker that his father was born in Virginia and his mother in Maryland. A Cross family researcher who transcribed the entry identifies him as a son of Michael Looney and Temperance Cross, and Temperance as a daughter of William Cross and Alice Cole. By the same page her brother William was a drummer boy in the Revolution. Her memorial names the same parents, who married in Baltimore County in 1753.",
+   "type": "Census transcription with a family researcher's notes",
+   "citation": "Jerry Bryan's web pages, 1880 census, Hawkins County, Dist. 9, p. 285b: https://jerrybryan.com/census/tn/hawkins/1880.html . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The researcher gives the father's middle name as Brittain, in brackets. Two compiled accounts agree, but no baptism or will has been seen, so the parents are probable.",
+   "personRefs": [
+    "temperance-cross-looney",
+    "michael-looney-1751",
+    "william-cross-baltimore",
+    "alice-cole-cross"
+   ],
+   "url": null,
+   "num": 429
+  },
+  "S430": {
+   "person": "Doubt about Lucy Fox Pope's parents",
+   "relatedPerson": "Joseph Fox; Susannah Smith; Lucy Fox Pope; Ann Fox",
+   "clue": "Lucy Fox Pope's memorial gives her birth as 15 August 1732 and her parents as Joseph Fox and Susannah Smith. An old prayer book kept by descendants in Louisa County listed that couple's children, printed in 1917-18: Joseph (January 1730), Ann (August 1732), Thomas (February 1733), Susannah (1736), Elizabeth (1738), John (1739), Francis (1741), Agnes (1744), Katy (1745) and Sarah, where the leaf was torn. No Lucy is on the list. Joseph lived from 1702 to 1749 and Susannah from 1707 to 1790.",
+   "type": "Printed family list",
+   "citation": "James Wallace Fox, 'The Fox Family', William and Mary Quarterly, vol. 26, pp. 129-130: https://archive.org/details/williammarycolle26tyle . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The daughter born in August 1732 is called Ann, the same month as Lucy's memorial date. Either she was Lucy Ann, as some online trees have it, or the memorial borrowed Ann's birthday for a different woman. The parents are therefore not linked in the tree. Susannah's will, which names a granddaughter, is the record to look for.",
+   "personRefs": [
+    "lucy-fox-pope"
+   ],
+   "url": null,
+   "num": 430
+  },
+  "S431": {
+   "person": "A lead for Comfort Coulter's parents",
+   "relatedPerson": "Comfort Coulter Conwell; Elizabeth Prettyman Coulter; Thomas Prettyman; Comfort Burton; Robert Burton; James Coulter",
+   "clue": "Online trees make Comfort Coulter a daughter of a William Coulter and Elizabeth Prettyman of Sussex County, Delaware. Court papers show that an Elizabeth Coulter, born Prettyman, was a widow by August 1763. In June 1763 James Coulter acted for her in a petition over her dead brother's land. She was a daughter of Thomas Prettyman and Comfort Burton, and a granddaughter of Robert Burton, who made his will on 16 September 1724.",
+   "type": "Article on county deeds and court records",
+   "citation": "'Daughters of Robert Burton', reply to an article on the Prettyman and Burton families: https://ajlambert.com/dmitchelljones/daughters.htm . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The name Comfort, carried by Elizabeth's mother, fits. No record seen names our Comfort as Elizabeth's child, so no parents are entered. A Coulter will or Orphans Court paper in Sussex County would settle it.",
+   "personRefs": [
+    "comfort-coulter-conwell"
+   ],
+   "url": null,
+   "num": 431
   }
  },
  "businesses": {
@@ -45852,6 +45974,24 @@
     "thomas-cleyborne"
    ],
    "summary": "On Jessica's probable Claypoole line, Dorothy Wingfield's mother was Elizabeth Cecil, sister of the man who ran Queen Elizabeth's government (S427). William Claiborne of Virginia turns out to have been baptized at Crayford in Kent in 1600; the older story of a birth in Westmorland in 1587 was wrong (S428)."
+  },
+  "117": {
+   "number": 117,
+   "date": "2026-12-29",
+   "title": "Three questions on Jessica's southern lines",
+   "sourceRefs": [
+    "S429",
+    "S430",
+    "S431"
+   ],
+   "personRefs": [
+    "temperance-cross-looney",
+    "william-cross-baltimore",
+    "alice-cole-cross",
+    "lucy-fox-pope",
+    "comfort-coulter-conwell"
+   ],
+   "summary": "Temperance Cross's parents are entered as probable (S429). Lucy Fox Pope's supposed parents are now in doubt, because an old prayer book lists their children and she is not there (S430). Comfort Coulter has a likely mother but no proof yet (S431)."
   }
  }
 }
