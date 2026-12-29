@@ -6353,7 +6353,7 @@
     "anna-herr-appel"
    ],
    "sameAs": null,
-   "summary": "Elizabeth Appel's father. He married Susan Skerry in 1960 and they had four children: Elizabeth, Sarah, William Jr. and Edmund. He probably died in 1999; no obituary has been found. His middle name, Herr, may point to a Pennsylvania German family on his mother's side.",
+   "summary": "Elizabeth Appel's father, born at Cambridge, Massachusetts in 1920, the son of an organist from Lancaster, Pennsylvania. He married Susan Skerry in 1960 and they had four children: Elizabeth, Sarah, William Jr. and Edmund. He died on 12 February 1999 and is buried at Proctorsville, Vermont.",
    "spouses": [
     "susan-skerry-appel"
    ],
@@ -7700,13 +7700,18 @@
     [
      "Why recorded",
      "USTASESKI is so rare — two deaths in Connecticut in a century — that any bearer is probably kin. But he is in NEW HAVEN, not Norwich, and nothing links him to Helen."
+    ],
+    [
+     "Naturalized 1927 (S323)",
+     "At New Haven. He gave his birth as 20 March 1889 at 'Golchella', Poland. His wife was Frances, from Częstochowa."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    54
+    54,
+    79
    ],
    "parents": [],
    "sameAs": null,
@@ -7768,9 +7773,13 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    56
+    56,
+    79
    ],
-   "parents": [],
+   "parents": [
+    "josiah-spaulding-1706",
+    "mary-fletcher-spaulding"
+   ],
    "sameAs": null,
    "spouses": [
     "esther-dutton-spalding"
@@ -7778,6 +7787,14 @@
    "summary": "William Spalding is the Revolutionary War ancestor of the Appel side of the family. Born in Westford, Massachusetts, on 11 September 1737, he married Esther Dutton in 1759, and in the autumn of 1777 he marched north as a corporal to support General Gates's army in the Saratoga campaign. He later settled in Cavendish, Vermont, and died there on 28 June 1805. He is Elizabeth Appel's 5th-great-grandfather, not Grant's own ancestor.",
    "altNames": [
     "Spaulding, as his descendants spelled it"
+   ],
+   "linkNotes": [
+    {
+     "parent": "josiah-spaulding-1706 + mary-fletcher-spaulding",
+     "rule": "1737 Westford birth record; published history",
+     "from": "S320",
+     "added": "2026-12-28"
+    }
    ]
   },
   "esther-dutton-spalding": {
@@ -7812,9 +7829,13 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    56
+    56,
+    79
    ],
-   "parents": [],
+   "parents": [
+    "joseph-dutton-1711",
+    "rebecca-adams-dutton"
+   ],
    "sameAs": null,
    "spouses": [
     "william-spalding"
@@ -7822,6 +7843,14 @@
    "summary": "Esther Dutton married William Spalding on 29 November 1759 and was the mother of John Spaulding, born the next year. She was born on 22 September 1738 and died on 13 January 1813.",
    "altNames": [
     "Spaulding"
+   ],
+   "linkNotes": [
+    {
+     "parent": "joseph-dutton-1711 + rebecca-adams-dutton",
+     "rule": "1738 Westford birth record",
+     "from": "S321",
+     "added": "2026-12-28"
+    }
    ]
   },
   "john-spaulding": {
@@ -8912,7 +8941,7 @@
    "spouses": [
     "adelaide-cook-brittain"
    ],
-   "summary": "The husband of Adelaide Cook Brittain, Marion Cook Skerry's sister. He was born on 2 December 1884 and died in March 1969, and the couple are buried at Hillcrest Cemetery in Proctorsville, Vermont.",
+   "summary": "The husband of Adelaide Cook Brittain, Marion Cook Skerry's sister. He was born on 2 December 1884 and died in March 1969, and the couple are buried at Hillcrest Cemetery in Proctorsville, Vermont. His parents came to Boston from Saint John, New Brunswick.",
    "linkNotes": [
     {
      "parent": "samuel-thiel-brittain + phoebe-eliza-blizard-brittain",
@@ -9118,13 +9147,18 @@
     [
      "The 1911 manifest's relatives (S244)",
      "FamilySearch's index of the 'Gyorgy Dembriak' entry adds his father at home, indexed 'Piorej' (perhaps Peter / Petro), and the relative he was joining, a brother-in-law indexed 'Zeo Macura'. A Macura in Bridgeport would tie this arrival to George; the manifest image would give the town he was headed to."
+    ],
+    [
+     "His father, a lead only (S323)",
+     "Julia Demcak of Jastreb, who came in 1921 to a brother-in-law named Semancik, had a father Jurko. If she was a sister, 'Piorej' on George's own manifest may be a misread Gyorgy."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    61
+    61,
+    79
    ],
    "parents": [],
    "sameAs": null,
@@ -9329,15 +9363,23 @@
     [
      "1950 and her son Frank's record (S235)",
      "Katherine Shomsky, 72, born Austria-Hungary, widowed, a naturalized citizen, living with her son Frank in Bridgeport in 1950. Frank's Social Security record names his mother 'Catherine Milymar'."
+    ],
+    [
+     "Baptism, probable (S322)",
+     "Olšavica, near Levoča, Slovakia, on 28 September 1879, the birth date on her gravestone."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    61
+    61,
+    79
    ],
-   "parents": [],
+   "parents": [
+    "michael-mlynar-olsavica",
+    "maria-zubaly-mlynar"
+   ],
    "sameAs": null,
    "spouses": [
     "basilius-somszky"
@@ -9345,6 +9387,14 @@
    "summary": "Catharina 'Kattie' Mlynarczyk married Basilius Somszky in 1899. She was born on 28 September 1879 and died on 18 October 1962, and is buried in the Orthodox cemetery in Stratford. She may be Michael Shomsky's mother, but that is not proven. Her obituary in October 1962, as Mrs. Katherine Shomsky, names her son Michael among six children, so she is very probably Grant's great-great-grandmother.",
    "altNames": [
     "Katherine Shomsky"
+   ],
+   "linkNotes": [
+    {
+     "parent": "michael-mlynar-olsavica + maria-zubaly-mlynar",
+     "rule": "baptism on her exact birth date; probable",
+     "from": "S322",
+     "added": "2026-12-28"
+    }
    ]
   },
   "johannes-somszky": {
@@ -13496,6 +13546,10 @@
     [
      "Died (S306)",
      "10 August 1933; buried at Green-Wood Cemetery, Brooklyn."
+    ],
+    [
+     "Second wife",
+     "Dorothy, named on his 1933 death record (FamilySearch 2WKX-N9V), which calls his mother Maud Hughes."
     ]
    ],
    "confirm": null,
@@ -14716,6 +14770,10 @@
     [
      "Named as father (S317)",
      "On his son's 1918 death record."
+    ],
+    [
+     "Likely the same man",
+     "A William C. Brittain, born 1 July 1818, was in Saint John with his wife Sarah from 1871 to 1901 (FamilySearch KHKZ-M8R)."
     ]
    ],
    "confirm": null,
@@ -15101,6 +15159,544 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "edward-spaulding-chelmsford": {
+   "id": "edward-spaulding-chelmsford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward Spaulding",
+   "branch": "other",
+   "relation": "Andrew Spaulding (1652-1713)'s father",
+   "note": "d. 26 Feb 1669/70, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Died (S320)",
+     "Entered as 26 February 1669, which is 1670 in the modern calendar."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "The first of the Spaulding name at Chelmsford, Massachusetts, where he died in 1670.",
+   "linkNotes": []
+  },
+  "henry-jefts": {
+   "id": "henry-jefts",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Jefts",
+   "branch": "other",
+   "relation": "Hannah Jefts Spaulding's father",
+   "note": "of Billerica, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named as father (S320)",
+     "On Hannah's 1655 birth record and in her marriage record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Henry Jefts lived at Billerica, Massachusetts by 1655.",
+   "linkNotes": []
+  },
+  "andrew-spaulding-1652": {
+   "id": "andrew-spaulding-1652",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Andrew Spaulding",
+   "branch": "other",
+   "relation": "Andrew Spaulding (1678-1753)'s father",
+   "note": "b. 19 Nov 1652 · d. 5 May 1713, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Deacon (S320)",
+     "So called on his death record, which gives the year as 1712; his grave says 1713."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [
+    "edward-spaulding-chelmsford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "hannah-jefts-spaulding"
+   ],
+   "summary": "A deacon at Chelmsford, Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "edward-spaulding-chelmsford",
+     "rule": "published descent; probable",
+     "from": "S320",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "hannah-jefts-spaulding": {
+   "id": "hannah-jefts-spaulding",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Jefts) Spaulding",
+   "branch": "other",
+   "relation": "Andrew Spaulding (1678-1753)'s mother",
+   "note": "b. 4 Feb 1655, Billerica, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Born (S320)",
+     "4 February 1655, Billerica, to Henry and Hannah Jefts."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [
+    "henry-jefts"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "andrew-spaulding-1652"
+   ],
+   "summary": "Hannah Jefts of Billerica married Andrew Spaulding of Chelmsford.",
+   "linkNotes": [
+    {
+     "parent": "henry-jefts",
+     "rule": "Billerica birth record and marriage record",
+     "from": "S320",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "andrew-spaulding-1678": {
+   "id": "andrew-spaulding-1678",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Andrew Spaulding",
+   "branch": "other",
+   "relation": "Josiah Spaulding's father",
+   "note": "b. 25 Mar 1678, Chelmsford, Massachusetts · d. 7 Nov 1753, Chelmsford",
+   "prob": false,
+   "facts": [
+    [
+     "Deacon (S320)",
+     "Like his father before him."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [
+    "andrew-spaulding-1652",
+    "hannah-jefts-spaulding"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abigail-warren-spaulding"
+   ],
+   "summary": "A second Deacon Andrew Spaulding of Chelmsford.",
+   "linkNotes": [
+    {
+     "parent": "andrew-spaulding-1652 + hannah-jefts-spaulding",
+     "rule": "1678 Chelmsford birth record",
+     "from": "S320",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "abigail-warren-spaulding": {
+   "id": "abigail-warren-spaulding",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Warren) Spaulding",
+   "branch": "other",
+   "relation": "Josiah Spaulding's mother",
+   "note": "of Chelmsford, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Marriage (S320)",
+     "To Andrew Spaulding, in the Massachusetts marriage indexes."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "andrew-spaulding-1678"
+   ],
+   "summary": "Abigail Warren married Andrew Spaulding of Chelmsford.",
+   "linkNotes": []
+  },
+  "josiah-spaulding-1706": {
+   "id": "josiah-spaulding-1706",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Josiah Spaulding",
+   "branch": "other",
+   "relation": "William Spalding (1737-1805)'s father",
+   "note": "b. 3 Jan 1706, Chelmsford, Massachusetts · d. 4 Jan 1780, Westford",
+   "prob": false,
+   "facts": [
+    [
+     "Westford (S320)",
+     "Joined the church there from Chelmsford in 1736; his children were born there."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [
+    "andrew-spaulding-1678",
+    "abigail-warren-spaulding"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-fletcher-spaulding"
+   ],
+   "summary": "Josiah Spaulding moved from Chelmsford to Westford, Massachusetts, where his son William was born.",
+   "linkNotes": [
+    {
+     "parent": "andrew-spaulding-1678 + abigail-warren-spaulding",
+     "rule": "1706 Chelmsford birth record and published history",
+     "from": "S320",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "mary-fletcher-spaulding": {
+   "id": "mary-fletcher-spaulding",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Fletcher) Spaulding",
+   "branch": "other",
+   "relation": "William Spalding (1737-1805)'s mother",
+   "note": "of Westford, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S320)",
+     "Josiah Spaulding, 2 July 1733."
+    ],
+    [
+     "Children (S320)",
+     "Josiah, Isaac, William, Elizabeth, Lucy and Mary, born 1734 to 1746."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "josiah-spaulding-1706"
+   ],
+   "summary": "Mary Fletcher of Westford married Josiah Spaulding in 1733.",
+   "linkNotes": []
+  },
+  "thomas-dutton-billerica": {
+   "id": "thomas-dutton-billerica",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Dutton",
+   "branch": "other",
+   "relation": "Joseph Dutton's father",
+   "note": "of Billerica, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named as father (S321)",
+     "On Joseph's 1711 birth record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hannah-burge-dutton"
+   ],
+   "summary": "Thomas Dutton lived at Billerica, Massachusetts.",
+   "linkNotes": []
+  },
+  "hannah-burge-dutton": {
+   "id": "hannah-burge-dutton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Burge) Dutton",
+   "branch": "other",
+   "relation": "Joseph Dutton's mother",
+   "note": "of Billerica, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S321)",
+     "From the marriage indexes."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-dutton-billerica"
+   ],
+   "summary": "Hannah Burge married Thomas Dutton of Billerica.",
+   "linkNotes": []
+  },
+  "joseph-adams-chelmsford": {
+   "id": "joseph-adams-chelmsford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Adams",
+   "branch": "other",
+   "relation": "Rebecca Adams Dutton's father",
+   "note": "of Chelmsford, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Named as father (S321)",
+     "On Rebecca's 1709 birth record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-adams-chelmsford"
+   ],
+   "summary": "Joseph Adams lived at Chelmsford, Massachusetts.",
+   "linkNotes": []
+  },
+  "mary-adams-chelmsford": {
+   "id": "mary-adams-chelmsford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Adams",
+   "branch": "other",
+   "relation": "Rebecca Adams Dutton's mother",
+   "note": "of Chelmsford, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S321)",
+     "Not found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joseph-adams-chelmsford"
+   ],
+   "summary": "Mary was the wife of Joseph Adams of Chelmsford.",
+   "linkNotes": []
+  },
+  "joseph-dutton-1711": {
+   "id": "joseph-dutton-1711",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joseph Dutton",
+   "branch": "other",
+   "relation": "Esther Dutton Spalding's father",
+   "note": "b. 12 Dec 1711, Billerica, Massachusetts · of Westford",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S321)",
+     "On Esther's 1738 Westford birth record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [
+    "thomas-dutton-billerica",
+    "hannah-burge-dutton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rebecca-adams-dutton"
+   ],
+   "summary": "Joseph Dutton raised his family at Westford, Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "thomas-dutton-billerica + hannah-burge-dutton",
+     "rule": "name, age and neighboring town; probable",
+     "from": "S321",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "rebecca-adams-dutton": {
+   "id": "rebecca-adams-dutton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rebecca (Adams) Dutton",
+   "branch": "other",
+   "relation": "Esther Dutton Spalding's mother",
+   "note": "b. 28 Nov 1709, Chelmsford, Massachusetts · of Westford",
+   "prob": true,
+   "facts": [
+    [
+     "Named as mother (S321)",
+     "On Esther's 1738 Westford birth record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [
+    "joseph-adams-chelmsford",
+    "mary-adams-chelmsford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joseph-dutton-1711"
+   ],
+   "summary": "Rebecca Adams married Joseph Dutton of Westford.",
+   "linkNotes": [
+    {
+     "parent": "joseph-adams-chelmsford + mary-adams-chelmsford",
+     "rule": "name, age and neighboring town; probable",
+     "from": "S321",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "michael-mlynar-olsavica": {
+   "id": "michael-mlynar-olsavica",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael Mlynar",
+   "branch": "kozak",
+   "relation": "Catharina Mlynarczyk Shomsky's probable father",
+   "note": "of Olšavica, near Levoča, Slovakia",
+   "prob": true,
+   "facts": [
+    [
+     "Named as father (S322)",
+     "On four baptisms at Olšavica, 1870 to 1882."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "maria-zubaly-mlynar"
+   ],
+   "summary": "Michael Mlynar lived at Olšavica, a village near Levoča in eastern Slovakia.",
+   "linkNotes": []
+  },
+  "maria-zubaly-mlynar": {
+   "id": "maria-zubaly-mlynar",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maria (Zubaly) Mlynar",
+   "branch": "kozak",
+   "relation": "Catharina Mlynarczyk Shomsky's probable mother",
+   "note": "of Olšavica, near Levoča, Slovakia",
+   "prob": true,
+   "facts": [
+    [
+     "Surname (S322)",
+     "Also written Zubal, a common name in the village."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    79
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "michael-mlynar-olsavica"
+   ],
+   "summary": "Maria Zubaly married Michael Mlynar of Olšavica.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -20429,6 +21025,87 @@
    ],
    "url": null,
    "num": 319
+  },
+  "S320": {
+   "person": "The Spaldings of Chelmsford and Westford, Massachusetts, from William back to Edward",
+   "relatedPerson": "William Spalding (1737-1805); Josiah Spaulding; Mary Fletcher; Andrew Spaulding (1678-1753); Abigail Warren; Andrew Spaulding (1652-1713); Hannah Jefts; Edward Spaulding (d. 1670)",
+   "clue": "William's Westford birth record, 11 September 1737, names his parents as Josiah and Mary. A published New Hampshire family history calls them Josiah Spalding and Mary Fletcher, married 2 July 1733, and says Josiah was born at Chelmsford on 3 January 1706, fourth son of Andrew and Abigail (Warren) Spalding. The Chelmsford birth records agree. They also give that Andrew's birth, 25 March 1678, to Andrew and Hannah. Andrew Spaulding married Hannah Jefts, daughter of Henry Jefts of Billerica. Edward Spaulding, the first of the name at Chelmsford, died there on 26 February 1669, in the old calendar.",
+   "type": "Massachusetts town birth, marriage and death records, Find a Grave index, published family history",
+   "citation": "William's birth https://www.familysearch.org/ark:/61903/1:1:F4X4-DQ1 ; Josiah's birth https://www.familysearch.org/ark:/61903/1:1:Q29L-YYJY ; Josiah's grave https://www.familysearch.org/ark:/61903/1:1:QVKQ-BC67 ; Andrew and Abigail's marriage https://www.familysearch.org/ark:/61903/1:1:Q29L-YBGL ; Andrew's birth, 1678 https://www.familysearch.org/ark:/61903/1:1:Q29L-YT9F ; Andrew and Hannah's marriage https://www.familysearch.org/ark:/61903/1:1:Q29L-YBVX ; Hannah's birth https://www.familysearch.org/ark:/61903/1:1:F4VH-D38 ; graves https://www.familysearch.org/ark:/61903/1:1:QVVQ-JKBZ ; and https://www.familysearch.org/ark:/61903/1:1:QVVQ-JKBC ; Edward's death https://www.familysearch.org/ark:/61903/1:1:FC9N-XY5 . Read 2026-12-28. Genealogical and Family History of the State of New Hampshire, vol. 1 (search extract only).",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "No record read here states that the elder Andrew, born 1652, was Edward's son. It is the accepted descent in the published histories and is marked probable.",
+   "personRefs": [
+    "william-spalding",
+    "josiah-spaulding-1706",
+    "mary-fletcher-spaulding",
+    "andrew-spaulding-1678",
+    "abigail-warren-spaulding",
+    "andrew-spaulding-1652",
+    "hannah-jefts-spaulding",
+    "henry-jefts",
+    "edward-spaulding-chelmsford"
+   ],
+   "url": null,
+   "num": 320
+  },
+  "S321": {
+   "person": "Esther Dutton's parents, Joseph Dutton and Rebecca Adams of Westford, Massachusetts",
+   "relatedPerson": "Esther (Dutton) Spalding; Joseph Dutton; Rebecca (Adams) Dutton; Thomas Dutton; Hannah Burge; Joseph Adams; Mary Adams",
+   "clue": "Esther's Westford birth record, 22 September 1738, names her parents as Joseph Dutton and Rebecca Adams. A Joseph Dutton was born at Billerica on 12 December 1711 to Thomas and Hannah, and Thomas Dutton married Hannah Burge. A Rebecca Adams was born at Chelmsford on 28 November 1709 to Joseph and Mary Adams. The marriage of William Spaulding and Esther Dutton is also in the index.",
+   "type": "Massachusetts town records (indexes read)",
+   "citation": "Esther's birth https://www.familysearch.org/ark:/61903/1:1:F4XW-R8R ; her marriage https://www.familysearch.org/ark:/61903/1:1:FHR8-32Z ; Joseph and Rebecca's marriage https://www.familysearch.org/ark:/61903/1:1:FHR8-MYW ; Joseph's birth https://www.familysearch.org/ark:/61903/1:1:F4VH-N94 ; Thomas and Hannah's marriage https://www.familysearch.org/ark:/61903/1:1:QPCQ-KMX3 ; Rebecca's birth https://www.familysearch.org/ark:/61903/1:1:Q29L-YBBC . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Esther's parents are certain. The step back to Thomas Dutton, and to Joseph and Mary Adams, rests on name, age and neighboring towns, so it is probable.",
+   "personRefs": [
+    "esther-dutton-spalding",
+    "joseph-dutton-1711",
+    "rebecca-adams-dutton",
+    "thomas-dutton-billerica",
+    "hannah-burge-dutton",
+    "joseph-adams-chelmsford",
+    "mary-adams-chelmsford"
+   ],
+   "url": null,
+   "num": 321
+  },
+  "S322": {
+   "person": "Baptism of Catharina Mlynar at Olšavica, 28 September 1879: probably Catharina (Mlynarczyk) Shomsky",
+   "relatedPerson": "Catharina (Mlynarczyk) Shomsky; Michael Mlynar; Maria Zubaly",
+   "clue": "Catharina Mlynar was baptized at Olšavica, near Levoča in Slovakia, on 28 September 1879, daughter of Michael Mlynar and Maria Zubaly. Mrs. Shomsky's gravestone gives exactly that date as her birthday. The same couple had Michael in 1870, Maria in 1876 and Anna in 1882, with the surname written both Mlynar and Mlynarcsin.",
+   "type": "Slovakia church books (index read)",
+   "citation": "Catharina's baptism https://www.familysearch.org/ark:/61903/1:1:KZSG-ZQQ ; Maria https://www.familysearch.org/ark:/61903/1:1:KZSG-WFX ; Anna https://www.familysearch.org/ark:/61903/1:1:KZSG-CLC ; Michael https://www.familysearch.org/ark:/61903/1:1:KZSG-8PQ . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No record read states that Mrs. Shomsky came from Olšavica. The match rests on the exact date, the name and the region. Her son Frank's Social Security record spells her maiden name 'Milymar', which is close to Mlynar.",
+   "personRefs": [
+    "catharina-mlynarczyk-shomsky",
+    "michael-mlynar-olsavica",
+    "maria-zubaly-mlynar"
+   ],
+   "url": null,
+   "num": 322
+  },
+  "S323": {
+   "person": "Two small leads: Stanley Ustaseski's naturalization, and Julia Demcak of Jastreb, 1921",
+   "relatedPerson": "Stanley Ustaseski; George Michael Demchak Sr.",
+   "clue": "Stanley Ustaseski, or Ustaszewski, was naturalized at New Haven on 25 July 1927. He gave his birth as 20 March 1889 at 'Golchella', Poland; his wife Frances was born at Częstochowa. Separately, Julia Demcak, 17, of 'Jastrel', landed at New York on 3 January 1921. Her father was Jurko Demcak and she was going to a brother-in-law, Andrew Semancik.",
+   "type": "Naturalization and passenger indexes",
+   "citation": "Stanley https://www.familysearch.org/ark:/61903/1:1:6KRT-67CZ ; Julia https://www.familysearch.org/ark:/61903/1:1:J6JL-4J6 . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "Anna Demchak Semanchik of Bridgeport, born at Jastreb, had brothers George and Michael in Bridgeport (S210). If Julia was her sister, their father was Jurko, a form of George. The father indexed as 'Piorej' on George Sr.'s 1911 manifest could then be a misreading of Gyorgy. The manifest image should be checked before anything is linked.",
+   "personRefs": [
+    "stanley-ustaseski",
+    "george-demchak-sr"
+   ],
+   "url": null,
+   "num": 323
   }
  },
  "businesses": {
@@ -22005,6 +22682,41 @@
     "roxanna-sanford-bentley"
    ],
    "summary": "William Herr Appel's parents are found: Richard Gilmore Appel, an organist and music librarian, and Anna Herr, both from Lancaster, Pennsylvania (S313). His father's side leads to Rev. Thomas Gilmore Apple, president of Franklin & Marshall College (S314), and probably to Congressman Anthony Ellmaker Roberts, an abolitionist (S315). His mother's father was Dr. Martin Light Herr (S316). The historical society in Lancaster holds papers from both families.\n\nClifford Brittain's family came from Saint John, New Brunswick (S317). Lucy Bentley's parents were probably Asahel Bentley and Roxanna Sanford of Kings County, Nova Scotia (S318). Rose McBride of Bridgeport was born Rose Fox and was probably a neighbor of the Relihans, not a relative (S319)."
+  },
+  "79": {
+   "number": 79,
+   "date": "2026-12-28",
+   "title": "The Spaldings to the 1600s, and a Shomsky baptism",
+   "sourceRefs": [
+    "S320",
+    "S321",
+    "S322",
+    "S323"
+   ],
+   "personRefs": [
+    "stanley-ustaseski",
+    "william-spalding",
+    "esther-dutton-spalding",
+    "george-demchak-sr",
+    "catharina-mlynarczyk-shomsky",
+    "edward-spaulding-chelmsford",
+    "henry-jefts",
+    "andrew-spaulding-1652",
+    "hannah-jefts-spaulding",
+    "andrew-spaulding-1678",
+    "abigail-warren-spaulding",
+    "josiah-spaulding-1706",
+    "mary-fletcher-spaulding",
+    "thomas-dutton-billerica",
+    "hannah-burge-dutton",
+    "joseph-adams-chelmsford",
+    "mary-adams-chelmsford",
+    "joseph-dutton-1711",
+    "rebecca-adams-dutton",
+    "michael-mlynar-olsavica",
+    "maria-zubaly-mlynar"
+   ],
+   "summary": "William Spalding, who marched to Saratoga in 1777, is now traced through Westford and Chelmsford, Massachusetts to the first Edward Spaulding there, who died in 1670 (S320). His wife Esther Dutton's parents were Joseph Dutton and Rebecca Adams of Westford (S321).\n\nCatharina Shomsky's probable baptism is at Olšavica in Slovakia, on her exact birth date, with parents Michael Mlynar and Maria Zubaly (S322). Two smaller leads, on Stanley Ustaseski and George Demchak Sr., are recorded but not linked (S323)."
   }
  }
 }
