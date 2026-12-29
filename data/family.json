@@ -36795,13 +36795,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "john-hopson-colchester",
+    "sarah-northam-hopson"
+   ],
    "sameAs": null,
    "spouses": [
     "lydia-kellogg-hopson"
    ],
    "summary": "John Hopson was a captain at Colchester, Connecticut.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-hopson-colchester + sarah-northam-hopson",
+     "rule": "published family genealogy and town records",
+     "from": "S463",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "lydia-kellogg-hopson": {
    "id": "lydia-kellogg-hopson",
@@ -36827,13 +36837,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "nathaniel-kellogg-1671",
+    "margaret-kellogg-colchester"
+   ],
    "sameAs": null,
    "spouses": [
     "john-hopson-1707"
    ],
    "summary": "Lydia Kellogg of Colchester was married twice.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "nathaniel-kellogg-1671 + margaret-kellogg-colchester",
+     "rule": "published family genealogy and town records; Nathaniel's will names her",
+     "from": "S463",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "asa-clark": {
    "id": "asa-clark",
@@ -36859,13 +36879,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "noah-clark-colchester",
+    "sarah-taintor-clark"
+   ],
    "sameAs": null,
    "spouses": [
     "sarah-hopson-clark"
    ],
    "summary": "Asa Clark left Connecticut for Nova Scotia and died on his homestead at Cornwallis in 1819.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "noah-clark-colchester + sarah-taintor-clark",
+     "rule": "Eaton's county history (S455) and the Taintor genealogy",
+     "from": "S463",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "sarah-hopson-clark": {
    "id": "sarah-hopson-clark",
@@ -36941,25 +36971,35 @@
    "name": "Ann (Baldwin) Bentley",
    "branch": "other",
    "relation": "Asahel Bentley the elder's mother",
-   "note": "m. 1 Dec 1748, Norwich, Connecticut",
+   "note": "b. 3 Feb 1731, Norwich, Connecticut · m. 1 Dec 1748",
    "prob": false,
    "facts": [
     [
-     "Maiden name, probable (S455)",
-     "Baldwin, from the family website. It names her parents as Thomas Baldwin and Ann Bingham."
+     "Maiden name (S455, S462)",
+     "Baldwin. The family website and the printed Baldwin genealogy agree."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "thomas-baldwin-1701",
+    "ann-bingham-baldwin"
+   ],
    "sameAs": null,
    "spouses": [
     "david-bentley-planter"
    ],
    "summary": "Ann married David Bentley at Norwich, Connecticut, and had ten children.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-baldwin-1701 + ann-bingham-baldwin",
+     "rule": "Norwich birth record; the Baldwin genealogy says she married a Bentley",
+     "from": "S462",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "asahel-bentley-1755": {
    "id": "asahel-bentley-1755",
@@ -36969,7 +37009,7 @@
    "name": "Asahel Bentley the elder",
    "branch": "other",
    "relation": "George Bentley's father",
-   "note": "b. 8 Mar 1755, Connecticut · d. 22 Nov 1825, Cornwallis, Nova Scotia",
+   "note": "b. 8 Mar 1755, Norwich, Connecticut · d. 22 Nov 1825, Cornwallis, Nova Scotia",
    "prob": false,
    "facts": [
     [
@@ -37856,6 +37896,837 @@
      "added": "2026-12-29"
     }
    ]
+  },
+  "john-baldwin-norwich": {
+   "id": "john-baldwin-norwich",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Baldwin",
+   "branch": "other",
+   "relation": "Thomas Baldwin's father",
+   "note": "m. 1653, Guilford · of Norwich, Connecticut, 1660-1678",
+   "prob": false,
+   "facts": [
+    [
+     "Orphan (S462)",
+     "A family Bible said an orphan cousin came over with the Baldwins and settled at Norwich."
+    ],
+    [
+     "Founder (S462)",
+     "One of the first proprietors of Norwich in 1660."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hannah-birchard-baldwin"
+   ],
+   "summary": "John Baldwin came to New England as an orphan in his cousins' household and helped found Norwich.",
+   "linkNotes": []
+  },
+  "hannah-birchard-baldwin": {
+   "id": "hannah-birchard-baldwin",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Birchard) Baldwin",
+   "branch": "other",
+   "relation": "Thomas Baldwin's mother",
+   "note": "m. 12 Apr 1653, Guilford, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S462)",
+     "John Baldwin."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-baldwin-norwich"
+   ],
+   "summary": "Hannah Birchard married John Baldwin at Guilford and moved to Norwich.",
+   "linkNotes": []
+  },
+  "thomas-baldwin-1662": {
+   "id": "thomas-baldwin-1662",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Baldwin the elder",
+   "branch": "other",
+   "relation": "Thomas Baldwin's father",
+   "note": "b. 1662 · d. Sep 1741, Norwich, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Later years (S462)",
+     "He went blind in old age and signed with a cross."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-baldwin-norwich",
+    "hannah-birchard-baldwin"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abigail-lay-baldwin"
+   ],
+   "summary": "Thomas Baldwin farmed three miles outside Norwich, in what is now Bozrah.",
+   "linkNotes": [
+    {
+     "parent": "john-baldwin-norwich + hannah-birchard-baldwin",
+     "rule": "published family genealogy and town records",
+     "from": "S462",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "abigail-lay-baldwin": {
+   "id": "abigail-lay-baldwin",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Lay) Baldwin",
+   "branch": "other",
+   "relation": "Thomas Baldwin's mother",
+   "note": "of Lyme and Norwich, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Church (S462)",
+     "One of the first to join Norwich church under its new minister in 1700."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-baldwin-1662"
+   ],
+   "summary": "Abigail Lay of Lyme was Thomas Baldwin's second wife.",
+   "linkNotes": []
+  },
+  "thomas-baldwin-1701": {
+   "id": "thomas-baldwin-1701",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Baldwin",
+   "branch": "other",
+   "relation": "Ann Baldwin Bentley's father",
+   "note": "b. 15 Jun 1701, Norwich, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S462)",
+     "Ann Bingham, 5 May 1730."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-baldwin-1662",
+    "abigail-lay-baldwin"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ann-bingham-baldwin"
+   ],
+   "summary": "Thomas Baldwin raised eight children at Norwich.",
+   "linkNotes": [
+    {
+     "parent": "thomas-baldwin-1662 + abigail-lay-baldwin",
+     "rule": "published family genealogy and town records",
+     "from": "S462",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "anne-bingham-backus": {
+   "id": "anne-bingham-backus",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anne (Bingham) Backus",
+   "branch": "other",
+   "relation": "Thomas Bingham's mother",
+   "note": "d. May 1670, Norwich, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Two husbands (S462)",
+     "Widow of Thomas Bingham of Sheffield; then married William Backus of Saybrook."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Anne Bingham left Sheffield a widow and was among the first settlers of Norwich.",
+   "linkNotes": []
+  },
+  "deacon-thomas-bingham": {
+   "id": "deacon-thomas-bingham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Thomas Bingham",
+   "branch": "other",
+   "relation": "Abel Bingham's father",
+   "note": "bapt. 5 Jun 1642, Sheffield, England · d. 16 Jan 1730, Windham, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Founder (S462)",
+     "He held a house lot at Norwich in April 1660, before he was 18."
+    ],
+    [
+     "Windham (S462)",
+     "Selectman in 1695 and senior deacon when its church was formed in 1700."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "anne-bingham-backus"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-rudd-bingham"
+   ],
+   "summary": "Thomas Bingham came from a Sheffield family of cutlers and helped found two Connecticut towns.",
+   "linkNotes": [
+    {
+     "parent": "anne-bingham-backus",
+     "rule": "published family genealogy and town records",
+     "from": "S462",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-rudd-bingham": {
+   "id": "mary-rudd-bingham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Rudd) Bingham",
+   "branch": "other",
+   "relation": "Abel Bingham's mother",
+   "note": "b. 1648 · d. Aug 1726, Windham, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Father, probably (S462)",
+     "Jonathan Rudd of Saybrook, whose wedding across a frozen stream gave Bride Brook its name."
+    ],
+    [
+     "Remembered (S462)",
+     "For a gift for music."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "deacon-thomas-bingham"
+   ],
+   "summary": "Mary Rudd had eleven children at Norwich.",
+   "linkNotes": []
+  },
+  "deacon-abel-bingham": {
+   "id": "deacon-abel-bingham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Abel Bingham",
+   "branch": "other",
+   "relation": "Ann Bingham Baldwin's father",
+   "note": "b. 25 Jun 1669, Norwich · d. 25 Mar 1745, Windham, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Moved (S462)",
+     "From Stratfield to Windham about 1707."
+    ],
+    [
+     "Married (S462)",
+     "A Miss Odell, called Elizabeth in the town record and Mary by another writer."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "deacon-thomas-bingham",
+    "mary-rudd-bingham"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Abel Bingham was a deacon and several times a delegate to the General Court.",
+   "linkNotes": [
+    {
+     "parent": "deacon-thomas-bingham + mary-rudd-bingham",
+     "rule": "published family genealogy and town records",
+     "from": "S462",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "ann-bingham-baldwin": {
+   "id": "ann-bingham-baldwin",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Bingham) Baldwin",
+   "branch": "other",
+   "relation": "Ann Baldwin Bentley's mother",
+   "note": "b. 13 Sep 1706, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S462)",
+     "Thomas Baldwin, 5 May 1730."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "deacon-abel-bingham"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "thomas-baldwin-1701"
+   ],
+   "summary": "Ann Bingham was a deacon's daughter.",
+   "linkNotes": [
+    {
+     "parent": "deacon-abel-bingham",
+     "rule": "published family genealogy and town records",
+     "from": "S462",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "robert-day-hartford": {
+   "id": "robert-day-hartford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Day",
+   "branch": "other",
+   "relation": "Sarah Day Kellogg's father",
+   "note": "of Hartford, Connecticut, 1600s",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S463)",
+     "In the Kellogg genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "editha-stebbins-day"
+   ],
+   "summary": "Robert Day was an early settler of Hartford.",
+   "linkNotes": []
+  },
+  "editha-stebbins-day": {
+   "id": "editha-stebbins-day",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Editha (Stebbins) Day",
+   "branch": "other",
+   "relation": "Sarah Day Kellogg's mother",
+   "note": "of Hartford, Connecticut, 1600s",
+   "prob": false,
+   "facts": [
+    [
+     "A name handed down (S463)",
+     "Nathaniel Kellogg named a daughter Editha."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-day-hartford"
+   ],
+   "summary": "Editha Stebbins married Robert Day of Hartford.",
+   "linkNotes": []
+  },
+  "samuel-kellogg-hatfield": {
+   "id": "samuel-kellogg-hatfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Kellogg",
+   "branch": "other",
+   "relation": "Nathaniel Kellogg's father",
+   "note": "b. after 1630, probably Braintree, England · d. 17 Jan 1711, Hatfield, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "The raid of 1677 (S463)",
+     "He lost his wife and youngest son, and a third son was carried to Canada."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-day-kellogg"
+   ],
+   "summary": "Samuel Kellogg was one of the men who founded Hatfield.",
+   "linkNotes": []
+  },
+  "sarah-day-kellogg": {
+   "id": "sarah-day-kellogg",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Day) Kellogg",
+   "branch": "other",
+   "relation": "Nathaniel Kellogg's mother",
+   "note": "of Hartford · killed 19 Sep 1677, Hatfield, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "The raid of 1677 (S463)",
+     "Killed with her son Joseph on his first birthday."
+    ],
+    [
+     "First husband (S463)",
+     "Nathaniel Gunn of Hartford."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "robert-day-hartford",
+    "editha-stebbins-day"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "samuel-kellogg-hatfield"
+   ],
+   "summary": "Sarah Day was killed when a war party from Canada attacked Hatfield.",
+   "linkNotes": [
+    {
+     "parent": "robert-day-hartford + editha-stebbins-day",
+     "rule": "published family genealogy and town records",
+     "from": "S463",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "nathaniel-kellogg-1671": {
+   "id": "nathaniel-kellogg-1671",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lieutenant Nathaniel Kellogg",
+   "branch": "other",
+   "relation": "Lydia Kellogg Hopson's father",
+   "note": "b. 4 Jun 1671, Hatfield, Massachusetts · d. 22 Aug 1757, Colchester, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Childhood (S463)",
+     "He was six when his mother and brother were killed."
+    ],
+    [
+     "Sawmill (S463)",
+     "Built one at Colchester in 1704."
+    ],
+    [
+     "Last day (S463)",
+     "He was in town the morning he died, aged 86."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "samuel-kellogg-hatfield",
+    "sarah-day-kellogg"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "margaret-kellogg-colchester"
+   ],
+   "summary": "Nathaniel Kellogg survived the Hatfield raid as a boy and helped build the town of Colchester.",
+   "linkNotes": [
+    {
+     "parent": "samuel-kellogg-hatfield + sarah-day-kellogg",
+     "rule": "published family genealogy and town records",
+     "from": "S463",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "margaret-kellogg-colchester": {
+   "id": "margaret-kellogg-colchester",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret Kellogg",
+   "branch": "other",
+   "relation": "Lydia Kellogg Hopson's mother",
+   "note": "d. 15 Dec 1747, aged 71, Colchester, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Maiden name (S463)",
+     "Not given in the book. A memorial says Belden."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nathaniel-kellogg-1671"
+   ],
+   "summary": "Margaret was Nathaniel Kellogg's first wife.",
+   "linkNotes": []
+  },
+  "john-hopson-colchester": {
+   "id": "john-hopson-colchester",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Hopson the elder",
+   "branch": "other",
+   "relation": "Captain John Hopson's father",
+   "note": "of Colchester, Connecticut, 1707",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S463)",
+     "In the Kellogg genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-northam-hopson"
+   ],
+   "summary": "John Hopson was an early settler of Colchester.",
+   "linkNotes": []
+  },
+  "sarah-northam-hopson": {
+   "id": "sarah-northam-hopson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Northam) Hopson",
+   "branch": "other",
+   "relation": "Captain John Hopson's mother",
+   "note": "of Colchester, Connecticut, 1707",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S463)",
+     "In the Kellogg genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-hopson-colchester"
+   ],
+   "summary": "Sarah Northam married John Hopson of Colchester.",
+   "linkNotes": []
+  },
+  "charles-taintor-1654": {
+   "id": "charles-taintor-1654",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Charles Taintor",
+   "branch": "other",
+   "relation": "Michael Taintor's father",
+   "note": "of Fairfield, Connecticut · lost at sea, October 1654",
+   "prob": false,
+   "facts": [
+    [
+     "Trade (S463)",
+     "He was trusted with foreign voyages and was lost with a Mr. Jagger."
+    ],
+    [
+     "Family story (S463)",
+     "That he came from Wales and lost an estate there for his religion."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Charles Taintor was a merchant who was lost at sea.",
+   "linkNotes": []
+  },
+  "michael-taintor-branford": {
+   "id": "michael-taintor-branford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael Taintor",
+   "branch": "other",
+   "relation": "Michael Taintor's father",
+   "note": "of Branford, Connecticut · d. 1672 or 1673",
+   "prob": false,
+   "facts": [
+    [
+     "At sea (S463)",
+     "Master of a yacht trading to Virginia in 1653."
+    ],
+    [
+     "Office (S463)",
+     "Judge of the Branford court in 1669 and a member of the Assembly."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "charles-taintor-1654"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-taintor-branford"
+   ],
+   "summary": "Michael Taintor was a shipmaster who settled at Branford.",
+   "linkNotes": [
+    {
+     "parent": "charles-taintor-1654",
+     "rule": "published family genealogy and town records",
+     "from": "S463",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-taintor-branford": {
+   "id": "elizabeth-taintor-branford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Taintor",
+   "branch": "other",
+   "relation": "Michael Taintor's mother",
+   "note": "d. Jul 1659, Branford, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S463)",
+     "John, Michael, Elizabeth, Joanna and Sarah."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "michael-taintor-branford"
+   ],
+   "summary": "Elizabeth died when her youngest child was less than a year old.",
+   "linkNotes": []
+  },
+  "michael-taintor-1652": {
+   "id": "michael-taintor-1652",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael Taintor the younger",
+   "branch": "other",
+   "relation": "Sarah Taintor Clark's father",
+   "note": "b. Oct 1652, Branford · d. Feb 1730, Colchester, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Town clerk (S463)",
+     "Of Colchester from its settlement until his death."
+    ],
+    [
+     "Assembly (S463)",
+     "Twenty-six sessions."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "michael-taintor-branford",
+    "elizabeth-taintor-branford"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mabel-taintor"
+   ],
+   "summary": "Michael Taintor was one of the founders of Colchester.",
+   "linkNotes": [
+    {
+     "parent": "michael-taintor-branford + elizabeth-taintor-branford",
+     "rule": "published family genealogy and town records",
+     "from": "S463",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mabel-taintor": {
+   "id": "mabel-taintor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mabel (Butler) Taintor",
+   "branch": "other",
+   "relation": "Sarah Taintor Clark's mother",
+   "note": "m. Aug 1697, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Widow (S463)",
+     "Of Daniel Butler when she married Michael Taintor. Her maiden name is not given."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "michael-taintor-1652"
+   ],
+   "summary": "Mabel was Michael Taintor's second wife.",
+   "linkNotes": []
+  },
+  "sarah-taintor-clark": {
+   "id": "sarah-taintor-clark",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Taintor) Clark",
+   "branch": "other",
+   "relation": "Asa Clark's mother",
+   "note": "b. Nov 1698, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S463)",
+     "Noah Clark, 10 June 1719."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "michael-taintor-1652",
+    "mabel-taintor"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "noah-clark-colchester"
+   ],
+   "summary": "Sarah Taintor was the town clerk's daughter.",
+   "linkNotes": [
+    {
+     "parent": "michael-taintor-1652 + mabel-taintor",
+     "rule": "published family genealogy and town records",
+     "from": "S463",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "noah-clark-colchester": {
+   "id": "noah-clark-colchester",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Noah Clark",
+   "branch": "other",
+   "relation": "Asa Clark's father",
+   "note": "of Colchester, Connecticut, 1719",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S463)",
+     "Sarah Taintor, 10 June 1719."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-taintor-clark"
+   ],
+   "summary": "Noah Clark raised his sons at Colchester.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -46334,6 +47205,70 @@
    ],
    "url": null,
    "num": 461
+  },
+  "S462": {
+   "person": "The Baldwins and Binghams of Norwich and Windham, Connecticut",
+   "relatedPerson": "Ann (Baldwin) Bentley; Thomas Baldwin; Ann Bingham; Abigail Lay; John Baldwin; Hannah Birchard; Abel Bingham; Thomas Bingham; Mary Rudd; Anne Bingham Backus; Asahel Bentley",
+   "clue": "(1) The Norwich town book records the marriage of Thomas Baldwin and Ann Bingham on 5 May 1730, their daughter Anne on 3 February 1731, and Asahel, son of David and Ann Bentley, on 8 March 1755, before the Bentleys left for Nova Scotia. (2) The Baldwin genealogy says that Ann married a Bentley. Her father Thomas (15 June 1701) was a son of Thomas Baldwin (1662 to September 1741) and his second wife Abigail Lay. The elder Thomas was a son of John Baldwin, an orphan who came over with his cousins' family, married Hannah Birchard at Guilford on 12 April 1653 and was one of the first proprietors of Norwich in 1660. (3) Ann Bingham (13 September 1706) was a daughter of Deacon Abel Bingham (25 June 1669 to 25 March 1745). His father, Deacon Thomas Bingham, was baptized at Sheffield, England, on 5 June 1642, a son of a family of cutlers. He came over with his widowed mother Anne, who married William Backus, married Mary Rudd on 12 December 1666, and died at Windham in January 1730.",
+   "type": "Town records in print and two published family genealogies",
+   "citation": "(1) Vital Records of Norwich 1659-1848, https://archive.org/details/vitalrecordsofno01norw , original book pages 130 and 158; (2) C. C. Baldwin, The Baldwin Genealogy from 1500 to 1881, https://archive.org/details/baldwingenealogy00bald , pages 269 to 272; (3) T. A. Bingham, Genealogy of the Bingham Family in the United States (1898), https://archive.org/details/genealogyofbingh00bing , numbers 1, 3 and 26. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Abel's wife was an Odell: the Windham records call her Elizabeth and another writer Mary. Mary Rudd is believed, from deeds, to be a daughter of Jonathan Rudd, whose wedding across a frozen stream gave Bride Brook its name; that is inferred, not recorded. Thomas Bingham's gravestone calls his mother Mary, but the Sheffield register and Norwich record say Anne.",
+   "personRefs": [
+    "ann-baldwin-bentley",
+    "david-bentley-planter",
+    "asahel-bentley-1755",
+    "lucy-bentley-skerry",
+    "john-baldwin-norwich",
+    "hannah-birchard-baldwin",
+    "thomas-baldwin-1662",
+    "abigail-lay-baldwin",
+    "thomas-baldwin-1701",
+    "anne-bingham-backus",
+    "deacon-thomas-bingham",
+    "mary-rudd-bingham",
+    "deacon-abel-bingham",
+    "ann-bingham-baldwin"
+   ],
+   "url": null,
+   "num": 462
+  },
+  "S463": {
+   "person": "The Kelloggs, Hopsons, Taintors and Clarks of Colchester, Connecticut",
+   "relatedPerson": "Lydia (Kellogg) Hopson; John Hopson; Sarah Northam; Nathaniel Kellogg; Samuel Kellogg; Sarah Day; Robert Day; Editha Stebbins; Asa Clark; Noah Clark; Sarah Taintor; Michael Taintor; Charles Taintor",
+   "clue": "(1) Lydia Kellogg's father was Lieutenant Nathaniel Kellogg (4 June 1671 to 22 August 1757), who built a sawmill at Colchester in 1704 and sat on the committee that finished its schoolhouse in 1711. His will names his daughter Lydia Hopson. (2) Nathaniel's mother, Sarah Day, was killed on 19 September 1677 when a war party from Canada attacked Hatfield, Massachusetts. His brother Joseph, a year old that day, was killed too, and his brother Samuel, aged eight, was marched to Canada and ransomed. Nathaniel was six. (3) Sarah was a daughter of Robert Day and Editha Stebbins of Hartford. (4) John Hopson's parents were John Hopson and Sarah Northam. (5) Asa Clark's mother, Sarah Taintor, was born in November 1698 to Michael Taintor and his second wife Mabel. Michael (October 1652 to February 1730) helped found Colchester, was its town clerk until he died, and sat in 26 sessions of the Assembly. His father, also Michael, was master of a yacht trading to Virginia in 1653; his grandfather Charles was lost at sea in October 1654.",
+   "type": "Two published family genealogies",
+   "citation": "(1) to (4) Timothy Hopkins, The Kelloggs in the Old World and the New (1903), vol. 1, https://archive.org/details/kelloggsinoldwor01hopk , numbers 20, 52 and 227; (5) Charles M. Taintor, The Genealogy and History of the Taintor Family (1847), https://archive.org/details/genealogyhistory00tain , pages 5, 6, 32, 42 to 44. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book does not give Margaret Kellogg's maiden name; a memorial says Belden, which was not checked. The Taintor book says Charles came from Wales and lost an estate there, a family story with no record given.",
+   "personRefs": [
+    "lydia-kellogg-hopson",
+    "john-hopson-1707",
+    "sarah-hopson-clark",
+    "asa-clark",
+    "lucy-bentley-skerry",
+    "robert-day-hartford",
+    "editha-stebbins-day",
+    "samuel-kellogg-hatfield",
+    "sarah-day-kellogg",
+    "nathaniel-kellogg-1671",
+    "margaret-kellogg-colchester",
+    "john-hopson-colchester",
+    "sarah-northam-hopson",
+    "charles-taintor-1654",
+    "michael-taintor-branford",
+    "elizabeth-taintor-branford",
+    "michael-taintor-1652",
+    "mabel-taintor",
+    "sarah-taintor-clark",
+    "noah-clark-colchester"
+   ],
+   "url": null,
+   "num": 463
   }
  },
  "businesses": {
