@@ -712,7 +712,8 @@
    "partRefs": [
     52,
     60,
-    71
+    71,
+    101
    ],
    "openQuestions": [
     {
@@ -856,6 +857,10 @@
     [
      "Agafia Bychkovska was not a sister (S298)",
      "Her marriage record names her parents as Daniel and Mary, not Konstanty and Michalina, the couple thought most likely to be Anna's parents."
+    ],
+    [
+     "Anna Byozkowska ruled out (S386)",
+     "The Anna Byozkowska who married Joseph Majda in 1915 was a daughter of John and Petronella. She was a different woman and was not Amelia's sister."
     ]
    ],
    "confirm": null,
@@ -7211,6 +7216,10 @@
     [
      "Possible relative in Chicago (S298)",
      "John Ustasiewski, born 17 December 1877 at Miastkowo, near Łomża, was also the son of a Paul. He died in Chicago in 1945. His mother is not named, so nothing yet shows he was Frank's brother."
+    ],
+    [
+     "His marriage page read (S386)",
+     "On 4 February 1913 Frank was a liquor dealer, 27, at 110 North Main Street, Norwich, the same address as Mary Gill. The page gives his mother as Adolpha, with no surname."
     ]
    ],
    "confirm": null,
@@ -11005,6 +11014,10 @@
     [
      "Bakshty church film checked (S298)",
      "The FamilySearch film for this church covers 1843 only, too early for John or Nicholas."
+    ],
+    [
+     "A lead to his wife's family (S385)",
+     "Nicholas's uncle Michael Woroniuk was probably a son of Andrew and Catherine. If he was the brother of Nicholas's mother, she was a Woroniuk and they were her parents. The manifest does not say which kind of uncle he was, so this is only a lead."
     ]
    ],
    "confirm": null,
@@ -11012,7 +11025,8 @@
    "childGroupInfo": null,
    "partRefs": [
     71,
-    72
+    72,
+    101
    ],
    "parents": [],
    "sameAs": null,
@@ -12439,7 +12453,7 @@
    "name": "Michael (Majk) Woroniuk",
    "branch": "kozak",
    "relation": "Nicholas Kozak's uncle, named on Nicholas's 1914 manifest",
-   "note": "b. about 1880-1881, Russian Poland · Norwich CT 1914-1917 (S248, S254) · wife and death not found (S290)",
+   "note": "b. about 1880-1881, Russian Poland · Norwich CT 1914-1917 (S248, S254) · probably m. Annie Rynkiewicz 1909 (S385)",
    "prob": false,
    "facts": [
     [
@@ -12465,6 +12479,10 @@
     [
      "Branford checked (S295)",
      "No Woroniuk heads a Branford household in the 1920 census transcription, and the state death index has no Michael Woroniuk under five spellings. The Branford John Woroniuk died 6 December 1930 at New Haven. Nothing yet ties the Branford family to this Michael."
+    ],
+    [
+     "Probable marriage found (S385)",
+     "Michael, 28, a mill hand, son of Andrew and Catherine, married Annie Rynkiewicz at Norwich on 22 February 1909. This replaces the earlier note that his wife had not been found. His age, trade and town all fit; no record yet states that he is the same man."
     ]
    ],
    "confirm": null,
@@ -12472,12 +12490,26 @@
    "childGroupInfo": null,
    "partRefs": [
     71,
-    72
+    72,
+    101
    ],
-   "parents": [],
+   "parents": [
+    "andrew-woroniuk",
+    "catherine-woroniuk"
+   ],
    "sameAs": null,
-   "spouses": [],
-   "summary": "The uncle Nicholas Kozak named on his 1914 manifest and went to join, living at 386 North Main Street in Norwich in 1917 with a wife and three dependents. His wife, children, village and death are not yet found."
+   "spouses": [
+    "annie-rynkiewicz"
+   ],
+   "summary": "Nicholas Kozak named Michael as his uncle on his 1914 manifest and went to join him. Michael lived at 386 North Main Street, Norwich, in 1917 with a wife and three dependents. He was probably the Michael who married Annie Rynkiewicz there in 1909, a son of Andrew and Catherine Woroniuk. His children and death are not yet found.",
+   "linkNotes": [
+    {
+     "parent": "andrew-woroniuk + catherine-woroniuk",
+     "rule": "probable (marriage register)",
+     "from": "S385",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "george-chandler-lindsey": {
    "id": "george-chandler-lindsey",
@@ -27547,6 +27579,204 @@
    ],
    "summary": "Abigail was a daughter of Robert Green.",
    "linkNotes": []
+  },
+  "andrew-woroniuk": {
+   "id": "andrew-woroniuk",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Andrew Woroniuk",
+   "branch": "kozak",
+   "relation": "Michael Woroniuk's probable father",
+   "note": "of Russian Poland · named in 1909",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S385)",
+     "In the Norwich marriage register of 1909."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    101
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "catherine-woroniuk"
+   ],
+   "summary": "Andrew Woroniuk was named as the father of Michael and Rosalie when each married at Norwich in 1909. No record shows him in America.",
+   "linkNotes": []
+  },
+  "catherine-woroniuk": {
+   "id": "catherine-woroniuk",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Catherine Woroniuk",
+   "branch": "kozak",
+   "relation": "Michael Woroniuk's probable mother",
+   "note": "of Russian Poland · maiden name uncertain",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S385)",
+     "In the Norwich marriage register of 1909."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    101
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "andrew-woroniuk"
+   ],
+   "summary": "Catherine was named as the mother of Michael and Rosalie when each married at Norwich in 1909.",
+   "linkNotes": []
+  },
+  "thaddeus-rynkiewicz": {
+   "id": "thaddeus-rynkiewicz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thaddeus Rynkiewicz",
+   "branch": "kozak",
+   "relation": "Annie Rynkiewicz's father",
+   "note": "of Poland · named in 1909",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S385)",
+     "In the Norwich marriage register of 1909."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    101
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anna-sadowska"
+   ],
+   "summary": "Thaddeus Rynkiewicz was the father of Annie, who married Michael Woroniuk.",
+   "linkNotes": []
+  },
+  "anna-sadowska": {
+   "id": "anna-sadowska",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anna (Sadowska) Rynkiewicz",
+   "branch": "kozak",
+   "relation": "Annie Rynkiewicz's mother",
+   "note": "of Poland · named in 1909",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S385)",
+     "In the Norwich marriage register of 1909."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    101
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thaddeus-rynkiewicz"
+   ],
+   "summary": "Anna Sadowska was the mother of Annie Rynkiewicz.",
+   "linkNotes": []
+  },
+  "annie-rynkiewicz": {
+   "id": "annie-rynkiewicz",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Annie (Rynkiewicz) Woroniuk",
+   "branch": "kozak",
+   "relation": "Michael Woroniuk's probable wife",
+   "note": "b. about 1888, Poland · m. 22 Feb 1909 Norwich",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S385)",
+     "In the Norwich marriage register of 1909."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    101
+   ],
+   "parents": [
+    "thaddeus-rynkiewicz",
+    "anna-sadowska"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "michael-woroniuk"
+   ],
+   "summary": "Annie Rynkiewicz was 21 when she married Michael at Norwich in 1909. They were probably the couple Nicholas Kozak came to join in 1914.",
+   "linkNotes": [
+    {
+     "parent": "thaddeus-rynkiewicz + anna-sadowska",
+     "rule": "probable (marriage register)",
+     "from": "S385",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "rosalie-woroniuk": {
+   "id": "rosalie-woroniuk",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rosalie (Woroniuk) Piotrowski",
+   "branch": "kozak",
+   "relation": "Michael Woroniuk's probable sister",
+   "note": "b. about 1888, Poland · m. 28 Sep 1909 Norwich",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S385)",
+     "In the Norwich marriage register of 1909."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    101
+   ],
+   "parents": [
+    "andrew-woroniuk",
+    "catherine-woroniuk"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Rosalie Woroniuk married Boleslaus Piotrowski at Norwich in 1909, seven months after Michael's wedding. The register gives her the same parents, Andrew and Catherine.",
+   "linkNotes": [
+    {
+     "parent": "andrew-woroniuk + catherine-woroniuk",
+     "rule": "probable (marriage register)",
+     "from": "S385",
+     "added": "2026-12-28"
+    }
+   ]
   }
  },
  "sources": {
@@ -34367,6 +34597,48 @@
    ],
    "url": null,
    "num": 384
+  },
+  "S385": {
+   "person": "Michael Woroniuk's probable marriage, Norwich, 22 February 1909",
+   "relatedPerson": "Michael Woroniuk (Nicholas Kozak's uncle); Annie Rynkiewicz; Andrew Woroniuk; Catherine; Thaddeus Rynkiewicz; Anna Sadowska; Rosalie Woroniuk",
+   "clue": "The Norwich marriage register has Michael 'Worsnick', 28, mill hand, born in Poland, of 10 Third Street, marrying Annie Rynkiewicz, 21, of the same address, on 22 February 1909. His parents were Andrew and Catherine; hers were Thaddeus Rynkiewicz and Anna Sadowska. The book's own name index spells him 'Woronick' and gives his first name as Andrew, which is his father's name. That mistake explains why earlier searches for Michael found nothing. On 28 September 1909 Rosalie Woronink, 21, daughter of Andrew Woronink and Catherine, married Boleslaus Piotrowski, so she was probably his sister.",
+   "type": "Town marriage register, page images read",
+   "citation": "Norwich, Connecticut, marriages 1907-1915, FamilySearch film 007616168: Michael, image 208 (page 33) https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9V5-K92P ; Rosalie, image 217 (page 42) https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9V5-K92H ; name index, image 173 https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9V5-K9GS . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Why this is probably the uncle: he was 28 in February 1909 and the uncle was 36 in February 1917 (S254), which is the same birth year to within months. Both were Norwich mill hands born in Russian Poland, and the uncle was married with three dependents by 1917. No record yet states that they are one man. The mother's surname on Rosalie's entry looks like 'Zemojo' and is uncertain. Other Woroniuk families in the same register have different parents: Paul (12 September 1909), son of Matthias and Magdaline; Victoria (March 1908), daughter of Martin and Magdaline. Pauline Kaladow, who married from 142 Yantic Street on 20 September 1909, was a daughter of Agatha Woronink; Rosalie married from the same house a week later. Searches of the 1910 census for Michael and Annie found nothing. A large Woronick family lived at Meriden, where Alexander Woroniuk of Bakszty also lived; Michael was not found among them.",
+   "personRefs": [
+    "michael-woroniuk",
+    "grant-12",
+    "john-kozak-wilno",
+    "andrew-woroniuk",
+    "catherine-woroniuk",
+    "thaddeus-rynkiewicz",
+    "anna-sadowska",
+    "annie-rynkiewicz",
+    "rosalie-woroniuk"
+   ],
+   "url": null,
+   "num": 385
+  },
+  "S386": {
+   "person": "Two Norwich register pages: Anna Byozkowska's parents, and Frank Ustaseski's marriage",
+   "relatedPerson": "Anna (Byczkowska) Kozak; Anna Byozkowska; Joseph Majda; Frank Ustaseski; Mary Gill",
+   "clue": "Anna Byozkowska, 19, of 116 High Street, married Joseph Majda at Norwich on 8 February 1915. Her parents were John Byozkowski and Petronella, whose surname is written 'Kowzlowska', probably Kozlowska. Frank Ustaseski's own entry of 4 February 1913 calls him a liquor dealer, 27, living at 110 North Main Street, the same address as Mary Gill. It gives his mother only as 'Adolpha', with no surname.",
+   "type": "Town marriage register, page images read",
+   "citation": "Norwich, Connecticut, marriages 1907-1915, FamilySearch film 007616168: Byozkowska, image 309 (page 132) https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9V5-K9VB ; Ustaseski, image 273 (page 96) https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9V5-K92V . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This Anna is a different woman from Anna (Byczkowska) Kozak, who married Nicholas in 1922. She was not a sister of Amelia, whose father was Konstanty, so she adds nothing to the case for Konstanty as Anna Kozak's father. The filmed book stops at December 1915. The entries for John Bichkovsky (June 1916) and for Nicholas and Anna (26 November 1922) are in later books that are not in this FamilySearch collection as far as it was checked; the Norwich city clerk holds them.",
+   "personRefs": [
+    "grant-13",
+    "frank-ustaseski",
+    "mary-ustaszewski"
+   ],
+   "url": null,
+   "num": 386
   }
  },
  "businesses": {
@@ -36726,6 +36998,27 @@
     "abigail-green-hollingsworth"
    ],
    "summary": "William James Chandler and Elizabeth Brown, a couple in Jessica's probable family, were distant cousins. His grandmother Mary Hollingsworth and her great-grandfather Nathaniel Hollingsworth were sister and brother (S384). Both descend from Valentine Hollingsworth, the Quaker who came from Ireland with his family in 1682."
+  },
+  "101": {
+   "number": 101,
+   "date": "2026-12-28",
+   "title": "Uncle Michael's wedding",
+   "sourceRefs": [
+    "S385",
+    "S386"
+   ],
+   "personRefs": [
+    "michael-woroniuk",
+    "grant-12",
+    "john-kozak-wilno",
+    "andrew-woroniuk",
+    "catherine-woroniuk",
+    "thaddeus-rynkiewicz",
+    "anna-sadowska",
+    "annie-rynkiewicz",
+    "rosalie-woroniuk"
+   ],
+   "summary": "In 1914 Nicholas Kozak told the officers at Ellis Island that he was going to his uncle Michael Woroniuk in Norwich. Michael's marriage had never been found. The town's marriage book now shows a Michael of the right age and trade marrying Annie Rynkiewicz on 22 February 1909, and it names his parents: Andrew and Catherine (S385). The book's index had listed him under his father's first name. If Michael was the brother of Nicholas's mother, Andrew and Catherine would be Grant's great-great-great-grandparents. That last step is still unproven."
   }
  }
 }
