@@ -731,6 +731,14 @@
     [
      "Citizen, 11 December 1918 (S486)",
      "He became an American citizen while serving as a private in the U.S. Guards at Jersey City. His captain swore to his 'excellent service and good conduct'. His signature is on the petition: 'Mikolaj Kozak'."
+    ],
+    [
+     "Norwich, 1917 (S487)",
+     "He lived with or beside his uncle at 386 North Main Street in February 1917 and worked in a firearms factory. By June he was a weaver at the J. B. Martin velvet mill, Taftville. He could ride a horse, handle a team and swim well."
+    ],
+    [
+     "Veterans card (S488)",
+     "It confirms his unit, his address on Golden Street and his birth on 22 September 1893. It gives his death as 9 March 1950, a day later than the state index."
     ]
    ],
    "confirm": null,
@@ -12796,6 +12804,10 @@
     [
      "Not a brother (S477)",
      "Paul Woronink, who married at Norwich in 1909, was a son of Matthias and Magdaline."
+    ],
+    [
+     "His nephew at the same address (S487)",
+     "In February 1917 Mikolaj Kozak also gave his address as 386 North Main Street."
     ]
    ],
    "confirm": null,
@@ -49911,6 +49923,39 @@
    ],
    "url": null,
    "num": 486
+  },
+  "S487": {
+   "person": "Mikolaj Kozak in Norwich, 1917: state census form and draft card",
+   "relatedPerson": "Nicholas (Mikolaj) Kozak; Michael (Majk) Woroniuk",
+   "clue": "On 20 February 1917 Mikolaj Kozak, 22, single, lived at 386 North Main Street, Norwich, the address of his uncle Michael Woroniuk. He was a hardener in a firearms factory, stood 5 feet 5, weighed 140 pounds, could ride a horse and handle a team, and was a good swimmer. By 5 June 1917 he had moved to 627 North Main Street and was a weaver for J. B. Martin, the velvet mill at Taftville. His draft card gives his birthplace as 'Dognosy' (or 'Dogowzy'), Wilno, Poland, and describes him as short, of medium build, with blue eyes and light hair. He signed it 'Mikolaj Kozak'.",
+   "type": "Page images read",
+   "citation": "Connecticut Military Census, 1917: https://www.familysearch.org/ark:/61903/3:1:3QHV-F3CG-59P3-H . World War I draft card, 5 June 1917: https://www.familysearch.org/ark:/61903/3:1:33SQ-GBPY-5HQ . Free FamilySearch sign-in. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The draft card says 22 October 1893; his citizenship petition, 1942 draft card and Veterans card say 22 September. His eyes are blue here and hazel on the 1942 card. The shared address supports the match between the uncle on his 1914 passenger list and the Michael Woroniuk of the 1917 state census (S254).",
+   "personRefs": [
+    "grant-12",
+    "michael-woroniuk"
+   ],
+   "url": null,
+   "num": 487
+  },
+  "S488": {
+   "person": "Mikolaj Kozak's Veterans Administration card",
+   "relatedPerson": "Nicholas (Mikolaj) Kozak",
+   "clue": "The Veterans card lists Mikolaj Kozak, also spelled Kosak, a private in Company D, 1st Battalion, U.S. Guards, of 103 Golden Street, Norwich. Born 22 September 1893, enlisted 19 September 1917, discharged 23 January 1919, died 9 March 1950. It carries the claim number XC 6368259.",
+   "type": "Index card image read",
+   "citation": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS1R-61JQ ; a second card is indexed as QP1W-GQQ5. Free FamilySearch sign-in. Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The Connecticut death index says 8 March 1950 (S144), one day earlier, and the tree keeps that date. A claim file under this number, if it survives, could hold marriage and family papers.",
+   "personRefs": [
+    "grant-12"
+   ],
+   "url": null,
+   "num": 488
   }
  },
  "businesses": {
