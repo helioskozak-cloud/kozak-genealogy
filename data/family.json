@@ -7358,13 +7358,25 @@
    "childGroupInfo": null,
    "partRefs": [
     53,
-    57
+    57,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "james-skerry-1801",
+    "maria-russell-skerry"
+   ],
    "sameAs": null,
    "summary": "Clarence Skerry's father, probably. He was born about 1837 on the south shore of Nova Scotia, married Paulina Rockwell, worked as a carpenter and then a farmer, and died at Billtown, Nova Scotia, on 30 September 1909, aged 72. His own record of Clarence's birth says he and Paulina married in Boston in 1866. Their known children are Aubrey, Frederick and Clarence.",
    "spouses": [
     "pauline-skerry"
+   ],
+   "linkNotes": [
+    {
+     "parent": "james-skerry-1801 + maria-russell-skerry",
+     "rule": "linked memorials; probable",
+     "from": "S335",
+     "added": "2026-12-28"
+    }
    ]
   },
   "pauline-skerry": {
@@ -8284,14 +8296,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    58
+    58,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "hix-salls",
+    "mary-briggs-salls"
+   ],
    "sameAs": null,
    "spouses": [
     "john-shufelt"
    ],
-   "summary": "Pemlia Shufelt Cook's mother, born in Québec on 1 May 1791. She married John Shufelt in 1815, outlived him by 18 years, and died at Brome on 2 August 1876. She is buried beside John at Union Cemetery, Brome."
+   "summary": "Pemlia Shufelt Cook's mother, born in Québec on 1 May 1791. She married John Shufelt in 1815, outlived him by 18 years, and died at Brome on 2 August 1876. She is buried beside John at Union Cemetery, Brome.",
+   "linkNotes": [
+    {
+     "parent": "hix-salls + mary-briggs-salls",
+     "rule": "linked memorials; probable",
+     "from": "S335",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "william-shufelt": {
    "id": "william-shufelt",
@@ -14086,19 +14110,24 @@
    "name": "Benjamin Eaton",
    "branch": "other",
    "relation": "Asa Eaton's father",
-   "note": "of Ashby, Massachusetts",
+   "note": "b. 4 Mar 1762, Lunenburg, Massachusetts · d. 24 Mar 1839 · buried Skowhegan, Maine",
    "prob": false,
    "facts": [
     [
      "Children (S311)",
      "Asa 1785, Aaron 1790, John 1792 and Polly 1794, all born at Ashby."
+    ],
+    [
+     "Soldier (S337)",
+     "A private in the Revolution, with a pension file, S*W22989. The match to this man comes from linked memorials."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    82
    ],
    "parents": [],
    "sameAs": null,
@@ -14113,15 +14142,19 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Lydia Eaton",
+   "name": "Lydia (Ireland) Eaton",
    "branch": "other",
    "relation": "Asa Eaton's mother",
-   "note": "of Ashby, Massachusetts",
+   "note": "b. 6 May 1767, Lunenburg, Massachusetts · d. 22 Jan 1855 · buried Skowhegan, Maine",
    "prob": false,
    "facts": [
     [
      "Maiden name (S311)",
      "Not found."
+    ],
+    [
+     "Maiden name (S337)",
+     "Ireland. Married 1785."
     ]
    ],
    "confirm": null,
@@ -14129,7 +14162,8 @@
    "childGroupInfo": null,
    "partRefs": [
     77,
-    80
+    80,
+    82
    ],
    "parents": [],
    "sameAs": null,
@@ -14236,7 +14270,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    77
+    77,
+    82
    ],
    "parents": [
     "benjamin-eaton-ashby",
@@ -14947,10 +14982,10 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "William Brittain",
+   "name": "William Craft Brittain",
    "branch": "other",
    "relation": "Samuel Thiel Brittain's father",
-   "note": "of Saint John, New Brunswick",
+   "note": "b. about 1818 · d. 7 Nov 1907, Saint John, New Brunswick",
    "prob": false,
    "facts": [
     [
@@ -14960,21 +14995,36 @@
     [
      "Likely the same man",
      "A William C. Brittain, born 1 July 1818, was in Saint John with his wife Sarah from 1871 to 1901 (FamilySearch KHKZ-M8R)."
+    ],
+    [
+     "Dates (S336)",
+     "From linked memorials; the match to this couple is probable, not proved."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "james-moody-brittain",
+    "elizabeth-craft-brittain"
+   ],
    "sameAs": null,
    "spouses": [
     "sarah-thiel-brittain"
    ],
    "summary": "William Brittain of New Brunswick was the father of Samuel Thiel Brittain.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "james-moody-brittain + elizabeth-craft-brittain",
+     "rule": "linked memorials; probable",
+     "from": "S336",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "sarah-thiel-brittain": {
    "id": "sarah-thiel-brittain",
@@ -14984,19 +15034,24 @@
    "name": "Sarah (Thiel) Brittain",
    "branch": "other",
    "relation": "Samuel Thiel Brittain's mother",
-   "note": "of Saint John, New Brunswick",
+   "note": "b. about 1821 · d. 1915 · Saint John, New Brunswick",
    "prob": false,
    "facts": [
     [
      "Named as mother (S317)",
      "On her son's 1918 death record."
+    ],
+    [
+     "Dates (S336)",
+     "From linked memorials; the match to this couple is probable, not proved."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    82
    ],
    "parents": [],
    "sameAs": null,
@@ -15086,7 +15141,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    78
+    78,
+    82
    ],
    "parents": [
     "william-brittain-nb",
@@ -15540,15 +15596,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "jacob-warren-1642",
+    "mary-hildreth-warren"
+   ],
    "sameAs": null,
    "spouses": [
     "andrew-spaulding-1678"
    ],
    "summary": "Abigail Warren married Andrew Spaulding of Chelmsford.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "jacob-warren-1642 + mary-hildreth-warren",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "josiah-spaulding-1706": {
    "id": "josiah-spaulding-1706",
@@ -15614,15 +15681,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "paul-fletcher",
+    "deliverance-stevens-fletcher"
+   ],
    "sameAs": null,
    "spouses": [
     "josiah-spaulding-1706"
    ],
    "summary": "Mary Fletcher of Westford married Josiah Spaulding in 1733.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "paul-fletcher + deliverance-stevens-fletcher",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "thomas-dutton-billerica": {
    "id": "thomas-dutton-billerica",
@@ -15644,15 +15722,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "thomas-dutton-sr",
+    "rebecca-brabrooke-dutton"
+   ],
    "sameAs": null,
    "spouses": [
     "hannah-burge-dutton"
    ],
    "summary": "Thomas Dutton lived at Billerica, Massachusetts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-dutton-sr + rebecca-brabrooke-dutton",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "hannah-burge-dutton": {
    "id": "hannah-burge-dutton",
@@ -15674,15 +15763,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    79
+    79,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "john-burge",
+    "triall-thare-burge"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-dutton-billerica"
    ],
    "summary": "Hannah Burge married Thomas Dutton of Billerica.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-burge + triall-thare-burge",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "joseph-adams-chelmsford": {
    "id": "joseph-adams-chelmsford",
@@ -15964,15 +16064,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    80
+    80,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "edward-relihan-hartford",
+    "margaret-relihan-hartford"
+   ],
    "sameAs": null,
    "spouses": [
     "frances-byrne-relihan"
    ],
    "summary": "James J. Relihan was born in Connecticut to Irish parents, lived in California, Chicago and Wisconsin, and came back to Hartford.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "edward-relihan-hartford + margaret-relihan-hartford",
+     "rule": "linked memorials; probable",
+     "from": "S334",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "frances-byrne-relihan": {
    "id": "frances-byrne-relihan",
@@ -17504,15 +17615,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    81
+    81,
+    82
    ],
-   "parents": [],
+   "parents": [
+    "matthew-whipple",
+    "ann-hawkins-whipple"
+   ],
    "sameAs": null,
    "spouses": [
     "sarah-fairchild-whipple"
    ],
    "summary": "Joseph Whipple lived in Essex County, Massachusetts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "matthew-whipple + ann-hawkins-whipple",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "sarah-fairchild-whipple": {
    "id": "sarah-fairchild-whipple",
@@ -17613,6 +17735,1013 @@
      "added": "2026-12-28"
     }
    ]
+  },
+  "edward-relihan-hartford": {
+   "id": "edward-relihan-hartford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward Relihan",
+   "branch": "rel",
+   "relation": "James J. Relihan's father (McNamara branch)",
+   "note": "d. 13 May 1900 · buried Hartford, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S334)",
+     "James, John, Mary and Edward."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-relihan-hartford"
+   ],
+   "summary": "Edward Relihan raised his family in Hartford, Connecticut.",
+   "linkNotes": []
+  },
+  "margaret-relihan-hartford": {
+   "id": "margaret-relihan-hartford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret Relihan",
+   "branch": "rel",
+   "relation": "James J. Relihan's mother (McNamara branch)",
+   "note": "b. about 1832, Ireland · d. 24 Feb 1888, Hartford, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S334)",
+     "Not found."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "edward-relihan-hartford"
+   ],
+   "summary": "Margaret came from Ireland and raised four children in Hartford.",
+   "linkNotes": []
+  },
+  "thomas-russell-1767": {
+   "id": "thomas-russell-1767",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Russell",
+   "branch": "other",
+   "relation": "Maria Russell Skerry's father",
+   "note": "b. about 1767, England · d. 1 Feb 1851, New Ross, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Church death record (S335)",
+     "Age 83 years 2 months."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-maria-russell"
+   ],
+   "summary": "Thomas Russell came from England and settled at New Ross, Nova Scotia.",
+   "linkNotes": []
+  },
+  "mary-maria-russell": {
+   "id": "mary-maria-russell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Maria Russell",
+   "branch": "other",
+   "relation": "Maria Russell Skerry's mother",
+   "note": "b. about 1776, England · d. 1855, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S335)",
+     "Not given."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-russell-1767"
+   ],
+   "summary": "Mary Maria was the wife of Thomas Russell.",
+   "linkNotes": []
+  },
+  "james-skerry-1801": {
+   "id": "james-skerry-1801",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Skerry",
+   "branch": "other",
+   "relation": "David T. Skerry's father",
+   "note": "b. about 1801 · d. 1876 · buried Liverpool, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S335)",
+     "Seven are linked, born 1829 to 1838. One became a minister."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "maria-russell-skerry"
+   ],
+   "summary": "James Skerry raised a large family on the south shore of Nova Scotia.",
+   "linkNotes": []
+  },
+  "maria-russell-skerry": {
+   "id": "maria-russell-skerry",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Maria Louise (Russell) Skerry",
+   "branch": "other",
+   "relation": "David T. Skerry's mother",
+   "note": "b. about 1805 · d. 1850 · buried Liverpool, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Children (S335)",
+     "Seven are linked."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [
+    "thomas-russell-1767",
+    "mary-maria-russell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "james-skerry-1801"
+   ],
+   "summary": "Maria Russell married James Skerry.",
+   "linkNotes": [
+    {
+     "parent": "thomas-russell-1767 + mary-maria-russell",
+     "rule": "linked memorials; probable",
+     "from": "S335",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "hix-salls": {
+   "id": "hix-salls",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hix Salls",
+   "branch": "other",
+   "relation": "Jane Salls Shufelt's father",
+   "note": "b. about 1751, New York · d. 26 Apr 1826, Clarenceville, Quebec",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S335)",
+     "Saint George's Anglican Cemetery, Clarenceville."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-briggs-salls"
+   ],
+   "summary": "Hix Salls was born in New York and died in Quebec, just over the border.",
+   "linkNotes": []
+  },
+  "mary-briggs-salls": {
+   "id": "mary-briggs-salls",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Briggs) Salls",
+   "branch": "other",
+   "relation": "Jane Salls Shufelt's mother",
+   "note": "b. about 1757 · d. 24 Jun 1839, Quebec",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S335)",
+     "Beside Hix at Clarenceville."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hix-salls"
+   ],
+   "summary": "Mary Briggs married Hix Salls.",
+   "linkNotes": []
+  },
+  "william-brittain-1754": {
+   "id": "william-brittain-1754",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Brittain",
+   "branch": "other",
+   "relation": "James Moody Brittain's father",
+   "note": "b. 15 Oct 1754, Amwell, New Jersey · d. Mar 1813, Greenwich, New Brunswick",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S336)",
+     "Christianna Moody, 1776."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "christianna-moody-brittain"
+   ],
+   "summary": "William Brittain left New Jersey for New Brunswick, where he died.",
+   "linkNotes": []
+  },
+  "christianna-moody-brittain": {
+   "id": "christianna-moody-brittain",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Christianna (Moody) Brittain",
+   "branch": "other",
+   "relation": "James Moody Brittain's mother",
+   "note": "m. 1776, New Jersey",
+   "prob": true,
+   "facts": [
+    [
+     "Her name lived on (S336)",
+     "Her son and later family carried Moody as a middle name."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-brittain-1754"
+   ],
+   "summary": "Christianna Moody married William Brittain in 1776.",
+   "linkNotes": []
+  },
+  "james-moody-brittain": {
+   "id": "james-moody-brittain",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Moody Brittain",
+   "branch": "other",
+   "relation": "William Craft Brittain's father",
+   "note": "b. about 1779, New Jersey · d. 29 Sep 1857, Saint John, New Brunswick",
+   "prob": true,
+   "facts": [
+    [
+     "Married twice (S336)",
+     "Catherine Anne Thorn, then Elizabeth Craft."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [
+    "william-brittain-1754",
+    "christianna-moody-brittain"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-craft-brittain"
+   ],
+   "summary": "James Moody Brittain was born in New Jersey and spent his life at Saint John.",
+   "linkNotes": [
+    {
+     "parent": "william-brittain-1754 + christianna-moody-brittain",
+     "rule": "linked memorials; probable",
+     "from": "S336",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-craft-brittain": {
+   "id": "elizabeth-craft-brittain",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth \"Betsy\" (Craft) Brittain",
+   "branch": "other",
+   "relation": "William Craft Brittain's mother",
+   "note": "b. about 1785 · d. 25 Jun 1868, Saint John, New Brunswick",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S336)",
+     "Cedar Hill Cemetery, Saint John."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-moody-brittain"
+   ],
+   "summary": "Betsy Craft was James Moody Brittain's second wife.",
+   "linkNotes": []
+  },
+  "richard-hildreth": {
+   "id": "richard-hildreth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Hildreth",
+   "branch": "other",
+   "relation": "Father of Elizabeth Stevens and Mary Warren",
+   "note": "b. about 1605, England · d. 23 Feb 1693, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Chelmsford (S337)",
+     "One of the founders of the town."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-hildreth-wife"
+   ],
+   "summary": "Richard Hildreth was an early settler who helped found Chelmsford, Massachusetts.",
+   "linkNotes": []
+  },
+  "elizabeth-hildreth-wife": {
+   "id": "elizabeth-hildreth-wife",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Hildreth",
+   "branch": "other",
+   "relation": "Richard Hildreth's wife",
+   "note": "b. about 1625, England · d. 3 Aug 1693, Malden, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S337)",
+     "Disputed; not recorded here."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "richard-hildreth"
+   ],
+   "summary": "Elizabeth was the wife of Richard Hildreth.",
+   "linkNotes": []
+  },
+  "henry-stevens-1611": {
+   "id": "henry-stevens-1611",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Stevens",
+   "branch": "other",
+   "relation": "John Stevens's father",
+   "note": "b. about 1611, England · d. 11 Jun 1690, Boston",
+   "prob": true,
+   "facts": [
+    [
+     "Crossing (S337)",
+     "Sailed on the Defence in July 1635, aged 24, a mason."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "alice-stevens"
+   ],
+   "summary": "Henry Stevens was a mason who came to Massachusetts in 1635.",
+   "linkNotes": []
+  },
+  "alice-stevens": {
+   "id": "alice-stevens",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Alice Stevens",
+   "branch": "other",
+   "relation": "John Stevens's mother",
+   "note": "b. about 1613, England · d. Feb 1651, Boston",
+   "prob": true,
+   "facts": [
+    [
+     "Crossing (S337)",
+     "Listed on the Abigail in July 1635, aged 22."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-stevens-1611"
+   ],
+   "summary": "Alice came to Massachusetts in 1635.",
+   "linkNotes": []
+  },
+  "john-stevens-1637": {
+   "id": "john-stevens-1637",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Stevens",
+   "branch": "other",
+   "relation": "Deliverance Stevens Fletcher's father",
+   "note": "b. 10 Sep 1637, Boston · d. 6 Apr 1691, Boston",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S337)",
+     "Elizabeth Hildreth, 15 December 1664, Chelmsford."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [
+    "henry-stevens-1611",
+    "alice-stevens"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-hildreth-stevens"
+   ],
+   "summary": "John Stevens was an ensign.",
+   "linkNotes": [
+    {
+     "parent": "henry-stevens-1611 + alice-stevens",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-hildreth-stevens": {
+   "id": "elizabeth-hildreth-stevens",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Hildreth) Stevens",
+   "branch": "other",
+   "relation": "Deliverance Stevens Fletcher's mother",
+   "note": "b. 21 Sep 1646, Cambridge · d. 19 Jan 1718, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Sister (S337)",
+     "Mary, wife of Jacob Warren."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [
+    "richard-hildreth",
+    "elizabeth-hildreth-wife"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-stevens-1637"
+   ],
+   "summary": "Elizabeth Hildreth married John Stevens.",
+   "linkNotes": [
+    {
+     "parent": "richard-hildreth + elizabeth-hildreth-wife",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "joshua-fletcher": {
+   "id": "joshua-fletcher",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joshua Fletcher",
+   "branch": "other",
+   "relation": "Paul Fletcher's father",
+   "note": "of Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S337)",
+     "In his son's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "grisell-jewell-fletcher"
+   ],
+   "summary": "Joshua Fletcher lived at Chelmsford.",
+   "linkNotes": []
+  },
+  "grisell-jewell-fletcher": {
+   "id": "grisell-jewell-fletcher",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Grisell (Jewell) Fletcher",
+   "branch": "other",
+   "relation": "Paul Fletcher's mother",
+   "note": "of Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S337)",
+     "In her son's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joshua-fletcher"
+   ],
+   "summary": "Grisell Jewell married Joshua Fletcher.",
+   "linkNotes": []
+  },
+  "paul-fletcher": {
+   "id": "paul-fletcher",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Paul Fletcher",
+   "branch": "other",
+   "relation": "Mary Fletcher Spaulding's father",
+   "note": "b. 23 Oct 1679, Chelmsford · d. 8 Jan 1735, Westford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S337)",
+     "Charlestown, 12 April 1705."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [
+    "joshua-fletcher",
+    "grisell-jewell-fletcher"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "deliverance-stevens-fletcher"
+   ],
+   "summary": "Paul Fletcher was a deacon at Westford.",
+   "linkNotes": [
+    {
+     "parent": "joshua-fletcher + grisell-jewell-fletcher",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "deliverance-stevens-fletcher": {
+   "id": "deliverance-stevens-fletcher",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deliverance (Stevens) Fletcher",
+   "branch": "other",
+   "relation": "Mary Fletcher Spaulding's mother",
+   "note": "b. 1681, Chelmsford · d. 24 Jan 1761, Westford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S337)",
+     "Charlestown, 12 April 1705."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [
+    "john-stevens-1637",
+    "elizabeth-hildreth-stevens"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "paul-fletcher"
+   ],
+   "summary": "Deliverance Stevens married Paul Fletcher.",
+   "linkNotes": [
+    {
+     "parent": "john-stevens-1637 + elizabeth-hildreth-stevens",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "arthur-warren": {
+   "id": "arthur-warren",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Arthur Warren",
+   "branch": "other",
+   "relation": "Jacob Warren's father",
+   "note": "b. about 1613, England · d. 6 Jul 1658, Weymouth, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Wife (S337)",
+     "Mary; her surname is not proved."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Arthur Warren was an early settler of Weymouth.",
+   "linkNotes": []
+  },
+  "jacob-warren-1642": {
+   "id": "jacob-warren-1642",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jacob Warren",
+   "branch": "other",
+   "relation": "Abigail Warren Spaulding's father",
+   "note": "b. 26 Oct 1642, Weymouth · d. 1722, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S337)",
+     "Forefathers Burial Ground, Chelmsford."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [
+    "arthur-warren"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-hildreth-warren"
+   ],
+   "summary": "Jacob Warren settled at Chelmsford.",
+   "linkNotes": [
+    {
+     "parent": "arthur-warren",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "mary-hildreth-warren": {
+   "id": "mary-hildreth-warren",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Hildreth) Warren",
+   "branch": "other",
+   "relation": "Abigail Warren Spaulding's mother",
+   "note": "b. 1 Sep 1650, Cambridge · d. 17 Dec 1730, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Sister (S337)",
+     "Elizabeth, wife of John Stevens."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [
+    "richard-hildreth",
+    "elizabeth-hildreth-wife"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jacob-warren-1642"
+   ],
+   "summary": "Mary Hildreth married Jacob Warren.",
+   "linkNotes": [
+    {
+     "parent": "richard-hildreth + elizabeth-hildreth-wife",
+     "rule": "linked memorials; probable",
+     "from": "S337",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "thomas-dutton-sr": {
+   "id": "thomas-dutton-sr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Dutton Sr.",
+   "branch": "other",
+   "relation": "Thomas Dutton's father",
+   "note": "of Billerica, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S337)",
+     "In his son's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "rebecca-brabrooke-dutton"
+   ],
+   "summary": "Thomas Dutton Sr. lived at Billerica.",
+   "linkNotes": []
+  },
+  "rebecca-brabrooke-dutton": {
+   "id": "rebecca-brabrooke-dutton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rebecca (Brabrooke) Dutton",
+   "branch": "other",
+   "relation": "Thomas Dutton's mother",
+   "note": "of Billerica, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Earlier marriage (S337)",
+     "To a man named Draper."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-dutton-sr"
+   ],
+   "summary": "Rebecca Brabrooke was a widow when she married Thomas Dutton.",
+   "linkNotes": []
+  },
+  "john-burge": {
+   "id": "john-burge",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Burge",
+   "branch": "other",
+   "relation": "Hannah Burge Dutton's father",
+   "note": "of Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S337)",
+     "In his daughter's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "triall-thare-burge"
+   ],
+   "summary": "John Burge lived at Chelmsford.",
+   "linkNotes": []
+  },
+  "triall-thare-burge": {
+   "id": "triall-thare-burge",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Triall (Thare) Burge",
+   "branch": "other",
+   "relation": "Hannah Burge Dutton's mother",
+   "note": "of Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S337)",
+     "In her daughter's memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-burge"
+   ],
+   "summary": "Triall Thare married John Burge.",
+   "linkNotes": []
+  },
+  "matthew-whipple": {
+   "id": "matthew-whipple",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Matthew Whipple",
+   "branch": "other",
+   "relation": "Joseph Whipple's father",
+   "note": "b. 1588, Bocking, England · d. 28 Sep 1647, Ipswich, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S337)",
+     "Ann Hawkins, 7 May 1622, Bocking."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-hawkins-whipple"
+   ],
+   "summary": "Matthew Whipple came from Essex, England, to Ipswich, Massachusetts.",
+   "linkNotes": []
+  },
+  "ann-hawkins-whipple": {
+   "id": "ann-hawkins-whipple",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Hawkins) Whipple",
+   "branch": "other",
+   "relation": "Joseph Whipple's mother",
+   "note": "b. about 1600, England · d. 1643, Ipswich, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Father (S337)",
+     "John Hawkins."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    82
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "matthew-whipple"
+   ],
+   "summary": "Ann Hawkins married Matthew Whipple in 1622.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -23245,6 +24374,111 @@
    ],
    "url": null,
    "num": 333
+  },
+  "S334": {
+   "person": "James and Edward Relihan of Hartford, from linked graves at St. Patrick's",
+   "relatedPerson": "Edward Relihan; Margaret Relihan; James J. Relihan",
+   "clue": "Edward Relehan (died 13 May 1900) and Margaret Relihan (1832 to 24 February 1888, born in Ireland) are buried at Saint Patrick's Cemetery, Hartford. Their linked children are James J. (1856-1935), John F. (1861-1931), Mary Losty (1865-1942) and Edward K. (1866-1924). James J.'s years match the father of John J. Relihan Sr.",
+   "type": "Find a Grave memorials with linked families",
+   "citation": "Edward https://www.findagrave.com/memorial/146043062 ; Margaret https://www.findagrave.com/memorial/153145482 ; Edward K. https://www.findagrave.com/memorial/126877035 ; John F.'s wife https://www.findagrave.com/memorial/126876955. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Contributor-linked, so probable. It agrees with the 1880 Hartford census couple Edward, a stone mason, and Margaret. James J.'s own death record has not been read for his parents.",
+   "personRefs": [
+    "james-j-relihan-1856",
+    "edward-relihan-hartford",
+    "margaret-relihan-hartford"
+   ],
+   "url": null,
+   "num": 334
+  },
+  "S335": {
+   "person": "David Skerry's parents and Jane Salls's parents, from linked graves",
+   "relatedPerson": "David T. Skerry; James Skerry; Maria Louise Russell; Thomas Russell; Jane (Salls) Shufelt; Hix Salls; Mary Briggs",
+   "clue": "David T. Skerry's memorial links his parents as James Skerry (1801-1876) and Maria L. Russell (1805-1850), both in the Old Burial Ground at Liverpool, Nova Scotia. Maria's parents are linked as Thomas Russell and Mary Maria Russell of New Ross. Jane Salls Shufelt's are Hix Salls (1751-1826) and Mary Briggs (1757-1839), buried at Clarenceville, Quebec.",
+   "type": "Find a Grave memorials with linked families",
+   "citation": "David https://www.findagrave.com/memorial/234233121 ; James https://www.findagrave.com/memorial/234591352 ; Maria https://www.findagrave.com/memorial/234591372 ; Thomas Russell https://www.findagrave.com/memorial/254110017 ; Mary Maria Russell https://www.findagrave.com/memorial/254110031 ; Jane https://www.findagrave.com/memorial/114095218 ; Hix Salls https://www.findagrave.com/memorial/39871864 ; Mary Briggs https://www.findagrave.com/memorial/39871896. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Contributor-linked, so probable. James being buried at Liverpool may explain why David's death register says Liverpool while his grave record says Chester. New Ross is in Lunenburg County, near Chester.",
+   "personRefs": [
+    "david-skerry",
+    "jane-salls-shufelt",
+    "thomas-russell-1767",
+    "mary-maria-russell",
+    "james-skerry-1801",
+    "maria-russell-skerry",
+    "hix-salls",
+    "mary-briggs-salls"
+   ],
+   "url": null,
+   "num": 335
+  },
+  "S336": {
+   "person": "William Craft Brittain and Sarah Theall of Saint John, from linked graves",
+   "relatedPerson": "William Brittain; Sarah (Thiel) Brittain; James Moody Brittain; Elizabeth Craft; William Brittain the Loyalist",
+   "clue": "William Craft Brittain (1818 to 7 November 1907) married Sarah H. Theall (1821-1915) in 1840; both lived at Saint John West. His parents were James Moody Brittain (born 1779 in New Jersey, died 1857) and Elizabeth Craft. James's father is linked as William Brittain (1754-1813), who married Christianna Moody in 1776 and moved from New Jersey to New Brunswick.",
+   "type": "Find a Grave memorials with linked families",
+   "citation": "William Craft https://www.findagrave.com/memorial/234495173 ; Sarah https://www.findagrave.com/memorial/234495254 ; James Moody https://www.findagrave.com/memorial/112819047 ; Elizabeth https://www.findagrave.com/memorial/112819106 ; William 1754 https://www.findagrave.com/memorial/84100702. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Probable. Samuel Thiel Brittain is not among the linked children, but his parents were William Brittain and Sarah Thiel of Saint John, and his birth in 1842 falls between Susan (1841) and William (1844). Theall and Thiel are spellings of one name.",
+   "personRefs": [
+    "william-brittain-nb",
+    "sarah-thiel-brittain",
+    "samuel-thiel-brittain",
+    "william-brittain-1754",
+    "christianna-moody-brittain",
+    "james-moody-brittain",
+    "elizabeth-craft-brittain"
+   ],
+   "url": null,
+   "num": 336
+  },
+  "S337": {
+   "person": "Fletcher, Stevens, Hildreth and Warren parents behind the Spauldings, from linked graves",
+   "relatedPerson": "Mary Fletcher; Paul Fletcher; Deliverance Stevens; John Stevens; Elizabeth Hildreth; Abigail Warren; Jacob Warren; Mary Hildreth; Arthur Warren; Matthew Whipple",
+   "clue": "Mary Fletcher, born at Chelmsford 15 April 1706, was a daughter of Deacon Paul Fletcher and Deliverance Stevens, married 12 April 1705. Paul's parents were Joshua Fletcher and Grisell Jewell. Deliverance's were John Stevens and Elizabeth Hildreth. Abigail Warren's parents were Jacob Warren and Mary Hildreth. Elizabeth and Mary Hildreth were sisters, daughters of Richard Hildreth, so Mary Fletcher and her husband Josiah Spaulding shared a pair of great-grandparents. Thomas Dutton's parents were Thomas Dutton and Rebecca Brabrooke; Hannah Burge's were John Burge and Triall Thare. Joseph Whipple's were Matthew Whipple and Ann Hawkins.",
+   "type": "Find a Grave memorials quoting Massachusetts vital records",
+   "citation": "Mary Fletcher https://www.findagrave.com/memorial/5004685 ; Paul https://www.findagrave.com/memorial/22432948 ; Deliverance https://www.findagrave.com/memorial/253176702 ; John Stevens https://www.findagrave.com/memorial/42791487 ; Elizabeth Hildreth https://www.findagrave.com/memorial/76244334 ; Henry Stevens https://www.findagrave.com/memorial/21721425 ; Alice https://www.findagrave.com/memorial/37238184 ; Richard Hildreth https://www.findagrave.com/memorial/6493840 ; Elizabeth https://www.findagrave.com/memorial/6493268 ; Jacob Warren https://www.findagrave.com/memorial/6796342 ; Mary Hildreth https://www.findagrave.com/memorial/6796345 ; Arthur Warren https://www.findagrave.com/memorial/73160958 ; Thomas Dutton https://www.findagrave.com/memorial/35495887 ; Hannah Burge https://www.findagrave.com/memorial/35489281 ; Matthew Whipple https://www.findagrave.com/memorial/56830835 ; Ann Hawkins https://www.findagrave.com/memorial/56830922 ; Asa Eaton https://www.findagrave.com/memorial/205729169 ; Benjamin Eaton https://www.findagrave.com/memorial/140546630 ; Lydia Ireland https://www.findagrave.com/memorial/140546631. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Probable: marriages and births are quoted from town records, but the parent links are the contributors'. The keeper of Arthur Warren's memorial says its text is unverified, and his wife's surname is not proved. Elizabeth Hildreth's maiden name is disputed and left out.",
+   "personRefs": [
+    "mary-fletcher-spaulding",
+    "abigail-warren-spaulding",
+    "thomas-dutton-billerica",
+    "hannah-burge-dutton",
+    "joseph-whipple-1640",
+    "asa-eaton",
+    "richard-hildreth",
+    "elizabeth-hildreth-wife",
+    "henry-stevens-1611",
+    "alice-stevens",
+    "john-stevens-1637",
+    "elizabeth-hildreth-stevens",
+    "joshua-fletcher",
+    "grisell-jewell-fletcher",
+    "paul-fletcher",
+    "deliverance-stevens-fletcher",
+    "arthur-warren",
+    "jacob-warren-1642",
+    "mary-hildreth-warren",
+    "thomas-dutton-sr",
+    "rebecca-brabrooke-dutton",
+    "john-burge",
+    "triall-thare-burge",
+    "matthew-whipple",
+    "ann-hawkins-whipple",
+    "benjamin-eaton-ashby",
+    "lydia-eaton-ashby"
+   ],
+   "url": null,
+   "num": 337
   }
  },
  "businesses": {
@@ -24960,6 +26194,65 @@
     "oliver-marble-stow"
    ],
    "summary": "A published genealogy names Anna Elizabeth Herr, Richard Appel's wife, as no. 5272 in the descendants of Rev. Hans Herr, the Mennonite minister who settled near Lancaster, Pennsylvania in the early 1700s (S330). It supplies her father's whole line, and her mother's parents, John A. Hubley and Sarah Young. The Herrs often married cousins, so she descends from Hans in several ways.\n\nLinked graves add parents for Emma Bushong and Mary Ellmaker (S331), for Andrew Apple and Elizabeth Gilmore (S332), and for Ruth Whipple and Susanna Badger (S333). Those are probable until a record from the time confirms each one."
+  },
+  "82": {
+   "number": 82,
+   "date": "2026-12-28",
+   "title": "More parents from linked graves: Relihan, Skerry, Salls, Brittain and the Spaulding wives",
+   "sourceRefs": [
+    "S334",
+    "S335",
+    "S336",
+    "S337"
+   ],
+   "personRefs": [
+    "james-j-relihan-1856",
+    "edward-relihan-hartford",
+    "margaret-relihan-hartford",
+    "david-skerry",
+    "jane-salls-shufelt",
+    "thomas-russell-1767",
+    "mary-maria-russell",
+    "james-skerry-1801",
+    "maria-russell-skerry",
+    "hix-salls",
+    "mary-briggs-salls",
+    "william-brittain-nb",
+    "sarah-thiel-brittain",
+    "samuel-thiel-brittain",
+    "william-brittain-1754",
+    "christianna-moody-brittain",
+    "james-moody-brittain",
+    "elizabeth-craft-brittain",
+    "mary-fletcher-spaulding",
+    "abigail-warren-spaulding",
+    "thomas-dutton-billerica",
+    "hannah-burge-dutton",
+    "joseph-whipple-1640",
+    "asa-eaton",
+    "richard-hildreth",
+    "elizabeth-hildreth-wife",
+    "henry-stevens-1611",
+    "alice-stevens",
+    "john-stevens-1637",
+    "elizabeth-hildreth-stevens",
+    "joshua-fletcher",
+    "grisell-jewell-fletcher",
+    "paul-fletcher",
+    "deliverance-stevens-fletcher",
+    "arthur-warren",
+    "jacob-warren-1642",
+    "mary-hildreth-warren",
+    "thomas-dutton-sr",
+    "rebecca-brabrooke-dutton",
+    "john-burge",
+    "triall-thare-burge",
+    "matthew-whipple",
+    "ann-hawkins-whipple",
+    "benjamin-eaton-ashby",
+    "lydia-eaton-ashby"
+   ],
+   "summary": "Edward and Margaret Relihan of Hartford are the probable parents of James J. Relihan (S334). David Skerry's father James is buried at Liverpool, Nova Scotia, and Jane Salls's parents lie at Clarenceville, Quebec (S335). William and Sarah Brittain of Saint John fit William Craft Brittain and Sarah Theall, whose family left New Jersey for New Brunswick (S336). The Fletcher, Stevens, Warren and Hildreth lines behind the Spauldings reach the first English settlers of Chelmsford, Massachusetts (S337).\n\nThese all rest on family links made by Find a Grave contributors, so each is marked probable."
   }
  }
 }
