@@ -8134,16 +8134,12 @@
      "Nathaniel Spaulding, 4 January 1826"
     ],
     [
-     "New surname",
-     "SWIFT joins Spaulding, Cook, Putnam, Shufelt, Jones and Dutton as Vermont/Massachusetts surnames entering through Elizabeth Appel's mother's side. Her parentage is not carried on either application."
-    ],
-    [
      "Death date (S312)",
      "The state record says 11 December 1880, two days earlier than the DAR date. It names no parents."
     ],
     [
-     "Parents, a lead only (S312)",
-     "William Swift was in Cavendish by 1790 and had a son there in 1804. Nothing yet names him as her father."
+     "Parents, probably (S398)",
+     "John Swift and Annie Proctor of Cavendish. The other Swift there, William, was John's brother, so her grandparents are the same either way."
     ]
    ],
    "confirm": null,
@@ -8152,14 +8148,26 @@
    "partRefs": [
     56,
     77,
-    94
+    94,
+    106
    ],
-   "parents": [],
+   "parents": [
+    "john-swift-1779",
+    "annie-proctor-swift"
+   ],
    "sameAs": null,
    "spouses": [
     "nathaniel-spaulding"
    ],
-   "summary": "Nathaniel Spaulding's wife, born Anna Swift in Cavendish, Vermont, on 14 October 1802. She married Nathaniel in 1826, was the mother of Charles Spaulding, and died in Springfield, Vermont, on 13 December 1880."
+   "summary": "Nathaniel Spaulding's wife, born Anna Swift in Cavendish, Vermont, on 14 October 1802. She married Nathaniel in 1826, was the mother of Charles Spaulding, and died in Springfield, Vermont, on 13 December 1880. Her parents were probably John Swift and Annie Proctor.",
+   "linkNotes": [
+    {
+     "parent": "john-swift-1779 + annie-proctor-swift",
+     "rule": "Same small town, dates, and family first names; no record names them",
+     "from": "S398",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "adelaide-cook-brittain": {
    "id": "adelaide-cook-brittain",
@@ -13906,6 +13914,10 @@
     [
      "Died (S347)",
      "February 1898; buried at Green-Wood Cemetery."
+    ],
+    [
+     "Children (S402)",
+     "John, Amelia, Louise, Sophie, Charles, Caroline, Friedrich and Agnes."
     ]
    ],
    "confirm": null,
@@ -13931,12 +13943,16 @@
    "name": "Frederika (Bessner) Weinsheimer",
    "branch": "rel",
    "relation": "Agnes Weinsheimer Lang's mother",
-   "note": "New York City",
+   "note": "b. Jan 1841, Germany · d. 26 Mar 1910, Manhattan",
    "prob": true,
    "facts": [
     [
      "Named as mother (S306)",
      "On Agnes's marriage record. In 1900 she was in Manhattan with Agnes and Amelia."
+    ],
+    [
+     "Life (S402)",
+     "She came to America in 1856 at fifteen, raised at least eight children in New York City and died in Manhattan in 1910."
     ]
    ],
    "confirm": null,
@@ -13950,7 +13966,7 @@
    "spouses": [
     "john-p-weinsheimer"
    ],
-   "summary": "Frederika Bessner, born in Germany, was the mother of Agnes Weinsheimer.",
+   "summary": "Frederika Bessner was born in Germany in 1841 and came to New York at fifteen. She married John P. Weinsheimer and had at least eight children, Agnes the youngest. She died in Manhattan in 1910.",
    "linkNotes": []
   },
   "frank-oliver-lang-1881": {
@@ -28838,6 +28854,1380 @@
    ],
    "summary": "Mary Morey married Joshua Cooke at Norton in 1769 and moved with him to New Hampshire and probably on to Vermont.",
    "linkNotes": []
+  },
+  "humphrey-atherton": {
+   "id": "humphrey-atherton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Major General Humphrey Atherton",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 7th-great-grandfather",
+   "note": "of Dorchester, Massachusetts · d. before July 1664",
+   "prob": true,
+   "facts": [
+    [
+     "Known from (S399)",
+     "A 1664 deed in which his son-in-law Obadiah Swift settled his estate."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Humphrey Atherton was the major general of the Massachusetts Bay colony's militia. His daughter Rest married Obadiah Swift, a blacksmith of Dorchester.",
+   "linkNotes": []
+  },
+  "bernard-capen": {
+   "id": "bernard-capen",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Bernard Capen",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 8th-great-grandfather",
+   "note": "from Dorchester, England · d. 8 Nov 1638, Dorchester, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "His gravestone (S399)",
+     "Thought to be the oldest in New England."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Bernard Capen came from Dorchester in England to Dorchester in Massachusetts and died in 1638. His gravestone is thought to be the oldest in New England.",
+   "linkNotes": []
+  },
+  "elizabeth-capen-swift": {
+   "id": "elizabeth-capen-swift",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Capen) Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 7th-great-grandmother",
+   "note": "of Dorchester, Massachusetts · living 1636",
+   "prob": true,
+   "facts": [
+    [
+     "Her surname, probably (S399)",
+     "Thomas Swift's will calls John Capen his brother-in-law, and Capen wrote of his 'sister Swift'."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "bernard-capen"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "thomas-swift-dorchester"
+   ],
+   "summary": "Elizabeth was the wife of Thomas Swift of Dorchester and very probably the daughter of Bernard Capen.",
+   "linkNotes": [
+    {
+     "parent": "bernard-capen",
+     "rule": "Inferred from a will and a letter",
+     "from": "S399",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "thomas-swift-dorchester": {
+   "id": "thomas-swift-dorchester",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 7th-great-grandfather",
+   "note": "probably from Rotherham, Yorkshire · in Dorchester, Massachusetts, by 1634",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S399)",
+     "Maltster and farmer, and quartermaster of a troop of horse."
+    ],
+    [
+     "What he brought (S399)",
+     "A carved oak chair that his descendants still owned in 1890."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-capen-swift"
+   ],
+   "summary": "Thomas Swift was one of the first settlers of Dorchester, Massachusetts, where he was granted land in 1634. He made malt and farmed. The carved oak chair he brought from England was still in the family 250 years later.",
+   "linkNotes": []
+  },
+  "obadiah-swift-1638": {
+   "id": "obadiah-swift-1638",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Obadiah Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 6th-great-grandfather",
+   "note": "b. 16 Jul 1638, Dorchester · d. 27 Dec 1690, Dorchester",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S399)",
+     "Blacksmith."
+    ],
+    [
+     "A son lost (S399)",
+     "James was killed in the 1690 expedition against Quebec, the same year his father died."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-swift-dorchester",
+    "elizabeth-capen-swift"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rest-atherton-swift"
+   ],
+   "summary": "Obadiah Swift was a blacksmith at Dorchester and married the daughter of Major General Humphrey Atherton in 1660. A son was killed in the attack on Quebec in 1690.",
+   "linkNotes": [
+    {
+     "parent": "thomas-swift-dorchester + elizabeth-capen-swift",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S399",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "rest-atherton-swift": {
+   "id": "rest-atherton-swift",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rest (Atherton) Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 6th-great-grandmother",
+   "note": "b. 1639 · probably d. 3 Nov 1708",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S399)",
+     "Obadiah Swift, 15 March 1660."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "humphrey-atherton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "obadiah-swift-1638"
+   ],
+   "summary": "Rest Atherton was a daughter of Major General Humphrey Atherton. She married Obadiah Swift in 1660.",
+   "linkNotes": [
+    {
+     "parent": "humphrey-atherton",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S399",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "obadiah-swift-1670": {
+   "id": "obadiah-swift-1670",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Obadiah Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandfather",
+   "note": "b. 28 Jan 1670/1, Dorchester · d. 20 Jan 1747",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S399)",
+     "Blacksmith, like his father."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "obadiah-swift-1638",
+    "rest-atherton-swift"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abigail-blake-swift"
+   ],
+   "summary": "Obadiah Swift followed his father as a blacksmith at Dorchester, Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "obadiah-swift-1638 + rest-atherton-swift",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S399",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "abigail-blake-swift": {
+   "id": "abigail-blake-swift",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Blake) Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandmother",
+   "note": "m. 31 Dec 1695 · d. 19 Mar 1737/8",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "obadiah-swift-1670"
+   ],
+   "summary": "Abigail Blake married Obadiah Swift on the last day of 1695.",
+   "linkNotes": []
+  },
+  "james-swift-1696": {
+   "id": "james-swift-1696",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 4th-great-grandfather",
+   "note": "b. 1 Nov 1696, Dorchester",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S399)",
+     "Farmer at Dorchester."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "obadiah-swift-1670",
+    "abigail-blake-swift"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "silence-butt-swift"
+   ],
+   "summary": "James Swift was a farmer at Dorchester, Massachusetts. Two of his sons became shipwrights in Boston.",
+   "linkNotes": [
+    {
+     "parent": "obadiah-swift-1670 + abigail-blake-swift",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S399",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "silence-butt-swift": {
+   "id": "silence-butt-swift",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Silence (Butt) Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 4th-great-grandmother",
+   "note": "m. 9 Apr 1718, Dorchester",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S399)",
+     "Sherebiah and Silence Butt. Her mother was a granddaughter of Henry Merrifield of Dorchester."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-swift-1696"
+   ],
+   "summary": "Silence Butt married James Swift in 1718 and had ten children at Dorchester.",
+   "linkNotes": []
+  },
+  "james-swift-1719": {
+   "id": "james-swift-1719",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 3rd-great-grandfather",
+   "note": "b. 21 Jun 1719, Dorchester · Boston",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S399)",
+     "Shipwright. He joined the New North Church in Boston in 1742."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "james-swift-1696",
+    "silence-butt-swift"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-mayer-swift"
+   ],
+   "summary": "James Swift left the family farm to build ships in Boston.",
+   "linkNotes": [
+    {
+     "parent": "james-swift-1696 + silence-butt-swift",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S399",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-mayer-swift": {
+   "id": "mary-mayer-swift",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Mayer) Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 3rd-great-grandmother",
+   "note": "m. 11 Jun 1741",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-swift-1719"
+   ],
+   "summary": "Mary Mayer married James Swift, a shipwright, in 1741.",
+   "linkNotes": []
+  },
+  "barnabas-davis-1599": {
+   "id": "barnabas-davis-1599",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Barnabas Davis",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 6th-great-grandfather",
+   "note": "b. about 1599, England · d. Nov 1685, Charlestown, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Sailed (S400)",
+     "On the Blessing, July 1635, aged 36."
+    ],
+    [
+     "Work (S400)",
+     "Candle maker."
+    ],
+    [
+     "Wife (S400)",
+     "Patience, who died 15 November 1690, aged 87."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Barnabas Davis was a candle maker who sailed from England on the Blessing in 1635 and settled at Charlestown, across the river from Boston.",
+   "linkNotes": []
+  },
+  "james-davis-charlestown": {
+   "id": "james-davis-charlestown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Davis",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandfather",
+   "note": "of Scituate and Charlestown, Massachusetts · living 1718",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S400)",
+     "Shoemaker."
+    ],
+    [
+     "Witness (S400)",
+     "In 1718 he gave evidence as 'one of the 3 most antient inhabitants in town'."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "barnabas-davis-1599"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-randall-davis"
+   ],
+   "summary": "James Davis was a shoemaker at Charlestown. He lived long enough to be called into court in 1718 as one of the three oldest people in town.",
+   "linkNotes": [
+    {
+     "parent": "barnabas-davis-1599",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-randall-davis": {
+   "id": "elizabeth-randall-davis",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Randall) Davis",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandmother",
+   "note": "of Scituate, Massachusetts",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "james-davis-charlestown"
+   ],
+   "summary": "Elizabeth Randall of Scituate married James Davis, a Charlestown shoemaker.",
+   "linkNotes": []
+  },
+  "barnabas-davis-1692": {
+   "id": "barnabas-davis-1692",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Barnabas Davis",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 4th-great-grandfather",
+   "note": "b. 10 Jul 1692, Charlestown · d. about 1767",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S400)",
+     "Shipwright."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "james-davis-charlestown",
+    "elizabeth-randall-davis"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-dowse-davis"
+   ],
+   "summary": "Barnabas Davis was a shipwright at Charlestown, Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "james-davis-charlestown + elizabeth-randall-davis",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-dowse-davis": {
+   "id": "elizabeth-dowse-davis",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Dowse) Davis",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 4th-great-grandmother",
+   "note": "b. 10 Feb 1698, Charlestown · living 1761",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S400)",
+     "Captain Eleazer Dowse and Mary Edmands."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "barnabas-davis-1692"
+   ],
+   "summary": "Elizabeth Dowse was the daughter of Captain Eleazer Dowse of Charlestown. She married Barnabas Davis, a shipwright.",
+   "linkNotes": []
+  },
+  "barnabas-davis-1719": {
+   "id": "barnabas-davis-1719",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Barnabas Davis",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 3rd-great-grandfather",
+   "note": "bp. 23 Aug 1719, Charlestown · d. Dec 1763",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S400)",
+     "Winifred Brigden, 17 July 1740."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "barnabas-davis-1692",
+    "elizabeth-dowse-davis"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "winifred-brigden-davis"
+   ],
+   "summary": "Barnabas Davis of Charlestown married Winifred Brigden in 1740 and died in 1763.",
+   "linkNotes": [
+    {
+     "parent": "barnabas-davis-1692 + elizabeth-dowse-davis",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "thomas-brigden-1": {
+   "id": "thomas-brigden-1",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Brigden",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 7th-great-grandfather",
+   "note": "from Faversham, Kent, England · d. 20 Jun 1668, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Arrived (S400)",
+     "On the Hercules from Sandwich, with his wife Thomasine and two children. He was in Charlestown by 1634."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Brigden came from Faversham in Kent with his wife Thomasine and two children, and was one of the early settlers of Charlestown.",
+   "linkNotes": []
+  },
+  "thomas-brigden-2": {
+   "id": "thomas-brigden-2",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Brigden",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 6th-great-grandfather",
+   "note": "d. 25 Jun 1683, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Charge (S400)",
+     "He looked after the great guns at the battery in 1654."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-brigden-1"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mildred-carthrick-brigden"
+   ],
+   "summary": "Thomas Brigden had charge of the cannon at the Charlestown battery in 1654.",
+   "linkNotes": [
+    {
+     "parent": "thomas-brigden-1",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mildred-carthrick-brigden": {
+   "id": "mildred-carthrick-brigden",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mildred (Carthrick) Brigden",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 6th-great-grandmother",
+   "note": "b. about 1630 · d. July 1726, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Age (S400)",
+     "96 at her death."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "thomas-brigden-2"
+   ],
+   "summary": "Mildred Carthrick Brigden lived to 96 and died at Charlestown in 1726.",
+   "linkNotes": []
+  },
+  "michael-brigden-1664": {
+   "id": "michael-brigden-1664",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael Brigden",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandfather",
+   "note": "b. 2 Jun 1664, Charlestown · d. 12 Jun 1709",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S400)",
+     "Blacksmith, with a house, shop and wharf on Wapping Street."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-brigden-2",
+    "mildred-carthrick-brigden"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "joanna-wilson-brigden"
+   ],
+   "summary": "Michael Brigden was a blacksmith at Charlestown with his own shop and wharf.",
+   "linkNotes": [
+    {
+     "parent": "thomas-brigden-2 + mildred-carthrick-brigden",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "joanna-wilson-brigden": {
+   "id": "joanna-wilson-brigden",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joanna (Wilson) Brigden",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandmother",
+   "note": "d. 19 Oct 1735, aged 68",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "michael-brigden-1664"
+   ],
+   "summary": "Joanna Wilson married Michael Brigden, a Charlestown blacksmith.",
+   "linkNotes": []
+  },
+  "michael-brigden-1698": {
+   "id": "michael-brigden-1698",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Michael Brigden",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 4th-great-grandfather",
+   "note": "b. 11 Jul 1698, Charlestown · d. 18 Aug 1767",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S400)",
+     "Blacksmith and church deacon."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "michael-brigden-1664",
+    "joanna-wilson-brigden"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "winifred-sprague-brigden"
+   ],
+   "summary": "Michael Brigden was a blacksmith and a deacon at Charlestown. He had thirteen or more children.",
+   "linkNotes": [
+    {
+     "parent": "michael-brigden-1664 + joanna-wilson-brigden",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "ralph-sprague": {
+   "id": "ralph-sprague",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ralph Sprague",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 7th-great-grandfather",
+   "note": "b. about 1603, Upwey, Dorset, England · Charlestown and Malden, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Arrived (S400)",
+     "About 1628, with his brothers Richard and William. They landed at Salem."
+    ],
+    [
+     "His father (S400)",
+     "Edward Sprague, who fulled cloth at Upwey, Dorset, and died in 1614."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Ralph Sprague came to New England with two brothers about 1628, two years before Boston was founded. Their father had run a cloth mill at Upwey in Dorset.",
+   "linkNotes": []
+  },
+  "samuel-sprague-1632": {
+   "id": "samuel-sprague-1632",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lieutenant Samuel Sprague",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 6th-great-grandfather",
+   "note": "b. about 1631 · d. 3 Oct 1696, Malden, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S400)",
+     "Rebecca Crawford, 23 August 1655, Boston."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "ralph-sprague"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rebecca-crawford-sprague"
+   ],
+   "summary": "Samuel Sprague was a militia lieutenant at Malden, Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "ralph-sprague",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "rebecca-crawford-sprague": {
+   "id": "rebecca-crawford-sprague",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rebecca (Crawford) Sprague",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 6th-great-grandmother",
+   "note": "m. 1655, Boston · living 1697",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "samuel-sprague-1632"
+   ],
+   "summary": "Rebecca Crawford married Samuel Sprague in Boston in 1655.",
+   "linkNotes": []
+  },
+  "samuel-sprague-1662": {
+   "id": "samuel-sprague-1662",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Sprague",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandfather",
+   "note": "b. May 1662 · d. about 1738, Malden, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Wife (S400)",
+     "Sarah; her surname is not given."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "samuel-sprague-1632",
+    "rebecca-crawford-sprague"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Samuel Sprague of Malden had eleven children. His will was proved in 1738 or 1739.",
+   "linkNotes": [
+    {
+     "parent": "samuel-sprague-1632 + rebecca-crawford-sprague",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "winifred-sprague-brigden": {
+   "id": "winifred-sprague-brigden",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Winifred (Sprague) Brigden",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 4th-great-grandmother",
+   "note": "b. 1699, Malden, Massachusetts · d. 21 May 1739, Charlestown",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [
+    "samuel-sprague-1662"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "michael-brigden-1698"
+   ],
+   "summary": "Winifred Sprague was the first of three Winifreds in a row, mother to daughter to granddaughter.",
+   "linkNotes": [
+    {
+     "parent": "samuel-sprague-1662",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "winifred-brigden-davis": {
+   "id": "winifred-brigden-davis",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Winifred (Brigden) Davis",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 3rd-great-grandmother",
+   "note": "b. 11 Apr 1721, Charlestown · widowed 1763 · living 1783",
+   "prob": true,
+   "facts": [
+    [
+     "Land (S400)",
+     "As a widow she sold shares of the Brigden family's land in the 1770s and 1780s."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [
+    "michael-brigden-1698",
+    "winifred-sprague-brigden"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "barnabas-davis-1719"
+   ],
+   "summary": "Winifred Brigden, a deacon's daughter, married Barnabas Davis in 1740 and named her daughter Winifred.",
+   "linkNotes": [
+    {
+     "parent": "michael-brigden-1698 + winifred-sprague-brigden",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "james-swift-1743": {
+   "id": "james-swift-1743",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "James Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 2nd-great-grandfather",
+   "note": "bp. 10 Jul 1743, Boston · later Cavendish, Vermont, probably",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S399)",
+     "Winifred Davis of Charlestown, 29 November 1764."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [
+    "james-swift-1719",
+    "mary-mayer-swift"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "winifred-davis-swift"
+   ],
+   "summary": "James Swift was a Boston shipwright's son. His sons William and John settled at Cavendish, Vermont, where his wife is buried.",
+   "linkNotes": [
+    {
+     "parent": "james-swift-1719 + mary-mayer-swift",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S399",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "winifred-davis-swift": {
+   "id": "winifred-davis-swift",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Winifred (Davis) Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 2nd-great-grandmother",
+   "note": "b. 17 Jun 1743, Charlestown, Massachusetts · d. 28 Jun 1816, Cavendish, Vermont",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S398)",
+     "Cavendish Village Cemetery, as the wife of James."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [
+    "barnabas-davis-1719",
+    "winifred-brigden-davis"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "james-swift-1743"
+   ],
+   "summary": "Winifred Davis grew up at Charlestown and married James Swift in 1764. She ended her life at Cavendish, Vermont, where two of her sons had settled.",
+   "linkNotes": [
+    {
+     "parent": "barnabas-davis-1719 + winifred-brigden-davis",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S400",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "robert-proctor": {
+   "id": "robert-proctor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Proctor",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandfather",
+   "note": "freeman of Concord, Massachusetts, 1643 · Chelmsford",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S401)",
+     "Jane Hildreth, 31 December 1645."
+    ],
+    [
+     "Founder (S401)",
+     "He petitioned for the land that became Chelmsford and moved there in 1654."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-hildreth-proctor"
+   ],
+   "summary": "Robert Proctor was at Concord, Massachusetts, by 1643 and was one of the founders of Chelmsford.",
+   "linkNotes": []
+  },
+  "jane-hildreth-proctor": {
+   "id": "jane-hildreth-proctor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane (Hildreth) Proctor",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 5th-great-grandmother",
+   "note": "m. 31 Dec 1645",
+   "prob": true,
+   "facts": [
+    [
+     "Father (S401)",
+     "Richard Hildreth of Concord and Chelmsford."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-proctor"
+   ],
+   "summary": "Jane Hildreth was the eldest daughter of Richard Hildreth, one of the first settlers of Chelmsford.",
+   "linkNotes": []
+  },
+  "john-proctor-1663": {
+   "id": "john-proctor-1663",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Proctor",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 4th-great-grandfather",
+   "note": "b. 17 Aug 1663, Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Wife (S401)",
+     "Miriam, married 1692; her surname is not given."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "robert-proctor",
+    "jane-hildreth-proctor"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Proctor was born at Chelmsford, Massachusetts, nine years after his father helped found it.",
+   "linkNotes": [
+    {
+     "parent": "robert-proctor + jane-hildreth-proctor",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S401",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "benjamin-proctor-1704": {
+   "id": "benjamin-proctor-1704",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benjamin Proctor",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 3rd-great-grandfather",
+   "note": "b. 20 Oct 1704, Chelmsford, Massachusetts · d. 3 Aug 1794",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "john-proctor-1663"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "lydia-chamberlain-proctor"
+   ],
+   "summary": "Benjamin Proctor of Chelmsford lived to 89.",
+   "linkNotes": [
+    {
+     "parent": "john-proctor-1663",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S401",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "lydia-chamberlain-proctor": {
+   "id": "lydia-chamberlain-proctor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lydia (Chamberlain) Proctor",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 3rd-great-grandmother",
+   "note": "Chelmsford, Massachusetts",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "benjamin-proctor-1704"
+   ],
+   "summary": "Lydia Chamberlain was the wife of Benjamin Proctor of Chelmsford.",
+   "linkNotes": []
+  },
+  "benjamin-proctor-1738": {
+   "id": "benjamin-proctor-1738",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Benjamin Proctor",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 2nd-great-grandfather",
+   "note": "b. 5 Jun 1738 · d. about 1817, Reading, Vermont",
+   "prob": true,
+   "facts": [
+    [
+     "A son lost (S401)",
+     "His eldest boy, Benjamin, died in the battle of Bunker Hill at fourteen."
+    ],
+    [
+     "Moved (S401)",
+     "From Westford, Massachusetts, to Reading, Vermont, about 1795."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [
+    "benjamin-proctor-1704",
+    "lydia-chamberlain-proctor"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rachel-pierce-proctor"
+   ],
+   "summary": "Benjamin Proctor lost his eldest son, aged fourteen, at Bunker Hill. Twenty years later he moved the family to Reading, Vermont.",
+   "linkNotes": [
+    {
+     "parent": "benjamin-proctor-1704 + lydia-chamberlain-proctor",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S401",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "rachel-pierce-proctor": {
+   "id": "rachel-pierce-proctor",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rachel (Pierce) Proctor",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's 2nd-great-grandmother",
+   "note": "m. 15 Nov 1757 · d. 1823, Reading, Vermont",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "benjamin-proctor-1738"
+   ],
+   "summary": "Rachel Pierce married Benjamin Proctor in 1757 and had ten children.",
+   "linkNotes": []
+  },
+  "john-swift-1779": {
+   "id": "john-swift-1779",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable great-grandfather",
+   "note": "b. Apr 1779, probably Boston · d. 20 Mar 1867, Cavendish, Vermont",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S398)",
+     "Annie Proctor; and second, aged 79, Phebe Richardson Haywood in 1859."
+    ],
+    [
+     "Buried (S398)",
+     "Cavendish Village Cemetery."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [
+    "james-swift-1743",
+    "winifred-davis-swift"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "annie-proctor-swift"
+   ],
+   "summary": "John Swift moved from the Boston area to Cavendish, Vermont, as a young man and lived there to nearly 88. He was probably Anna Spaulding's father.",
+   "linkNotes": [
+    {
+     "parent": "james-swift-1743 + winifred-davis-swift",
+     "rule": "Named as parents on his 1859 marriage record",
+     "from": "S398",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "annie-proctor-swift": {
+   "id": "annie-proctor-swift",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Annie (Proctor) Swift",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable great-grandmother",
+   "note": "b. 1779, Westford, Massachusetts, probably · d. 30 Oct 1858, Cavendish, Vermont",
+   "prob": true,
+   "facts": [
+    [
+     "Buried (S398)",
+     "Cavendish Village Cemetery, aged 79."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    106
+   ],
+   "parents": [
+    "benjamin-proctor-1738",
+    "rachel-pierce-proctor"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-swift-1779"
+   ],
+   "summary": "Annie Proctor came to Vermont with her parents about 1795 and married John Swift of Cavendish. She was probably Anna Spaulding's mother.",
+   "linkNotes": [
+    {
+     "parent": "benjamin-proctor-1738 + rachel-pierce-proctor",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S401",
+     "added": "2026-12-29"
+    }
+   ]
   }
  },
  "sources": {
@@ -34019,7 +35409,7 @@
    "date": "2026-12-28",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "Anna Swift's parents are still open. Two Swift households fit Cavendish: William, there by 1790, whose son Solon was born in 1804, and John, there from 1810. William suits an 1802 birth better, but no record names him as her father.",
+   "notes": "Updated: the two men were brothers, and John is now the better fit; see S398. When this was written, Anna Swift's parents were still open. Two Swift households fit Cavendish: William, there by 1790, whose son Solon was born in 1804, and John, there from 1810. William suits an 1802 birth better, but no record names him as her father.",
    "personRefs": [
     "nathaniel-spaulding",
     "anna-swift-spaulding",
@@ -35925,6 +37315,132 @@
    ],
    "url": null,
    "num": 397
+  },
+  "S398": {
+   "person": "Anna Swift's parents, probably John Swift and Annie Proctor",
+   "relatedPerson": "Anna Swift Spaulding; John Swift; Annie Proctor Swift; William Swift; Charles Elliot Spaulding",
+   "clue": "Two Swift men lived at Cavendish, Vermont, when Anna was born there in 1802: William and John. The records now show they were brothers, both sons of James Swift and Winifred Davis of Boston, so Anna's grandparents are the same either way. John is the better fit for her father. He was born in 1779 and married Annie Proctor, who died at Cavendish on 30 October 1858, aged 79. Their other children, Ryland (28 April 1808) and Elliott J. (1806 in one copy of his record, 1816 in another), were born at Cavendish and name John and Ann Proctor as parents. William's wife was Lucy French. Anna has her mother's first name, and she called one son Charles Elliot and another Francis P.",
+   "type": "Vermont vital records in FamilySearch's index, gravestones and a published genealogy",
+   "citation": "John's second marriage, naming James and Winaford Swift: https://www.familysearch.org/ark:/61903/1:1:QPQV-1CFP . Elliott: https://www.familysearch.org/ark:/61903/1:1:QPQ6-9K6M and https://www.familysearch.org/ark:/61903/1:1:XF4Q-2H1 . Ryland: https://www.familysearch.org/ark:/61903/1:1:XF4Q-L68 . William and Lucy French: https://www.familysearch.org/ark:/61903/1:1:XFV9-7LP . Graves at Cavendish: John https://www.findagrave.com/memorial/96230057 , Anna https://www.findagrave.com/memorial/96229852 , Winifred https://www.findagrave.com/memorial/96230244 . 'Descendants of Robert Proctor of Concord and Chelmsford', no. 48: https://archive.org/details/genealogyofdesce00proc . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No record names Anna's parents. Her death record leaves them out. The case for John rests on place, dates and the names of the children. This replaces the note in S312 that William suited her birth better; that note was written before John's age and wife were known.",
+   "personRefs": [
+    "anna-swift-spaulding",
+    "john-swift-1779",
+    "annie-proctor-swift",
+    "james-swift-1743",
+    "winifred-davis-swift",
+    "charles-elliot-spaulding"
+   ],
+   "url": null,
+   "num": 398
+  },
+  "S399": {
+   "person": "The Swifts of Dorchester and Boston, 1634 to 1779",
+   "relatedPerson": "James Swift; Obadiah Swift; Thomas Swift; Humphrey Atherton; Bernard Capen",
+   "clue": "Harrison Ellery's genealogy lists James Swift, baptized in Boston on 10 July 1743, who married Winifred Davis of Charlestown on 29 November 1764. Their children were William (1767), Sarah Brigden (1769), Elizabeth Gillam (1771), James (1773), Winifred (1776) and John (baptized 7 November 1779). James's father James was a shipwright, born in 1719. Above him are James (born 1696), Obadiah (born 1670), Obadiah (born 1638) and Thomas Swift, who was at Dorchester, Massachusetts, by 1634. The first Obadiah married Rest Atherton, daughter of Major General Humphrey Atherton. The Boston birth register confirms the first three children.",
+   "type": "A published genealogy with deeds and wills quoted, and the printed Boston birth register",
+   "citation": "Harrison Ellery, genealogy of Thomas Swift of Dorchester, pages 3 to 6 and 50 to 53, in 'The Memoirs of Gen. Joseph Gardner Swift' (1890): https://archive.org/details/memoirsofgenjoseph00swif . 'Boston Births from A.D. 1700 to A.D. 1800': https://archive.org/details/bostonbirthsfrom00bost . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Ellery did not follow James's family to Vermont. The match to Cavendish is safe because the gravestone and marriage record there give the unusual name Winifred, the son William and the son John of the right age. Winifred's stone gives 17 January 1743 and the Charlestown record 17 June 1743. That Thomas Swift's wife was Bernard Capen's daughter is an inference from two family letters and wills, which Ellery thought 'doubtless correct'.",
+   "personRefs": [
+    "james-swift-1743",
+    "winifred-davis-swift",
+    "james-swift-1719",
+    "mary-mayer-swift",
+    "james-swift-1696",
+    "silence-butt-swift",
+    "obadiah-swift-1670",
+    "abigail-blake-swift",
+    "obadiah-swift-1638",
+    "rest-atherton-swift",
+    "thomas-swift-dorchester",
+    "elizabeth-capen-swift",
+    "humphrey-atherton",
+    "bernard-capen",
+    "john-swift-1779"
+   ],
+   "url": null,
+   "num": 399
+  },
+  "S400": {
+   "person": "Winifred Davis's Charlestown ancestors",
+   "relatedPerson": "Winifred Davis Swift; Barnabas Davis; Winifred Brigden; Michael Brigden; Winifred Sprague; Ralph Sprague",
+   "clue": "Wyman's 'Genealogies and Estates of Charlestown' names Winifred Davis, born 17 June 1743, who married James Swift in 1764, as the daughter of Barnabas Davis and Winifred Brigden, married 17 July 1740. The Davises go back through Barnabas, a shipwright, and James, a shoemaker, to Barnabas Davis, a candle maker who sailed on the Blessing in 1635. The Brigdens go back through two blacksmiths named Michael to Thomas Brigden of Faversham, Kent, who came on the Hercules and was in Charlestown by 1634. Winifred Brigden's mother was Winifred Sprague, great-granddaughter of Ralph Sprague, who came to New England about 1628. The name Winifred passed from mother to daughter for three generations.",
+   "type": "Published town genealogy built from deeds, wills and church records",
+   "citation": "Thomas B. Wyman, 'The Genealogies and Estates of Charlestown' (1879), Brigden, Davis and Dowse in volume 1: https://archive.org/details/genealogiesestat01wyma ; Sprague in volume 2: https://archive.org/details/genealogiesestat02wyma . Warren V. Sprague, 'Sprague Families in America': https://archive.org/details/spraguefamiliesi00spra . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Wyman numbers each person and gives the father's number, so the chain can be followed step by step.",
+   "personRefs": [
+    "winifred-davis-swift",
+    "barnabas-davis-1719",
+    "winifred-brigden-davis",
+    "barnabas-davis-1692",
+    "elizabeth-dowse-davis",
+    "james-davis-charlestown",
+    "elizabeth-randall-davis",
+    "barnabas-davis-1599",
+    "michael-brigden-1698",
+    "winifred-sprague-brigden",
+    "michael-brigden-1664",
+    "joanna-wilson-brigden",
+    "thomas-brigden-2",
+    "mildred-carthrick-brigden",
+    "thomas-brigden-1",
+    "samuel-sprague-1662",
+    "samuel-sprague-1632",
+    "rebecca-crawford-sprague",
+    "ralph-sprague"
+   ],
+   "url": null,
+   "num": 400
+  },
+  "S401": {
+   "person": "Annie Proctor's family, from Chelmsford to Reading, Vermont",
+   "relatedPerson": "Annie Proctor Swift; Benjamin Proctor; Robert Proctor",
+   "clue": "The Proctor genealogy lists Annie, born 1779, 'm. John Swift, and d. in 1858, at Cavendish, Vt.' Her parents were Benjamin Proctor, born 5 June 1738, and Rachel Pierce, married 15 November 1757. They moved from Westford, Massachusetts, to Reading, Vermont, about 1795. Their eldest son Benjamin, not yet fifteen, died in the battle of Bunker Hill. The line runs back through Benjamin (born 1704) and John (born 1663) to Robert Proctor, a freeman of Concord in 1643 and one of the men who founded Chelmsford in 1654. Robert's wife was Jane Hildreth.",
+   "type": "A published genealogy",
+   "citation": "'A Genealogy of Descendants of Robert Proctor of Concord and Chelmsford, Mass.', nos. 1, 5, 20 and 48: https://archive.org/details/genealogyofdesce00proc . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book gives two versions of Benjamin's birth month and year in the scan, which is hard to read in places. The son's age at Bunker Hill comes from his printed birth date, 13 or 18 July 1760.",
+   "personRefs": [
+    "annie-proctor-swift",
+    "benjamin-proctor-1738",
+    "rachel-pierce-proctor",
+    "benjamin-proctor-1704",
+    "lydia-chamberlain-proctor",
+    "john-proctor-1663",
+    "robert-proctor",
+    "jane-hildreth-proctor"
+   ],
+   "url": null,
+   "num": 401
+  },
+  "S402": {
+   "person": "John and Frederika Weinsheimer's children in New York",
+   "relatedPerson": "John P. Weinsheimer; Frederika Bessner Weinsheimer; Agnes Weinsheimer Lang",
+   "clue": "New York City birth and marriage records that name the parents add seven children to Agnes: John (born about 1862), Amelia (September 1865, from the 1900 census), Louise (about 1871), Sophie (about 1872), Karl or Charles (16 March 1874), Caroline (17 November 1875), and Friedrich (3 July 1877). Carrie, who married Robert Parker, is probably Caroline. The 1900 census says Frederika was born in Germany in January 1841, came to America in 1856 and was a widow. She died in Manhattan on 26 March 1910, aged 69.",
+   "type": "New York City vital records and the 1900 census, in FamilySearch's index",
+   "citation": "John: https://www.familysearch.org/ark:/61903/1:1:2493-699 . Louise: https://www.familysearch.org/ark:/61903/1:1:24HT-DSL . Sophie: https://www.familysearch.org/ark:/61903/1:1:24C3-3PM . Charles: https://www.familysearch.org/ark:/61903/1:1:27BL-JM7 and https://www.familysearch.org/ark:/61903/1:1:24C5-LJC . Caroline: https://www.familysearch.org/ark:/61903/1:1:2713-7H2 . Friedrich: https://www.familysearch.org/ark:/61903/1:1:27B7-TZW . 1900 census: https://www.familysearch.org/ark:/61903/1:1:MSVN-3BX . Frederika's death: https://www.familysearch.org/ark:/61903/1:1:271N-R24 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Neither Frederika's death entry nor any other record found names her parents or John's. A Joh Weinsheimer, born about 1834 in Hesse, landed at New York in 1856, the year Frederika came, and could be him.",
+   "personRefs": [
+    "john-p-weinsheimer",
+    "frederika-bessner-weinsheimer",
+    "agnes-weinsheimer-lang"
+   ],
+   "url": null,
+   "num": 402
   }
  },
  "businesses": {
@@ -38396,6 +39912,34 @@
     "william-brewster"
    ],
    "summary": "A Shufelt family book said Silas Cook's daughter Polly was 'a lineal descendant of Francis Cook, one of the Pilgrim Fathers', but gave no steps. They can now be given. Merrill Cook was the son of Joshua Cook (S392), son of Silas Cook of Corinth, Vermont (S395). Silas was probably the son of Joshua Cooke and Mary Morey, who went from Norton, Massachusetts, to New Hampshire and then Vermont (S396). That Joshua's ancestors are well recorded back to Francis Cooke, Stephen Hopkins and Elder William Brewster, all passengers on the Mayflower in 1620 (S397). One link is still probable, not proven: no birth record for Silas has been found that names his parents."
+  },
+  "106": {
+   "number": 106,
+   "date": "2026-12-29",
+   "title": "Anna Swift's family: Boston, Charlestown and the first Winifred",
+   "sourceRefs": [
+    "S398",
+    "S399",
+    "S400",
+    "S401"
+   ],
+   "personRefs": [
+    "anna-swift-spaulding",
+    "john-swift-1779",
+    "annie-proctor-swift",
+    "james-swift-1743",
+    "winifred-davis-swift",
+    "thomas-swift-dorchester",
+    "humphrey-atherton",
+    "winifred-brigden-davis",
+    "winifred-sprague-brigden",
+    "ralph-sprague",
+    "thomas-brigden-1",
+    "barnabas-davis-1599",
+    "benjamin-proctor-1738",
+    "robert-proctor"
+   ],
+   "summary": "Anna Swift was born at Cavendish, Vermont, in 1802, and nobody had recorded her parents. The two Swift men living there turn out to be brothers from Boston, sons of James Swift and Winifred Davis (S398). So her grandparents are safe, and John Swift and Annie Proctor are her probable parents. The Swifts go back to Thomas Swift of Dorchester in 1634, with Major General Humphrey Atherton on the way (S399). Winifred's side goes back to some of the first families of Charlestown (S400). Annie Proctor's oldest brother died at Bunker Hill at fourteen (S401)."
   }
  }
 }
