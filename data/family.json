@@ -9191,8 +9191,12 @@
      "His son Joshua lived beside him at Iron Hill and is the father named in Merrill's records."
     ],
     [
-     "Corinth, Vermont (S393)",
-     "Three of his children's births are recorded there between 1807 and 1817, before the move to Quebec."
+     "Corinth, Vermont (S395)",
+     "Nine children, born from 1800 to 1817, are listed in the town book."
+    ],
+    [
+     "His parents, probably (S396)",
+     "Joshua Cooke and Mary Morey. Through them he descends from Mayflower passengers Francis Cooke, Stephen Hopkins and William Brewster."
     ]
    ],
    "confirm": null,
@@ -9202,14 +9206,26 @@
     58,
     87,
     103,
-    104
+    104,
+    105
    ],
-   "parents": [],
+   "parents": [
+    "joshua-cooke-1744",
+    "mary-morey-cooke"
+   ],
    "sameAs": null,
    "spouses": [
     "polly-allen-cook"
    ],
-   "summary": "Silas Cook was Merrill Cook's grandfather, very probably. He married Polly Allen in 1799 and lived at Corinth, Vermont, before becoming one of the first settlers at Iron Hill, Quebec. He was born on 15 May 1771, died on 5 December 1839, and is buried at Union Cemetery in Brome."
+   "summary": "Silas Cook was Merrill Cook's grandfather, very probably. He married Polly Allen in 1799 and lived at Corinth, Vermont, before becoming one of the first settlers at Iron Hill, Quebec. He was born on 15 May 1771, died on 5 December 1839, and is buried at Union Cemetery in Brome. His parents were probably Joshua Cooke and Mary Morey, which gives the family a line back to the Mayflower.",
+   "linkNotes": [
+    {
+     "parent": "joshua-cooke-1744 + mary-morey-cooke",
+     "rule": "Named as their son in the Pilgrim Hopkins society's lineage",
+     "from": "S396",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "polly-allen-cook": {
    "id": "polly-allen-cook",
@@ -27999,7 +28015,7 @@
    "name": "Joshua Cook",
    "branch": "other",
    "relation": "Merrill Alonzo Cook's father",
-   "note": "b. perhaps about 1810, probably Vermont · probably d. before 1870",
+   "note": "b. 21 Jan 1812, Corinth, Vermont · probably d. before 1870",
    "prob": false,
    "facts": [
     [
@@ -28013,13 +28029,18 @@
     [
      "Later (S392)",
      "The Shufelt history says they 'went to the West'. His wife headed a household in Kendall County, Illinois, in 1870, so he had probably died."
+    ],
+    [
+     "Born (S395)",
+     "21 January 1812, Corinth, Vermont, the seventh of nine children in the town book."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    104
+    104,
+    105
    ],
    "parents": [
     "silas-cook",
@@ -28033,11 +28054,790 @@
    "linkNotes": [
     {
      "parent": "silas-cook + polly-allen-cook",
-     "rule": "Called Silas's son in an 1866 history",
-     "from": "S393",
+     "rule": "In the Corinth town book as Silas and Polly's son, and called Silas's son in an 1866 history",
+     "from": "S395",
      "added": "2026-12-29"
     }
    ]
+  },
+  "william-brewster": {
+   "id": "william-brewster",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elder William Brewster",
+   "branch": "other",
+   "relation": "Merrill Cook's 6th-great-grandfather",
+   "note": "b. about 1566 · d. 10 Apr 1644, Duxbury, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Mayflower passenger (S397)",
+     "He came in 1620 with his wife Mary and sons Love and Wrestling."
+    ],
+    [
+     "Before America (S397)",
+     "He was postmaster at Scrooby, England, where the Separatists met in his house."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-brewster-elder"
+   ],
+   "summary": "William Brewster was the religious leader of the Pilgrims. He had been postmaster at Scrooby in England, and the congregation first met in his house there. He came on the Mayflower in 1620 and died at Duxbury in 1644.",
+   "linkNotes": []
+  },
+  "mary-brewster-elder": {
+   "id": "mary-brewster-elder",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Brewster",
+   "branch": "other",
+   "relation": "Merrill Cook's 6th-great-grandmother",
+   "note": "b. about 1569 · d. 17 Apr 1627, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Mayflower passenger (S397)",
+     "Her surname before marriage is not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-brewster"
+   ],
+   "summary": "Mary Brewster came on the Mayflower with her husband, Elder William Brewster, and two sons. She died at Plymouth in 1627.",
+   "linkNotes": []
+  },
+  "love-brewster": {
+   "id": "love-brewster",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Love Brewster",
+   "branch": "other",
+   "relation": "Merrill Cook's 5th-great-grandfather",
+   "note": "b. about 1611, Leiden, Holland · d. 1650, Duxbury",
+   "prob": true,
+   "facts": [
+    [
+     "Mayflower passenger (S397)",
+     "He came as a boy with his parents."
+    ],
+    [
+     "Will (S397)",
+     "He left a kettle to each of his four children and a gun to each of his three sons."
+    ],
+    [
+     "Married (S397)",
+     "Sarah Collier, 15 May 1634, Plymouth."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [
+    "william-brewster",
+    "mary-brewster-elder"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "sarah-collier-brewster"
+   ],
+   "summary": "Love Brewster was a boy of about nine when he came on the Mayflower. He settled at Duxbury and died young. His will gave each child a kettle and each son a gun.",
+   "linkNotes": [
+    {
+     "parent": "william-brewster + mary-brewster-elder",
+     "rule": "Named in a published, sourced genealogy",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "sarah-collier-brewster": {
+   "id": "sarah-collier-brewster",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Collier) Brewster",
+   "branch": "other",
+   "relation": "Merrill Cook's 5th-great-grandmother",
+   "note": "bp. 30 Apr 1616, Southwark, England · d. 26 Apr 1691, Duxbury",
+   "prob": true,
+   "facts": [
+    [
+     "Her father (S397)",
+     "William Collier, a London merchant who helped pay for the Plymouth colony and came over himself in 1633."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "love-brewster"
+   ],
+   "summary": "Sarah Collier's father, William, was one of the London merchants who paid for the Plymouth colony. She came with him and her sisters in 1633 and married Love Brewster the next year.",
+   "linkNotes": []
+  },
+  "wrestling-brewster": {
+   "id": "wrestling-brewster",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Wrestling Brewster",
+   "branch": "other",
+   "relation": "Merrill Cook's 4th-great-grandfather",
+   "note": "b. about 1645, Duxbury · d. 1 Jan 1697, Duxbury",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S397)",
+     "Carpenter."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "love-brewster",
+    "sarah-collier-brewster"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-brewster-wrestling"
+   ],
+   "summary": "Wrestling Brewster was a carpenter at Duxbury, Massachusetts. He was named for his father's brother, who came on the Mayflower as a boy.",
+   "linkNotes": [
+    {
+     "parent": "love-brewster + sarah-collier-brewster",
+     "rule": "Named as parents in printed Plymouth-area records",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-brewster-wrestling": {
+   "id": "mary-brewster-wrestling",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Brewster",
+   "branch": "other",
+   "relation": "Merrill Cook's 4th-great-grandmother",
+   "note": "b. about 1661 · d. 12 Nov 1742, Kingston, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Surname (S397)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "wrestling-brewster"
+   ],
+   "summary": "Mary was the wife of Wrestling Brewster of Duxbury. She outlived him by 45 years.",
+   "linkNotes": []
+  },
+  "caleb-stetson": {
+   "id": "caleb-stetson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Caleb Stetson",
+   "branch": "other",
+   "relation": "Merrill Cook's 3rd-great-grandfather",
+   "note": "b. March 1682/3, Scituate, Massachusetts · living July 1735",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S397)",
+     "Shipwright."
+    ],
+    [
+     "Family (S397)",
+     "Son of Thomas Stetson and Sarah Dodson, and grandson of Cornet Robert Stetson of Scituate."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-brewster-stetson"
+   ],
+   "summary": "Caleb Stetson was a shipwright from Scituate, Massachusetts, who married Sarah Brewster at Duxbury in 1706.",
+   "linkNotes": []
+  },
+  "sarah-brewster-stetson": {
+   "id": "sarah-brewster-stetson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah (Brewster) Stetson",
+   "branch": "other",
+   "relation": "Merrill Cook's 3rd-great-grandmother",
+   "note": "b. before March 1682, Duxbury · d. before 1734",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S397)",
+     "Caleb Stetson, 4 March 1705/6, Duxbury."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [
+    "wrestling-brewster",
+    "mary-brewster-wrestling"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "caleb-stetson"
+   ],
+   "summary": "Sarah Brewster was a great-granddaughter of Elder William Brewster of the Mayflower.",
+   "linkNotes": [
+    {
+     "parent": "wrestling-brewster + mary-brewster-wrestling",
+     "rule": "Named as parents in printed Plymouth-area records",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "francis-cooke": {
+   "id": "francis-cooke",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Francis Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 6th-great-grandfather",
+   "note": "b. after August 1583, probably England · d. 7 Apr 1663, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Mayflower passenger (S397)",
+     "He came in 1620 with his son John. His wife and younger children followed in 1623."
+    ],
+    [
+     "Before America (S397)",
+     "He was a woolcomber in Leiden, Holland, by 1603."
+    ],
+    [
+     "Family tradition",
+     "A Shufelt family history said the Cooks descended from 'Francis Cook, one of the Pilgrim Fathers' (S393)."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hester-mahieu-cooke"
+   ],
+   "summary": "Francis Cooke came on the Mayflower in 1620 with his son John. His wife Hester followed three years later with the younger children. A family book had claimed the Cooks came down from him, without saying how.",
+   "linkNotes": []
+  },
+  "hester-mahieu-cooke": {
+   "id": "hester-mahieu-cooke",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hester (Mahieu) Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 6th-great-grandmother",
+   "note": "m. 1603, Leiden, Holland · d. after June 1666, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Arrived (S397)",
+     "1623, on the Anne, with her children Jane, Jacob and Hester."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "francis-cooke"
+   ],
+   "summary": "Hester Mahieu had lived at Canterbury, England, before she married Francis Cooke in Holland. She reached Plymouth on the ship Anne in 1623.",
+   "linkNotes": []
+  },
+  "stephen-hopkins": {
+   "id": "stephen-hopkins",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Stephen Hopkins",
+   "branch": "other",
+   "relation": "Merrill Cook's 6th-great-grandfather",
+   "note": "b. about 1580, England · d. 1644, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Mayflower passenger (S397)",
+     "He came with his second wife Elizabeth and children. Their son Oceanus was born at sea on the voyage."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-fisher-hopkins"
+   ],
+   "summary": "Stephen Hopkins came on the Mayflower in 1620 with his wife Elizabeth and children. Their son Oceanus was born during the voyage. His house stood on Main Street in Plymouth.",
+   "linkNotes": []
+  },
+  "elizabeth-fisher-hopkins": {
+   "id": "elizabeth-fisher-hopkins",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Fisher) Hopkins",
+   "branch": "other",
+   "relation": "Merrill Cook's 6th-great-grandmother",
+   "note": "d. early 1640s, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Mayflower passenger (S397)",
+     "She gave birth to a son, Oceanus, during the crossing."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "stephen-hopkins"
+   ],
+   "summary": "Elizabeth Fisher Hopkins gave birth on board the Mayflower in 1620. Her daughter Damaris was born later at Plymouth.",
+   "linkNotes": []
+  },
+  "jacob-cooke-1618": {
+   "id": "jacob-cooke-1618",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jacob Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 5th-great-grandfather",
+   "note": "b. about 1618, Leiden, Holland · d. December 1675, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Arrived (S397)",
+     "1623, on the Anne, with his mother and sisters."
+    ],
+    [
+     "Married (S397)",
+     "Damaris Hopkins, 1646."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [
+    "francis-cooke",
+    "hester-mahieu-cooke"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "damaris-hopkins-cooke"
+   ],
+   "summary": "Jacob Cooke was born in Holland and came to Plymouth at about five. His marriage to Damaris Hopkins joined two Mayflower families.",
+   "linkNotes": [
+    {
+     "parent": "francis-cooke + hester-mahieu-cooke",
+     "rule": "Named as parents in printed Plymouth-area records",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "damaris-hopkins-cooke": {
+   "id": "damaris-hopkins-cooke",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Damaris (Hopkins) Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 5th-great-grandmother",
+   "note": "b. about 1628, Plymouth · d. between 1666 and 1668, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Two girls of one name (S397)",
+     "An older sister, also Damaris, came on the Mayflower and died young."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [
+    "stephen-hopkins",
+    "elizabeth-fisher-hopkins"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jacob-cooke-1618"
+   ],
+   "summary": "Damaris Hopkins was born at Plymouth to Mayflower passengers Stephen and Elizabeth Hopkins, and married Jacob Cooke in 1646.",
+   "linkNotes": [
+    {
+     "parent": "stephen-hopkins + elizabeth-fisher-hopkins",
+     "rule": "Named as parents in printed Plymouth-area records",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "caleb-cooke-1651": {
+   "id": "caleb-cooke-1651",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Caleb Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 4th-great-grandfather",
+   "note": "b. 29 Mar 1651, Plymouth · d. 13 Feb 1721/2, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Death (S397)",
+     "He died of smallpox, days after making his will."
+    ],
+    [
+     "Will (S397)",
+     "He left his wife Jane the lower part of the west end of the house, and his son John part of the homestead."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [
+    "jacob-cooke-1618",
+    "damaris-hopkins-cooke"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jane-cooke-caleb"
+   ],
+   "summary": "Caleb Cooke was a farmer at Plymouth and a grandson of two Mayflower passengers. He died of smallpox in 1722, a few days after making his will.",
+   "linkNotes": [
+    {
+     "parent": "jacob-cooke-1618 + damaris-hopkins-cooke",
+     "rule": "Named as parents in printed Plymouth-area records",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "jane-cooke-caleb": {
+   "id": "jane-cooke-caleb",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 4th-great-grandmother",
+   "note": "living 1721, Plymouth",
+   "prob": true,
+   "facts": [
+    [
+     "Surname (S397)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "caleb-cooke-1651"
+   ],
+   "summary": "Jane was the wife of Caleb Cooke of Plymouth. His will left her a home in part of the house and money each year from their sons.",
+   "linkNotes": []
+  },
+  "john-cooke-1683": {
+   "id": "john-cooke-1683",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 3rd-great-grandfather",
+   "note": "b. 5 Feb 1682/3, Plymouth · d. 6 May 1741, Kingston, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S397)",
+     "Elizabeth Sears, 22 November 1705, Yarmouth."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [
+    "caleb-cooke-1651",
+    "jane-cooke-caleb"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-sears-cooke"
+   ],
+   "summary": "John Cooke was born at Plymouth and lived in the part that became Kingston. Two of his sons, Silas and Paul, moved to Norton, Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "caleb-cooke-1651 + jane-cooke-caleb",
+     "rule": "Named as parents in printed Plymouth-area records",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-sears-cooke": {
+   "id": "elizabeth-sears-cooke",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Sears) Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 3rd-great-grandmother",
+   "note": "b. about 1680, Yarmouth, Massachusetts · d. before 1725",
+   "prob": true,
+   "facts": [
+    [
+     "Her father (S397)",
+     "Silas Sears of Yarmouth. The name Silas probably came into the Cooke family from him."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-cooke-1683"
+   ],
+   "summary": "Elizabeth Sears was the daughter of Silas Sears of Yarmouth on Cape Cod. The name Silas passed down among the Cookes for five generations after her.",
+   "linkNotes": []
+  },
+  "silas-cooke-1708": {
+   "id": "silas-cooke-1708",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Silas Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 2nd-great-grandfather",
+   "note": "b. 1 Dec 1708, Plymouth · d. 1750, Norton, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S397)",
+     "Elizabeth Stetson, intention 9 January 1730/1, Kingston."
+    ],
+    [
+     "Moved (S397)",
+     "Six children were recorded at Kingston before he moved to Norton."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [
+    "john-cooke-1683",
+    "elizabeth-sears-cooke"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-stetson-cooke"
+   ],
+   "summary": "Silas Cooke was born at Plymouth and raised his family at Kingston before moving inland to Norton, Massachusetts, where he died in 1750.",
+   "linkNotes": [
+    {
+     "parent": "john-cooke-1683 + elizabeth-sears-cooke",
+     "rule": "Named as parents in printed Plymouth-area records",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "elizabeth-stetson-cooke": {
+   "id": "elizabeth-stetson-cooke",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Stetson) Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's 2nd-great-grandmother",
+   "note": "b. 14 Oct 1709, Plymouth · d. before 1766",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "caleb-stetson",
+    "sarah-brewster-stetson"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "silas-cooke-1708"
+   ],
+   "summary": "Elizabeth Stetson, the daughter of a shipwright, married Silas Cooke at Kingston in 1731. She was a great-great-granddaughter of Elder William Brewster.",
+   "linkNotes": [
+    {
+     "parent": "caleb-stetson + sarah-brewster-stetson",
+     "rule": "Named in a published, sourced genealogy",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "joshua-cooke-1744": {
+   "id": "joshua-cooke-1744",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joshua Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's great-grandfather",
+   "note": "bp. 23 Oct 1744, Kingston, Massachusetts · living 1800, Washington, Vermont",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S396)",
+     "Mary Morey, intention 23 September 1769, Norton, Massachusetts."
+    ],
+    [
+     "Lyme, New Hampshire (S396)",
+     "He and Mary mortgaged fifty acres, a house and a barn there on 15 February 1787, with boards and bricks ready for a new house."
+    ],
+    [
+     "Washington, Vermont (S396)",
+     "Selectman in 1795, and moderator of the town meeting when it voted thirty dollars for ammunition."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [
+    "silas-cooke-1708",
+    "elizabeth-stetson-cooke"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "mary-morey-cooke"
+   ],
+   "summary": "Joshua Cooke took the family from the old Plymouth colony to the northern frontier. He married at Norton, farmed at Lyme, New Hampshire, and by 1795 was a selectman at Washington, Vermont.",
+   "linkNotes": [
+    {
+     "parent": "silas-cooke-1708 + elizabeth-stetson-cooke",
+     "rule": "Baptized as son of Silas and Elizabeth, Kingston records",
+     "from": "S397",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "mary-morey-cooke": {
+   "id": "mary-morey-cooke",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Morey) Cooke",
+   "branch": "other",
+   "relation": "Merrill Cook's great-grandmother",
+   "note": "probably b. 16 Jan 1752, Norton, Massachusetts · living 1787, Lyme, New Hampshire",
+   "prob": true,
+   "facts": [
+    [
+     "Parents, probably (S396)",
+     "George Morey Jr., who died in 1753 when she was a baby, and his wife Mary."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    105
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joshua-cooke-1744"
+   ],
+   "summary": "Mary Morey married Joshua Cooke at Norton in 1769 and moved with him to New Hampshire and probably on to Vermont.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -34999,7 +35799,7 @@
    "date": "2026-12-29",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "This answers the question left open in S174 and S175. The index entries were read, not the page images. Joshua was probably dead by 1870, but no death record or grave has been found. An 1851 census entry for a Joshua Cook, 41, born in the United States, in the next township of Dunham may be him. Jennie is probably Polly Jane. Candace's notice gives her birthday as 10 May 1855, only three months after Merrill's, so they were not twins and one of the two years is wrong; the 1870 census makes Merrill a year younger, and the 1900 census says 1858.",
+   "notes": "This answers the question left open in S174 and S175. The index entries were read, not the page images. Joshua was probably dead by 1870, but no death record or grave has been found. An 1851 census entry for a Joshua Cook, 41, born in the United States, in the next township of Dunham may be him, though that age is two years too old (see S395). Jennie is probably Polly Jane. Candace's notice gives her birthday as 10 May 1855, only three months after Merrill's, so they were not twins and one of the two years is wrong; the 1870 census makes Merrill a year younger, and the 1900 census says 1858.",
    "personRefs": [
     "joshua-cook",
     "pemlia-shufelt-cook",
@@ -35023,7 +35823,7 @@
    "date": "2026-12-29",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "The 1866 book was written while people who knew the family were alive, but it does not say that this Joshua was the one who married Pemlia Shufelt. The match rests on the same name, the same tiny settlement and the same years, on Pemlia's son Silas, and on her brother David's marriage to Silas's daughter. It is very probable. Joshua's own birth record has not been found. The index spells Achsah as 'Actrat'. The descent from Francis Cooke of the Mayflower is a family claim with no steps given, so it is not accepted here until each generation is found.",
+   "notes": "The 1866 book was written while people who knew the family were alive, but it does not say that this Joshua was the one who married Pemlia Shufelt. The match rests on the same name, the same tiny settlement and the same years, on Pemlia's son Silas, and on her brother David's marriage to Silas's daughter. It is very probable. Joshua's birth record was found later the same night (see S395). The index spells Achsah as 'Actrat'. The descent from Francis Cooke of the Mayflower is a family claim with no steps given, so it was not accepted on this source alone. The steps were then found: see S396 and S397.",
    "personRefs": [
     "joshua-cook",
     "silas-cook",
@@ -35051,6 +35851,80 @@
    ],
    "url": null,
    "num": 394
+  },
+  "S395": {
+   "person": "Silas Cook's nine children in the Corinth, Vermont, town book",
+   "relatedPerson": "Silas Cook; Polly Allen Cook; Joshua Cook",
+   "clue": "The town book of Corinth, Vermont, page 32, lists 'the Births of the Children of Silas Cook and Polly his wife': Betsey, 23 January 1800; George, 8 February 1802; Lewis, 25 December 1803; Harris, 18 February 1806; Elony, 12 November 1807; Achsah, 14 December 1809; Joshua, 21 January 1812; Silas Jackman, 14 June 1814 or 1815; Lucy Pelton, 6 September 1817. Joshua Cook and Pemlia Shufelt later named two of their own sons Harris and Silas Jackson.",
+   "type": "Original town register, read in FamilySearch's full-text search, with the first six births checked on the page image",
+   "citation": "Corinth, Vermont, Vital Records 1757-1864, image 61 of 213: https://www.familysearch.org/ark:/61903/3:1:3QS7-L999-33H4 . Index entry for Joshua's birth: https://www.familysearch.org/ark:/61903/1:1:F8LT-344 . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This confirms that Silas and Polly had a son Joshua. That he is the Joshua who married Pemlia Shufelt rests on the 1866 history (S393) and the shared names. The last digits of the younger Silas's year are hard to read. The 1851 census Joshua mentioned in S392 was said to be 41, two years too old for this birth date. The youngest daughter Polly, who married David Shufelt, is not in the list, so she was probably born after 1817.",
+   "personRefs": [
+    "silas-cook",
+    "polly-allen-cook",
+    "joshua-cook"
+   ],
+   "url": null,
+   "num": 395
+  },
+  "S396": {
+   "person": "Silas Cook's parents: Joshua Cooke and Mary Morey",
+   "relatedPerson": "Silas Cook; Joshua Cooke; Mary Morey Cooke; Polly Allen Cook; Polly Cook Shufelt",
+   "clue": "The Pilgrim Hopkins Heritage Society's published lineage has Joshua Cooke, baptized at Kingston, Massachusetts, on 23 October 1744, who married Mary Morey and had a son Silas. It says this Silas married Polly Allen and had a daughter Polly who married David Shufelt. That is exactly this family. The original records fit. Norton, Massachusetts, records Joshua Cook's intention to marry Mary Morey on 23 September 1769, twenty months before Silas was born. On 15 February 1787 'Joshua Cook gentleman and Mary Cook his wife, both of Lyme', New Hampshire, mortgaged a farm there; a Widow Priscilla Mowrey had a small house on the lot. By 1795 Joshua Cook was a selectman of Washington, Vermont, the town next to Corinth, and Silas Cook was a town officer there too. The 1800 census lists Joshua at Washington. Silas named a son Joshua.",
+   "type": "A lineage society's published genealogy, a deed, town records and printed vital records",
+   "citation": "Hopkins lineage, nos. 4579 and 6779: https://pilgrimhopkins.com/heritage-lineage-descendants-sixth-generation-47/ and https://pilgrimhopkins.com/heritage-lineage-descendants-seventh-generation-44/ . Vital Records of Norton to 1850, marriages: https://archive.org/details/vitalrecordsofno00nort . Mortgage, Grafton County, New Hampshire, 1787: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-X32P-Z . Washington, Vermont, town records: https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MJ-NX3L . 1800 census: https://www.familysearch.org/ark:/61903/1:1:XHRQ-LXH . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "No birth record naming Silas's parents has been found, so this step stays probable. The society's page gives no source for it. Other men named Joshua Cook were checked and do not fit: the one at Chester, Vermont, had a wife Polly and children from 1786, and the one at Chatham, Connecticut, had a child seven months before Silas was born. Two Mary Moreys were born at Norton; the marriage calls her 'Mary 2d', which points to the younger, a daughter of George Morey Jr., born 16 January 1752.",
+   "personRefs": [
+    "silas-cook",
+    "joshua-cooke-1744",
+    "mary-morey-cooke",
+    "polly-allen-cook",
+    "polly-cook-shufelt"
+   ],
+   "url": null,
+   "num": 396
+  },
+  "S397": {
+   "person": "From Joshua Cooke of Norton back to the Mayflower",
+   "relatedPerson": "Joshua Cooke; Silas Cooke; John Cooke; Caleb Cooke; Jacob Cooke; Francis Cooke; Stephen Hopkins; William Brewster",
+   "clue": "Printed Kingston records give Joshua's baptism on 23 October 1744, son of Silas and Elizabeth, and Silas Cooke's intention to marry Elizabeth Stetson on 9 January 1730/1. Davis's 'Ancient Landmarks of Plymouth' gives the generations above: Silas, born 1708, son of John; John, born 1682, son of Caleb; Caleb, born 1651, son of Jacob Cooke and Damaris Hopkins; Jacob, son of Francis Cooke, who 'came in the Mayflower, 1620'; and Damaris, daughter of Stephen Hopkins of the Mayflower. Caleb's will of 10 February 1721 leaves his son John part of the homestead. Elizabeth Stetson's mother was Sarah Brewster, daughter of Wrestling, son of Love Brewster, who came on the Mayflower as a boy with his father, Elder William Brewster.",
+   "type": "Printed town records, a published town genealogy, and a sourced compiled genealogy that quotes wills",
+   "citation": "Vital Records of Kingston to 1850: https://archive.org/details/vitalrecordsofki00king . William T. Davis, 'Ancient Landmarks of Plymouth', genealogical register, Cooke, Hopkins and Brewster: https://archive.org/details/ancientlandmarks00davi_0 . Pane-Joyce Genealogy: Silas Cooke https://mathcs.clarku.edu/~djoyce/gen/report/rr17/rr17_404.html , John https://mathcs.clarku.edu/~djoyce/gen/report/rr08/rr08_466.html , Caleb https://mathcs.clarku.edu/~djoyce/gen/report/rr04/rr04_108.html , Jacob https://mathcs.clarku.edu/~djoyce/gen/report/rr02/rr02_289.html , Caleb Stetson https://mathcs.clarku.edu/~djoyce/gen/report/rr10/rr10_115.html , Wrestling Brewster https://mathcs.clarku.edu/~djoyce/gen/report/rr02/rr02_450.html , Love Brewster https://mathcs.clarku.edu/~djoyce/gen/report/rr02/rr02_430.html . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The generations in this source are well documented and appear in several published works. For Merrill Cook's family the weak points are lower down: that Silas was this Joshua's son (see S396), and that Silas's son Joshua was Pemlia's husband (S393). The Brewster step through Sarah Brewster and Caleb Stetson was read only in the compiled genealogy.",
+   "personRefs": [
+    "joshua-cooke-1744",
+    "silas-cooke-1708",
+    "elizabeth-stetson-cooke",
+    "john-cooke-1683",
+    "elizabeth-sears-cooke",
+    "caleb-cooke-1651",
+    "jane-cooke-caleb",
+    "jacob-cooke-1618",
+    "damaris-hopkins-cooke",
+    "francis-cooke",
+    "hester-mahieu-cooke",
+    "stephen-hopkins",
+    "elizabeth-fisher-hopkins",
+    "caleb-stetson",
+    "sarah-brewster-stetson",
+    "wrestling-brewster",
+    "mary-brewster-wrestling",
+    "love-brewster",
+    "sarah-collier-brewster",
+    "william-brewster",
+    "mary-brewster-elder"
+   ],
+   "url": null,
+   "num": 397
   }
  },
  "businesses": {
@@ -37494,7 +38368,34 @@
     "candace-lucy-cook",
     "david-s-cook"
    ],
-   "summary": "For months this tree had no father for Merrill Cook. His own death record, and records for a brother and three sisters, all name Joshua Cook (S392). An 1866 history puts Joshua and his father Silas next door to the Shufelts at Iron Hill, Quebec (S393). That makes Silas's wife Polly Allen Merrill's grandmother, very probably, along with her Bridgewater and Plymouth ancestors. The Shufelts are traced back too, to a family that came from the Hudson Valley after the Revolution (S394). A book also claims the Cooks descend from Francis Cooke of the Mayflower; no proof of that has been found yet."
+   "summary": "For months this tree had no father for Merrill Cook. His own death record, and records for a brother and three sisters, all name Joshua Cook (S392). An 1866 history puts Joshua and his father Silas next door to the Shufelts at Iron Hill, Quebec (S393). That makes Silas's wife Polly Allen Merrill's grandmother, very probably, along with her Bridgewater and Plymouth ancestors. The Shufelts are traced back too, to a family that came from the Hudson Valley after the Revolution (S394). A book also claims the Cooks descend from Francis Cooke of the Mayflower; the steps are now laid out in the next section."
+  },
+  "105": {
+   "number": 105,
+   "date": "2026-12-29",
+   "title": "The Mayflower claim, step by step",
+   "sourceRefs": [
+    "S395",
+    "S396",
+    "S397"
+   ],
+   "personRefs": [
+    "silas-cook",
+    "joshua-cook",
+    "joshua-cooke-1744",
+    "mary-morey-cooke",
+    "silas-cooke-1708",
+    "john-cooke-1683",
+    "caleb-cooke-1651",
+    "jacob-cooke-1618",
+    "damaris-hopkins-cooke",
+    "francis-cooke",
+    "stephen-hopkins",
+    "sarah-brewster-stetson",
+    "love-brewster",
+    "william-brewster"
+   ],
+   "summary": "A Shufelt family book said Silas Cook's daughter Polly was 'a lineal descendant of Francis Cook, one of the Pilgrim Fathers', but gave no steps. They can now be given. Merrill Cook was the son of Joshua Cook (S392), son of Silas Cook of Corinth, Vermont (S395). Silas was probably the son of Joshua Cooke and Mary Morey, who went from Norton, Massachusetts, to New Hampshire and then Vermont (S396). That Joshua's ancestors are well recorded back to Francis Cooke, Stephen Hopkins and Elder William Brewster, all passengers on the Mayflower in 1620 (S397). One link is still probable, not proven: no birth record for Silas has been found that names his parents."
   }
  }
 }
