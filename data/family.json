@@ -24172,15 +24172,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    97
    ],
-   "parents": [],
+   "parents": [
+    "esbon-sanford"
+   ],
    "sameAs": null,
    "spouses": [
     "amelia-sanford"
    ],
    "summary": "Benjamin Sanford came on the sloop Sally in 1760 and founded the Kings County Sanfords.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "esbon-sanford",
+     "rule": "published county history",
+     "from": "S377",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "amelia-sanford": {
    "id": "amelia-sanford",
@@ -24232,7 +24242,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    97
    ],
    "parents": [
     "benjamin-sanford-1732",
@@ -24272,15 +24283,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    97
    ],
-   "parents": [],
+   "parents": [
+    "charles-palmeter",
+    "hannah-huntley-palmeter"
+   ],
    "sameAs": null,
    "spouses": [
     "john-sanford-1776"
    ],
    "summary": "Waity Palmeter died when Charles was two.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "charles-palmeter + hannah-huntley-palmeter",
+     "rule": "published county history",
+     "from": "S377",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "benjamin-sanford-jr": {
    "id": "benjamin-sanford-jr",
@@ -24302,7 +24324,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    97
    ],
    "parents": [
     "benjamin-sanford-1732",
@@ -24342,15 +24365,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    97
    ],
-   "parents": [],
+   "parents": [
+    "stephen-strong-jr",
+    "elizabeth-strong-ns"
+   ],
    "sameAs": null,
    "spouses": [
     "benjamin-sanford-jr"
    ],
    "summary": "Freedom was a daughter of Stephen Strong Jr. and Elizabeth Strong. She lived past 90.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "stephen-strong-jr + elizabeth-strong-ns",
+     "rule": "published genealogy",
+     "from": "S376",
+     "added": "2026-12-28"
+    }
+   ]
   },
   "elizabeth-olson-staus": {
    "id": "elizabeth-olson-staus",
@@ -26328,6 +26362,434 @@
     "john-kingman-1633"
    ],
    "summary": "Three of Elizabeth's children married three Mitchells on one day.",
+   "linkNotes": []
+  },
+  "elder-john-strong": {
+   "id": "elder-john-strong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elder John Strong",
+   "branch": "other",
+   "relation": "Immigrant ancestor of the Strongs",
+   "note": "d. 1699, Northampton, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S376)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "abigail-ford-strong"
+   ],
+   "summary": "John Strong came from England in the 1630s. He was an elder of the Northampton church and had a very large family.",
+   "linkNotes": []
+  },
+  "abigail-ford-strong": {
+   "id": "abigail-ford-strong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Ford) Strong",
+   "branch": "other",
+   "relation": "Elder John Strong's wife",
+   "note": "of Northampton, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S376)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elder-john-strong"
+   ],
+   "summary": "Abigail was a daughter of Thomas Ford.",
+   "linkNotes": []
+  },
+  "jedediah-strong-1637": {
+   "id": "jedediah-strong-1637",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jedediah Strong",
+   "branch": "other",
+   "relation": "Jedediah Strong Jr.'s father",
+   "note": "b. 7 May 1637 · d. 22 May 1733, Coventry, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S376)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [
+    "elder-john-strong",
+    "abigail-ford-strong"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "freedom-woodward-strong"
+   ],
+   "summary": "Jedediah Strong was paid to blow a trumpet on Sundays to call people to church in Northampton. He lived to 96.",
+   "linkNotes": [
+    {
+     "parent": "elder-john-strong + abigail-ford-strong",
+     "rule": "published genealogy",
+     "from": "S376",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "freedom-woodward-strong": {
+   "id": "freedom-woodward-strong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Freedom (Woodward) Strong",
+   "branch": "other",
+   "relation": "Jedediah Strong Jr.'s mother",
+   "note": "bp. 1642, Dorchester, Massachusetts · d. 17 May 1681",
+   "prob": true,
+   "facts": [
+    [
+     "Parents (S376)",
+     "Henry and Elizabeth Woodward, later of Northampton."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jedediah-strong-1637"
+   ],
+   "summary": "Freedom Woodward's first name was passed down for a century, to Freedom Strong Sanford in Nova Scotia.",
+   "linkNotes": []
+  },
+  "jedediah-strong-1667": {
+   "id": "jedediah-strong-1667",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jedediah Strong Jr.",
+   "branch": "other",
+   "relation": "Stephen Strong (1690)'s father",
+   "note": "b. 7 Aug 1667 · d. 12 Oct 1709, Wood Creek, New York",
+   "prob": true,
+   "facts": [
+    [
+     "Letter (S376)",
+     "The Strong genealogy prints a letter he wrote to his son Stephen a few months before he died."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [
+    "jedediah-strong-1637",
+    "freedom-woodward-strong"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abiah-ingersoll-strong"
+   ],
+   "summary": "Jedediah Strong was one of the first settlers of Lebanon, Connecticut. He was killed in the fighting on the New York frontier in 1709.",
+   "linkNotes": [
+    {
+     "parent": "jedediah-strong-1637 + freedom-woodward-strong",
+     "rule": "published genealogy",
+     "from": "S376",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "abiah-ingersoll-strong": {
+   "id": "abiah-ingersoll-strong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abiah (Ingersoll) Strong",
+   "branch": "other",
+   "relation": "Stephen Strong (1690)'s mother",
+   "note": "b. 24 Aug 1663 · d. 20 Nov 1732",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S376)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jedediah-strong-1667"
+   ],
+   "summary": "Abiah was a daughter of John Ingersoll and Abigail Bascom.",
+   "linkNotes": []
+  },
+  "stephen-strong-1690": {
+   "id": "stephen-strong-1690",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Stephen Strong",
+   "branch": "other",
+   "relation": "Stephen Strong Jr.'s father",
+   "note": "b. 24 Nov 1690 · d. 2 Feb 1785, Lebanon, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S376)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [
+    "jedediah-strong-1667",
+    "abiah-ingersoll-strong"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abigail-buell-strong"
+   ],
+   "summary": "Stephen Strong farmed in Lebanon and was married for 67 years.",
+   "linkNotes": [
+    {
+     "parent": "jedediah-strong-1667 + abiah-ingersoll-strong",
+     "rule": "published genealogy",
+     "from": "S376",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "abigail-buell-strong": {
+   "id": "abigail-buell-strong",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Buell) Strong",
+   "branch": "other",
+   "relation": "Stephen Strong Jr.'s mother",
+   "note": "b. 26 Mar 1702 · d. 24 Oct 1788, Lebanon, Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S376)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "stephen-strong-1690"
+   ],
+   "summary": "Abigail was a daughter of John Buell and Mary Loomis.",
+   "linkNotes": []
+  },
+  "stephen-strong-jr": {
+   "id": "stephen-strong-jr",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Stephen Strong Jr.",
+   "branch": "other",
+   "relation": "Freedom Strong Sanford's father",
+   "note": "b. 30 Jan 1725 · of Coventry, Connecticut, and Cornwallis, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S376)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [
+    "stephen-strong-1690",
+    "abigail-buell-strong"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-strong-ns"
+   ],
+   "summary": "Stephen Strong was granted land at Cornwallis, Nova Scotia, on 21 July 1761.",
+   "linkNotes": [
+    {
+     "parent": "stephen-strong-1690 + abigail-buell-strong",
+     "rule": "published genealogy",
+     "from": "S376",
+     "added": "2026-12-28"
+    }
+   ]
+  },
+  "elizabeth-strong-ns": {
+   "id": "elizabeth-strong-ns",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth Strong",
+   "branch": "other",
+   "relation": "Freedom Strong Sanford's mother",
+   "note": "of Coventry, Connecticut, and Cornwallis, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S376)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "stephen-strong-jr"
+   ],
+   "summary": "Elizabeth's maiden name is not known.",
+   "linkNotes": []
+  },
+  "esbon-sanford": {
+   "id": "esbon-sanford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Capt. Esbon Sanford",
+   "branch": "other",
+   "relation": "Benjamin Sanford's father",
+   "note": "of Newport, Rhode Island, 1700s",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S377)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Esbon Sanford was said to descend from John Sanford, an early president of the Rhode Island colony.",
+   "linkNotes": []
+  },
+  "charles-palmeter": {
+   "id": "charles-palmeter",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Charles Palmeter",
+   "branch": "other",
+   "relation": "Waity Palmeter Sanford's father",
+   "note": "of Kings County, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S377)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "hannah-huntley-palmeter"
+   ],
+   "summary": "Charles Palmeter is named in the Kings County history.",
+   "linkNotes": []
+  },
+  "hannah-huntley-palmeter": {
+   "id": "hannah-huntley-palmeter",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Huntley) Palmeter",
+   "branch": "other",
+   "relation": "Waity Palmeter Sanford's mother",
+   "note": "of Kings County, Nova Scotia",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S377)",
+     "In the published family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    97
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "charles-palmeter"
+   ],
+   "summary": "Hannah's maiden name was Huntley.",
    "linkNotes": []
   }
  },
@@ -32949,6 +33411,55 @@
    ],
    "url": null,
    "num": 375
+  },
+  "S376": {
+   "person": "Freedom Strong Sanford's line to Elder John Strong",
+   "relatedPerson": "Freedom Strong; Stephen Strong Jr.; Stephen Strong; Abigail Buell; Jedediah Strong; Abiah Ingersoll; Freedom Woodward; Elder John Strong; Abigail Ford; Lydia Strong",
+   "clue": "The Strong genealogy lists Freedom among the children of Stephen Strong Jr., born 30 January 1725, who left Coventry, Connecticut, for Minas in Nova Scotia about 1762. It gives his line as Stephen Strong and Abigail Buell of Lebanon; Jedediah Strong Jr. and Abiah Ingersoll; Jedediah Strong and Freedom Woodward; and Elder John Strong and Abigail Ford of Northampton, Massachusetts.",
+   "type": "Published genealogies, read directly",
+   "citation": "Benjamin W. Dwight, The History of the Descendants of Elder John Strong, of Northampton, Mass. (Albany, 1871), volume 2, the Jedediah Strong branch, Internet Archive historyofdescend21dwig, https://archive.org/details/historyofdescend21dwig ; A. W. H. Eaton, The History of Kings County, Nova Scotia (1910), Strong family, page 837, Internet Archive historyofkingsco00eato. Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The two books list the same children in the same family. The Strong book says Lydia, Freedom's oldest sister, married Benjamin Sanford. The Kings County book explains it: she was the second wife of the elder Benjamin, married on 4 October 1804, and Freedom married his son.",
+   "personRefs": [
+    "freedom-strong-sanford",
+    "benjamin-sanford-1732",
+    "benjamin-sanford-jr",
+    "elder-john-strong",
+    "abigail-ford-strong",
+    "jedediah-strong-1637",
+    "freedom-woodward-strong",
+    "jedediah-strong-1667",
+    "abiah-ingersoll-strong",
+    "stephen-strong-1690",
+    "abigail-buell-strong",
+    "stephen-strong-jr",
+    "elizabeth-strong-ns"
+   ],
+   "url": null,
+   "num": 376
+  },
+  "S377": {
+   "person": "The parents of Benjamin Sanford and Waity Palmeter",
+   "relatedPerson": "Benjamin Sanford; Esbon Sanford; John Sanford; Waity Palmeter; Charles Palmeter; Hannah Huntley",
+   "clue": "The Kings County history says Benjamin Sanford, born in Newport in 1732, was a son of Capt. Esbon Sanford and descended from John Sanford, president of the Rhode Island colony. It says Waity Palmeter was a daughter of Charles and Hannah (Huntley) Palmeter.",
+   "type": "Published county history, read directly",
+   "citation": "A. W. H. Eaton, The History of Kings County, Nova Scotia (1910), The Sanford Family, pages 809-811, Internet Archive historyofkingsco00eato, https://archive.org/details/historyofkingsco00eato . Read 2026-12-28.",
+   "date": "2026-12-28",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The steps between Capt. Esbon and President John Sanford are not given. Austin's Genealogical Dictionary of Rhode Island shows the name Esbon in the president's family, but its scan is too poor to trace the line. The family book on President Sanford could not be opened on 28 December 2026.",
+   "personRefs": [
+    "benjamin-sanford-1732",
+    "john-sanford-1776",
+    "waity-palmeter-sanford",
+    "esbon-sanford",
+    "charles-palmeter",
+    "hannah-huntley-palmeter"
+   ],
+   "url": null,
+   "num": 377
   }
  },
  "businesses": {
@@ -35206,6 +35717,36 @@
     "william-rockwell-dorchester"
    ],
    "summary": "Pauline Rockwell Skerry's great-great-grandmother was Hannah Huntington of Norwich, Connecticut. Hannah's sister Martha married Noah Grant, and President Ulysses S. Grant descended from them. That makes Pauline and the President fourth cousins (S372). A 1715 deed signed by both sisters proves they had the same father.\n\nThe family also goes back to Rev. John Lothrop, who was jailed in London for leading a banned church, and to Deacon William Rockwell, who came to Massachusetts in 1630.\n\nOn the Allen side, two Barnes sisters married a Gilbert uncle and nephew who helped rebuild Brookfield, Massachusetts, after King Philip's War (S373). Moses Abbott's probable parents were found in Andover (S374), and the Kingmans go back to Weymouth in 1635 (S375)."
+  },
+  "97": {
+   "number": 97,
+   "date": "2026-12-28",
+   "title": "The Strongs of Northampton",
+   "sourceRefs": [
+    "S376",
+    "S377"
+   ],
+   "personRefs": [
+    "abiah-ingersoll-strong",
+    "abigail-buell-strong",
+    "abigail-ford-strong",
+    "benjamin-sanford-1732",
+    "benjamin-sanford-jr",
+    "charles-palmeter",
+    "elder-john-strong",
+    "elizabeth-strong-ns",
+    "esbon-sanford",
+    "freedom-strong-sanford",
+    "freedom-woodward-strong",
+    "hannah-huntley-palmeter",
+    "jedediah-strong-1637",
+    "jedediah-strong-1667",
+    "john-sanford-1776",
+    "stephen-strong-1690",
+    "stephen-strong-jr",
+    "waity-palmeter-sanford"
+   ],
+   "summary": "Freedom Strong, who married Benjamin Sanford Jr. in Nova Scotia, descends from Elder John Strong of Northampton, Massachusetts (S376). Her great-great-grandmother was Freedom Woodward, so the unusual first name had been in the family for more than a century.\n\nBenjamin Sanford's father was Capt. Esbon Sanford of Newport, Rhode Island. Waity Palmeter's parents were Charles Palmeter and Hannah Huntley (S377)."
   }
  }
 }
