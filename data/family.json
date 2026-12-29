@@ -9205,6 +9205,10 @@
     [
      "His parents, probably (S396)",
      "Joshua Cooke and Mary Morey. Through them he descends from Mayflower passengers Francis Cooke, Stephen Hopkins and William Brewster."
+    ],
+    [
+     "Land in Lyme, New Hampshire (S410)",
+     "He bought a lot there in 1807 while living at Washington, Vermont. A Sally Morey signed as witness; Mary Morey was probably his mother."
     ]
    ],
    "confirm": null,
@@ -9215,7 +9219,8 @@
     87,
     103,
     104,
-    105
+    105,
+    110
    ],
    "parents": [
     "joshua-cooke-1744",
@@ -24373,13 +24378,18 @@
     [
      "Named (S360)",
      "In the published history."
+    ],
+    [
+     "Parents not found (S412)",
+     "The island's published genealogies confirm her marriage but do not say whose daughter she was."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    110
    ],
    "parents": [],
    "sameAs": null,
@@ -28874,7 +28884,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    105
+    105,
+    110
    ],
    "parents": [
     "silas-cooke-1708",
@@ -29428,20 +29439,29 @@
    "name": "Elizabeth (Randall) Davis",
    "branch": "other",
    "relation": "Addie Spaulding Cook's 5th-great-grandmother",
-   "note": "of Scituate, Massachusetts",
+   "note": "b. 1652, Scituate, Massachusetts",
    "prob": true,
    "facts": [],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "william-randall-scituate"
+   ],
    "sameAs": null,
    "spouses": [
     "james-davis-charlestown"
    ],
    "summary": "Elizabeth Randall of Scituate married James Davis, a Charlestown shoemaker.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-randall-scituate",
+     "rule": "Named as father in a published town history",
+     "from": "S414",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "barnabas-davis-1692": {
    "id": "barnabas-davis-1692",
@@ -30702,7 +30722,8 @@
    "parents": [],
    "sameAs": null,
    "spouses": [
-    "ralph-sprague"
+    "ralph-sprague",
+    "edward-converse"
    ],
    "summary": "Joan Corbin came to Massachusetts with Ralph Sprague and two small sons before Boston was founded.",
    "linkNotes": []
@@ -30876,12 +30897,16 @@
    "name": "William Ward",
    "branch": "other",
    "relation": "Addie Spaulding Cook's probable 7th-great-grandfather",
-   "note": "father of Hannah (Ward) Howe",
+   "note": "in Sudbury, Massachusetts, 1639 · d. 10 Aug 1687, Marlborough",
    "prob": true,
    "facts": [
     [
      "Named in (S407)",
      "The 1657 Watertown marriage of his daughter Hannah."
+    ],
+    [
+     "Children (S413)",
+     "Fourteen, by two wives."
     ]
    ],
    "confirm": null,
@@ -30893,7 +30918,7 @@
    "spouses": [
     "elizabeth-ward-marlborough"
    ],
-   "summary": "William Ward and his wife Elizabeth were the parents of Hannah, who married Abraham Howe in 1657.",
+   "summary": "William Ward helped found both Sudbury and Marlborough. His buildings were burned and a son was killed in King Philip's War.",
    "linkNotes": []
   },
   "elizabeth-ward-marlborough": {
@@ -30904,7 +30929,7 @@
    "name": "Elizabeth Ward",
    "branch": "other",
    "relation": "Addie Spaulding Cook's probable 7th-great-grandmother",
-   "note": "mother of Hannah (Ward) Howe",
+   "note": "b. about 1614 · d. 9 Dec 1700, Marlborough, in her 87th year",
    "prob": true,
    "facts": [
     [
@@ -30915,13 +30940,15 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    110
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "william-ward-marlborough"
    ],
-   "summary": "Elizabeth was the wife of William Ward and mother of Hannah.",
+   "summary": "Elizabeth Ward outlived her husband by thirteen years. Past 74, she rode to Boston several times to settle his estate.",
    "linkNotes": []
   },
   "hannah-ward-howe": {
@@ -30932,7 +30959,7 @@
    "name": "Hannah (Ward) Howe",
    "branch": "other",
    "relation": "Addie Spaulding Cook's probable 6th-great-grandmother",
-   "note": "m. 26 Mar 1657, Watertown, Massachusetts",
+   "note": "b. 1639 · m. 26 Mar 1657, Watertown, Massachusetts",
    "prob": true,
    "facts": [],
    "confirm": null,
@@ -31373,13 +31400,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "edmund-edenden",
+    "elizabeth-whitman-edenden"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-rand-1627"
    ],
    "summary": "Sarah Edenden married Thomas Rand of Charlestown in 1656 and had twelve children.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "edmund-edenden + elizabeth-whitman-edenden",
+     "rule": "Named in Wyman's Charlestown genealogies",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "john-rand-1664": {
    "id": "john-rand-1664",
@@ -31427,7 +31464,7 @@
    "name": "Mehetabel (Call) Rand",
    "branch": "other",
    "relation": "Caleb Rand's grandmother",
-   "note": "b. about 1668 · d. 25 Mar 1727, Charlestown",
+   "note": "bapt. 30 Aug 1668 · d. 25 Mar 1727, Charlestown",
    "prob": true,
    "facts": [
     [
@@ -31439,13 +31476,23 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [],
-   "parents": [],
+   "parents": [
+    "john-call-1636",
+    "hannah-kettell-call"
+   ],
    "sameAs": null,
    "spouses": [
     "john-rand-1664"
    ],
    "summary": "Mehetabel Call married John Rand of Charlestown in 1685.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-call-1636 + hannah-kettell-call",
+     "rule": "Named in Wyman's Charlestown genealogies",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "caleb-rand-1703": {
    "id": "caleb-rand-1703",
@@ -31506,14 +31553,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    110
+   ],
+   "parents": [
+    "jonathan-kettell-1681",
+    "katherine-waters-kettell"
+   ],
    "sameAs": null,
    "spouses": [
     "caleb-rand-1703"
    ],
    "summary": "Katherine Kettell, a deacon's daughter, married Caleb Rand in 1726.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "jonathan-kettell-1681 + katherine-waters-kettell",
+     "rule": "Named in Wyman's Charlestown genealogies",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "john-bent": {
    "id": "john-bent",
@@ -31523,7 +31582,7 @@
    "name": "John Bent",
    "branch": "other",
    "relation": "Martha Bent Howe's father",
-   "note": "of Sudbury, Massachusetts",
+   "note": "b. Nov 1596, Penton-Grafton, Hampshire, England · d. 27 Sep 1672, Sudbury, Massachusetts",
    "prob": true,
    "facts": [
     [
@@ -31534,12 +31593,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    110
+   ],
+   "parents": [
+    "robert-bent",
+    "agnes-gosling-bent"
+   ],
    "sameAs": null,
-   "spouses": [],
-   "summary": "John Bent and his wife Martha were the parents of Martha, who married Samuel Howe in 1663.",
-   "linkNotes": []
+   "spouses": [
+    "martha-bent-sudbury"
+   ],
+   "summary": "John Bent came from Hampshire on the ship Confidence in 1638 and was one of the first settlers of Sudbury, Massachusetts.",
+   "linkNotes": [
+    {
+     "parent": "robert-bent + agnes-gosling-bent",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S413",
+     "added": "2026-12-29"
+    }
+   ]
   },
   "martha-bent-howe": {
    "id": "martha-bent-howe",
@@ -31549,7 +31622,7 @@
    "name": "Martha (Bent) Howe",
    "branch": "other",
    "relation": "Mary Howe Barnes's mother",
-   "note": "m. 5 Jun 1663 · d. 29 Aug 1680",
+   "note": "b. about 1643, Sudbury, Massachusetts · d. 29 Aug 1680",
    "prob": true,
    "facts": [],
    "confirm": null,
@@ -31557,7 +31630,8 @@
    "childGroupInfo": null,
    "partRefs": [],
    "parents": [
-    "john-bent"
+    "john-bent",
+    "martha-bent-sudbury"
    ],
    "sameAs": null,
    "spouses": [
@@ -31569,6 +31643,12 @@
      "parent": "john-bent",
      "rule": "Named as parents in a published genealogy",
      "from": "S407",
+     "added": "2026-12-29"
+    },
+    {
+     "parent": "martha-bent-sudbury",
+     "rule": "Published genealogy",
+     "from": "S413",
      "added": "2026-12-29"
     }
    ]
@@ -31614,6 +31694,594 @@
      "added": "2026-12-29"
     }
    ]
+  },
+  "edmund-edenden": {
+   "id": "edmund-edenden",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edmund Edenden",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-grandfather",
+   "note": "of Scituate and Boston, Massachusetts",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "elizabeth-whitman-edenden"
+   ],
+   "summary": "Edmund Edenden lived at Scituate and then Boston.",
+   "linkNotes": []
+  },
+  "elizabeth-whitman-edenden": {
+   "id": "elizabeth-whitman-edenden",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Whitman) Edenden",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-grandmother",
+   "note": "of Scituate and Boston, Massachusetts",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "edmund-edenden"
+   ],
+   "summary": "Elizabeth Whitman married Edmund Edenden and had at least three daughters.",
+   "linkNotes": []
+  },
+  "thomas-call-1597": {
+   "id": "thomas-call-1597",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Call",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-grandfather",
+   "note": "b. about 1597 · of Faversham, Kent, England · d. May 1676, Malden, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S411)",
+     "Tilemaker and baker. He also asked leave to sell refreshments near the ferry."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Call was a tilemaker from Faversham in Kent. He sailed in 1636 with his wife and three children and lived near the Charlestown ferry.",
+   "linkNotes": []
+  },
+  "john-call-1636": {
+   "id": "john-call-1636",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Call",
+   "branch": "other",
+   "relation": "Caleb Rand's great-grandfather",
+   "note": "d. 19 Apr 1697, Charlestown, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S411)",
+     "Baker, church deacon and militia ensign."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "thomas-call-1597"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "hannah-kettell-call"
+   ],
+   "summary": "John Call was a baker and deacon at Charlestown.",
+   "linkNotes": [
+    {
+     "parent": "thomas-call-1597",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "richard-kettell": {
+   "id": "richard-kettell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Kettell",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-grandfather",
+   "note": "b. about 1609 · d. 28 Jun 1680, Charlestown, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S411)",
+     "Cooper, juryman and sealer of weights and measures."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    110
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "esther-ward-kettell"
+   ],
+   "summary": "Richard Kettell made barrels at Charlestown and checked the town's weights and measures. Caleb Rand descends from him twice.",
+   "linkNotes": []
+  },
+  "esther-ward-kettell": {
+   "id": "esther-ward-kettell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Esther (Ward) Kettell",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-grandmother",
+   "note": "in Boston by 1634 · d. 5 Jul 1679, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Servant (S411)",
+     "She joined the First Church of Boston as Atherton Hough's maidservant."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "richard-kettell"
+   ],
+   "summary": "Esther Ward was a maidservant in Boston before she married Richard Kettell.",
+   "linkNotes": []
+  },
+  "hannah-kettell-call": {
+   "id": "hannah-kettell-call",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Hannah (Kettell) Call",
+   "branch": "other",
+   "relation": "Caleb Rand's great-grandmother",
+   "note": "bapt. 29 Oct 1637, Charlestown · d. 27 Aug 1708",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "richard-kettell",
+    "esther-ward-kettell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-call-1636"
+   ],
+   "summary": "Hannah Kettell married John Call, a baker, in 1656.",
+   "linkNotes": [
+    {
+     "parent": "richard-kettell + esther-ward-kettell",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "edward-converse": {
+   "id": "edward-converse",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward Converse",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-great-grandfather",
+   "note": "at Charlestown, Massachusetts, 1629 · d. 10 Aug 1663, Woburn",
+   "prob": true,
+   "facts": [
+    [
+     "Second wife (S411)",
+     "Joan Corbin, the widow of Ralph Sprague. The Spragues are ancestors of Addie Spaulding Cook, so this marriage touches both sides of the Skerry family."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    110
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sarah-converse",
+    "joan-corbin-sprague"
+   ],
+   "summary": "Edward Converse was among the first thirteen men at Charlestown and soon moved on to found Woburn.",
+   "linkNotes": []
+  },
+  "sarah-converse": {
+   "id": "sarah-converse",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah Converse",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-great-grandmother",
+   "note": "in the church at Charlestown, 1632",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S411)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "edward-converse"
+   ],
+   "summary": "Sarah was the first wife of Edward Converse.",
+   "linkNotes": []
+  },
+  "robert-long-1635": {
+   "id": "robert-long-1635",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Long",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-great-grandfather",
+   "note": "of Dunstable, Bedfordshire, England · d. 9 Jan 1663, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Voyage (S411)",
+     "The Defence, July 1635, with his wife, ten children and a servant."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    110
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Robert Long brought ten children across the Atlantic in 1635 and kept an inn at Charlestown.",
+   "linkNotes": []
+  },
+  "james-converse": {
+   "id": "james-converse",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Lieutenant James Converse",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-grandfather",
+   "note": "m. 24 Oct 1643, Woburn, Massachusetts",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "edward-converse",
+    "sarah-converse"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "ann-long-converse"
+   ],
+   "summary": "James Converse lived at Woburn, the town his father helped found.",
+   "linkNotes": [
+    {
+     "parent": "edward-converse + sarah-converse",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "ann-long-converse": {
+   "id": "ann-long-converse",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Long) Converse",
+   "branch": "other",
+   "relation": "Caleb Rand's great-great-grandmother",
+   "note": "b. about 1625, England · d. 10 Aug 1691",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "robert-long-1635"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "james-converse"
+   ],
+   "summary": "Ann Long crossed the ocean at ten with nine brothers and sisters.",
+   "linkNotes": [
+    {
+     "parent": "robert-long-1635",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "abigail-converse-kettell": {
+   "id": "abigail-converse-kettell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Abigail (Converse) Kettell",
+   "branch": "other",
+   "relation": "Caleb Rand's great-grandmother",
+   "note": "m. 30 Mar 1676 · d. Jan 1690, aged about 33",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "james-converse",
+    "ann-long-converse"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "jonathan-kettell-1646"
+   ],
+   "summary": "Abigail Converse married Jonathan Kettell, a tailor, and died at about 33.",
+   "linkNotes": [
+    {
+     "parent": "james-converse + ann-long-converse",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "jonathan-kettell-1646": {
+   "id": "jonathan-kettell-1646",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jonathan Kettell",
+   "branch": "other",
+   "relation": "Caleb Rand's great-grandfather",
+   "note": "b. about 1646 · d. 18 Dec 1720, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S411)",
+     "Tailor."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "richard-kettell",
+    "esther-ward-kettell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "abigail-converse-kettell"
+   ],
+   "summary": "Jonathan Kettell was a tailor in Boston and Charlestown.",
+   "linkNotes": [
+    {
+     "parent": "richard-kettell + esther-ward-kettell",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "jonathan-kettell-1681": {
+   "id": "jonathan-kettell-1681",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Jonathan Kettell",
+   "branch": "other",
+   "relation": "Caleb Rand's grandfather",
+   "note": "b. 23 Aug 1681 · d. 21 Jan 1764, Charlestown",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S411)",
+     "Last-maker: he carved the wooden forms shoemakers use."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [
+    "jonathan-kettell-1646",
+    "abigail-converse-kettell"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "katherine-waters-kettell"
+   ],
+   "summary": "Jonathan Kettell made shoemakers' lasts at Charlestown and was a deacon.",
+   "linkNotes": [
+    {
+     "parent": "jonathan-kettell-1646 + abigail-converse-kettell",
+     "rule": "Named as parents in a published genealogy",
+     "from": "S411",
+     "added": "2026-12-29"
+    }
+   ]
+  },
+  "katherine-waters-kettell": {
+   "id": "katherine-waters-kettell",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Katherine (Waters) Kettell",
+   "branch": "other",
+   "relation": "Caleb Rand's grandmother",
+   "note": "m. 8 May 1707, Boston · d. 9 Mar 1748, Charlestown",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jonathan-kettell-1681"
+   ],
+   "summary": "Katherine Waters married Jonathan Kettell at Boston in 1707.",
+   "linkNotes": []
+  },
+  "robert-bent": {
+   "id": "robert-bent",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Bent",
+   "branch": "other",
+   "relation": "John Bent's father",
+   "note": "b. Sep 1566, Penton-Grafton, Hampshire, England · d. Jul 1631",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "agnes-gosling-bent"
+   ],
+   "summary": "Robert Bent lived and died in the Hampshire village of Penton-Grafton.",
+   "linkNotes": []
+  },
+  "agnes-gosling-bent": {
+   "id": "agnes-gosling-bent",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Agnes (Gosling) Bent",
+   "branch": "other",
+   "relation": "John Bent's mother",
+   "note": "m. 13 Oct 1589 · d. 1639, aboard ship outside Boston Harbor",
+   "prob": true,
+   "facts": [],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    110
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-bent"
+   ],
+   "summary": "Agnes Gosling was a widow of many years when she sailed to join her son in Massachusetts. She died within sight of land and was brought ashore for burial.",
+   "linkNotes": []
+  },
+  "martha-bent-sudbury": {
+   "id": "martha-bent-sudbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Martha Bent",
+   "branch": "other",
+   "relation": "Martha Bent Howe's mother",
+   "note": "m. about 1624, England · d. 15 May 1679, Sudbury, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Maiden name (S413)",
+     "Not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-bent"
+   ],
+   "summary": "Martha crossed the ocean in 1638 with her husband John Bent and five small children.",
+   "linkNotes": []
+  },
+  "william-randall-scituate": {
+   "id": "william-randall-scituate",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Randall",
+   "branch": "other",
+   "relation": "Addie Spaulding Cook's probable 6th-great-grandfather",
+   "note": "in Scituate, Massachusetts, before 1640",
+   "prob": true,
+   "facts": [
+    [
+     "In court (S414)",
+     "Fined in 1664 for poking a neighbor with a hoe-pole."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    110
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Randall farmed at Scituate and was often in court. He and his wife would not pay the minister's tax.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -38655,7 +39323,7 @@
    "date": "2026-12-29",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "No birth record naming Silas's parents has been found, so this step stays probable. The society's page gives no source for it. Other men named Joshua Cook were checked and do not fit: the one at Chester, Vermont, had a wife Polly and children from 1786, and the one at Chatham, Connecticut, had a child seven months before Silas was born. Two Mary Moreys were born at Norton; the marriage calls her 'Mary 2d', which points to the younger, a daughter of George Morey Jr., born 16 January 1752.",
+   "notes": "No birth record naming Silas's parents has been found, so this step stays probable. The society's page gives no source for it. Other men named Joshua Cook were checked and do not fit: the one at Chester, Vermont, had a wife Polly and children from 1786, and the one at Chatham, Connecticut, had a child seven months before Silas was born. Two Mary Moreys were born at Norton; the marriage calls her 'Mary 2d', which points to the younger, a daughter of George Morey Jr., born 16 January 1752. A later find strengthens it: see S410.",
    "personRefs": [
     "silas-cook",
     "joshua-cooke-1744",
@@ -38984,6 +39652,118 @@
    ],
    "url": null,
    "num": 409
+  },
+  "S410": {
+   "person": "Silas Cook of Washington, Vermont, bought land in Lyme",
+   "relatedPerson": "Silas Cook; Joshua Cooke; Mary Morey Cooke",
+   "clue": "On 8 July 1807 Jonathan Franklin of Lyme, New Hampshire, sold Silas Cook of Washington, Vermont, a lot in Lyme for one hundred dollars. Sally Morey was a witness. Lyme is where Joshua Cook and his wife Mary, born Morey, had mortgaged their farm twenty years before. Silas soon sold the lot to Elisha Smith of Washington for two hundred. In Washington's town book Joshua Cook was chosen a selectman and Silas Cook a tithingman at the meeting of March 1796, and Silas was on the list of men who took the freeman's oath in September 1795, when he was 24.",
+   "type": "Deeds and town records",
+   "citation": "Grafton County, New Hampshire, deeds, recorded 28 August 1816: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-JPFP . Washington, Vermont, town records: https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MJ-NX3L and https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MJ-NXDP . Read from FamilySearch's computer transcript 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "None of these papers calls Silas Joshua's son, so that step stays probable. They do tie Silas to both of Joshua's towns and to a Morey, which makes it stronger. The transcript gives the year of the freemen's list as 1835; the entry beside it is dated 3 September 1795.",
+   "personRefs": [
+    "silas-cook",
+    "joshua-cooke-1744",
+    "mary-morey-cooke"
+   ],
+   "url": null,
+   "num": 410
+  },
+  "S411": {
+   "person": "Caleb Rand's Charlestown family: Kettell, Call, Converse, Long and Edenden",
+   "relatedPerson": "Katherine Kettell Rand; Mehetabel Call Rand; Sarah Edenden Rand; Jonathan Kettell; John Call; Edward Converse; Robert Long",
+   "clue": "Wyman's Charlestown genealogies carry Caleb Rand's mother and grandmothers back to the first settlers. Katherine was the daughter of Jonathan Kettell, a last-maker and deacon, and Katherine Waters. Jonathan's father, also Jonathan, was a tailor and the son of Richard Kettell, a cooper, and Esther Ward, who had been a maidservant to Atherton Hough of Boston. Mehetabel Call's mother Hannah was Richard Kettell's daughter too. The elder Jonathan's wife was Abigail Converse, granddaughter of Edward Converse, who was at Charlestown in 1629, and of Robert Long, an innkeeper who sailed from Dunstable in 1635 with his wife and ten children.",
+   "type": "Published genealogies drawn from town, church and court records",
+   "citation": "Thomas B. Wyman, 'The Genealogies and Estates of Charlestown' (1879): https://archive.org/details/genealogiesestat01wyma and https://archive.org/details/genealogiesestat02wyma . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Wyman notes a conflict over when Richard and Esther joined the church. Ann Long was ten in 1635, so she may have been a child of Robert's first wife, whose name Wyman does not give.",
+   "personRefs": [
+    "katherine-kettell-rand",
+    "mehetabel-call-rand",
+    "sarah-edenden-rand",
+    "caleb-rand-1703",
+    "edmund-edenden",
+    "elizabeth-whitman-edenden",
+    "thomas-call-1597",
+    "john-call-1636",
+    "hannah-kettell-call",
+    "richard-kettell",
+    "esther-ward-kettell",
+    "edward-converse",
+    "sarah-converse",
+    "robert-long-1635",
+    "james-converse",
+    "ann-long-converse",
+    "abigail-converse-kettell",
+    "jonathan-kettell-1646",
+    "jonathan-kettell-1681",
+    "katherine-waters-kettell"
+   ],
+   "url": null,
+   "num": 411
+  },
+  "S412": {
+   "person": "Mary Mayhew of Martha's Vineyard: not placed",
+   "relatedPerson": "Mary Mayhew Rand; Caleb Rand; Thomas Mayhew",
+   "clue": "Banks's history of Martha's Vineyard confirms that Caleb Rand, born 10 January 1730, married Mary Mayhew and moved to Cornwallis, Nova Scotia. It also has his parents, Caleb Rand and Katherine Kettell, living at Tisbury from about 1755 to 1760. It does not say which Mayhew family Mary came from, and none of the Marys in its Mayhew pages is given a Rand husband.",
+   "type": "Published town history",
+   "citation": "Charles E. Banks, 'The History of Martha's Vineyard', vol. 3, Family Genealogies: https://archive.org/details/historyofmarthas0003unse . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The Vineyard Mayhews descend from Governor Thomas Mayhew, so descent from him is likely, but no line can be drawn until her father is named.",
+   "personRefs": [
+    "mary-mayhew-rand",
+    "caleb-rand",
+    "caleb-rand-1703"
+   ],
+   "url": null,
+   "num": 412
+  },
+  "S413": {
+   "person": "John Bent and William Ward of Sudbury",
+   "relatedPerson": "Martha Bent Howe; John Bent; Robert Bent; William Ward; Hannah Ward Howe",
+   "clue": "John Bent was born at Penton-Grafton, Hampshire, in November 1596, son of Robert Bent and Agnes Gosling. He sailed from Southampton in the Confidence in April 1638 with his wife Martha and five children, and died at Sudbury on 27 September 1672. His will leaves ten pounds to 'my daughter Martha How'. His widowed mother followed him in 1639 and died aboard the Jonathan just outside Boston Harbor. William Ward was in Sudbury in 1639 and later a founder of Marlborough, where his buildings were burned and a son killed in King Philip's War. He died there on 10 August 1687 and had fourteen children. His widow Elizabeth made the thirty-mile ride to Boston several times, past the age of 74, to settle his estate.",
+   "type": "Two published genealogies, both quoting wills",
+   "citation": "Allen H. Bent, 'The Bent Family in America' (1900): https://archive.org/details/bentfamilyinamer00bent . Andrew H. Ward, 'Ward Family' (1851): https://archive.org/details/wardfamilydescen00ward . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "William Ward's English home is not known. The Ward book reasons that the children born from 1635 on, Hannah among them, were Elizabeth's.",
+   "personRefs": [
+    "john-bent",
+    "martha-bent-howe",
+    "william-ward-marlborough",
+    "elizabeth-ward-marlborough",
+    "hannah-ward-howe",
+    "robert-bent",
+    "agnes-gosling-bent",
+    "martha-bent-sudbury"
+   ],
+   "url": null,
+   "num": 413
+  },
+  "S414": {
+   "person": "Elizabeth Randall of Scituate",
+   "relatedPerson": "Elizabeth Randall Davis; James Davis; William Randall",
+   "clue": "Deane's history of Scituate says James Davis was there in 1673, married Elizabeth, daughter of William Randall, and moved to Boston. It lists Elizabeth among William's children, born in 1652. William farmed at Scituate before 1640 and quarreled often. He was fined in 1660 for striking Edward Wanton and in 1664 for poking Jeremiah Hatch with a hoe-pole. He and his wife refused to pay the minister's tax, and she was fined in 1654 for abusing the constable who came for their goods.",
+   "type": "Published town history",
+   "citation": "Samuel Deane, 'History of Scituate, Massachusetts' (1831): https://archive.org/details/historyofscituat00dean . Read 2026-12-29.",
+   "date": "2026-12-29",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Deane found no record of William's marriage and does not name his wife. He says they went to Boston and Wyman has them at Charlestown, across the river; the names and dates fit one couple.",
+   "personRefs": [
+    "elizabeth-randall-davis",
+    "james-davis-charlestown",
+    "william-randall-scituate"
+   ],
+   "url": null,
+   "num": 414
   }
  },
  "businesses": {
@@ -41546,6 +42326,32 @@
     "margery-rand-dows"
    ],
    "summary": "When Clarence Skerry married Marian Cook, they probably did not know that their mothers' families had met before. Clarence's mother, Pauline Rockwell, descends from Susanna Capen. Marian's mother, Addie Spaulding, very probably descends from Susanna's sister Elizabeth. Their father, Bernard Capen, sailed to Massachusetts in his seventies. Both families also lead back to Robert and Alice Rand of Charlestown (S409)."
+  },
+  "110": {
+   "number": 110,
+   "date": "2026-12-29",
+   "title": "The hoe-pole, the last-maker and the grandmother who almost made it",
+   "sourceRefs": [
+    "S410",
+    "S411",
+    "S412",
+    "S413",
+    "S414"
+   ],
+   "personRefs": [
+    "silas-cook",
+    "joshua-cooke-1744",
+    "katherine-kettell-rand",
+    "richard-kettell",
+    "edward-converse",
+    "robert-long-1635",
+    "john-bent",
+    "agnes-gosling-bent",
+    "elizabeth-ward-marlborough",
+    "william-randall-scituate",
+    "mary-mayhew-rand"
+   ],
+   "summary": "More of the oldest lines filled in. William Randall of Scituate was fined for poking a neighbor with a hoe-pole (S414). Caleb Rand's Charlestown family were bakers, barrel makers, tailors and a carver of shoe lasts (S411). Agnes Bent sailed to join her son at Sudbury and died just outside Boston Harbor (S413). A deed shows Silas Cook buying land in the New Hampshire town where his probable parents had farmed (S410). Mary Mayhew's parents are still not found (S412)."
   }
  }
 }
