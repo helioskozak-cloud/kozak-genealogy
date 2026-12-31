@@ -40150,6 +40150,10 @@
     [
      "Own birth entry: not yet reached (S491)",
      "Not in the national index; the older parish book could not be opened."
+    ],
+    [
+     "Married (S494)",
+     "9 August 1862 at Harlösa, to Maria Nöjman, while a journeyman shoemaker at Hunneberga."
     ]
    ],
    "confirm": null,
@@ -40189,6 +40193,10 @@
     [
      "Own birth entry: not yet reached (S491)",
      "Not in the national index; the older parish book could not be opened."
+    ],
+    [
+     "Married (S494)",
+     "9 August 1862 at Harlösa, to Hans Peter Olsson. Her father was the farm bailiff Olaus Nöjman."
     ]
    ],
    "confirm": null,
@@ -40198,13 +40206,22 @@
     129,
     130
    ],
-   "parents": [],
+   "parents": [
+    "olaus-nojman"
+   ],
    "sameAs": null,
    "spouses": [
     "hans-peter-olsson"
    ],
    "summary": "Maria Nöjman raised two sons in southern Sweden. The elder, Gustave, left for America at 21.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "olaus-nojman",
+     "rule": "named as the bride's father in the 1862 Harlösa marriage book",
+     "from": "S494",
+     "added": "2026-12-31"
+    }
+   ]
   },
   "john-ford-powerstock": {
    "id": "john-ford-powerstock",
@@ -40958,6 +40975,34 @@
     "sven-bengtsson-farlov"
    ],
    "summary": "Anna Jönsdotter was 44 when Swen was born. She outlived her husband by five years.",
+   "linkNotes": []
+  },
+  "olaus-nojman": {
+   "id": "olaus-nojman",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Olaus Nöjman",
+   "branch": "hort",
+   "relation": "Maria Nöjman's father",
+   "note": "farm bailiff · living at or near Harlösa, Sweden, in 1862",
+   "prob": false,
+   "facts": [
+    [
+     "Daughter's marriage (S494)",
+     "Named as Maria's father, a farm bailiff (ladufogde), present and consenting when she married in 1862."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    130
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Olaus Nöjman was a farm bailiff in southern Sweden who gave his consent in person when his daughter Maria married a shoemaker in 1862.",
    "linkNotes": []
   }
  },
@@ -50099,6 +50144,24 @@
    ],
    "url": null,
    "num": 493
+  },
+  "S494": {
+   "person": "Hans Peter Olsson and Maria Nöjman's marriage at Harlösa, 1862, naming her father, Olaus Nöjman",
+   "relatedPerson": "Maria (Nöjman) Olsson; Hans Peter Olsson; Olaus Nöjman",
+   "clue": "Harlösa marriage book, 1862, entry 5. Banns on 29 June for the journeyman shoemaker Hans Pet. Olsson of Hunneberga number 11, born 1835, and the unmarried Marie Nöjman of Hunneberga number 12, born 1834. They married on 9 August 1862. The consent column reads: 'Pigans rätte fader ladufogden Olaus Nöjman, närvarande, har lemnat sitt samtycke' (the bride's own father, the farm bailiff Olaus Nöjman, was present and gave his consent).",
+   "type": "Swedish church marriage book (page image read)",
+   "citation": "Harlösa church archive, banns and marriage book SE/LLA/13145/E I/2 (1861-1894), image https://lbiiif.riksarkivet.se/arkis!00109363_00006/full/max/0/default.jpg . Read 2026-12-31, free, no sign-in.",
+   "date": "2026-12-31",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The couple match on both names, both birth years, his trade and Hunneberga, his birthplace in the household books (S466). The book states the father's relationship. His own birth, death and wife are not known.",
+   "personRefs": [
+    "maria-nojman-olsson",
+    "hans-peter-olsson",
+    "olaus-nojman"
+   ],
+   "url": null,
+   "num": 494
   }
  },
  "businesses": {
@@ -53046,11 +53109,12 @@
   "130": {
    "number": 130,
    "date": "2026-12-31",
-   "title": "Two Swedish birth books",
+   "title": "Swedish church books",
    "sourceRefs": [
     "S489",
     "S490",
-    "S491"
+    "S491",
+    "S494"
    ],
    "personRefs": [
     "swen-bernard",
@@ -53058,9 +53122,10 @@
     "anna-jonsdotter-farlov",
     "gustave-h-ohlsson",
     "hans-peter-olsson",
-    "maria-nojman-olsson"
+    "maria-nojman-olsson",
+    "olaus-nojman"
    ],
-   "summary": "The parish birth books themselves now show a Sven born at Färlöv on 21 May 1860, probably the man St. Paul knew as Swen Bernard (S489), and Gustave Ohlsson's birth at Gödelöv, a year and a half after a brother, Carl Victor (S490)."
+   "summary": "The parish birth books themselves now show a Sven born at Färlöv on 21 May 1860, probably the man St. Paul knew as Swen Bernard (S489), and Gustave Ohlsson's birth at Gödelöv, a year and a half after a brother, Carl Victor (S490). Gustave's parents married at Harlösa on 9 August 1862, and the marriage book names Maria's father, the farm bailiff Olaus Nöjman (S494)."
   }
  }
 }
