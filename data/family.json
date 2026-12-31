@@ -7289,6 +7289,10 @@
     [
      "His marriage page read (S386)",
      "On 4 February 1913 Frank was a liquor dealer, 27, at 110 North Main Street, Norwich, the same address as Mary Gill. The page gives his mother as Adolpha, with no surname."
+    ],
+    [
+     "Search coverage (S492)",
+     "Not found in the 1884 Lomza births; Miastkowo for 1871-1889 is not indexed and has not been searched."
     ]
    ],
    "confirm": null,
@@ -11293,6 +11297,10 @@
     [
      "His wife's surname, two leads (S478)",
      "He called Stanislaw Kozak of Downary his brother-in-law, so his wife may have been born a Kozak. She may instead have been a Woroniuk, like Nicholas's uncle."
+    ],
+    [
+     "Bakszty church books 1865-1914 (S493)",
+     "Not named in the two archive inventories read."
     ]
    ],
    "confirm": null,
@@ -13459,6 +13467,10 @@
     [
      "Name at birth (S479)",
      "Probably Sven Svensson. He used Bernard in America."
+    ],
+    [
+     "Born, in the Färlöv birth book (S489)",
+     "A Sven born 21 May 1860 to Sven Bengtsson and Anna Jönsdotter at Karlstorp is in the birth book. That this is Swen Bernard is still probable."
     ]
    ],
    "confirm": null,
@@ -13466,7 +13478,8 @@
    "childGroupInfo": null,
    "partRefs": [
     74,
-    84
+    84,
+    130
    ],
    "parents": [
     "sven-bengtsson-farlov",
@@ -13516,6 +13529,10 @@
     [
      "Married (S450)",
      "Swen Bernard, 22 July 1887, at St. Paul."
+    ],
+    [
+     "Stockholm birth: not yet searched in full (S491)",
+     "No entry in the national index; the city archive database did not answer."
     ]
    ],
    "confirm": null,
@@ -13571,6 +13588,10 @@
     [
      "Born (S466)",
      "3 November 1865 at Gödelöv, a village near Genarp and Lund."
+    ],
+    [
+     "Birth book (S490)",
+     "Born 3 November 1865 at Gödelöv 23 and baptized on the 12th, read in the original."
     ]
    ],
    "confirm": null,
@@ -13581,7 +13602,8 @@
     84,
     92,
     125,
-    129
+    129,
+    130
    ],
    "parents": [
     "hans-peter-olsson",
@@ -40120,13 +40142,22 @@
     [
      "Homes (S466)",
      "Gödelöv in the 1860s, Genarp in the 1870s, then Lund."
+    ],
+    [
+     "Three sons born at Gödelöv (S490)",
+     "Carl Victor (1864), Gustaf Hjalmar (1865) and Carl Julius (1870)."
+    ],
+    [
+     "Own birth entry: not yet reached (S491)",
+     "Not in the national index; the older parish book could not be opened."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    129
+    129,
+    130
    ],
    "parents": [],
    "sameAs": null,
@@ -40150,13 +40181,22 @@
     [
      "Her name (S466)",
      "Nöjman, also written Näjman and Nejman. Her younger son Karl Julius used it as his surname."
+    ],
+    [
+     "Three sons born at Gödelöv (S490)",
+     "Carl Victor (1864), Gustaf Hjalmar (1865) and Carl Julius (1870)."
+    ],
+    [
+     "Own birth entry: not yet reached (S491)",
+     "Not in the national index; the older parish book could not be opened."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    129
+    129,
+    130
    ],
    "parents": [],
    "sameAs": null,
@@ -40866,12 +40906,18 @@
     [
      "Home (S479)",
      "Krabbahus, at Roalöv in Färlöv parish."
+    ],
+    [
+     "Children (S489)",
+     "The Färlöv index lists ten births to this pair of names, 1837 to 1860."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    130
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -40894,12 +40940,18 @@
     [
      "Home (S479)",
      "Krabbahus, at Roalöv in Färlöv parish."
+    ],
+    [
+     "Children (S489)",
+     "The Färlöv index lists ten births to this pair of names, 1837 to 1860."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    130
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -49956,6 +50008,97 @@
    ],
    "url": null,
    "num": 488
+  },
+  "S489": {
+   "person": "Swen Bernard's family at Färlöv: the 1860 birth book read",
+   "relatedPerson": "Swen Bernard; Sven Bengtsson; Anna Jönsdotter",
+   "clue": "(1) The Färlöv birth book, page 93, lists a son Sven born on 21 May 1860 to the crofter Sven Bengtsson at Karlstorp and his wife Anna Jönsdotter, aged 44. This is the page another researcher's tree cites (S479). (2) Page 87 lists a daughter Hanna born on 2 May 1857 to Sven Bengtsson, crofter at Roalöv, and Anna Jönsdotter, aged 41. (3) The National Archives index lists their marriage at Färlöv on 8 January 1837 and, under the same two parent names, ten births there: Bengta (12 February 1837), Pehr (25 October 1839), Pernilla (16 February 1842), Nils (14 May 1843), Pernilla (9 October 1845), Ola (15 April 1848), Erik (14 June 1850), Ola (30 March 1854), Hanna (2 May 1857) and Sven (21 May 1860).",
+   "type": "Swedish church birth book (page images read) and National Archives index",
+   "citation": "Färlöv church archive, birth and baptism book SE/LLA/13101/C I/4 (1815-1861), images https://lbiiif.riksarkivet.se/arkis!A0025484_00090/full/max/0/default.jpg (1860) and https://lbiiif.riksarkivet.se/arkis!A0025484_00084/full/max/0/default.jpg (1857) ; index https://data.riksarkivet.se/api/records?text=F%C3%A4rl%C3%B6v+Bengtsson+Sven+J%C3%B6nsdotter . Read 2026-12-31, free, no sign-in.",
+   "date": "2026-12-31",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The birth of Sven to this couple is now read in the original. That he is Swen Bernard is still probable: it rests on his memorial giving the same day and parish, a contributor's entry that may come from the same tree, while the American censuses give May 1861. Only the 1857 and 1860 pages were read, so the other children are index entries. A second couple, Sven Bengtsson and Hanna Jönsdotter, married at Färlöv on 28 December 1860 and are left out. The tree in S479 counted six children; the index shows ten births.",
+   "personRefs": [
+    "swen-bernard",
+    "sven-bengtsson-farlov",
+    "anna-jonsdotter-farlov"
+   ],
+   "url": null,
+   "num": 489
+  },
+  "S490": {
+   "person": "The births of Gustave Ohlsson and an elder brother, Carl Victor, in the Gödelöv birth book",
+   "relatedPerson": "Gustave Hjalmar Ohlsson; Hans Peter Olsson; Maria Nöjman",
+   "clue": "(1) Page 16 of the Gödelöv birth book: Gustaf Hjalmar, born 3 November 1865 and baptized 12 November, son of the journeyman shoemaker Hans Petter Olsson and his wife Maria Nåjman, aged 31, of Gödelöv number 23. Among the godparents are an unmarried Petronella Nåjman of Ettarp and a shoemaker Olsson of Hunneberga. (2) Page 11: Carl Victor, born 22 March 1864 and baptized 28 March to Hans Peter Olsson and Maria Nöjman, aged 30, of the same house. (3) The index adds Carl Julius, born 12 April 1870, the brother already known.",
+   "type": "Swedish church birth book (page images read) and National Archives index",
+   "citation": "Gödelöv church archive, birth and baptism book SE/LLA/13133/C I/7 (1862-1873), images https://lbiiif.riksarkivet.se/arkis!00123281_00019/full/max/0/default.jpg (1865) and https://lbiiif.riksarkivet.se/arkis!00123281_00014/full/max/0/default.jpg (1864). Read 2026-12-31, free, no sign-in.",
+   "date": "2026-12-31",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Gustave's date matches his 1918 declaration and the household books (S466). This is the first record of Carl Victor in this history; what became of him is not known. The godparents' kinship to the parents is not stated, so none is claimed.",
+   "personRefs": [
+    "gustave-h-ohlsson",
+    "hans-peter-olsson",
+    "maria-nojman-olsson"
+   ],
+   "url": null,
+   "num": 490
+  },
+  "S491": {
+   "person": "The grandparents of Gustave Ohlsson and Swen Bernard, and Hilda Julin in Stockholm: not yet reached",
+   "relatedPerson": "Hans Peter Olsson; Maria Nöjman; Sven Bengtsson; Anna Jönsdotter; Hilda Julin",
+   "clue": "(1) The National Archives index gave no birth entry for Sven Bengtsson (5 December 1810, Färlöv), Anna Jönsdotter (20 September 1815, Förslöv), Hans Peter Olsson (16 December 1835, Hunneberga) or Maria Nöjman (1 March 1834, Harlösa). (2) The older Färlöv and Harlösa birth books refused access to their page images, and no image link was listed for the Förslöv book of 1814-1836. (3) The index showed no Stockholm birth of a Hilda Julin or Juhlin about 1864, and the Stockholm City Archives database did not answer.",
+   "type": "Search of the National Archives index and catalogue",
+   "citation": "https://data.riksarkivet.se/api/records (text searches under the spellings Nöjman, Nejman, Nåjman, Neiman; Julin, Juhlin) ; catalogue records SE/LLA/13101, 13104 and 13145 from https://oai-pmh.riksarkivet.se/OAI . Searched 2026-12-31.",
+   "date": "2026-12-31",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "These are gaps in what could be searched, not evidence that the entries do not exist. Confirmed applies to what was searched.",
+   "personRefs": [
+    "hans-peter-olsson",
+    "maria-nojman-olsson",
+    "sven-bengtsson-farlov",
+    "anna-jonsdotter-farlov",
+    "hilda-julin-bernard"
+   ],
+   "url": null,
+   "num": 491
+  },
+  "S492": {
+   "person": "Where Frank Ustaszewski was and was not searched",
+   "relatedPerson": "Frank Ustaseski; Paul (Paweł) Ustaszewski; Adolfa Ustaszewska",
+   "clue": "The volunteers' index of Polish parish registers was read for all 447 births entered for Lomza parish in 1884: no son of Pawel and Adolfa. The same index has no Miastkowo births or marriages for 1871-1889, so the parish where most Ustaszewskis lived has not been searched for Frank.",
+   "type": "Search of a volunteers' index of parish registers",
+   "citation": "https://geneteka.genealodzy.pl/ (region 10pl; Lomza parish rid 1096, Miastkowo rid 3079 and 4365). Read 2026-12-30.",
+   "date": "2026-12-31",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Confirmed as a statement about what the index holds. It changes no family link.",
+   "personRefs": [
+    "frank-ustaseski",
+    "paul-ustaszewski",
+    "adolpha-ustaszewska"
+   ],
+   "url": null,
+   "num": 492
+  },
+  "S493": {
+   "person": "Bakszty Orthodox church books of 1865-1914: not found",
+   "relatedPerson": "John Kozak; Nicholas (Mikolaj) Kozak",
+   "clue": "The Lithuanian State Historical Archives' inventories of the Orthodox consistory (fond 605, inventories 20 and 24, as listed by the volunteer database inv.velikie.org) name no Bakszty church book for 1865-1914.",
+   "type": "Archive inventory lists",
+   "citation": "https://inv.velikie.org/archive/lvia/605/20/ and the fond 605 inventory 24 list on the same site. Read 2026-12-30.",
+   "date": "2026-12-31",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Confirmed for the lists read. The database is incomplete, so this means not listed there, not that the books are lost.",
+   "personRefs": [
+    "john-kozak-wilno",
+    "grant-12"
+   ],
+   "url": null,
+   "num": 493
   }
  },
  "businesses": {
@@ -52899,6 +53042,25 @@
     "maria-nojman-olsson"
    ],
    "summary": "Gustave Ohlsson, Alma Bernard's father, was born on 3 November 1865 at Gödelöv in southern Sweden, the elder son of Hans Peter Olsson and Maria Nöjman. His parents ended their days in the city of Lund (S466)."
+  },
+  "130": {
+   "number": 130,
+   "date": "2026-12-31",
+   "title": "Two Swedish birth books",
+   "sourceRefs": [
+    "S489",
+    "S490",
+    "S491"
+   ],
+   "personRefs": [
+    "swen-bernard",
+    "sven-bengtsson-farlov",
+    "anna-jonsdotter-farlov",
+    "gustave-h-ohlsson",
+    "hans-peter-olsson",
+    "maria-nojman-olsson"
+   ],
+   "summary": "The parish birth books themselves now show a Sven born at Färlöv on 21 May 1860, probably the man St. Paul knew as Swen Bernard (S489), and Gustave Ohlsson's birth at Gödelöv, a year and a half after a brother, Carl Victor (S490)."
   }
  }
 }
