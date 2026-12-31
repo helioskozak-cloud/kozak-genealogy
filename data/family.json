@@ -40154,6 +40154,10 @@
     [
      "Married (S494)",
      "9 August 1862 at Harlösa, to Maria Nöjman, while a journeyman shoemaker at Hunneberga."
+    ],
+    [
+     "An infant son (S495)",
+     "Olof died at Harlösa on 9 December 1862, aged five weeks."
     ]
    ],
    "confirm": null,
@@ -40197,6 +40201,10 @@
     [
      "Married (S494)",
      "9 August 1862 at Harlösa, to Hans Peter Olsson. Her father was the farm bailiff Olaus Nöjman."
+    ],
+    [
+     "An infant son (S495)",
+     "Olof died at Harlösa on 9 December 1862, aged five weeks."
     ]
    ],
    "confirm": null,
@@ -40985,12 +40993,16 @@
    "name": "Olaus Nöjman",
    "branch": "hort",
    "relation": "Maria Nöjman's father",
-   "note": "farm bailiff · living at or near Harlösa, Sweden, in 1862",
+   "note": "b. about 7 May 1801 · d. 23 Feb 1866, Harlösa parish, Sweden",
    "prob": false,
    "facts": [
     [
      "Daughter's marriage (S494)",
      "Named as Maria's father, a farm bailiff (ladufogde), present and consenting when she married in 1862."
+    ],
+    [
+     "Died (S495)",
+     "23 February 1866, aged 64, married and by then a former farm bailiff. Born about 7 May 1801, counted from the age."
     ]
    ],
    "confirm": null,
@@ -50162,6 +50174,24 @@
    ],
    "url": null,
    "num": 494
+  },
+  "S495": {
+   "person": "The Harlösa death book: Olaus Nöjman, 1866, and an infant son Olof, 1862",
+   "relatedPerson": "Olaus Nöjman; Maria (Nöjman) Olsson; Hans Peter Olsson",
+   "clue": "(1) 1866, entry 3: the former farm bailiff Olaus Nöjman, of a place that reads as Trälsborg, died on 23 February and was buried on 2 March, aged 64 years, 9 months and 16 days, married, of dropsy. (2) 1862: Olof, son of the shoemaker Hans Petter Olsson (noted as from Gödelöv) and Marie Nöjman, died on 9 December and was buried on 14 December, aged one month and eight days.",
+   "type": "Swedish church death book (page images read)",
+   "citation": "Harlösa church archive, death and burial book SE/LLA/13145/F I/1 (1861-1893), images https://lbiiif.riksarkivet.se/arkis!00109367_00028/full/max/0/default.jpg (1866) and https://lbiiif.riksarkivet.se/arkis!00109367_00010/full/max/0/default.jpg (1862). Read 2026-12-31, free, no sign-in.",
+   "date": "2026-12-31",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Olaus matches Maria's father of 1862 in name, office and parish (S494). Counted back from the age given, he was born about 7 May 1801; the national index showed no birth entry for him. His wife is not named. Olof is named with both parents; no record of his birth was seen.",
+   "personRefs": [
+    "olaus-nojman",
+    "maria-nojman-olsson",
+    "hans-peter-olsson"
+   ],
+   "url": null,
+   "num": 495
   }
  },
  "businesses": {
@@ -53114,7 +53144,8 @@
     "S489",
     "S490",
     "S491",
-    "S494"
+    "S494",
+    "S495"
    ],
    "personRefs": [
     "swen-bernard",
@@ -53125,7 +53156,7 @@
     "maria-nojman-olsson",
     "olaus-nojman"
    ],
-   "summary": "The parish birth books themselves now show a Sven born at Färlöv on 21 May 1860, probably the man St. Paul knew as Swen Bernard (S489), and Gustave Ohlsson's birth at Gödelöv, a year and a half after a brother, Carl Victor (S490). Gustave's parents married at Harlösa on 9 August 1862, and the marriage book names Maria's father, the farm bailiff Olaus Nöjman (S494)."
+   "summary": "The parish birth books themselves now show a Sven born at Färlöv on 21 May 1860, probably the man St. Paul knew as Swen Bernard (S489), and Gustave Ohlsson's birth at Gödelöv, a year and a half after a brother, Carl Victor (S490). Gustave's parents married at Harlösa on 9 August 1862, and the marriage book names Maria's father, the farm bailiff Olaus Nöjman (S494). Olaus died in 1866 at 64. A first son of the couple, Olof, lived five weeks (S495)."
   }
  }
 }
