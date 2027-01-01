@@ -50200,9 +50200,9 @@
   "S496": {
    "person": "Looking for the wife and the birth of Olaus Nöjman: Harlösa deaths 1867-1894 and Kvidinge births of 1801",
    "relatedPerson": "Olaus Nöjman; Maria (Nöjman) Olsson",
-   "clue": "(1) The name column of the Harlösa death book was read from 1867 to 1894 (page images 37 to 155). No widow entered under the name Nöjman was seen. (2) The Kvidinge birth book, where other Nöjmans had children, was read around May 1801, the month counted from Olaus's age at death: no Olaus or Ola born about 7 May appears there.",
-   "type": "Swedish church death and birth books (page images read)",
-   "citation": "Harlösa church archive, SE/LLA/13145/F I/1, images https://lbiiif.riksarkivet.se/arkis!00109367_00037/full/max/0/default.jpg to 00155 ; Kvidinge church archive, SE/LLA/13221/C I/4, images https://lbiiif.riksarkivet.se/arkis!A0025725_00038/full/max/0/default.jpg and 00039 . Read 2027-01-01, free, no sign-in.",
+   "clue": "(1) The name column of the Harlösa death book was read from 1867 to 1894 (page images 37 to 155). No widow entered under the name Nöjman was seen. (2) The Kvidinge birth book, where other Nöjmans had children, was read around May 1801, the month counted from Olaus's age at death: no Olaus or Ola born about 7 May appears there. (3) The Harlösa marriage book was read from 1861 to 1871. Maria's marriage of 1862 is the only Nöjman bride or groom seen.",
+   "type": "Swedish church death, birth and marriage books (page images read)",
+   "citation": "Harlösa church archive, SE/LLA/13145/F I/1, images https://lbiiif.riksarkivet.se/arkis!00109367_00037/full/max/0/default.jpg to 00155 ; Kvidinge church archive, SE/LLA/13221/C I/4, images https://lbiiif.riksarkivet.se/arkis!A0025725_00038/full/max/0/default.jpg and 00039 ; marriage book SE/LLA/13145/E I/2, images https://lbiiif.riksarkivet.se/arkis!00109363_00004/full/max/0/default.jpg to 00057 . Read 2027-01-01, free, no sign-in.",
    "date": "2027-01-01",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
