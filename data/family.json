@@ -23105,13 +23105,18 @@
     [
      "Source (S353)",
      "Linked memorials."
+    ],
+    [
+     "Her father: not shown (S505)",
+     "Edward Holyoke of Lynn is often named. His will lists his sons-in-law one by one, and no Putnam is among them, though Ann was alive. No parents are added."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    88
+    88,
+    131
    ],
    "parents": [],
    "sameAs": null,
@@ -26863,27 +26868,42 @@
    "name": "Catherine (Chapin) Bliss Gilbert",
    "branch": "other",
    "relation": "Mother of Henry and Capt. Thomas Gilbert",
-   "note": "of Springfield, Massachusetts, 1600s",
+   "note": "b. before 6 Apr 1630, England · d. 4 Feb 1712, Springfield, Massachusetts",
    "prob": false,
    "facts": [
     [
      "Named (S373)",
      "In the published genealogy."
+    ],
+    [
+     "Three husbands (S504)",
+     "Nathaniel Bliss in 1646, Thomas Gilbert on 31 July 1655 and Samuel Marshfield on 28 December 1664. She had twelve children."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    96
+    96,
+    131
    ],
-   "parents": [],
+   "parents": [
+    "samuel-chapin-deacon",
+    "cicely-penny-chapin"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-gilbert-springfield"
    ],
-   "summary": "Catherine Chapin was the widow of a Mr. Bliss when she married Thomas Gilbert.",
-   "linkNotes": []
+   "summary": "Catherine Chapin was probably born in Devon and grew up in Massachusetts. She outlived three husbands at Springfield.",
+   "linkNotes": [
+    {
+     "parent": "samuel-chapin-deacon + cicely-penny-chapin",
+     "rule": "Named as their daughter in the Chapin genealogy; Katherine Chapin is in Henry Penny's 1630 will",
+     "from": "S504",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "henry-gilbert-1661": {
    "id": "henry-gilbert-1661",
@@ -41727,6 +41747,218 @@
    "spouses": [],
    "summary": "Christopher Baret was twice mayor of Norwich, England. Norwich, Connecticut, was settled in part by his probable grandson Christopher Huntington.",
    "linkNotes": []
+  },
+  "john-chapin-paignton": {
+   "id": "john-chapin-paignton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Chapin",
+   "branch": "other",
+   "relation": "Deacon Samuel Chapin's father",
+   "note": "m. 14 Sep 1590, Paignton, Devon, England",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S504)",
+     "Joane, Thomas, Samuel and Margaret are in the Paignton register, 1591 to 1600."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "phillipe-easton-chapin"
+   ],
+   "summary": "John Chapin raised his family in the seaside parish of Paignton in Devon.",
+   "linkNotes": []
+  },
+  "phillipe-easton-chapin": {
+   "id": "phillipe-easton-chapin",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Phillipe (Easton) Chapin",
+   "branch": "other",
+   "relation": "Deacon Samuel Chapin's mother",
+   "note": "m. 14 Sep 1590, Paignton, Devon, England",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S504)",
+     "John Chapin, at Paignton church."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-chapin-paignton"
+   ],
+   "summary": "Phillipe Easton married John Chapin at Paignton in 1590.",
+   "linkNotes": []
+  },
+  "henry-penny-paignton": {
+   "id": "henry-penny-paignton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Penny",
+   "branch": "other",
+   "relation": "Cicely Penny Chapin's father",
+   "note": "will 6 Apr 1630 · of Paignton, Devon, England",
+   "prob": false,
+   "facts": [
+    [
+     "Work (S504)",
+     "A baker."
+    ],
+    [
+     "Will (S504)",
+     "He left Cicely his second great pan, and 20 shillings a year for seven years toward the schooling of her son David."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jane-penny-paignton"
+   ],
+   "summary": "Henry Penny was the baker of Paignton. His will divided his pans among his daughters and paid for a grandson's schooling.",
+   "linkNotes": []
+  },
+  "jane-penny-paignton": {
+   "id": "jane-penny-paignton",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane Penny",
+   "branch": "other",
+   "relation": "Cicely Penny Chapin's probable mother",
+   "note": "living 1630, Paignton, Devon, England",
+   "prob": true,
+   "facts": [
+    [
+     "Widowed (S504)",
+     "Her husband's will of 1630 left her the rest of his goods and made her executrix."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "henry-penny-paignton"
+   ],
+   "summary": "Jane Penny was the wife of Paignton's baker.",
+   "linkNotes": []
+  },
+  "samuel-chapin-deacon": {
+   "id": "samuel-chapin-deacon",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Samuel Chapin",
+   "branch": "other",
+   "relation": "Catherine Chapin Gilbert's father",
+   "note": "bap. 8 Oct 1598, Paignton, Devon, England · d. 11 Nov 1675, Springfield, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S504)",
+     "Cicely Penny, 9 February 1623 by the Paignton register."
+    ],
+    [
+     "The Puritan (S504)",
+     "The Saint-Gaudens statue The Puritan in Springfield was put up in 1887 as his monument."
+    ],
+    [
+     "To New England (S504)",
+     "Supposed to be 1635, to Roxbury, Massachusetts, and later Springfield."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [
+    "john-chapin-paignton",
+    "phillipe-easton-chapin"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "cicely-penny-chapin"
+   ],
+   "summary": "Deacon Samuel Chapin came from Devon and settled at Springfield, Massachusetts. A famous statue there, The Puritan, was made in his memory.",
+   "linkNotes": [
+    {
+     "parent": "john-chapin-paignton + phillipe-easton-chapin",
+     "rule": "Baptized at Paignton as son of John Chapin, who married Phillipe Easton there in 1590",
+     "from": "S504",
+     "added": "2027-01-01"
+    }
+   ]
+  },
+  "cicely-penny-chapin": {
+   "id": "cicely-penny-chapin",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Cicely (Penny) Chapin",
+   "branch": "other",
+   "relation": "Catherine Chapin Gilbert's mother",
+   "note": "bap. 21 Feb 1601, Paignton, Devon, England · d. 8 Feb 1683, Springfield, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Her father's will (S504)",
+     "It names her as Cicelly Chapin and mentions her children David, Katherine and Sarah."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [
+    "henry-penny-paignton",
+    "jane-penny-paignton"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "samuel-chapin-deacon"
+   ],
+   "summary": "Cicely Penny was a baker's daughter from Devon who crossed to Massachusetts with her husband and small children.",
+   "linkNotes": [
+    {
+     "parent": "henry-penny-paignton + jane-penny-paignton",
+     "rule": "Baptized as Henry's daughter and named in his 1630 will; Jane is the wife named there, so probably her mother",
+     "from": "S504",
+     "added": "2027-01-01"
+    }
+   ]
   }
  },
  "sources": {
@@ -51057,6 +51289,45 @@
    ],
    "url": null,
    "num": 503
+  },
+  "S504": {
+   "person": "Catherine Chapin Gilbert: her parents and grandparents at Paignton, Devon",
+   "relatedPerson": "Catherine Chapin; Samuel Chapin; Cicely Penny; John Chapin; Phillipe Easton; Henry Penny; Jane Penny",
+   "clue": "(1) The Paignton register, copied and certified by its vicar in 1910: John Chapin married Phillipe Easton on 14 September 1590; Samuel, son of John, was baptized on 8 October 1598; Cicely, daughter of Henry Penney, on 21 February 1601; Samuel and Cicely married on 9 February 1623. (2) Henry Penny, baker, in his will of 6 April 1630, names his daughter Cicely Chapin and the children David, Katherine and Sarah Chapin. Samuel Chapin helped make the inventory. (3) The genealogy gives Catherine's three marriages and twelve children, among them Thomas and Henry Gilbert.",
+   "type": "Published genealogy printing parish register entries and a will",
+   "citation": "Gilbert Warren Chapin, The Chapin Book of Genealogical Data, vol. 1, front pages VIII to XIV and Catherine's own entry: https://archive.org/details/chapinbookofgene00chap . Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Dates are as the register has them; the year then began in March, so the February dates may be a year later by our count. The book infers that Phillipe was Samuel's mother from her marriage to John.",
+   "personRefs": [
+    "catherine-chapin-gilbert",
+    "samuel-chapin-deacon",
+    "cicely-penny-chapin",
+    "john-chapin-paignton",
+    "phillipe-easton-chapin",
+    "henry-penny-paignton",
+    "jane-penny-paignton"
+   ],
+   "url": null,
+   "num": 504
+  },
+  "S505": {
+   "person": "Ann Holyoke Putnam: why Edward Holyoke is not shown as her father",
+   "relatedPerson": "Ann Holyoke; Lt. Thomas Putnam",
+   "clue": "Ann Holyoke married Thomas Putnam at Lynn in 1643 and died in 1665. Edward Holyoke of Lynn made his will on 25 December 1658. It leaves something to his son Elizur, to his sons-in-law Keysar, Pickman, Andrews and Tuttle, and to his daughter Martin. It names no Putnam. A grandson of Ann's was named Holyoke Putnam.",
+   "type": "Probate record in print",
+   "citation": "The Probate Records of Essex County, Massachusetts, vol. 1, pages 312 to 314: https://archive.org/details/probaterecordsof01dowg ; marriage: Perley, The History of Salem, vol. 2, page 109. Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "She may still have been a daughter who already had her share, or a niece or other relative. A record naming her father would settle it.",
+   "personRefs": [
+    "ann-holyoke-putnam",
+    "lt-thomas-putnam"
+   ],
+   "url": null,
+   "num": 505
   }
  },
  "businesses": {
@@ -54035,7 +54306,9 @@
     "S500",
     "S501",
     "S502",
-    "S503"
+    "S503",
+    "S504",
+    "S505"
    ],
    "personRefs": [
     "joseph-loomis",
@@ -54063,9 +54336,17 @@
     "nathaniel-sparhawk",
     "margaret-baret-huntington",
     "christopher-baret",
-    "simon-huntington"
+    "simon-huntington",
+    "catherine-chapin-gilbert",
+    "samuel-chapin-deacon",
+    "cicely-penny-chapin",
+    "john-chapin-paignton",
+    "phillipe-easton-chapin",
+    "henry-penny-paignton",
+    "jane-penny-paignton",
+    "ann-holyoke-putnam"
    ],
-   "summary": "Four New England settlers now have parents, three of them by way of their fathers' wills. Joseph Loomis was the son and executor of a Braintree tailor who signed his will with a mark in 1619 (S497). Samuel Kellogg's father, a weaver in the same town, left five pounds to his son 'in new England' in 1671 (S498). Lt. Thomas Putnam was baptized at Aston Abbotts in 1615, and came to Salem with his parents, John and Priscilla (S499). Matthew Whipple's father made cloth at Bocking, next to Braintree (S500). Some of these families knew each other before they sailed: Joseph Loomis witnessed a will for the Whipples' in-laws in 1633. Bernard Capen turns out to have been a shoemaker (S501). Two sets of parents are claimed for Nathaniel Sparhawk, so neither is added (S502). Margaret Baret Huntington's father was probably a mayor of Norwich; a printed Huntington pedigree back to the 1400s is left out because a known forger supplied it (S503)."
+   "summary": "Several New England settlers now have parents, many of them by way of their fathers' wills. Joseph Loomis was the son and executor of a Braintree tailor who signed his will with a mark in 1619 (S497). Samuel Kellogg's father, a weaver in the same town, left five pounds to his son 'in new England' in 1671 (S498). Lt. Thomas Putnam was baptized at Aston Abbotts in 1615, and came to Salem with his parents, John and Priscilla (S499). Matthew Whipple's father made cloth at Bocking, next to Braintree (S500). Some of these families knew each other before they sailed: Joseph Loomis witnessed a will for the Whipples' in-laws in 1633. Bernard Capen turns out to have been a shoemaker (S501). Two sets of parents are claimed for Nathaniel Sparhawk, so neither is added (S502). Margaret Baret Huntington's father was probably a mayor of Norwich; a printed Huntington pedigree back to the 1400s is left out because a known forger supplied it (S503). Catherine Chapin's father, Deacon Samuel Chapin, is the man honored by the statue The Puritan in Springfield; her grandfather Henry Penny was a baker in Devon (S504). Ann Holyoke's father is left open, because the man usually named does not mention her in his will (S505)."
   }
  }
 }
