@@ -34584,12 +34584,18 @@
    "relation": "Pauline Rockwell Skerry's 5th-great-grandfather",
    "note": "d. 1633, at sea, of smallpox",
    "prob": true,
-   "facts": [],
+   "facts": [
+    [
+     "His parents: not known (S503)",
+     "A printed line of ancestors back to the 1400s came from Gustav Anjou, a genealogist known for inventing pedigrees. It is not used here."
+    ]
+   ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    113
+    113,
+    131
    ],
    "parents": [],
    "sameAs": null,
@@ -34609,18 +34615,38 @@
    "relation": "Pauline Rockwell Skerry's 5th-great-grandmother",
    "note": "probably of Norwich, England · Roxbury, Massachusetts, 1633",
    "prob": true,
-   "facts": [],
+   "facts": [
+    [
+     "Married again (S503)",
+     "Thomas Stoughton, in 1635 or 1636, and moved with him to Windsor, Connecticut."
+    ],
+    [
+     "Her brother's letter (S503)",
+     "In April 1650 Peter Baret wrote to her son Christopher about dividing some 140 pounds among her children."
+    ]
+   ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    131
+   ],
+   "parents": [
+    "christopher-baret"
+   ],
    "sameAs": null,
    "spouses": [
     "simon-huntington"
    ],
    "summary": "Margaret Huntington landed in Massachusetts in 1633 a new widow with her sons beside her.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "christopher-baret",
+     "rule": "Named as her father in the 1915 Huntington genealogy, without a record; probable",
+     "from": "S503",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "robert-lowthroppe": {
    "id": "robert-lowthroppe",
@@ -41672,6 +41698,34 @@
     "john-hawkins-braintree"
    ],
    "summary": "Mary Hawkins was a widow in 1633, when her son John provided for her in his will.",
+   "linkNotes": []
+  },
+  "christopher-baret": {
+   "id": "christopher-baret",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Christopher Baret",
+   "branch": "other",
+   "relation": "Margaret Baret Huntington's probable father",
+   "note": "of Norwich, England · d. Aug 1649",
+   "prob": true,
+   "facts": [
+    [
+     "Office (S503)",
+     "Mayor of Norwich in 1634 and 1648, by the Huntington genealogy."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Christopher Baret was twice mayor of Norwich, England. Norwich, Connecticut, was settled in part by his probable grandson Christopher Huntington.",
    "linkNotes": []
   }
  },
@@ -50984,6 +51038,25 @@
    ],
    "url": null,
    "num": 502
+  },
+  "S503": {
+   "person": "Margaret Baret Huntington and her father; why Simon Huntington has no parents here",
+   "relatedPerson": "Margaret Baret; Christopher Baret; Simon Huntington; Christopher Huntington",
+   "clue": "The Huntington genealogy says Margaret was a daughter of Christopher Baret, mayor of Norwich in 1634 and 1648, who died in August 1649. The Roxbury church book records her arrival as a widow in 1633, her husband having died of smallpox on the way. She then married Thomas Stoughton. Her brother Peter Baret wrote to her son Christopher Huntington on 20 April 1650 about dividing money among her children. The same book prints four generations of ancestors for Simon, taken from a report by Gustav Anjou.",
+   "type": "Published genealogy",
+   "citation": "The Huntington Family in America (Hartford, 1915), pages 11, 12 and 15: https://archive.org/details/huntingtonfamily15hunt . Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Anjou is widely known among genealogists for forged pedigrees, so nothing that rests on his report is added. The book itself says that beyond the Roxbury entry the rest is tradition, inference and conjecture. Christopher Baret's place as Margaret's father needs a Norwich record or his will.",
+   "personRefs": [
+    "margaret-baret-huntington",
+    "christopher-baret",
+    "simon-huntington",
+    "christopher-huntington"
+   ],
+   "url": null,
+   "num": 503
   }
  },
  "businesses": {
@@ -53961,7 +54034,8 @@
     "S499",
     "S500",
     "S501",
-    "S502"
+    "S502",
+    "S503"
    ],
    "personRefs": [
     "joseph-loomis",
@@ -53986,9 +54060,12 @@
     "john-hawkins-braintree",
     "mary-hawkins-braintree",
     "bernard-capen",
-    "nathaniel-sparhawk"
+    "nathaniel-sparhawk",
+    "margaret-baret-huntington",
+    "christopher-baret",
+    "simon-huntington"
    ],
-   "summary": "Four New England settlers now have parents, three of them by way of their fathers' wills. Joseph Loomis was the son and executor of a Braintree tailor who signed his will with a mark in 1619 (S497). Samuel Kellogg's father, a weaver in the same town, left five pounds to his son 'in new England' in 1671 (S498). Lt. Thomas Putnam was baptized at Aston Abbotts in 1615, and came to Salem with his parents, John and Priscilla (S499). Matthew Whipple's father made cloth at Bocking, next to Braintree (S500). Some of these families knew each other before they sailed: Joseph Loomis witnessed a will for the Whipples' in-laws in 1633. Bernard Capen turns out to have been a shoemaker (S501). Two sets of parents are claimed for Nathaniel Sparhawk, so neither is added (S502)."
+   "summary": "Four New England settlers now have parents, three of them by way of their fathers' wills. Joseph Loomis was the son and executor of a Braintree tailor who signed his will with a mark in 1619 (S497). Samuel Kellogg's father, a weaver in the same town, left five pounds to his son 'in new England' in 1671 (S498). Lt. Thomas Putnam was baptized at Aston Abbotts in 1615, and came to Salem with his parents, John and Priscilla (S499). Matthew Whipple's father made cloth at Bocking, next to Braintree (S500). Some of these families knew each other before they sailed: Joseph Loomis witnessed a will for the Whipples' in-laws in 1633. Bernard Capen turns out to have been a shoemaker (S501). Two sets of parents are claimed for Nathaniel Sparhawk, so neither is added (S502). Margaret Baret Huntington's father was probably a mayor of Norwich; a printed Huntington pedigree back to the 1400s is left out because a known forger supplied it (S503)."
   }
  }
 }
