@@ -23024,27 +23024,42 @@
    "name": "Lt. Thomas Putnam",
    "branch": "other",
    "relation": "Thomas Putnam's father",
-   "note": "b. 1615 · d. 1686, Salem Village, Massachusetts",
+   "note": "bap. 7 Mar 1615, Aston Abbotts, England · d. 5 May 1686, Salem Village, Massachusetts",
    "prob": true,
    "facts": [
     [
      "Source (S353)",
      "Linked memorials."
+    ],
+    [
+     "Married (S499)",
+     "(1) Ann Holyoke, 17 October 1643, at Lynn; (2) Mary, widow of Nathaniel Veren, 1666."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    88
+    88,
+    131
    ],
-   "parents": [],
+   "parents": [
+    "john-putnam-1580",
+    "priscilla-putnam"
+   ],
    "sameAs": null,
    "spouses": [
     "ann-holyoke-putnam"
    ],
    "summary": "Thomas Putnam the elder was a settler of Salem Village.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-putnam-1580 + priscilla-putnam",
+     "rule": "Named as their son, baptized 7 March 1615, in Perley's History of Salem",
+     "from": "S499",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "ann-holyoke-putnam": {
    "id": "ann-holyoke-putnam",
@@ -35062,20 +35077,36 @@
    "relation": "Lucy Bentley Skerry's 7th-great-grandfather",
    "note": "b. about 1590 · Braintree, Essex, England · to Windsor, Connecticut, 1639 · d. 25 Nov 1658",
    "prob": false,
-   "facts": [],
+   "facts": [
+    [
+     "His father's will (S497)",
+     "He was its executor in 1619, and inherited a small house and a stable in Braintree."
+    ]
+   ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    114
+    114,
+    131
    ],
-   "parents": [],
+   "parents": [
+    "john-loomis-braintree",
+    "agnes-loomis-braintree"
+   ],
    "sameAs": null,
    "spouses": [
     "mary-white-loomis"
    ],
    "summary": "Joseph Loomis sold woolen cloth in Braintree. He took his family to Windsor, Connecticut, in 1639.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-loomis-braintree + agnes-loomis-braintree",
+     "rule": "Named as son and executor in his father's 1619 will; Agnes is the wife named there, so probably his mother",
+     "from": "S497",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "mary-white-loomis": {
    "id": "mary-white-loomis",
@@ -38710,19 +38741,35 @@
     [
      "The raid of 1677 (S463)",
      "He lost his wife and youngest son, and a third son was carried to Canada."
+    ],
+    [
+     "His father's will (S498)",
+     "Five pounds, left to him in 1671 by his father in Braintree."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    131
+   ],
+   "parents": [
+    "martin-kellogg-1595",
+    "prudence-bird-kellogg"
+   ],
    "sameAs": null,
    "spouses": [
     "sarah-day-kellogg"
    ],
    "summary": "Samuel Kellogg was one of the men who founded Hatfield.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "martin-kellogg-1595 + prudence-bird-kellogg",
+     "rule": "Named as a son in New England in Martin's 1671 will; Prudence was Martin's only known wife",
+     "from": "S498",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "sarah-day-kellogg": {
    "id": "sarah-day-kellogg",
@@ -41019,6 +41066,469 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Olaus Nöjman was a farm bailiff in southern Sweden who gave his consent in person when his daughter Maria married a shoemaker in 1862.",
+   "linkNotes": []
+  },
+  "john-loomis-thaxted": {
+   "id": "john-loomis-thaxted",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Loomis of Thaxted",
+   "branch": "other",
+   "relation": "John Loomis of Braintree's probable father",
+   "note": "will 19 Feb 1567 · proved 12 May 1567 · of Thaxted, Essex, England",
+   "prob": true,
+   "facts": [
+    [
+     "Work (S497)",
+     "A carpenter."
+    ],
+    [
+     "Will (S497)",
+     "Left his wife Christian the house and garden for life, then to be sold and shared among all his children, whom he does not name."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "christian-loomis-thaxted"
+   ],
+   "summary": "John Loomis was a carpenter in the Essex town of Thaxted. He asked to be buried in its churchyard.",
+   "linkNotes": []
+  },
+  "christian-loomis-thaxted": {
+   "id": "christian-loomis-thaxted",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Christian Loomis",
+   "branch": "other",
+   "relation": "John Loomis of Braintree's probable mother",
+   "note": "living 1567, Thaxted, Essex, England",
+   "prob": true,
+   "facts": [
+    [
+     "Widowed (S497)",
+     "Her husband's will of 1567 made her an executor and left her the house for life. He spelled her name Kyrstyne."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-loomis-thaxted"
+   ],
+   "summary": "Christian Loomis ran the family's affairs at Thaxted after her husband died in 1567.",
+   "linkNotes": []
+  },
+  "john-loomis-braintree": {
+   "id": "john-loomis-braintree",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Loomis",
+   "branch": "other",
+   "relation": "Joseph Loomis's father",
+   "note": "probably bap. 29 Jan 1562, Thaxted · will 14 Apr 1619, Braintree, Essex, England",
+   "prob": false,
+   "facts": [
+    [
+     "Work (S497)",
+     "A tailor."
+    ],
+    [
+     "Will (S497)",
+     "Left his son Joseph a small house in Braintree next to Joseph’s own garden, a stable by the market cross and his choice of ten pounds’ worth of goods. The rest went to four married daughters: Ann Warr, Sara Burton, Elizabeth Preston and Jane Pengelly."
+    ],
+    [
+     "Signed with a mark (S497)",
+     "He did not write his name."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [
+    "john-loomis-thaxted",
+    "christian-loomis-thaxted"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "agnes-loomis-braintree"
+   ],
+   "summary": "John Loomis was a tailor in Braintree, Essex. His son Joseph carried the family to Connecticut.",
+   "linkNotes": [
+    {
+     "parent": "john-loomis-thaxted + christian-loomis-thaxted",
+     "rule": "The Loomis genealogy matches the Braintree tailor to the John baptized at Thaxted in 1562; probable",
+     "from": "S497",
+     "added": "2027-01-01"
+    }
+   ]
+  },
+  "agnes-loomis-braintree": {
+   "id": "agnes-loomis-braintree",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Agnes Loomis",
+   "branch": "other",
+   "relation": "Joseph Loomis's probable mother",
+   "note": "living 1619, Braintree, Essex, England",
+   "prob": true,
+   "facts": [
+    [
+     "Widowed (S497)",
+     "Her husband's will of 1619 gave her the use of all his household goods for life."
+    ],
+    [
+     "Her maiden name: not shown (S497)",
+     "Online trees say Lingwood. The genealogy shows only that a William Lingwood of Braintree called Joseph his cousin."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-loomis-braintree"
+   ],
+   "summary": "Agnes Loomis was the wife of a Braintree tailor and lived at least until 1619.",
+   "linkNotes": []
+  },
+  "philippe-kellogg": {
+   "id": "philippe-kellogg",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Phillippe Kellogg",
+   "branch": "other",
+   "relation": "Martin Kellogg's father",
+   "note": "of Bocking (1583) and Great Leighs (1585), Essex, England",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S498)",
+     "Parish books name at least six, from Thomas in 1583 to Martin in 1595."
+    ],
+    [
+     "Earlier Kelloggs: not shown (S498)",
+     "The genealogy thinks he came from a Debden family, and says a link is missing."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Phillippe Kellogg is the earliest Kellogg the family can be traced to with certainty.",
+   "linkNotes": []
+  },
+  "john-bird-stortford": {
+   "id": "john-bird-stortford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Bird",
+   "branch": "other",
+   "relation": "Prudence Bird Kellogg's father",
+   "note": "will 31 Jan 1625 · of Hockerill, Bishop’s Stortford, Hertfordshire, England",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S498)",
+     "A yeoman. He left his daughter Prudence 20 shillings, and the minister 10 shillings to preach on the day of his burial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "prudence-bird-elder"
+   ],
+   "summary": "John Bird was a yeoman at Bishop's Stortford in Hertfordshire.",
+   "linkNotes": []
+  },
+  "prudence-bird-elder": {
+   "id": "prudence-bird-elder",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Prudence Bird",
+   "branch": "other",
+   "relation": "Prudence Bird Kellogg's probable mother",
+   "note": "living 1625, Bishop’s Stortford, Hertfordshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Widowed (S498)",
+     "Her husband's will of 1625 made her executrix and provided for her for life."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-bird-stortford"
+   ],
+   "summary": "Prudence Bird was the wife of a Hertfordshire yeoman.",
+   "linkNotes": []
+  },
+  "martin-kellogg-1595": {
+   "id": "martin-kellogg-1595",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Martin Kellogg",
+   "branch": "other",
+   "relation": "Samuel Kellogg's father",
+   "note": "bap. 23 Nov 1595, Great Leighs, Essex, England · d. 1671, Braintree, Essex",
+   "prob": false,
+   "facts": [
+    [
+     "Work (S498)",
+     "A weaver."
+    ],
+    [
+     "Married (S498)",
+     "Prudence Bird, 22 October 1621, at Bishop’s Stortford."
+    ],
+    [
+     "Will (S498)",
+     "Dated 20 May 1671 and proved that September. It left five pounds to his son Samuel in New England, and money to two more sons there, Joseph and Daniel."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [
+    "philippe-kellogg"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "prudence-bird-kellogg"
+   ],
+   "summary": "Martin Kellogg wove cloth in Braintree and never left England. Three of his sons went to America.",
+   "linkNotes": [
+    {
+     "parent": "philippe-kellogg",
+     "rule": "Baptized as his son at Great Leighs, by the Kellogg genealogy",
+     "from": "S498",
+     "added": "2027-01-01"
+    }
+   ]
+  },
+  "prudence-bird-kellogg": {
+   "id": "prudence-bird-kellogg",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Prudence (Bird) Kellogg",
+   "branch": "other",
+   "relation": "Samuel Kellogg's mother",
+   "note": "m. 22 Oct 1621, Bishop’s Stortford, England · d. before 20 May 1671",
+   "prob": false,
+   "facts": [
+    [
+     "A house in both names (S498)",
+     "In 1632 the manor court at Braintree admitted her and Martin together to a house and land."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [
+    "john-bird-stortford",
+    "prudence-bird-elder"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "martin-kellogg-1595"
+   ],
+   "summary": "Prudence Bird married a weaver and raised seven children in Essex.",
+   "linkNotes": [
+    {
+     "parent": "john-bird-stortford + prudence-bird-elder",
+     "rule": "Named as a daughter in John Bird's 1625 will; the older Prudence is the wife named there, so probably her mother",
+     "from": "S498",
+     "added": "2027-01-01"
+    }
+   ]
+  },
+  "nicholas-putnam": {
+   "id": "nicholas-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nicholas Putnam",
+   "branch": "other",
+   "relation": "John Putnam's father",
+   "note": "of Wingrave and Stewkley, Buckinghamshire, England · will proved 27 Sep 1598",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S499)",
+     "Margaret Goodspeed, 30 January 1577, at Wingrave."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-goodspeed-putnam"
+   ],
+   "summary": "Nicholas Putnam lived in the villages of Buckinghamshire.",
+   "linkNotes": []
+  },
+  "margaret-goodspeed-putnam": {
+   "id": "margaret-goodspeed-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret (Goodspeed) Putnam",
+   "branch": "other",
+   "relation": "John Putnam's mother",
+   "note": "m. 30 Jan 1577, Wingrave, Buckinghamshire, England",
+   "prob": false,
+   "facts": [
+    [
+     "Parents (S499)",
+     "John and Elizabeth Goodspeed, by a Putnam family history."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "nicholas-putnam"
+   ],
+   "summary": "Margaret Goodspeed married Nicholas Putnam at Wingrave in 1577.",
+   "linkNotes": []
+  },
+  "john-putnam-1580": {
+   "id": "john-putnam-1580",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Putnam",
+   "branch": "other",
+   "relation": "Lt. Thomas Putnam's father",
+   "note": "bap. 17 Jan 1580, Wingrave, Buckinghamshire, England · d. 30 Dec 1662, Salem Village, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Children (S499)",
+     "Seven were baptized at Aston Abbotts, from Elizabeth in 1612 to John in 1627."
+    ],
+    [
+     "Land (S499)",
+     "Salem granted him 100 acres in January 1641."
+    ],
+    [
+     "Died (S499)",
+     "Suddenly, at Salem Village."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [
+    "nicholas-putnam",
+    "margaret-goodspeed-putnam"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "priscilla-putnam"
+   ],
+   "summary": "John Putnam brought his family from Buckinghamshire to Salem and founded the Putnams of Salem Village.",
+   "linkNotes": [
+    {
+     "parent": "nicholas-putnam + margaret-goodspeed-putnam",
+     "rule": "Named as their son in Perley's History of Salem",
+     "from": "S499",
+     "added": "2027-01-01"
+    }
+   ]
+  },
+  "priscilla-putnam": {
+   "id": "priscilla-putnam",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Priscilla Putnam",
+   "branch": "other",
+   "relation": "Lt. Thomas Putnam's mother",
+   "note": "of Aston Abbotts, England, and Salem, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Her maiden name (S499)",
+     "Gould, by Perley. Other writers leave it open."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-putnam-1580"
+   ],
+   "summary": "Priscilla Putnam crossed to Salem with her husband and children.",
    "linkNotes": []
   }
  },
@@ -50213,6 +50723,69 @@
    ],
    "url": null,
    "num": 496
+  },
+  "S497": {
+   "person": "Joseph Loomis's father and probable grandfather: two Essex wills",
+   "relatedPerson": "John Loomis; Agnes Loomis; Joseph Loomis; John Loomis of Thaxted; Christian Loomis",
+   "clue": "(1) John Loomis of Braintree, tailor, made his will on 14 April 1619. He names his wife Agnes, his son Joseph, who was to be executor, and four married daughters. Joseph proved it that June. (2) Joseph of Windsor is the same man: a 1639 deposition calls him late of Braintree and a woolen draper, and a Braintree lawyer's letter of 1651 sends greetings to him in Connecticut. (3) John Loomis of Thaxted, carpenter, made his will on 19 February 1567 and left his house to his wife Christian for life. A John, son of John, was baptized at Thaxted on 29 January 1562.",
+   "type": "Published genealogy printing both wills in full",
+   "citation": "Elisha S. Loomis, Descendants of Joseph Loomis in America (1908): https://archive.org/details/descendantsofjos00loom . Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The step from Thaxted to Braintree is the genealogy's conclusion, not a record, so it is probable. The 1567 will does not name the children. Joseph's own baptism has not been found.",
+   "personRefs": [
+    "john-loomis-braintree",
+    "agnes-loomis-braintree",
+    "joseph-loomis",
+    "john-loomis-thaxted",
+    "christian-loomis-thaxted"
+   ],
+   "url": null,
+   "num": 497
+  },
+  "S498": {
+   "person": "Samuel Kellogg's parents and grandparents: the will of Martin Kellogg, 1671",
+   "relatedPerson": "Martin Kellogg; Prudence Bird; Samuel Kellogg; Phillippe Kellogg; John Bird",
+   "clue": "(1) Martin Kellogg of Braintree, Essex, weaver, made his will on 20 May 1671. It leaves five pounds to his son Samuel in New England, and money to his sons Joseph and Daniel there. It was proved on 20 September. (2) He married Prudence Bird at Bishop's Stortford on 22 October 1621. (3) John Bird of Bishop's Stortford, in his will of 31 January 1625, leaves 20 shillings to his daughter Prudence. Another son-in-law's will calls Martin his brother-in-law. (4) Martin was baptized at Great Leighs on 23 November 1595, son of Phillippe Kellogg.",
+   "type": "Published genealogy printing the Kellogg will in full and summarizing the Bird will",
+   "citation": "Timothy Hopkins, The Kelloggs in the Old World and the New (1903), vol. 1, numbers 1, 7 and 20: https://archive.org/details/kelloggsinoldwor01hopk . Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Samuel's own baptism has not been found. The book says he first appears in New England at his marriage in 1664.",
+   "personRefs": [
+    "martin-kellogg-1595",
+    "prudence-bird-kellogg",
+    "samuel-kellogg-hatfield",
+    "philippe-kellogg",
+    "john-bird-stortford",
+    "prudence-bird-elder"
+   ],
+   "url": null,
+   "num": 498
+  },
+  "S499": {
+   "person": "Lt. Thomas Putnam: his baptism, parents and grandparents",
+   "relatedPerson": "Lt. Thomas Putnam; John Putnam; Priscilla Putnam; Nicholas Putnam; Margaret Goodspeed",
+   "clue": "Sidney Perley names Thomas as a son of John and Priscilla Putnam, baptized at Aston Abbotts in Buckinghamshire on 7 March 1614-15. John was baptized at Wingrave on 17 January 1579-80, son of Nicholas Putnam and Margaret Goodspeed, and died suddenly at Salem Village on 30 December 1662. Perley also lists the next two generations in our line: Sergeant Thomas, who married Ann Carr, and their son Seth. A Putnam family history gives Nicholas and Margaret's marriage, 30 January 1577, and her parents.",
+   "type": "Published town history and family history",
+   "citation": "Sidney Perley, The History of Salem, Massachusetts, vol. 2, pages 109 and 110: https://archive.org/details/historyofsalemma02perl ; A History of the Putnam Family in England and America, Allied Families section: https://archive.org/details/ahistoryputnamf00putngoog . Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Both are later works that cite parish books; the parish books themselves were not seen. The family history carries the Putnams further back, to the 1400s; those steps were not checked and are not added.",
+   "personRefs": [
+    "lt-thomas-putnam",
+    "john-putnam-1580",
+    "priscilla-putnam",
+    "nicholas-putnam",
+    "margaret-goodspeed-putnam",
+    "thomas-putnam-salem",
+    "seth-putnam-1695"
+   ],
+   "url": null,
+   "num": 499
   }
  },
  "businesses": {
@@ -53179,6 +53752,35 @@
     "olaus-nojman"
    ],
    "summary": "The parish birth books themselves now show a Sven born at Färlöv on 21 May 1860, probably the man St. Paul knew as Swen Bernard (S489), and Gustave Ohlsson's birth at Gödelöv, a year and a half after a brother, Carl Victor (S490). Gustave's parents married at Harlösa on 9 August 1862, and the marriage book names Maria's father, the farm bailiff Olaus Nöjman (S494). Olaus died in 1866 at 64. A first son of the couple, Olof, lived five weeks (S495). Olaus's wife and birth were still not found in the later deaths or in Kvidinge (S496)."
+  },
+  "131": {
+   "number": 131,
+   "date": "2027-01-01",
+   "title": "Fathers left behind in England",
+   "sourceRefs": [
+    "S497",
+    "S498",
+    "S499"
+   ],
+   "personRefs": [
+    "joseph-loomis",
+    "john-loomis-braintree",
+    "agnes-loomis-braintree",
+    "john-loomis-thaxted",
+    "christian-loomis-thaxted",
+    "samuel-kellogg-hatfield",
+    "martin-kellogg-1595",
+    "prudence-bird-kellogg",
+    "philippe-kellogg",
+    "john-bird-stortford",
+    "prudence-bird-elder",
+    "lt-thomas-putnam",
+    "john-putnam-1580",
+    "priscilla-putnam",
+    "nicholas-putnam",
+    "margaret-goodspeed-putnam"
+   ],
+   "summary": "Three New England settlers now have parents. Joseph Loomis was the son and executor of a Braintree tailor who signed his will with a mark in 1619 (S497). Samuel Kellogg's father, a weaver in the same town, left five pounds to his son 'in new England' in 1671 (S498). Lt. Thomas Putnam was baptized at Aston Abbotts in 1615, and came to Salem with his parents, John and Priscilla (S499)."
   }
  }
 }
