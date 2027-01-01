@@ -19749,21 +19749,35 @@
     [
      "Married (S337)",
      "Ann Hawkins, 7 May 1622, Bocking."
+    ],
+    [
+     "His father's will (S500)",
+     "He was the eldest son and sole executor, and inherited the house in Bocking."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    82
+    82,
+    131
    ],
-   "parents": [],
+   "parents": [
+    "matthew-whipple-elder"
+   ],
    "sameAs": null,
    "spouses": [
     "ann-hawkins-whipple"
    ],
    "summary": "Matthew Whipple came from Essex, England, to Ipswich, Massachusetts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "matthew-whipple-elder",
+     "rule": "Named as eldest son and executor in the 1616 will; Waters connects the family to the Ipswich brothers Matthew and John",
+     "from": "S500",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "ann-hawkins-whipple": {
    "id": "ann-hawkins-whipple",
@@ -19785,15 +19799,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    82
+    82,
+    131
    ],
-   "parents": [],
+   "parents": [
+    "john-hawkins-braintree",
+    "mary-hawkins-braintree"
+   ],
    "sameAs": null,
    "spouses": [
     "matthew-whipple"
    ],
    "summary": "Ann Hawkins married Matthew Whipple in 1622.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-hawkins-braintree + mary-hawkins-braintree",
+     "rule": "Father named on a linked memorial; mother from John Hawkins's 1633 will, which names a sister Whipple; probable",
+     "from": "S500",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "demcak-jastreb-father": {
    "id": "demcak-jastreb-father",
@@ -21517,13 +21542,18 @@
     [
      "Church (S349)",
      "A deacon at Cambridge."
+    ],
+    [
+     "His parents: the books disagree (S502)",
+     "A Sparhawk genealogy of 1892 says Lewis Sparhawk and Elizabeth Bayning of Dedham. Online trees say Samuel Sparhawk of Dedham. Neither shows a record, so none is added."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    86
+    86,
+    131
    ],
    "parents": [],
    "sameAs": null,
@@ -29865,13 +29895,26 @@
     [
      "His gravestone (S399)",
      "Thought to be the oldest in New England."
+    ],
+    [
+     "Work (S501)",
+     "A shoemaker, in Dorchester, Dorset."
+    ],
+    [
+     "Age (S501)",
+     "76 at his death by his gravestone, so born about 1562."
+    ],
+    [
+     "A son in London (S501)",
+     "James, a scrivener, spoke his will aloud in 1628 and left four pounds to each of his four unmarried sisters."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    109
+    109,
+    131
    ],
    "parents": [],
    "sameAs": null,
@@ -35081,6 +35124,10 @@
     [
      "His father's will (S497)",
      "He was its executor in 1619, and inherited a small house and a stable in Braintree."
+    ],
+    [
+     "A neighbor of the Whipples (S500)",
+     "In 1633 he witnessed the will of John Hawkins of Braintree, probably the brother of Ann Hawkins Whipple, another ancestor here."
     ]
    ],
    "confirm": null,
@@ -41529,6 +41576,102 @@
     "john-putnam-1580"
    ],
    "summary": "Priscilla Putnam crossed to Salem with her husband and children.",
+   "linkNotes": []
+  },
+  "matthew-whipple-elder": {
+   "id": "matthew-whipple-elder",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Matthew Whipple the elder",
+   "branch": "other",
+   "relation": "Matthew Whipple's father",
+   "note": "will 19 Dec 1616 · proved 28 Jan 1619 · of Bocking, Essex, England",
+   "prob": false,
+   "facts": [
+    [
+     "Work (S500)",
+     "A clothier, in Bradford Street, Bocking."
+    ],
+    [
+     "Will (S500)",
+     "His house went to his eldest son Matthew, who was to pay his brother John eighty pounds. The daughters shared silver spoons, pewter and bedding, each bed listed."
+    ],
+    [
+     "His wife (S500)",
+     "Not in the will. She had probably died: one daughter was left the little chest that had been her mother’s."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Matthew Whipple the elder made cloth in Bocking, Essex. His sons Matthew and John both settled at Ipswich, Massachusetts.",
+   "linkNotes": []
+  },
+  "john-hawkins-braintree": {
+   "id": "john-hawkins-braintree",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Hawkins",
+   "branch": "other",
+   "relation": "Ann Hawkins Whipple's father",
+   "note": "Essex, England · probably d. before Sep 1633",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S337)",
+     "As Ann's father, on a linked memorial."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-hawkins-braintree"
+   ],
+   "summary": "John Hawkins was the father of Ann, who married Matthew Whipple at Bocking in 1622.",
+   "linkNotes": []
+  },
+  "mary-hawkins-braintree": {
+   "id": "mary-hawkins-braintree",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary Hawkins",
+   "branch": "other",
+   "relation": "Ann Hawkins Whipple's probable mother",
+   "note": "widowed by 1633 · Essex, England",
+   "prob": true,
+   "facts": [
+    [
+     "Her son’s will (S500)",
+     "John Hawkins of Braintree left her sixteen pounds a year in 1633, and a remembrance to his “sister Whipple”."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    131
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "john-hawkins-braintree"
+   ],
+   "summary": "Mary Hawkins was a widow in 1633, when her son John provided for her in his will.",
    "linkNotes": []
   }
  },
@@ -50786,6 +50929,61 @@
    ],
    "url": null,
    "num": 499
+  },
+  "S500": {
+   "person": "Matthew Whipple the elder of Bocking, and the Hawkins family of Braintree",
+   "relatedPerson": "Matthew Whipple; Ann Hawkins; Mary Hawkins; Joseph Loomis",
+   "clue": "(1) Matthew Whipple the elder of Bocking, Essex, clothier, made his will on 19 December 1616, proved 28 January 1618-19. He leaves his house to his eldest son Matthew and names his son John and daughters Jane, Elizabeth, Mary, Amy and Joan. (2) John Hawkins of Braintree made his will on 3 September 1633. He names his widowed mother Mary, and leaves forty shillings to his sister Whipple. Joseph Loomis, called a friend and neighbor, was one of the witnesses. Loomis went to New England five years later.",
+   "type": "Published abstracts of wills",
+   "citation": "Henry F. Waters, Genealogical Gleanings in England, vol. 1, pages 465 to 467: https://archive.org/details/genealogicalglea01wate . Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Waters says these wills undoubtedly relate to the Whipples of Ipswich, Massachusetts. The 1633 will says only 'my sister Whipple', so it could mean the wife of Matthew or of his brother John; Ann's place in this Hawkins family is probable.",
+   "personRefs": [
+    "matthew-whipple-elder",
+    "matthew-whipple",
+    "ann-hawkins-whipple",
+    "john-hawkins-braintree",
+    "mary-hawkins-braintree",
+    "joseph-loomis"
+   ],
+   "url": null,
+   "num": 500
+  },
+  "S501": {
+   "person": "Bernard Capen, shoemaker of Dorchester, and his son James",
+   "relatedPerson": "Bernard Capen; Joan Purchase; Oliver Purchase",
+   "clue": "James Capen of Holborn, a scrivener, declared his will by word of mouth on 3 September 1628. It names his mother Joan, wife of Barnard Capen of Dorchester in Dorset, shoemaker, and four unmarried sisters. An old Capen family record says Barnard married Joan, daughter of Oliver Purchase, in Whitsun week 1596. His gravestone says he died on 8 November 1638 aged 76, and Joan on 26 March 1653 aged 75.",
+   "type": "Published abstract of a will, with a family record and gravestone",
+   "citation": "Henry F. Waters, Genealogical Gleanings in England, vol. 2, pages 1068 and 1069: https://archive.org/details/genealogicalglea02wate . Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The stone is a renewed copy; a fragment of the original survived.",
+   "personRefs": [
+    "bernard-capen",
+    "joan-purchase-capen",
+    "oliver-purchase"
+   ],
+   "url": null,
+   "num": 501
+  },
+  "S502": {
+   "person": "Nathaniel Sparhawk of Cambridge: two different sets of parents in print",
+   "relatedPerson": "Nathaniel Sparhawk",
+   "clue": "A Sparhawk genealogy says Nathaniel was born at Dedham, Essex, to Lewis and Elizabeth (Bayning) Sparhawk. Online family trees name Samuel Sparhawk of Dedham as his father. The genealogy gives no record for its statement.",
+   "type": "Published genealogy, compared with online trees",
+   "citation": "Materials for a Genealogy of the Sparhawk Family in New England (1892), page 3: https://archive.org/details/materialsforgene00howa . Read 2027-01-01.",
+   "date": "2027-01-01",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The Dedham baptism register for about 1598 would settle it. No parents are added until then.",
+   "personRefs": [
+    "nathaniel-sparhawk"
+   ],
+   "url": null,
+   "num": 502
   }
  },
  "businesses": {
@@ -53756,11 +53954,14 @@
   "131": {
    "number": 131,
    "date": "2027-01-01",
-   "title": "Fathers left behind in England",
+   "title": "The families left behind in England",
    "sourceRefs": [
     "S497",
     "S498",
-    "S499"
+    "S499",
+    "S500",
+    "S501",
+    "S502"
    ],
    "personRefs": [
     "joseph-loomis",
@@ -53778,9 +53979,16 @@
     "john-putnam-1580",
     "priscilla-putnam",
     "nicholas-putnam",
-    "margaret-goodspeed-putnam"
+    "margaret-goodspeed-putnam",
+    "matthew-whipple",
+    "matthew-whipple-elder",
+    "ann-hawkins-whipple",
+    "john-hawkins-braintree",
+    "mary-hawkins-braintree",
+    "bernard-capen",
+    "nathaniel-sparhawk"
    ],
-   "summary": "Three New England settlers now have parents. Joseph Loomis was the son and executor of a Braintree tailor who signed his will with a mark in 1619 (S497). Samuel Kellogg's father, a weaver in the same town, left five pounds to his son 'in new England' in 1671 (S498). Lt. Thomas Putnam was baptized at Aston Abbotts in 1615, and came to Salem with his parents, John and Priscilla (S499)."
+   "summary": "Four New England settlers now have parents, three of them by way of their fathers' wills. Joseph Loomis was the son and executor of a Braintree tailor who signed his will with a mark in 1619 (S497). Samuel Kellogg's father, a weaver in the same town, left five pounds to his son 'in new England' in 1671 (S498). Lt. Thomas Putnam was baptized at Aston Abbotts in 1615, and came to Salem with his parents, John and Priscilla (S499). Matthew Whipple's father made cloth at Bocking, next to Braintree (S500). Some of these families knew each other before they sailed: Joseph Loomis witnessed a will for the Whipples' in-laws in 1633. Bernard Capen turns out to have been a shoemaker (S501). Two sets of parents are claimed for Nathaniel Sparhawk, so neither is added (S502)."
   }
  }
 }
