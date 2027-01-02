@@ -23558,8 +23558,8 @@
    "linkNotes": [
     {
      "parent": "edmund-sherman-dedham + ann-pellatte-sherman",
-     "rule": "Father: register, his will and Mary Lewis's will (confirmed). Mother's maiden name: probable",
-     "from": "S511, S513",
+     "rule": "Father and mother: register, wills of her grandfather and father",
+     "from": "S511, S513, S515",
      "added": "2027-01-02"
     }
    ]
@@ -42392,6 +42392,10 @@
     [
      "Brothers (S513, S512)",
      "Henry Sherman, and a doctor, called 'my uncle Sherman, doctor departed' by Ann."
+    ],
+    [
+     "Buried (S515)",
+     "22 December 1600, at Dedham."
     ]
    ],
    "confirm": null,
@@ -42400,13 +42404,22 @@
    "partRefs": [
     133
    ],
-   "parents": [],
+   "parents": [
+    "henry-sherman-dedham"
+   ],
    "sameAs": null,
    "spouses": [
     "ann-pellatte-sherman"
    ],
    "summary": "Edmund Sherman was a clothier of Dedham who left a house for a schoolmaster to the town's grammar school.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "henry-sherman-dedham",
+     "rule": "Named as son in his father's will",
+     "from": "S515",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "ann-pellatte-sherman": {
    "id": "ann-pellatte-sherman",
@@ -42416,16 +42429,16 @@
    "name": "Ann (Pellatte) Sherman",
    "branch": "other",
    "relation": "Ann Sherman Angier's mother",
-   "note": "m. 25 Apr 1570, Dedham, England · d. before Sep 1584",
-   "prob": true,
+   "note": "m. 25 Apr 1570, Dedham, England · buried 8 Jun 1584",
+   "prob": false,
    "facts": [
     [
      "Married (S511)",
      "Edmund Sharman and Ann Pellatte, 25 April 1570."
     ],
     [
-     "Why probably (S511, S513)",
-     "The baptism of 1581 gives the mother only as Anne. She was Edmund's first wife, and this is the first marriage found for him."
+     "Died (S515)",
+     "Buried at Dedham on 8 June 1584. Edmund married again that September, so the daughter baptized in 1581 was hers."
     ]
    ],
    "confirm": null,
@@ -42439,7 +42452,7 @@
    "spouses": [
     "edmund-sherman-dedham"
    ],
-   "summary": "Ann Pellatte was probably Edmund Sherman's first wife.",
+   "summary": "Ann Pellatte was Edmund Sherman's first wife and Ann Sherman's mother.",
    "linkNotes": []
   },
   "samuel-sparhawk-dedham": {
@@ -42468,6 +42481,38 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Samuel Sparhawk lived at Dedham in Essex.",
+   "linkNotes": []
+  },
+  "henry-sherman-dedham": {
+   "id": "henry-sherman-dedham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Henry Sherman",
+   "branch": "other",
+   "relation": "Edmund Sherman's father",
+   "note": "clothier of Dedham and Colchester, England · will proved 25 Jul 1590",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S515)",
+     "He gave twenty pounds as a lasting stock for the poor of Dedham, and left money to his grandchildren, Anne among them."
+    ],
+    [
+     "Earlier Shermans: not shown (S515)",
+     "A 1920 genealogy traces him to Yaxley in Suffolk but says there is no absolute proof."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    133
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Henry Sherman was a clothier who moved from Dedham to Colchester and left a gift to Dedham's poor.",
    "linkNotes": []
   }
  },
@@ -52002,6 +52047,25 @@
    ],
    "url": null,
    "num": 514
+  },
+  "S515": {
+   "person": "Henry Sherman's will of 1590: Edmund's father, and Ann among his grandchildren",
+   "relatedPerson": "Henry Sherman; Edmund Sherman; Ann (Sherman) Angier; Ann (Pellatte) Sherman",
+   "clue": "(1) Henry Shearman the elder of Colchester, formerly of Dedham, will of 20 January 1589/90, proved 25 July 1590: 'to Edmunde Shearman my sonne tenne pounde', and forty shillings each to 'Richarde Shearman Bezaliell Shearman Anne and Sara Shearman the children of my sonne Edmonde Shearman'. He also names sons Henry and Robert and daughter Judith. (2) The same book, citing the Dedham register: Edmund married Anne Pellatte on 25 April 1570; she was buried on 8 June 1584; he married Anne Clere on 11 September 1584 and was buried on 22 December 1600.",
+   "type": "Will printed in full in a published genealogy, with register entries",
+   "citation": "Thomas Townsend Sherman, Sherman Genealogy (New York, 1920), pages 53 to 57 (the will, P.C.C. Drury 51) and 82 to 83 (Edmund): https://archive.org/details/shermangenealogy00sher . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The book says Henry was 'undoubtedly' a son of Thomas Sherman of Yaxley, Suffolk, but that no absolute proof has been found, so the line stops at Henry here. It gives Henry's first wife as Agnes, probably Agnes Butter; no record read calls her Edmund's mother, so she is not added. The register entries are as the book quotes them.",
+   "personRefs": [
+    "henry-sherman-dedham",
+    "edmund-sherman-dedham",
+    "ann-sherman-angier",
+    "ann-pellatte-sherman"
+   ],
+   "url": null,
+   "num": 515
   }
  },
  "businesses": {
@@ -55058,7 +55122,8 @@
     "S511",
     "S512",
     "S513",
-    "S514"
+    "S514",
+    "S515"
    ],
    "personRefs": [
     "william-angier-dedham",
@@ -55069,9 +55134,10 @@
     "john-angier-dedham",
     "ann-sherman-angier",
     "mary-angier-sparhawk",
-    "nathaniel-sparhawk"
+    "nathaniel-sparhawk",
+    "henry-sherman-dedham"
    ],
-   "summary": "Three families behind Esther Sparhawk go back a generation in the printed wills and parish register of Dedham. Mary Angier's parents are now confirmed by their own wills (S512). Her father John was the son of William Angier, a clothier, and his wife Anne (S511, S512). Her mother Ann was the eldest daughter of Edmund Sherman (S513), probably by his first wife, Ann Pellatte. Deacon Nathaniel Sparhawk was probably the son of Samuel Sparhawk of Dedham, not of Lewis Sparhawk as one book said (S511, S514)."
+   "summary": "Three families behind Esther Sparhawk go back a generation in the printed wills and parish register of Dedham. Mary Angier's parents are now confirmed by their own wills (S512). Her father John was the son of William Angier, a clothier, and his wife Anne (S511, S512). Her mother Ann was the eldest daughter of Edmund Sherman (S513), by his first wife, Ann Pellatte, and Edmund was the son of Henry Sherman, whose 1590 will names Ann as a grandchild (S515). Deacon Nathaniel Sparhawk was probably the son of Samuel Sparhawk of Dedham, not of Lewis Sparhawk as one book said (S511, S514)."
   }
  }
 }
