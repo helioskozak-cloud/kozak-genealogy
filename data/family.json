@@ -36211,14 +36211,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    141
+   ],
+   "parents": [
+    "robert-wingfield-elder",
+    "margery-quarles-wingfield"
+   ],
    "sameAs": null,
    "spouses": [
     "elizabeth-cecil-wingfield"
    ],
    "summary": "Robert Wingfield of Upton sat in Parliament.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "robert-wingfield-elder + margery-quarles-wingfield",
+     "rule": "Shown as their son in a heralds' pedigree",
+     "from": "S524",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "elizabeth-cecil-wingfield": {
    "id": "elizabeth-cecil-wingfield",
@@ -43048,6 +43060,128 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Sarah Carthrick was left to raise John and Mildred.",
+   "linkNotes": []
+  },
+  "robert-wingfield-elder": {
+   "id": "robert-wingfield-elder",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Robert Wingfield the elder",
+   "branch": "hort",
+   "relation": "Robert Wingfield's probable father",
+   "note": "of Upton, Northamptonshire, England",
+   "prob": true,
+   "facts": [
+    [
+     "Pedigree (S524)",
+     "Son of Sir Henry Wingfield; married Margery Quarles. Their children in the pedigree are Robert, John and Elizabeth."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    141
+   ],
+   "parents": [
+    "henry-wingfield-orford",
+    "elizabeth-rookes-wingfield"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Robert Wingfield the elder was of Upton, and was the son of a Suffolk knight.",
+   "linkNotes": [
+    {
+     "parent": "henry-wingfield-orford + elizabeth-rookes-wingfield",
+     "rule": "Shown as their son in a heralds' pedigree",
+     "from": "S524",
+     "added": "2027-01-02"
+    }
+   ]
+  },
+  "margery-quarles-wingfield": {
+   "id": "margery-quarles-wingfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margery (Quarles) Wingfield",
+   "branch": "hort",
+   "relation": "Robert Wingfield's probable mother",
+   "note": "of Norfolk and Upton, England",
+   "prob": true,
+   "facts": [
+    [
+     "Pedigree (S524)",
+     "Daughter of George Quarles of Norfolk."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    141
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Margery Quarles married Robert Wingfield of Upton.",
+   "linkNotes": []
+  },
+  "henry-wingfield-orford": {
+   "id": "henry-wingfield-orford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sir Henry Wingfield",
+   "branch": "hort",
+   "relation": "Robert Wingfield the elder's probable father",
+   "note": "of Orford, Suffolk, England",
+   "prob": true,
+   "facts": [
+    [
+     "Pedigree (S524)",
+     "A seventh son, called a knight of Rhodes in the pedigree; married Elizabeth Rookes."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    141
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Sir Henry Wingfield of Orford heads the Upton pedigree.",
+   "linkNotes": []
+  },
+  "elizabeth-rookes-wingfield": {
+   "id": "elizabeth-rookes-wingfield",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Elizabeth (Rookes) Wingfield",
+   "branch": "hort",
+   "relation": "Robert Wingfield the elder's probable mother",
+   "note": "of Suffolk, England",
+   "prob": true,
+   "facts": [
+    [
+     "Pedigree (S524)",
+     "Daughter of Robert Rookes."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    141
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Elizabeth Rookes married Sir Henry Wingfield.",
    "linkNotes": []
   }
  },
@@ -52744,6 +52878,26 @@
    ],
    "url": null,
    "num": 523
+  },
+  "S524": {
+   "person": "The heralds' pedigree of Wingfield of Upton",
+   "relatedPerson": "Robert Wingfield of Upton; Robert Wingfield the elder; Margery (Quarles) Wingfield; Sir Henry Wingfield; Elizabeth (Rookes) Wingfield",
+   "clue": "The pedigree runs: Sir Henry Wingfield of Orford, Suffolk, and Elizabeth, daughter of Robert Rookes; their son Robert Wingfield of Upton and Margery, daughter of George Quarles of Norfolk; their eldest son Robert Wingfield of Upton and Elizabeth, daughter of Richard Cecil of Burghley; and among that couple's children 'Dorathey, ux. Adam Cleypoole'.",
+   "type": "Heralds' visitation pedigree, as printed",
+   "citation": "The Visitations of Northamptonshire made in 1564 and 1618-19 (1887), appendix, page 204: https://archive.org/details/visitationsofnor00harvrich . Page image read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "A pedigree given to the heralds is family testimony written down later, not a register or will, so the generations added from it are marked probable.",
+   "personRefs": [
+    "robert-wingfield-upton",
+    "robert-wingfield-elder",
+    "margery-quarles-wingfield",
+    "henry-wingfield-orford",
+    "elizabeth-rookes-wingfield"
+   ],
+   "url": null,
+   "num": 524
   }
  },
  "businesses": {
@@ -55917,6 +56071,22 @@
     "mildred-carthrick-brigden"
    ],
    "summary": "Michael Carthrick's will and a 1659 court order name Mildred, later Brigden's wife, as his daughter (S523)."
+  },
+  "141": {
+   "number": 141,
+   "date": "2027-01-02",
+   "title": "The Wingfields behind Dorothy Claypoole",
+   "sourceRefs": [
+    "S524"
+   ],
+   "personRefs": [
+    "robert-wingfield-upton",
+    "robert-wingfield-elder",
+    "margery-quarles-wingfield",
+    "henry-wingfield-orford",
+    "elizabeth-rookes-wingfield"
+   ],
+   "summary": "A heralds' pedigree carries the Upton Wingfields two generations above Dorothy's father, to Sir Henry Wingfield of Orford (S524)."
   }
  }
 }
