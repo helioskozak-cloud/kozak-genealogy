@@ -30344,14 +30344,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    142
+   ],
+   "parents": [
+    "sherebiah-butt",
+    "silence-rigby-butt"
+   ],
    "sameAs": null,
    "spouses": [
     "james-swift-1696"
    ],
    "summary": "Silence Butt married James Swift in 1718 and had ten children at Dorchester.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "sherebiah-butt + silence-rigby-butt",
+     "rule": "Birth record names both parents",
+     "from": "S525",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "james-swift-1719": {
    "id": "james-swift-1719",
@@ -43183,6 +43195,66 @@
    "spouses": [],
    "summary": "Elizabeth Rookes married Sir Henry Wingfield.",
    "linkNotes": []
+  },
+  "sherebiah-butt": {
+   "id": "sherebiah-butt",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sherebiah Butt",
+   "branch": "other",
+   "relation": "Silence (Butt) Swift's father",
+   "note": "of Dorchester, Massachusetts · d. 30 Dec 1733",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S525)",
+     "Silence Rigby, on 19 November."
+    ],
+    [
+     "Died (S525)",
+     "30 December 1733, in the same town record."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    142
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Sherebiah Butt lived at Dorchester and married Silence Rigby.",
+   "linkNotes": []
+  },
+  "silence-rigby-butt": {
+   "id": "silence-rigby-butt",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Silence (Rigby) Butt",
+   "branch": "other",
+   "relation": "Silence (Butt) Swift's mother",
+   "note": "of Dorchester, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S525)",
+     "Sherebiah Butt, on 19 November, by the Rev. John Danforth."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    142
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Silence Rigby married Sherebiah Butt and gave her daughter her own name.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -52898,6 +52970,24 @@
    ],
    "url": null,
    "num": 524
+  },
+  "S525": {
+   "person": "Dorchester birth record of Silence Butt",
+   "relatedPerson": "Silence (Butt) Swift; Sherebiah Butt; Silence (Rigby) Butt",
+   "clue": "'Silence Butt the Daughter of Sheribia Butt and Silence his wife was Born Febru the ( ) 1702' (the day is blank; page 46). The same book records that 'Sherebiah Butt was married to Silence Rigby y 19 of novembr, by y reverent mr John Danforth' (page 102, among the marriages that follow the year heading 1697).",
+   "type": "Town birth and marriage records, as printed",
+   "citation": "Dorchester births, marriages and deaths to the end of 1825 (Record Commissioners of Boston, twenty-first report), pages 46 and 102: https://archive.org/details/reportofrecordco21bost . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "",
+   "personRefs": [
+    "silence-butt-swift",
+    "sherebiah-butt",
+    "silence-rigby-butt"
+   ],
+   "url": null,
+   "num": 525
   }
  },
  "businesses": {
@@ -56087,6 +56177,20 @@
     "elizabeth-rookes-wingfield"
    ],
    "summary": "A heralds' pedigree carries the Upton Wingfields two generations above Dorothy's father, to Sir Henry Wingfield of Orford (S524)."
+  },
+  "142": {
+   "number": 142,
+   "date": "2027-01-02",
+   "title": "Silence Butt's birth at Dorchester",
+   "sourceRefs": [
+    "S525"
+   ],
+   "personRefs": [
+    "silence-butt-swift",
+    "sherebiah-butt",
+    "silence-rigby-butt"
+   ],
+   "summary": "The Dorchester town book records Silence Butt's birth in February 1702 to Sherebiah Butt and his wife Silence (S525)."
   }
  }
 }
