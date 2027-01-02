@@ -39911,14 +39911,25 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    139
+   ],
+   "parents": [
+    "richard-sears-yarmouth"
+   ],
    "sameAs": null,
    "spouses": [
     "anna-bursell-sears"
    ],
    "summary": "Silas Sears's first name came down through the Cooke and Cook families.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "richard-sears-yarmouth",
+     "rule": "Named as son in his father's will",
+     "from": "S522",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "anna-bursell-sears": {
    "id": "anna-bursell-sears",
@@ -42929,6 +42940,42 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Ann Bell was Deborah's mother. Her maiden name is not in the record.",
+   "linkNotes": []
+  },
+  "richard-sears-yarmouth": {
+   "id": "richard-sears-yarmouth",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Sears",
+   "branch": "other",
+   "relation": "Silas Sears's father",
+   "note": "of Yarmouth, Massachusetts · buried 26 Aug 1676",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S522)",
+     "1667: land on the neck and half of Robins to Silas; the rest of his land to Paul."
+    ],
+    [
+     "Spelling (S522)",
+     "He wrote his name Sares and signed with his initials as a mark."
+    ],
+    [
+     "Buried (S522)",
+     "26 August 1676, by the same book."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    139
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Richard Sears settled at Yarmouth on Cape Cod and left land to his sons Paul and Silas.",
    "linkNotes": []
   }
  },
@@ -52590,6 +52637,23 @@
    ],
    "url": null,
    "num": 521
+  },
+  "S522": {
+   "person": "The will of Richard Sares of Yarmouth, 1667",
+   "relatedPerson": "Richard Sears; Silas Sears",
+   "clue": "Will dated 10th day of the third month 1667, witnessed to in 1676: 'Silas Sares, my younger son, shall have all my land' on the neck where his house stands; he also names elder son Paul, a daughter, Deborah Padduck, and his wife Dorothy as executrix.",
+   "type": "Will printed in full",
+   "citation": "The Descendants of Richard Sares (Sears) of Yarmouth, Mass., 1638-1888 (1890), pages 36 to 38: https://archive.org/details/SearsGenealogy . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The will does not say whether Dorothy was Silas's mother, and the book itself discusses whether she was a second wife, so she is not added.",
+   "personRefs": [
+    "richard-sears-yarmouth",
+    "silas-sears-yarmouth"
+   ],
+   "url": null,
+   "num": 522
   }
  },
  "businesses": {
@@ -55736,6 +55800,19 @@
     "ann-bell-boston"
    ],
    "summary": "The Boston town record of 1650 names Thomas and Ann Bell as the parents of Deborah (S521)."
+  },
+  "139": {
+   "number": 139,
+   "date": "2027-01-02",
+   "title": "Silas Sears in his father's will",
+   "sourceRefs": [
+    "S522"
+   ],
+   "personRefs": [
+    "richard-sears-yarmouth",
+    "silas-sears-yarmouth"
+   ],
+   "summary": "Richard Sares of Yarmouth named Silas as his younger son in his 1667 will (S522)."
   }
  }
 }
