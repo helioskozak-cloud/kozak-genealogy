@@ -30730,14 +30730,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    140
+   ],
+   "parents": [
+    "michael-carthrick",
+    "sarah-carthrick"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-brigden-2"
    ],
    "summary": "Mildred Carthrick Brigden lived to 96 and died at Charlestown in 1726.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "michael-carthrick + sarah-carthrick",
+     "rule": "Father's will names her and her mother",
+     "from": "S523",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "michael-brigden-1664": {
    "id": "michael-brigden-1664",
@@ -42977,6 +42989,66 @@
    "spouses": [],
    "summary": "Richard Sears settled at Yarmouth on Cape Cod and left land to his sons Paul and Silas.",
    "linkNotes": []
+  },
+  "michael-carthrick": {
+   "id": "michael-carthrick",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Michael Carthrick",
+   "branch": "other",
+   "relation": "Mildred (Carthrick) Brigden's father",
+   "note": "carpenter, Ipswich, Massachusetts · will 1646, proved 1647",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S523)",
+     "He left his house and lands to his son John and ten pounds to Mildred, and asked that John be kept at school."
+    ],
+    [
+     "Trade (S523)",
+     "Carpenter; his inventory lists planes, chisels, saws and augers."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    140
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Michael Carthrick was a carpenter at Ipswich who died while his children were small.",
+   "linkNotes": []
+  },
+  "sarah-carthrick": {
+   "id": "sarah-carthrick",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sarah Carthrick",
+   "branch": "other",
+   "relation": "Mildred (Carthrick) Brigden's mother",
+   "note": "of Ipswich, Massachusetts · widowed by 1647",
+   "prob": false,
+   "facts": [
+    [
+     "Executrix (S523)",
+     "Her husband made her sole executrix."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    140
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Sarah Carthrick was left to raise John and Mildred.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -52654,6 +52726,24 @@
    ],
    "url": null,
    "num": 522
+  },
+  "S523": {
+   "person": "The will of Michael Carthrick of Ipswich and the 1659 court order",
+   "relatedPerson": "Michael Carthrick; Sarah Carthrick; Mildred (Carthrick) Brigden",
+   "clue": "Will dated 18th of the eleventh month 1646, proved 1647: 'my two childen John & Mildred shalbe brought vp by my wife', Mildred to marry 'with the consent of the overseers & her mother', and 'Sarah my loving wife sole executrix'. On 28 May 1659 the court ordered 'that Mildred, the only daughter of Michael Carthrick, and sister and heir to John', should have his estate, on Thomas Brigden's petition in her right.",
+   "type": "Will, inventory and court order, printed in full",
+   "citation": "The Probate Records of Essex County, Massachusetts, volume 1 (1916), pages 62 to 64: https://archive.org/details/cu31924092202815 . Read 2027-01-02; page 64 compared with its image.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "",
+   "personRefs": [
+    "michael-carthrick",
+    "sarah-carthrick",
+    "mildred-carthrick-brigden"
+   ],
+   "url": null,
+   "num": 523
   }
  },
  "businesses": {
@@ -55813,6 +55903,20 @@
     "silas-sears-yarmouth"
    ],
    "summary": "Richard Sares of Yarmouth named Silas as his younger son in his 1667 will (S522)."
+  },
+  "140": {
+   "number": 140,
+   "date": "2027-01-02",
+   "title": "A carpenter's daughter at Ipswich",
+   "sourceRefs": [
+    "S523"
+   ],
+   "personRefs": [
+    "michael-carthrick",
+    "sarah-carthrick",
+    "mildred-carthrick-brigden"
+   ],
+   "summary": "Michael Carthrick's will and a 1659 court order name Mildred, later Brigden's wife, as his daughter (S523)."
   }
  }
 }
