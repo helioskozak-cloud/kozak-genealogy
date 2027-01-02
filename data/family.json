@@ -39439,14 +39439,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    138
+   ],
+   "parents": [
+    "thomas-bell-boston",
+    "ann-bell-boston"
+   ],
    "sameAs": null,
    "spouses": [
     "henry-elliot-stonington"
    ],
    "summary": "Deborah Bell was born in Boston and married Henry Elliot.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-bell-boston + ann-bell-boston",
+     "rule": "Birth record names both parents",
+     "from": "S521",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "william-bentley-1630": {
    "id": "william-bentley-1630",
@@ -42861,6 +42873,62 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Isaac Browne was a Newbury father; his daughter Rebecca married John Badger.",
+   "linkNotes": []
+  },
+  "thomas-bell-boston": {
+   "id": "thomas-bell-boston",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Bell",
+   "branch": "other",
+   "relation": "Deborah (Bell) Elliot's father",
+   "note": "of Boston, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Daughter's birth (S521)",
+     "Deborah, 29 November 1650."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    138
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Bell was living in Boston when his daughter Deborah was born in 1650.",
+   "linkNotes": []
+  },
+  "ann-bell-boston": {
+   "id": "ann-bell-boston",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann Bell",
+   "branch": "other",
+   "relation": "Deborah (Bell) Elliot's mother",
+   "note": "of Boston, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Daughter's birth (S521)",
+     "Deborah, 29 November 1650."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    138
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Ann Bell was Deborah's mother. Her maiden name is not in the record.",
    "linkNotes": []
   }
  },
@@ -52504,6 +52572,24 @@
    ],
    "url": null,
    "num": 520
+  },
+  "S521": {
+   "person": "Boston birth of Deborah Bell, 1650",
+   "relatedPerson": "Deborah (Bell) Elliot; Thomas Bell; Ann Bell",
+   "clue": "Under the year 1650, among the town's entries: 'Deborah of Thomas & Ann Bell born 29th Nov.'",
+   "type": "Town birth record, as printed",
+   "citation": "Boston births, baptisms, marriages and deaths, 1630-1699 (Record Commissioners, ninth report), page 31: https://archive.org/details/bostonbirthsbapt00bost . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The date matches the birth already shown for Deborah.",
+   "personRefs": [
+    "deborah-bell-elliot",
+    "thomas-bell-boston",
+    "ann-bell-boston"
+   ],
+   "url": null,
+   "num": 521
   }
  },
  "businesses": {
@@ -55636,6 +55722,20 @@
     "isaac-browne-newbury"
    ],
    "summary": "The printed Newbury births give John Badger's father John, that John's father Giles, and Rebecca Browne's father Isaac (S520)."
+  },
+  "138": {
+   "number": 138,
+   "date": "2027-01-02",
+   "title": "Deborah Bell's parents in the Boston book",
+   "sourceRefs": [
+    "S521"
+   ],
+   "personRefs": [
+    "deborah-bell-elliot",
+    "thomas-bell-boston",
+    "ann-bell-boston"
+   ],
+   "summary": "The Boston town record of 1650 names Thomas and Ann Bell as the parents of Deborah (S521)."
   }
  }
 }
