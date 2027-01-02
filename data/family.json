@@ -13471,6 +13471,10 @@
     [
      "Born, in the Färlöv birth book (S489)",
      "A Sven born 21 May 1860 to Sven Bengtsson and Anna Jönsdotter at Karlstorp is in the birth book. That this is Swen Bernard is still probable."
+    ],
+    [
+     "Leaving Sweden: not found (S510)",
+     "No Sven born in 1860 was seen in the Färlöv moving-out pages read for 1879 to 1882."
     ]
    ],
    "confirm": null,
@@ -13479,7 +13483,8 @@
    "partRefs": [
     74,
     84,
-    130
+    130,
+    132
    ],
    "parents": [
     "sven-bengtsson-farlov",
@@ -40288,16 +40293,16 @@
      "Carl Victor (1864), Gustaf Hjalmar (1865) and Carl Julius (1870)."
     ],
     [
-     "Own birth entry: not yet reached (S491)",
-     "Not in the national index; the older parish book could not be opened."
-    ],
-    [
      "Married (S494)",
      "9 August 1862 at Harlösa, to Maria Nöjman, while a journeyman shoemaker at Hunneberga."
     ],
     [
      "An infant son (S495)",
      "Olof died at Harlösa on 9 December 1862, aged five weeks."
+    ],
+    [
+     "Baptized (S508)",
+     "18 December 1835 at Harlösa, son of a fiddler at no. 11 Hunneberga."
     ]
    ],
    "confirm": null,
@@ -40305,15 +40310,26 @@
    "childGroupInfo": null,
    "partRefs": [
     129,
-    130
+    130,
+    132
    ],
-   "parents": [],
+   "parents": [
+    "o-olsson-hunneberga",
+    "sissa-henriksdotter"
+   ],
    "sameAs": null,
    "spouses": [
     "maria-nojman-olsson"
    ],
-   "summary": "Hans Peter Olsson moved his family from the villages of southern Sweden into the city of Lund.",
-   "linkNotes": []
+   "summary": "Hans Peter Olsson, a village fiddler's son, became a shoemaker and moved his family from the villages of southern Sweden into the city of Lund.",
+   "linkNotes": [
+    {
+     "parent": "o-olsson-hunneberga + sissa-henriksdotter",
+     "rule": "named as parents in the 1835 Harlösa baptism entry",
+     "from": "S508",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "maria-nojman-olsson": {
    "id": "maria-nojman-olsson",
@@ -40335,16 +40351,20 @@
      "Carl Victor (1864), Gustaf Hjalmar (1865) and Carl Julius (1870)."
     ],
     [
-     "Own birth entry: not yet reached (S491)",
-     "Not in the national index; the older parish book could not be opened."
-    ],
-    [
      "Married (S494)",
      "9 August 1862 at Harlösa, to Hans Peter Olsson. Her father was the farm bailiff Olaus Nöjman."
     ],
     [
      "An infant son (S495)",
      "Olof died at Harlösa on 9 December 1862, aged five weeks."
+    ],
+    [
+     "Childhood home (S506)",
+     "Listed with her parents, Olaus Nöjman and Kerstina Svensdotter, in the Harlösa household books from 1838."
+    ],
+    [
+     "Birth entry not found (S510)",
+     "No entry was seen in the Harlösa birth book around 1 March 1834."
     ]
    ],
    "confirm": null,
@@ -40352,10 +40372,12 @@
    "childGroupInfo": null,
    "partRefs": [
     129,
-    130
+    130,
+    132
    ],
    "parents": [
-    "olaus-nojman"
+    "olaus-nojman",
+    "kerstina-svensdotter"
    ],
    "sameAs": null,
    "spouses": [
@@ -40368,6 +40390,12 @@
      "rule": "named as the bride's father in the 1862 Harlösa marriage book",
      "from": "S494",
      "added": "2026-12-31"
+    },
+    {
+     "parent": "kerstina-svensdotter",
+     "rule": "listed as daughter in the 1838-45 and 1855-60 Harlösa household books",
+     "from": "S506",
+     "added": "2027-01-01"
     }
    ]
   },
@@ -41075,13 +41103,18 @@
     [
      "Children (S489)",
      "The Färlöv index lists ten births to this pair of names, 1837 to 1860."
+    ],
+    [
+     "Birth entry not found (S510)",
+     "No Sven is entered at Färlöv in December 1810."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    130
+    130,
+    132
    ],
    "parents": [],
    "sameAs": null,
@@ -41099,7 +41132,7 @@
    "name": "Anna Jönsdotter",
    "branch": "hort",
    "relation": "Swen Bernard's mother",
-   "note": "b. 20 Sep 1815, Förslöv, Sweden · d. 2 Feb 1885, Färlöv, Sweden",
+   "note": "b. 20 or 30 Sep 1815, probably Färlöv, Sweden · d. 2 Feb 1885, Färlöv, Sweden",
    "prob": true,
    "facts": [
     [
@@ -41109,21 +41142,36 @@
     [
      "Children (S489)",
      "The Färlöv index lists ten births to this pair of names, 1837 to 1860."
+    ],
+    [
+     "Probable baptism (S509)",
+     "An Anna was born to Jöns Pehrsson and Bengta at Roalöv in Färlöv on 30 September 1815. Förslöv, named in the index, has no matching Anna."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    130
+    130,
+    132
    ],
-   "parents": [],
+   "parents": [
+    "jons-pehrsson-roalov",
+    "bengta-roalov"
+   ],
    "sameAs": null,
    "spouses": [
     "sven-bengtsson-farlov"
    ],
    "summary": "Anna Jönsdotter was 44 when Swen was born. She outlived her husband by five years.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "jons-pehrsson-roalov + bengta-roalov",
+     "rule": "same first name, father's name, hamlet and month; the day differs; probable",
+     "from": "S509",
+     "added": "2027-01-01"
+    }
+   ]
   },
   "olaus-nojman": {
    "id": "olaus-nojman",
@@ -41133,7 +41181,7 @@
    "name": "Olaus Nöjman",
    "branch": "hort",
    "relation": "Maria Nöjman's father",
-   "note": "b. about 7 May 1801 · d. 23 Feb 1866, Harlösa parish, Sweden",
+   "note": "b. 7 May 1801, Snårestad, Sweden · d. 23 Feb 1866, Trälsborg, Harlösa parish",
    "prob": false,
    "facts": [
     [
@@ -41145,19 +41193,30 @@
      "23 February 1866, aged 64, married and by then a former farm bailiff. Born about 7 May 1801, counted from the age."
     ],
     [
-     "His wife and birth: not yet found (S496)",
-     "No widow named Nöjman was seen in the Harlösa death book to 1894, and no birth about May 1801 in the Kvidinge book."
+     "Wife and children (S506)",
+     "Kerstina Svensdotter. The household books list at least eight children, born from 1830 to 1851."
+    ],
+    [
+     "Homes (S506)",
+     "Harlösa, then Viken, and from November 1863 Trälsborg, where he died."
+    ],
+    [
+     "Birthplace (S506, S510)",
+     "Born 7 May 1801 at Snårestad. The birth book there is missing those months, so his parents are not known."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    130
+    130,
+    132
    ],
    "parents": [],
    "sameAs": null,
-   "spouses": [],
+   "spouses": [
+    "kerstina-svensdotter"
+   ],
    "summary": "Olaus Nöjman was a farm bailiff in southern Sweden who gave his consent in person when his daughter Maria married a shoemaker in 1862.",
    "linkNotes": []
   },
@@ -41959,6 +42018,234 @@
      "added": "2027-01-01"
     }
    ]
+  },
+  "kerstina-svensdotter": {
+   "id": "kerstina-svensdotter",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Kerstina Svensdotter",
+   "branch": "hort",
+   "relation": "Maria Nöjman's mother",
+   "note": "b. 7 Jul 1805, Blentarp, Sweden · d. 14 Jun 1882, Trälsborg, Harlösa",
+   "prob": false,
+   "facts": [
+    [
+     "Family at Harlösa (S506)",
+     "Wife of the farm bailiff Olaus Nöjman. Their children in the books include Carl, Maria, Christina, Petronella, Nils, Johan and Olof."
+    ],
+    [
+     "Baptized (S507)",
+     "8 July 1805 at Blentarp, as Kiersti, from Brocka mill."
+    ],
+    [
+     "Last years (S506)",
+     "A widow from 1866, she lodged at Trälsborg and died there at 76."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    132
+   ],
+   "parents": [
+    "sven-brock-blentarp",
+    "malena-jonsdotter-blentarp"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "olaus-nojman"
+   ],
+   "summary": "Kerstina Svensdotter came from a mill at Blentarp and raised her family on the farms where her husband was bailiff. She outlived him by sixteen years.",
+   "linkNotes": [
+    {
+     "parent": "sven-brock-blentarp + malena-jonsdotter-blentarp",
+     "rule": "named as parents in the 1805 Blentarp baptism entry",
+     "from": "S507",
+     "added": "2027-01-01"
+    }
+   ]
+  },
+  "sven-brock-blentarp": {
+   "id": "sven-brock-blentarp",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sven Brock",
+   "branch": "hort",
+   "relation": "Kerstina Svensdotter's father",
+   "note": "of Brocka mill, Blentarp, Sweden, 1805",
+   "prob": false,
+   "facts": [
+    [
+     "At the mill (S507)",
+     "Living at Brocka mill when Kerstina was born in July 1805. His surname looks like the name of the mill."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    132
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "malena-jonsdotter-blentarp"
+   ],
+   "summary": "Sven Brock lived at a mill in the parish of Blentarp in 1805.",
+   "linkNotes": []
+  },
+  "malena-jonsdotter-blentarp": {
+   "id": "malena-jonsdotter-blentarp",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Malena Jönsdotter",
+   "branch": "hort",
+   "relation": "Kerstina Svensdotter's mother",
+   "note": "of Brocka mill, Blentarp, Sweden, 1805",
+   "prob": false,
+   "facts": [
+    [
+     "Daughter's baptism (S507)",
+     "Named as the mother of Kerstina, born 7 July 1805."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    132
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sven-brock-blentarp"
+   ],
+   "summary": "Malena Jönsdotter is known from her daughter's baptism in 1805.",
+   "linkNotes": []
+  },
+  "o-olsson-hunneberga": {
+   "id": "o-olsson-hunneberga",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "O. Olsson (first name not written out)",
+   "branch": "hort",
+   "relation": "Hans Peter Olsson's father",
+   "note": "of no. 11 Hunneberga, Harlösa parish, Sweden, 1835",
+   "prob": false,
+   "facts": [
+    [
+     "A fiddler (S508)",
+     "The 1835 birth book calls him 'spelman', a player of folk music, usually on the fiddle."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    132
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "sissa-henriksdotter"
+   ],
+   "summary": "Hans Peter's father was the village musician at Hunneberga. The church book gives only the initial O.",
+   "linkNotes": []
+  },
+  "sissa-henriksdotter": {
+   "id": "sissa-henriksdotter",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sissa Henriksdotter",
+   "branch": "hort",
+   "relation": "Hans Peter Olsson's mother",
+   "note": "of no. 11 Hunneberga, Harlösa parish, Sweden, 1835",
+   "prob": false,
+   "facts": [
+    [
+     "Son's baptism (S508)",
+     "Named as the mother of Hans Petter, born 16 December 1835."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    132
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "o-olsson-hunneberga"
+   ],
+   "summary": "Sissa Henriksdotter is known from her son's baptism in 1835.",
+   "linkNotes": []
+  },
+  "jons-pehrsson-roalov": {
+   "id": "jons-pehrsson-roalov",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jöns Pehrsson",
+   "branch": "hort",
+   "relation": "Anna Jönsdotter's probable father",
+   "note": "cottager at Roalöv, Färlöv parish, Sweden, 1815",
+   "prob": true,
+   "facts": [
+    [
+     "At Roalöv (S509)",
+     "A cottager (husman) there when a daughter Anna was born in September 1815."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    132
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "bengta-roalov"
+   ],
+   "summary": "Jöns Pehrsson was a cottager at Roalöv, the hamlet where Anna Jönsdotter later lived.",
+   "linkNotes": []
+  },
+  "bengta-roalov": {
+   "id": "bengta-roalov",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Bengta (surname not given)",
+   "branch": "hort",
+   "relation": "Anna Jönsdotter's probable mother",
+   "note": "b. about 1788 · of Roalöv, Färlöv parish, Sweden, 1815",
+   "prob": true,
+   "facts": [
+    [
+     "Daughter's baptism (S509)",
+     "Aged 27 when Anna was born in September 1815."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    132
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "jons-pehrsson-roalov"
+   ],
+   "summary": "Bengta is known from one line in the Färlöv birth book.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -51328,6 +51615,97 @@
    ],
    "url": null,
    "num": 505
+  },
+  "S506": {
+   "person": "Olaus Nöjman's household at Harlösa, 1838 to 1865: his wife Kerstina and their children",
+   "relatedPerson": "Olaus Nöjman; Kerstina Svensdotter; Maria (Nöjman) Olsson",
+   "clue": "(1) 1838-1845: the farm bailiff O. Nyman, born 7 May 1801 at Snårestad, his wife Kjersti Svensdotter, born 7 July 1805 at Blentarp, and their children, among them a daughter Maria, born 1 March 1834 at Harlösa. (2) 1855-1860, at Viken: Olaus Nöjman and Kerstina Svensdotter, with the same birth dates, and the children Christina (5 January 1840), Petronella (27 September 1842), Nils (19 March 1845), Johan (28 March 1848), Olof (21 August 1851) and Maria (1 March 1834). (3) 1861-1865: the family moved from Viken on 5 November 1862, and on 2 November 1863 to Trälsborg, where Olaus died on 23 February 1866. (4) 1882: the widow Kjerstina Svensdotter, a lodger at Trälsborg, died on 14 June aged 76 years, 11 months and 7 days. Counted back, that is 7 July 1805.",
+   "type": "Swedish church household books and death book (page images read)",
+   "citation": "Harlösa church archive, household books SE/LLA/13145/A I/14 (1838-1845), page 66: https://sok.riksarkivet.se/bildvisning/C0065735_00078 ; A I/17 (1855-1860), pages 87 and 173: https://sok.riksarkivet.se/bildvisning/C0065738_00095 and https://sok.riksarkivet.se/bildvisning/C0065738_00184 ; A I/18 (1861-1865), pages 44, 210 and 219: https://sok.riksarkivet.se/bildvisning/C0065739_00053 , https://sok.riksarkivet.se/bildvisning/C0065739_00221 and https://sok.riksarkivet.se/bildvisning/C0065739_00229 ; death book F I/1, 1882, page 132 (archive volume 00109367). Read 2027-01-01, free, no sign-in.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The daughter Maria has the birth date and parish already known for Gustave Ohlsson's mother (S466), and the father's name and office match her marriage entry (S494). The 1838 page spells the surname Nyman. It also lists a son born in 1830 at Hjularöd, whose crossed-out name is hard to read, and a Carl born in May 1837.",
+   "personRefs": [
+    "olaus-nojman",
+    "kerstina-svensdotter",
+    "maria-nojman-olsson"
+   ],
+   "url": null,
+   "num": 506
+  },
+  "S507": {
+   "person": "Kerstina Svensdotter's baptism at Blentarp, 1805",
+   "relatedPerson": "Kerstina Svensdotter; Sven Brock; Malena Jönsdotter",
+   "clue": "Kiersti was born on 7 July 1805 and baptized the next day, daughter of Sven Brock and Malena Jönsdotter at Brocka mill. Anna Larsdotter of Hylla carried her. The witnesses were Pehr Jönsson and Anders Pehrsson, both of Brocka mill.",
+   "type": "Swedish church birth book (page image read)",
+   "citation": "Blentarp church archive, birth and baptism book C I/3, page 381: https://sok.riksarkivet.se/bildvisning/C0064037_00212 . Read 2027-01-01, free, no sign-in.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The date and parish are the ones Harlösa gives for Olaus Nöjman's wife (S506), and Svensdotter means Sven's daughter. The surname could also be read Brocks; it looks like the name of the mill.",
+   "personRefs": [
+    "kerstina-svensdotter",
+    "sven-brock-blentarp",
+    "malena-jonsdotter-blentarp"
+   ],
+   "url": null,
+   "num": 507
+  },
+  "S508": {
+   "person": "Hans Peter Olsson's baptism at Harlösa, 1835: his father was a fiddler",
+   "relatedPerson": "Hans Peter Olsson; O. Olsson; Sissa Henriksdotter",
+   "clue": "Hans Petter was born on 16 December 1835 and baptized on 18 December, son of the 'spelman' (fiddler or folk musician) O. Olsson at no. 11 Hunneberga and his wife Sissa Henriksdotter.",
+   "type": "Swedish church birth book (page image read)",
+   "citation": "Harlösa church archive, birth and baptism book SE/LLA/13145/C I/2 (1791-1836), page 319: https://sok.riksarkivet.se/bildvisning/C0065750_00173 . Read 2027-01-01, free, no sign-in.",
+   "date": "2027-01-01",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The birth date and village match the household books (S466), and he was still at no. 11 Hunneberga when he married in 1862 (S494). The book gives only the initial of the father's first name.",
+   "personRefs": [
+    "hans-peter-olsson",
+    "o-olsson-hunneberga",
+    "sissa-henriksdotter"
+   ],
+   "url": null,
+   "num": 508
+  },
+  "S509": {
+   "person": "A probable baptism for Anna Jönsdotter at Färlöv, 1815",
+   "relatedPerson": "Anna Jönsdotter; Jöns Pehrsson; Bengta",
+   "clue": "An Anna was born on 30 September 1815 to the cottager Jöns Pehrsson at Roalöv and his wife Bengta, aged 27. The Förslöv birth book, for the parish the household index gives as Anna's birthplace, has no Anna born on or near 20 September 1815.",
+   "type": "Swedish church birth books (page images read)",
+   "citation": "Färlöv church archive, birth and baptism book SE/LLA/13101/C I/2, page 209: https://sok.riksarkivet.se/bildvisning/C0059561_00123 ; Förslöv church archive, birth and baptism book SE/LLA/13104/C I/2, pages 353 and 355: https://sok.riksarkivet.se/bildvisning/C0059596_00199 and https://sok.riksarkivet.se/bildvisning/C0059596_00200 . Read 2027-01-01, free, no sign-in.",
+   "date": "2027-01-01",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Anna later lived at Roalöv, and Jönsdotter means Jöns's daughter. Förslöv and Färlöv are easily confused in old handwriting. Against it: the household index says 20 September, not 30. Her marriage entry of 8 January 1837 or an early household page at Roalöv would settle it.",
+   "personRefs": [
+    "anna-jonsdotter-farlov",
+    "jons-pehrsson-roalov",
+    "bengta-roalov"
+   ],
+   "url": null,
+   "num": 509
+  },
+  "S510": {
+   "person": "Swedish entries looked for and not found",
+   "relatedPerson": "Olaus Nöjman; Maria (Nöjman) Olsson; Sven Bengtsson; Swen Bernard",
+   "clue": "(1) Olaus Nöjman, 7 May 1801: the Snårestad birth book has no regular entries before about September 1801, so his baptism is probably lost. Fjälkinge, where a Nejman family lived, has no birth in May 1801 and is ruled out. (2) Maria Nöjman, 1 March 1834: no entry was seen in the Harlösa birth book between 25 February and 4 March, though three household books give her that date. (3) Sven Bengtsson, 5 December 1810: no Sven is entered at Färlöv that December. (4) Swen Bernard: no Sven born in 1860 was seen leaving for America in the Färlöv moving-out pages read for 1879 to 1882. He may have left from another parish.",
+   "type": "Swedish church birth books and moving-out lists (page images read)",
+   "citation": "Snårestad C I/3 (volume C0069062); Fjälkinge C I/4, pages 10-11: https://sok.riksarkivet.se/bildvisning/C0059473_00013 ; Harlösa C I/2, page 303: https://sok.riksarkivet.se/bildvisning/C0065750_00165 ; Färlöv C I/2, page 183: https://sok.riksarkivet.se/bildvisning/C0059561_00107 ; Färlöv moving lists B/4, 1879-1882: https://sok.riksarkivet.se/bildvisning/C0059559_00108 to 00128, not every page . Read 2027-01-01, free, no sign-in.",
+   "date": "2027-01-01",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The moving lists were read at page size, so a faint entry could have been missed. Next: the Snårestad household books of 1802-1816 for Olaus's parents, and the Färlöv household book of 1876-1881 for Sven.",
+   "personRefs": [
+    "olaus-nojman",
+    "maria-nojman-olsson",
+    "sven-bengtsson-farlov",
+    "swen-bernard"
+   ],
+   "url": null,
+   "num": 510
   }
  },
  "businesses": {
@@ -54347,6 +54725,34 @@
     "ann-holyoke-putnam"
    ],
    "summary": "Several New England settlers now have parents, many of them by way of their fathers' wills. Joseph Loomis was the son and executor of a Braintree tailor who signed his will with a mark in 1619 (S497). Samuel Kellogg's father, a weaver in the same town, left five pounds to his son 'in new England' in 1671 (S498). Lt. Thomas Putnam was baptized at Aston Abbotts in 1615, and came to Salem with his parents, John and Priscilla (S499). Matthew Whipple's father made cloth at Bocking, next to Braintree (S500). Some of these families knew each other before they sailed: Joseph Loomis witnessed a will for the Whipples' in-laws in 1633. Bernard Capen turns out to have been a shoemaker (S501). Two sets of parents are claimed for Nathaniel Sparhawk, so neither is added (S502). Margaret Baret Huntington's father was probably a mayor of Norwich; a printed Huntington pedigree back to the 1400s is left out because a known forger supplied it (S503). Catherine Chapin's father, Deacon Samuel Chapin, is the man honored by the statue The Puritan in Springfield; her grandfather Henry Penny was a baker in Devon (S504). Ann Holyoke's father is left open, because the man usually named does not mention her in his will (S505)."
+  },
+  "132": {
+   "number": 132,
+   "date": "2027-01-01",
+   "title": "A fiddler at Hunneberga and a mill at Blentarp",
+   "sourceRefs": [
+    "S506",
+    "S507",
+    "S508",
+    "S509",
+    "S510"
+   ],
+   "personRefs": [
+    "olaus-nojman",
+    "kerstina-svensdotter",
+    "maria-nojman-olsson",
+    "sven-brock-blentarp",
+    "malena-jonsdotter-blentarp",
+    "hans-peter-olsson",
+    "o-olsson-hunneberga",
+    "sissa-henriksdotter",
+    "anna-jonsdotter-farlov",
+    "jons-pehrsson-roalov",
+    "bengta-roalov",
+    "sven-bengtsson-farlov",
+    "swen-bernard"
+   ],
+   "summary": "The Swedish parish books opened tonight and added a generation or two to Gustave Ohlsson's family. His mother Maria grew up in the household of the farm bailiff Olaus Nöjman and Kerstina Svensdotter (S506). Kerstina was baptized at Blentarp in 1805 from Brocka mill, daughter of Sven Brock and Malena Jönsdotter (S507). Gustave's other grandfather was a village fiddler at Hunneberga (S508). On the Bernard side, Anna Jönsdotter's probable parents lived at Roalöv, the same hamlet as she did (S509). Olaus's own baptism is probably lost, and the record of Swen leaving Sweden was not found (S510)."
   }
  }
 }
