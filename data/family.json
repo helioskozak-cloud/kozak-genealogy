@@ -23236,15 +23236,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    88
+    88,
+    137
    ],
-   "parents": [],
+   "parents": [
+    "john-badger-1643"
+   ],
    "sameAs": null,
    "spouses": [
     "rebecca-browne-badger"
    ],
    "summary": "John Badger married Rebecca Browne at Newbury in 1691.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-badger-1643",
+     "rule": "Birth record names the father",
+     "from": "S520",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "rebecca-browne-badger": {
    "id": "rebecca-browne-badger",
@@ -23266,15 +23276,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    88
+    88,
+    137
    ],
-   "parents": [],
+   "parents": [
+    "isaac-browne-newbury"
+   ],
    "sameAs": null,
    "spouses": [
     "john-badger-newbury"
    ],
    "summary": "Rebecca Browne died when Benjamin was about a year old.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "isaac-browne-newbury",
+     "rule": "Birth record names the father",
+     "from": "S520",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "john-jones-concord": {
    "id": "john-jones-concord",
@@ -42745,6 +42765,103 @@
    "spouses": [],
    "summary": "William Brewster of Scrooby died in 1590 and his son William administered his goods.",
    "linkNotes": []
+  },
+  "john-badger-1643": {
+   "id": "john-badger-1643",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Badger the elder",
+   "branch": "other",
+   "relation": "John Badger's father",
+   "note": "b. June 1643, Newbury, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Birth (S520)",
+     "'John, s. Gyles', at the end of June 1643."
+    ],
+    [
+     "Children (S520)",
+     "The Newbury births list a string of children of John from 1664 on."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    137
+   ],
+   "parents": [
+    "giles-badger-newbury"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Badger was born at Newbury in 1643, the son of Giles.",
+   "linkNotes": [
+    {
+     "parent": "giles-badger-newbury",
+     "rule": "Birth record names the father",
+     "from": "S520",
+     "added": "2027-01-02"
+    }
+   ]
+  },
+  "giles-badger-newbury": {
+   "id": "giles-badger-newbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Giles Badger",
+   "branch": "other",
+   "relation": "John Badger the elder's father",
+   "note": "of Newbury, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Son's birth (S520)",
+     "John, born at the end of June 1643."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    137
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Giles Badger was at Newbury by 1643.",
+   "linkNotes": []
+  },
+  "isaac-browne-newbury": {
+   "id": "isaac-browne-newbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Isaac Browne",
+   "branch": "other",
+   "relation": "Rebecca (Browne) Badger's father",
+   "note": "of Newbury, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Daughter's birth (S520)",
+     "Rebecca, 15 March 1666/7."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    137
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Isaac Browne was a Newbury father; his daughter Rebecca married John Badger.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -52367,6 +52484,26 @@
    ],
    "url": null,
    "num": 519
+  },
+  "S520": {
+   "person": "Newbury birth records of the Badgers and of Rebecca Browne",
+   "relatedPerson": "John Badger (b. 1665); John Badger the elder; Giles Badger; Rebecca (Browne) Badger; Isaac Browne",
+   "clue": "'John, s. Gyles, \"last of\" June, 1643'; '[Jo]hn, s. John, Apr. 4, 1664'; 'John, s. John, Apr. 26, 1665' (Badger, page 30). 'Rebecca, d. Isaac, Mar. 15, 1666[-7]' (Browne, page 74). The mothers are not named. The record gives 26 April 1665 for John's birth; the linked memorial used here before gives 29 April.",
+   "type": "Town birth records, as printed",
+   "citation": "Vital Records of Newbury, Massachusetts, to the End of the Year 1849, volume 1, pages 30 and 74: https://archive.org/details/vitalrecordsofne01newb_0 . Page images read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "John born 1643 is marked as the father of John born 1665 because the records name a father John and no other adult John Badger appears in the Newbury births.",
+   "personRefs": [
+    "john-badger-newbury",
+    "john-badger-1643",
+    "giles-badger-newbury",
+    "rebecca-browne-badger",
+    "isaac-browne-newbury"
+   ],
+   "url": null,
+   "num": 520
   }
  },
  "businesses": {
@@ -55483,6 +55620,22 @@
     "william-brewster"
    ],
    "summary": "A 1590 act book entry grants the goods of William Brewster of Scrooby to his son William, the later Elder (S519)."
+  },
+  "137": {
+   "number": 137,
+   "date": "2027-01-02",
+   "title": "Newbury fathers for John and Rebecca Badger",
+   "sourceRefs": [
+    "S520"
+   ],
+   "personRefs": [
+    "john-badger-newbury",
+    "john-badger-1643",
+    "giles-badger-newbury",
+    "rebecca-browne-badger",
+    "isaac-browne-newbury"
+   ],
+   "summary": "The printed Newbury births give John Badger's father John, that John's father Giles, and Rebecca Browne's father Isaac (S520)."
   }
  }
 }
