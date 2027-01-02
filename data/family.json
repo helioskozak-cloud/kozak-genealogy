@@ -37489,12 +37489,18 @@
     [
      "Married (S455)",
      "Lydia Kellogg, 28 May 1730."
+    ],
+    [
+     "Guardian (S538)",
+     "On 4 September 1714, his age given as 7, Jonathan Northam of Colchester was made guardian to him and to his sister Mary."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    152
+   ],
    "parents": [
     "john-hopson-colchester",
     "sarah-northam-hopson"
@@ -39232,12 +39238,18 @@
     [
      "Named (S463)",
      "In the Kellogg genealogy."
+    ],
+    [
+     "Estate (S538)",
+     "Dead by 14 April 1714, when his widow Elizabeth was given charge of the estate. The division names his son John and daughters Mary and Elizabeth."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    152
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -39260,12 +39272,18 @@
     [
      "Named (S463)",
      "In the Kellogg genealogy."
+    ],
+    [
+     "After her (S538)",
+     "Her husband left a widow named Elizabeth in 1714. Jonathan Northam, son of Samuel Northam, was guardian to Mary and John Hopson; no record read says how he was related to them."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    152
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -43948,13 +43966,18 @@
     [
      "Estate (S537)",
      "The distribution after his death in 1707 names Deborah White among his daughters."
+    ],
+    [
+     "Wife's family (S539)",
+     "Thomas Greenhill of Hartford called Rebecca, John's wife, his sister in a will of 1653, which names two children she then had, John and Rebecca."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    151
+    151,
+    152
    ],
    "parents": [
     "edward-shepard-cambridge"
@@ -53948,6 +53971,40 @@
    ],
    "url": null,
    "num": 537
+  },
+  "S538": {
+   "person": "Colchester: the estate of John Hopson the elder, 1714",
+   "relatedPerson": "John Hopson; Captain John Hopson; Mary Hopson; Jonathan Northam; Samuel Northam",
+   "clue": "Administration 'granted to Elizabeth Hopson, the widow' on 14 April 1714. On 4 September 1714 Jonathan Northam of Colchester was made 'guardian to Mary Hopson, age 10 years, and John Hopson, age 7 years, children of John Hopson', and on 3 January 1714/15 he 'appeared with his father, Samuel Northam'. The division of 7 March 1714/15 names John, eldest son, and daughters Mary and Elizabeth.",
+   "type": "Probate court entries, printed digest",
+   "citation": "Charles W. Manwaring, A Digest of the Early Connecticut Probate Records, volume 2, pages 233-234: https://archive.org/details/digestofearlycon02manw . Read 2027-01-02, page images; the original court books were not read.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "No entry calls Jonathan Northam the children's uncle, names the elder John's earlier wife, or names a daughter of Samuel Northam. So Sarah (Northam) Hopson's parents are not shown.",
+   "personRefs": [
+    "john-hopson-colchester",
+    "john-hopson-1707",
+    "sarah-northam-hopson"
+   ],
+   "url": null,
+   "num": 538
+  },
+  "S539": {
+   "person": "Hartford: Thomas Greenhill's will and John Shepard's wife Rebecca",
+   "relatedPerson": "John Shepard; Rebecca Shepard; Thomas Greenhill; Samuel Greenhill",
+   "clue": "Will of 16 July 1653: lands 'lately purchased of my Brother John Shepherd and Rebeckah his wife', and 'my sister Rebeckah Shepherds two children, John and Rebeckah'. A power of attorney by John Shepherd of Cambridge, cooper, dated 25 February 1655 and signed also by Rebecca, calls her Thomas Greenhill's sister. A testimony says Samuel Greenhill came over in 1634 with his wife and son Thomas.",
+   "type": "Will, deed papers and testimony, printed digest",
+   "citation": "Charles W. Manwaring, A Digest of the Early Connecticut Probate Records, volume 1, pages 119-120: https://archive.org/details/digestofearlycon00manw . Read 2027-01-02, page images; the originals were not read.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "None of these names Samuel Greenhill as Rebecca's father, or names Deborah. So neither link is made.",
+   "personRefs": [
+    "john-shepard-hartford"
+   ],
+   "url": null,
+   "num": 539
   }
  },
  "businesses": {
@@ -57286,6 +57343,22 @@
     "edward-shepard-cambridge"
    ],
    "summary": "Records printed in two books give Deborah White her father, Sergeant John Shepard, and John his father, Edward Shepard of Cambridge. No mother is linked for either (S537)."
+  },
+  "152": {
+   "number": 152,
+   "date": "2027-01-02",
+   "title": "What the court books say about Hopson and Shepard",
+   "sourceRefs": [
+    "S538",
+    "S539"
+   ],
+   "personRefs": [
+    "john-hopson-colchester",
+    "john-hopson-1707",
+    "sarah-northam-hopson",
+    "john-shepard-hartford"
+   ],
+   "summary": "The 1714 estate of John Hopson shows a widow Elizabeth and a Northam as guardian to his children (S538). Thomas Greenhill's will calls John Shepard's wife Rebecca his sister (S539). Neither gives a new parent."
   }
  }
 }
