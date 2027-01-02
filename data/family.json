@@ -30864,7 +30864,7 @@
    "linkNotes": [
     {
      "parent": "edward-wilson-charlestown + mary-hale-wilson",
-     "rule": "Listed as their child with baptism date and husband; her age at death agrees",
+     "rule": "Deeds of Edward Wilson's heirs name her; Wyman's list gives her baptism under Edward and Mary",
      "from": "S535",
      "added": "2027-01-02"
     }
@@ -34448,8 +34448,7 @@
     151
    ],
    "parents": [
-    "john-shepard-hartford",
-    "rebecca-greenhill-shepard"
+    "john-shepard-hartford"
    ],
    "sameAs": null,
    "spouses": [
@@ -34458,8 +34457,8 @@
    "summary": "Deborah Shepard married Jacob White in 1692 and had ten children.",
    "linkNotes": [
     {
-     "parent": "john-shepard-hartford + rebecca-greenhill-shepard",
-     "rule": "Family genealogy lists her, with this marriage, as their child; probable",
+     "parent": "john-shepard-hartford",
+     "rule": "Distribution of John Shepard's estate names daughter Deborah White, read in a printed digest; probable",
      "from": "S537",
      "added": "2027-01-02"
     }
@@ -38293,7 +38292,7 @@
    "linkNotes": [
     {
      "parent": "thomas-lincoln-husbandman + margaret-langer-lincoln",
-     "rule": "Town history lists her with the same birth date and husband; probable",
+     "rule": "Town history enters her birth under this couple and gives the same husband; Thomas's will not read; probable",
      "from": "S532",
      "added": "2027-01-02"
     }
@@ -39827,7 +39826,7 @@
    "linkNotes": [
     {
      "parent": "john-williams-scituate-sen",
-     "rule": "Town history calls her his daughter; probable",
+     "rule": "Father's will names daughter Mary Dodson; read only as a printed abstract; probable",
      "from": "S536",
      "added": "2027-01-02"
     }
@@ -40463,7 +40462,7 @@
    "linkNotes": [
     {
      "parent": "humphrey-turner-scituate",
-     "rule": "Father's will, quoted in a town history, names daughter Lydia Doughty; probable",
+     "rule": "Father's will names daughter Lydia Doughty; read only as quoted in a town history; probable",
      "from": "S531",
      "added": "2027-01-02"
     }
@@ -43641,11 +43640,11 @@
     ],
     [
      "Wife (S531)",
-     "Lydia Gamer, who died before him."
+     "Deane, writing in 1831, gives her as Lydia Gamer, who died before him."
     ],
     [
      "Will (S531)",
-     "It names 'daughter Lydia Doughty' and a grandchild Mary Doughty."
+     "It names 'daughter Lydia Doughty' and a grandchild Mary Doughty, as quoted by Deane in 1831; the will itself was not read."
     ]
    ],
    "confirm": null,
@@ -43727,7 +43726,7 @@
    "linkNotes": [
     {
      "parent": "richard-langer",
-     "rule": "Town history calls her his daughter; probable",
+     "rule": "Her father's will names her as Thomas Lincoln's wife; read only as summarised in the town history; probable",
      "from": "S532",
      "added": "2027-01-02"
     }
@@ -43746,7 +43745,7 @@
    "facts": [
     [
      "Named (S532)",
-     "Only as Margaret's father."
+     "His will, proved in 1661, names daughter Margaret, wife of Thomas Lincoln; read only as summarised in the town history."
     ]
    ],
    "confirm": null,
@@ -43778,7 +43777,7 @@
     ],
     [
      "Will (S535)",
-     "Made 9 December 1697 and proved 23 January 1706; it left all to his second wife for life, then to two sons and four daughters."
+     "Made 9 December 1697 and proved 23 January 1706; it left all to his second wife for life, then to two sons and four daughters. Read only as abstracted by Wyman."
     ]
    ],
    "confirm": null,
@@ -43829,7 +43828,7 @@
    "linkNotes": [
     {
      "parent": "robert-hale-charlestown + joanna-hale-charlestown",
-     "rule": "Listed as their child, married to Edward Wilson",
+     "rule": "Wyman's identification of Edward Wilson's wife with Robert Hale's daughter; no will or marriage record read; probable",
      "from": "S535",
      "added": "2027-01-02"
     }
@@ -43844,7 +43843,7 @@
    "branch": "other",
    "relation": "Mary Wilson's father",
    "note": "d. 16 Jul 1659, Charlestown",
-   "prob": false,
+   "prob": true,
    "facts": [
     [
      "Arrival (S535)",
@@ -43874,7 +43873,7 @@
    "branch": "other",
    "relation": "Mary Wilson's mother",
    "note": "at Charlestown, Massachusetts, 1632",
-   "prob": false,
+   "prob": true,
    "facts": [
     [
      "Later (S535)",
@@ -43903,12 +43902,16 @@
    "name": "John Williams the elder",
    "branch": "other",
    "relation": "Mary Dodson's father",
-   "note": "of Scituate, Massachusetts",
+   "note": "of Scituate, Massachusetts · will dated 19 Dec 1667",
    "prob": true,
    "facts": [
     [
      "Partner (S536)",
      "One of the Conihasset partners at Scituate; his son-in-law Anthony Dodson held land in his right."
+    ],
+    [
+     "Will (S536)",
+     "Dated 19 December 1667; names daughter Mary Dodson and son John. Read only as abstracted in print in 1853."
     ]
    ],
    "confirm": null,
@@ -43940,7 +43943,11 @@
     ],
     [
      "Marriages (S537)",
-     "Rebecca Greenhill in 1649, then two widows."
+     "Rebecca Greenhill in 1649, then two widows. Which wife was Deborah's mother is not named by any record read, so no mother is linked."
+    ],
+    [
+     "Estate (S537)",
+     "The distribution after his death in 1707 names Deborah White among his daughters."
     ]
    ],
    "confirm": null,
@@ -43950,57 +43957,15 @@
     151
    ],
    "parents": [
-    "edward-shepard-cambridge",
-    "violet-shepard"
+    "edward-shepard-cambridge"
    ],
    "sameAs": null,
-   "spouses": [
-    "rebecca-greenhill-shepard"
-   ],
+   "spouses": [],
    "summary": "John Shepard moved from Cambridge to Hartford.",
    "linkNotes": [
     {
-     "parent": "edward-shepard-cambridge + violet-shepard",
-     "rule": "Church record and Edward's will call him son; his mother being Violet is the book's reading; probable",
-     "from": "S537",
-     "added": "2027-01-02"
-    }
-   ]
-  },
-  "rebecca-greenhill-shepard": {
-   "id": "rebecca-greenhill-shepard",
-   "sourceTree": "prose",
-   "sourceKey": null,
-   "kind": "prose",
-   "name": "Rebecca (Greenhill) Shepard",
-   "branch": "other",
-   "relation": "Deborah White's probable mother",
-   "note": "m. 1 Oct 1649 · d. 22 Dec 1689, aged about 55",
-   "prob": true,
-   "facts": [
-    [
-     "Family (S537)",
-     "All of John Shepard's children are given as hers."
-    ]
-   ],
-   "confirm": null,
-   "crossRef": null,
-   "childGroupInfo": null,
-   "partRefs": [
-    151
-   ],
-   "parents": [
-    "samuel-greenhill"
-   ],
-   "sameAs": null,
-   "spouses": [
-    "john-shepard-hartford"
-   ],
-   "summary": "Rebecca Greenhill married John Shepard.",
-   "linkNotes": [
-    {
-     "parent": "samuel-greenhill",
-     "rule": "Called his daughter; probable",
+     "parent": "edward-shepard-cambridge",
+     "rule": "Church record and Edward's will call John his son, both read as quoted in the family genealogy; probable",
      "from": "S537",
      "added": "2027-01-02"
     }
@@ -44019,7 +43984,7 @@
    "facts": [
     [
      "Will (S537)",
-     "1 October 1674: to wife Mary, and shares to son John and daughters Elizabeth, Deborah and Sarah and the children of Abigail."
+     "1 October 1674: shares to son John and daughters Elizabeth, Deborah and Sarah and the children of Abigail, as printed in the 1878 Shepard genealogy; the original was not read."
     ],
     [
      "Freeman (S537)",
@@ -44034,68 +43999,8 @@
    ],
    "parents": [],
    "sameAs": null,
-   "spouses": [
-    "violet-shepard"
-   ],
-   "summary": "Edward Shepard was a mariner at Cambridge.",
-   "linkNotes": []
-  },
-  "violet-shepard": {
-   "id": "violet-shepard",
-   "sourceTree": "prose",
-   "sourceKey": null,
-   "kind": "prose",
-   "name": "Violet Shepard",
-   "branch": "other",
-   "relation": "John Shepard's probable mother",
-   "note": "d. 9 Jan 1648/9, Cambridge",
-   "prob": true,
-   "facts": [
-    [
-     "Church record (S537)",
-     "Edward's wife, already dead when the record was written up. Her maiden name is not given."
-    ]
-   ],
-   "confirm": null,
-   "crossRef": null,
-   "childGroupInfo": null,
-   "partRefs": [
-    151
-   ],
-   "parents": [],
-   "sameAs": null,
-   "spouses": [
-    "edward-shepard-cambridge"
-   ],
-   "summary": "Violet was Edward Shepard's first wife.",
-   "linkNotes": []
-  },
-  "samuel-greenhill": {
-   "id": "samuel-greenhill",
-   "sourceTree": "prose",
-   "sourceKey": null,
-   "kind": "prose",
-   "name": "Samuel Greenhill",
-   "branch": "other",
-   "relation": "Rebecca Shepard's father",
-   "note": "of Connecticut",
-   "prob": true,
-   "facts": [
-    [
-     "Named (S537)",
-     "As Rebecca's father."
-    ]
-   ],
-   "confirm": null,
-   "crossRef": null,
-   "childGroupInfo": null,
-   "partRefs": [
-    151
-   ],
-   "parents": [],
-   "sameAs": null,
    "spouses": [],
-   "summary": "Samuel Greenhill was Rebecca Shepard's father.",
+   "summary": "Edward Shepard was a mariner at Cambridge.",
    "linkNotes": []
   }
  },
@@ -53941,13 +53846,13 @@
   "S532": {
    "person": "Hingham: Susanna Lincoln, daughter of Thomas the husbandman",
    "relatedPerson": "Thomas Lincoln; Margaret (Langer) Lincoln; Richard Langer; Susanna (Lincoln) Barstow",
-   "clue": "Thomas Lincoln, 'the husbandman', 'came from Wymondham in the County of Norfolk', settled at Hingham in 1638; 'His w. was Margaret, dau. of Richard Langer'. The children include 'Susanna, Aug. 16, 1646. m. May 16, 1666, Joseph Barstow of Scit.' (volume III, pages 15 and 16). Her birth date matches the one already in the tree.",
+   "clue": "Thomas Lincoln, 'the husbandman', 'came from Wymondham in the County of Norfolk', settled at Hingham in 1638; 'His w. was Margaret, dau. of Richard Langer'. The children include 'Susanna, Aug. 16, 1646. m. May 16, 1666, Joseph Barstow of Scit.' (volume III, pages 15 and 16). Her birth date matches the one already in the tree. Volume II, page 422, summarises Richard Langer's will of 20 February 1659/60, proved 2 May 1661: it 'mentions dau's Dinah, Elizabeth, and Margaret w. of Thomas Lincoln (the husbandman)', whose eldest son Joshua received his Hingham lands.",
    "type": "Town history's family sketches, compiled from town records",
-   "citation": "History of the Town of Hingham, Massachusetts (1893), volume III, pages 15 and 16: https://archive.org/details/historyoftownofh03hing . Read 2027-01-02, page images.",
+   "citation": "History of the Town of Hingham, Massachusetts (1893), volume III, pages 15 and 16: https://archive.org/details/historyoftownofh03hing . Read 2027-01-02, page images. Also volume II, page 422, read as a page image.",
    "date": "2027-01-02",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "The sketch says Thomas's will of 24 May 1681 names a wife and eight children; the will was not read and the sketch does not say which eight.",
+   "notes": "Richard Langer's will was read only as summarised in the town history. Thomas's will of 24 May 1681 was not read, and the sketch says it names eight children without saying which. Susanna's link rests on her birth as entered under Thomas and Margaret, matched to Joseph Barstow's wife by the town history.",
    "personRefs": [
     "thomas-lincoln-husbandman",
     "margaret-langer-lincoln",
@@ -53992,13 +53897,13 @@
   "S535": {
    "person": "Charlestown: Joanna Wilson, wife of Michael Brigden, and her parents",
    "relatedPerson": "Edward Wilson; Mary (Hale) Wilson; Robert Hale; Joanna Hale; Joanna (Wilson) Brigden",
-   "clue": "'Edward (Serg't) ... m. (1) Mary Hale' with issue 'iv. Joanna, April 20 (21) 1667; m. Michael Brigden' (pages 1037-1038). Under Robert Hale: 'ii. Mary, 17, bapt. 19 (3 mo.) 1639; m. Edward Wilson' (volume 1, page 452). A 1667 birth fits Joanna's death on 19 October 1735 aged 68.",
+   "clue": "'Edward (Serg't) ... m. (1) Mary Hale' with issue 'iv. Joanna, April 20 (21) 1667; m. Michael Brigden' (pages 1037-1038). Under Robert Hale: 'ii. Mary, 17, bapt. 19 (3 mo.) 1639; m. Edward Wilson' (volume 1, page 452). A 1667 birth fits Joanna's death on 19 October 1735 aged 68. Wyman also abstracts deeds of Edward Wilson's heirs, 1707-8 and 1714, naming Joanna Brigden among them (page 1038).",
    "type": "Printed genealogy compiled from town, church and estate records",
    "citation": "Thomas Bellows Wyman, The Genealogies and Estates of Charlestown (1879): volume 2, pages 1037-1038, https://archive.org/details/genealogiesestat02wyma ; volume 1, page 452, https://archive.org/details/genealogiesestat01wyma . Read 2027-01-02, page images.",
    "date": "2027-01-02",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "Wyman says the surname Cutter for Robert Hale's wife has been supposed 'without giving apparent basis', so it is not used.",
+   "notes": "The wills and deeds were read only as Wyman abstracts them. The step from Edward to Joanna rests on those deeds and her baptism date. The step from Mary to Robert and Joanna Hale is probable: Wyman gives Mary Hale's birth and baptism in May 1639 and says she married Edward Wilson, without citing a will or marriage record. Edward and Mary named children Hale and Robert. Her age at death in April 1696, 'in 56th yr', is about a year short of a May 1639 birth. Wyman says the surname Cutter for Robert Hale's wife has been supposed 'without giving apparent basis', so it is not used.",
    "personRefs": [
     "joanna-wilson-brigden",
     "edward-wilson-charlestown",
@@ -54012,13 +53917,13 @@
   "S536": {
    "person": "Scituate: Mary Williams, daughter of John Williams the elder",
    "relatedPerson": "John Williams; Mary (Williams) Dodson; Anthony Dodson",
-   "clue": "Anthony Dodson 'married Mary, the daughter of John Williams, sen. 1651', and held lands 'in the right of John Williams'.",
-   "type": "Town history of 1831",
-   "citation": "Samuel Deane, History of Scituate, Massachusetts (1831), page 263: https://archive.org/details/historyofscituat00deane . Read 2027-01-02, page image.",
+   "clue": "The will of John Williams, Sen., of Scituate, dated 19 December 1667, is abstracted as: 'To da. Mary Dodson; his son John'. Deane says Anthony Dodson 'married Mary, the daughter of John Williams, sen. 1651', and held lands 'in the right of John Williams'.",
+   "type": "Printed abstract of a will, and a town history of 1831",
+   "citation": "'Abstracts of the Earliest Wills', New England Historical and Genealogical Register, volume 7 (1853), page 178: https://archive.org/details/newenglandhistor007wate ; Samuel Deane, History of Scituate, Massachusetts (1831), page 263: https://archive.org/details/historyofscituat00deane . Read 2027-01-02, both page images.",
    "date": "2027-01-02",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "Deane cites no record for the sentence. John Williams's wife is not named there.",
+   "notes": "The will was read only as this printed abstract, not the original. John Williams's wife is not named in it.",
    "personRefs": [
     "john-williams-scituate-sen",
     "mary-williams-dodson"
@@ -54027,22 +53932,19 @@
    "num": 536
   },
   "S537": {
-   "person": "The Shepards of Cambridge and Hartford: Deborah White's parents and grandparents",
-   "relatedPerson": "Deborah (Shepard) White; John Shepard; Rebecca (Greenhill) Shepard; Samuel Greenhill; Edward Shepard; Violet Shepard",
-   "clue": "'14. Deborah (John, Edward), m. Feb. 4, 1692, Jacob, son of Capt. Nathaniel and Elizabeth White' (page 8). She is listed among the children of Sergeant John Shepard, 'all by first wife', Rebecca, daughter of Samuel Greenhill, married 1 October 1649 (page 5). The Cambridge church record calls John 'son of Edward Shepard', whose deceased wife was Violet, and Edward's will of 1 October 1674 names 'my son John Shipard'.",
-   "type": "Family genealogy quoting a church record and a will",
-   "citation": "Descendants of Edward Shepard, Cambridge, Mass. (1878), pages 4 to 8: https://archive.org/details/descendantsofedw00shep . Read 2027-01-02; pages 5 to 8 as page images, Edward's will in the scanned text.",
+   "person": "The Shepards of Cambridge and Hartford: Deborah White's father and grandfather",
+   "relatedPerson": "Deborah (Shepard) White; John Shepard; Edward Shepard",
+   "clue": "The distribution of Sergeant John Shepard's estate (he died 12 June 1707) goes among others 'to Deborah White'. The Cambridge church record calls John 'son of Edward Shepard', and Edward's will of 1 October 1674 names 'my son John Shipard'. The 1878 genealogy also lists Deborah as John's daughter who married Jacob White on 4 February 1692.",
+   "type": "Printed digest of a probate distribution; a church record and a will quoted in a family genealogy",
+   "citation": "Charles W. Manwaring, A Digest of the Early Connecticut Probate Records, volume 2, pages 112-113: https://archive.org/details/digestofearlycon02manw ; Descendants of Edward Shepard, Cambridge, Mass. (1878), pages 4 to 8: https://archive.org/details/descendantsofedw00shep . Read 2027-01-02; Manwaring page 113 and the genealogy's pages 5 to 8 as page images, Edward's will in the scanned text.",
    "date": "2027-01-02",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "The book quotes no record that names Deborah as John's daughter, so that link is probable. The marriage date matches the one already in the tree.",
+   "notes": "The will, the church record and the distribution were read only as printed in these books. Not linked: the genealogy says all John's children were by his first wife, Rebecca, daughter of Samuel Greenhill, but no record read names Rebecca as Deborah's mother. It also gives John's mother as Edward's first wife Violet; the church record names Violet as Edward's late wife and lists three daughters, not John, as their children then under age. For a later look: Manwaring, volume 1, prints Thomas Greenhill's 1653 will, which calls John Shepard and Rebecca his wife brother and sister, and testimony that Samuel Greenhill came in 1634 with his wife and son Thomas.",
    "personRefs": [
     "deborah-shepard-white",
     "john-shepard-hartford",
-    "rebecca-greenhill-shepard",
-    "samuel-greenhill",
-    "edward-shepard-cambridge",
-    "violet-shepard"
+    "edward-shepard-cambridge"
    ],
    "url": null,
    "num": 537
@@ -57336,7 +57238,7 @@
     "richard-langer",
     "susanna-lincoln-barstow"
    ],
-   "summary": "Humphrey Turner's will, as quoted in 1831, names daughter Lydia Doughty (S531). The Hingham history gives Susanna Lincoln Barstow her parents, Thomas Lincoln and Margaret Langer (S532)."
+   "summary": "Humphrey Turner's will, as quoted in 1831, names daughter Lydia Doughty (S531). The Hingham history gives Susanna Lincoln Barstow her parents, and summarises Richard Langer's will naming Margaret Lincoln his daughter (S532)."
   },
   "149": {
    "number": 149,
@@ -57369,7 +57271,7 @@
     "john-williams-scituate-sen",
     "mary-williams-dodson"
    ],
-   "summary": "Wyman gives Joanna Wilson Brigden her parents, Edward Wilson and Mary Hale, and Mary hers, Robert and Joanna Hale (S535). Deane calls Mary Williams Dodson the daughter of John Williams the elder (S536)."
+   "summary": "Wyman gives Joanna Wilson Brigden her parents, Edward Wilson and Mary Hale, and probably Mary hers, Robert and Joanna Hale (S535). The will of John Williams the elder names daughter Mary Dodson (S536)."
   },
   "151": {
    "number": 151,
@@ -57381,12 +57283,9 @@
    "personRefs": [
     "deborah-shepard-white",
     "john-shepard-hartford",
-    "rebecca-greenhill-shepard",
-    "samuel-greenhill",
-    "edward-shepard-cambridge",
-    "violet-shepard"
+    "edward-shepard-cambridge"
    ],
-   "summary": "A Shepard genealogy gives Deborah White her parents, Sergeant John Shepard and Rebecca Greenhill, and John's parents at Cambridge (S537)."
+   "summary": "Records printed in two books give Deborah White her father, Sergeant John Shepard, and John his father, Edward Shepard of Cambridge. No mother is linked for either (S537)."
   }
  }
 }
