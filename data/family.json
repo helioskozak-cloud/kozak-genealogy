@@ -24919,7 +24919,8 @@
    "childGroupInfo": null,
    "partRefs": [
     91,
-    143
+    143,
+    153
    ],
    "parents": [
     "jonathan-eaton-1668"
@@ -24943,7 +24944,7 @@
    "sourceTree": "prose",
    "sourceKey": null,
    "kind": "prose",
-   "name": "Rachel (Ayer) Eaton",
+   "name": "Rachel (Kimball) Eaton",
    "branch": "other",
    "relation": "David Eaton's mother",
    "note": "of Haverhill, Massachusetts",
@@ -24951,11 +24952,15 @@
    "facts": [
     [
      "Named (S360)",
-     "In the published history."
+     "As Rachel Ayer, in the published history."
     ],
     [
-     "A widow when she married (S526)",
-     "The 1728 marriage calls her the widow Rachel Ayer, so she was probably born Rachel Kimball, married to Samuel Ayer junior in 1726. The name shown here has not been changed."
+     "Born Kimball (S526, S540)",
+     "Rachel Kimball of Bradford married Samuel Ayer on 17 May 1726. He died in 1728, and on 13 June 1728 she married James Eaton as the widow Rachel Ayer."
+    ],
+    [
+     "Possible parents (S540)",
+     "Robert Kimball and Susanna Atwood of Bradford had a daughter Rachel, but no record read says she is this one."
     ]
    ],
    "confirm": null,
@@ -24963,14 +24968,15 @@
    "childGroupInfo": null,
    "partRefs": [
     91,
-    143
+    143,
+    153
    ],
    "parents": [],
    "sameAs": null,
    "spouses": [
     "james-eaton-1697"
    ],
-   "summary": "Rachel's surname is Ayer in the county history. A grave memorial calls her Kimball.",
+   "summary": "Rachel Kimball of Bradford was the young widow of Samuel Ayer when she married James Eaton in 1728. The county history calls her by her first husband's name.",
    "linkNotes": []
   },
   "david-eaton-1729": {
@@ -31714,7 +31720,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    109
+    109,
+    154
    ],
    "parents": [],
    "sameAs": null,
@@ -31736,12 +31743,16 @@
    "prob": true,
    "facts": [
     [
-     "Father (S404)",
-     "Nicholas Sharp. Her sister Mary married Captain Richard Sprague, Ralph's brother."
+     "Father not known (S404, S541)",
+     "Older books make her a daughter of Nicholas Sharp. Later studies reject that: his daughter Alice had married a man named Netherstreete."
+    ],
+    [
+     "Marriage (S541)",
+     "Robert Rand, 16 November 1622, Ridgewell, Essex, England. Their daughter Margery was baptized there on 16 January 1624/5."
     ],
     [
      "Mary Sprague's will (S533)",
-     "Mary Sprague, widow of Richard, called Alice's family kin: Nathaniel Rand is her 'kinsman', and Alice Rand gets a share. The will abstract does not call Alice her sister or name Nicholas Sharp, and the Rand genealogy of 1898 says of that father only that Alice is 'said to be' his daughter."
+     "Mary Sprague, widow of Richard, called Nathaniel Rand her 'kinsman' and left Alice Rand a share. She was probably Alice's sister, but the will abstract does not say so."
     ]
    ],
    "confirm": null,
@@ -31749,7 +31760,8 @@
    "childGroupInfo": null,
    "partRefs": [
     109,
-    149
+    149,
+    154
    ],
    "parents": [],
    "sameAs": null,
@@ -53768,7 +53780,7 @@
    "date": "2027-01-02",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "That the widow is the Rachel Kimball of 1726 is an inference: no death of Samuel Ayer junior was found and no record joins the two names. A grave memorial already noted here also calls her Kimball.",
+   "notes": "That the widow is the Rachel Kimball of 1726 is an inference: no death of Samuel Ayer junior was found and no record joins the two names. A grave memorial already noted here also calls her Kimball. Settled later the same day by the published Ayer genealogy (S540).",
    "personRefs": [
     "rachel-ayer-eaton",
     "james-eaton-1697"
@@ -54005,6 +54017,40 @@
    ],
    "url": null,
    "num": 539
+  },
+  "S540": {
+   "person": "Rachel Kimball, widow of Samuel Ayer, married James Eaton",
+   "relatedPerson": "Rachel (Kimball) Eaton; Samuel Ayer; James Eaton; Robert Kimball",
+   "clue": "Sidney Perley's Ayer genealogy, no. 99: Samuel Ayer, born at Haverhill 4 August 1698, married Rachel Kimball of Bradford on 17 May 1726 and died in 1728, when administration of his estate was granted on 2 April. His widow married second James Eaton on 13 June 1728. Their one child was Samuel, born 13 February 1726/7.",
+   "type": "Published genealogy citing the county probate date",
+   "citation": "Sidney Perley, 'Ayer Genealogy', The Essex Antiquarian, volume 4, person no. 99: https://archive.org/details/essexantiquarian04unse . Kimball parents: Morrison and Sharples, History of the Kimball Family, family no. 29: https://archive.org/details/historyofkimball00morr . Vital Records of Bradford, births: https://archive.org/details/cu31924028819402 . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This joins the two marriages the town records left apart (S526). The probate file itself has not been read. Her parents are not proven: the Kimball history lists a Rachel among the children of Robert Kimball and Susanna Atwood of Bradford but gives her no marriage, and the Bradford church book baptizes that Rachel on 16 August 1717, which fits a bride of 1726 only if she was baptized late. Her parents are therefore not linked.",
+   "personRefs": [
+    "rachel-ayer-eaton",
+    "james-eaton-1697"
+   ],
+   "url": null,
+   "num": 540
+  },
+  "S541": {
+   "person": "Alice Rand was probably not Nicholas Sharp's daughter",
+   "relatedPerson": "Alice Rand; Robert Rand; Mary Sprague; Nicholas Sharp; Margery Rand Dows",
+   "clue": "The Great Migration profile of Alice Rand marks Nicholas Sharp as a disproven father. It says his own daughter Alice had married a Netherstreete, and that no record gives the maiden name of Mary, Richard Sprague's wife, who was probably Alice's sister. It has Robert Rand marrying Alice at Ridgewell, Essex, on 16 November 1622, and their daughter Margery baptized there on 16 January 1624/5.",
+   "type": "Online profile summarizing two published studies",
+   "citation": "WikiTree, Puritan Great Migration Project: https://www.wikitree.com/wiki/Unknown-498305 , citing Leslie Mahler, 'The English Origin of Robert Rand of Charlestown', New England Historical and Genealogical Register 165 (2011): 183, and Robert C. Anderson, The Great Migration, volume 6 (2009): 1-5. Read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The two studies were not read here, only the profile's account of them. The Dows book (1890) asserts the Sharp parentage and the Rand genealogy (1898) says only 'said to be'.",
+   "personRefs": [
+    "alice-sharp-rand",
+    "robert-rand"
+   ],
+   "url": null,
+   "num": 541
   }
  },
  "businesses": {
@@ -57359,6 +57405,32 @@
     "john-shepard-hartford"
    ],
    "summary": "The 1714 estate of John Hopson shows a widow Elizabeth and a Northam as guardian to his children (S538). Thomas Greenhill's will calls John Shepard's wife Rebecca his sister (S539). Neither gives a new parent."
+  },
+  "153": {
+   "number": 153,
+   "date": "2027-01-02",
+   "title": "Rachel Eaton was born Kimball",
+   "sourceRefs": [
+    "S540"
+   ],
+   "personRefs": [
+    "rachel-ayer-eaton",
+    "james-eaton-1697"
+   ],
+   "summary": "A genealogy drawn on the county probate records says the widow Rachel Ayer who married James Eaton was Rachel Kimball of Bradford (S540). Her name on the tree now says so."
+  },
+  "154": {
+   "number": 154,
+   "date": "2027-01-02",
+   "title": "Alice Rand's father is not known",
+   "sourceRefs": [
+    "S541"
+   ],
+   "personRefs": [
+    "alice-sharp-rand",
+    "robert-rand"
+   ],
+   "summary": "Later studies reject the old claim that Nicholas Sharp was Alice Rand's father, and place her marriage at Ridgewell, Essex, in 1622 (S541)."
   }
  }
 }
