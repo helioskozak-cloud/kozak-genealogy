@@ -21551,6 +21551,10 @@
     [
      "His parents: the books disagree (S502)",
      "A Sparhawk genealogy of 1892 says Lewis Sparhawk and Elizabeth Bayning of Dedham. Online trees say Samuel Sparhawk of Dedham. Neither shows a record, so none is added."
+    ],
+    [
+     "Father, probably (S511, S514)",
+     "Baptized at Dedham on 16 February 1598, son of Samuel Sparhawk. His brother John's will of 1653 remembers his children in New England."
     ]
    ],
    "confirm": null,
@@ -21558,15 +21562,25 @@
    "childGroupInfo": null,
    "partRefs": [
     86,
-    131
+    131,
+    133
    ],
-   "parents": [],
+   "parents": [
+    "samuel-sparhawk-dedham"
+   ],
    "sameAs": null,
    "spouses": [
     "mary-angier-sparhawk"
    ],
    "summary": "Nathaniel Sparhawk came from England and settled at Cambridge, Massachusetts.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "samuel-sparhawk-dedham",
+     "rule": "Baptism at Dedham, 1598; brother's will; probable",
+     "from": "S511, S514",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "mary-angier-sparhawk": {
    "id": "mary-angier-sparhawk",
@@ -21582,6 +21596,10 @@
     [
      "Named (S349)",
      "In Bartlett's genealogy."
+    ],
+    [
+     "Parents confirmed (S511, S512)",
+     "Baptized at Dedham on 21 August 1603. Her father's will names her as Mary Sparhauke, and her mother's names her husband Nathaniel an executor."
     ]
    ],
    "confirm": null,
@@ -21589,7 +21607,8 @@
    "childGroupInfo": null,
    "partRefs": [
     86,
-    88
+    88,
+    133
    ],
    "parents": [
     "john-angier-dedham",
@@ -21606,6 +21625,12 @@
      "rule": "linked memorials; probable",
      "from": "S354",
      "added": "2026-12-28"
+    },
+    {
+     "parent": "john-angier-dedham + ann-sherman-angier",
+     "rule": "Baptism and both parents' wills; now confirmed",
+     "from": "S511, S512",
+     "added": "2027-01-02"
     }
    ]
   },
@@ -23450,26 +23475,41 @@
    "branch": "other",
    "relation": "Mary Angier Sparhawk's father",
    "note": "b. 1576, Dedham, England · d. about 1623, Dedham",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Source (S354)",
      "Linked memorials."
+    ],
+    [
+     "Will (S512)",
+     "Proved 18 February 1624 by our calendar. He wanted his son John kept at Cambridge, and named Nathaniel Sparhawk as his son-in-law."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    88
+    88,
+    133
    ],
-   "parents": [],
+   "parents": [
+    "william-angier-dedham",
+    "anne-angier-dedham"
+   ],
    "sameAs": null,
    "spouses": [
     "ann-sherman-angier"
    ],
    "summary": "John Angier lived at Dedham in Essex.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-angier-dedham + anne-angier-dedham",
+     "rule": "Baptism names both; father's will names John",
+     "from": "S511, S512",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "ann-sherman-angier": {
    "id": "ann-sherman-angier",
@@ -23480,26 +23520,49 @@
    "branch": "other",
    "relation": "Mary Angier Sparhawk's mother",
    "note": "b. 1581, Dedham, England · d. about 1625, Dedham",
-   "prob": true,
+   "prob": false,
    "facts": [
     [
      "Married (S354)",
      "5 May 1601."
+    ],
+    [
+     "Marriage date (S511)",
+     "The register extract gives 15 May 1601, not 5 May as the memorial did."
+    ],
+    [
+     "Will (S512)",
+     "Made 2 September 1625, proved 16 December 1625."
+    ],
+    [
+     "Baptized (S511)",
+     "7 March 1581 by our calendar, daughter of Edmund and Anne Sherman."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    88
+    88,
+    133
    ],
-   "parents": [],
+   "parents": [
+    "edmund-sherman-dedham",
+    "ann-pellatte-sherman"
+   ],
    "sameAs": null,
    "spouses": [
     "john-angier-dedham"
    ],
    "summary": "Ann came from the Sherman family of clothiers at Dedham.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "edmund-sherman-dedham + ann-pellatte-sherman",
+     "rule": "Father: register, his will and Mary Lewis's will (confirmed). Mother's maiden name: probable",
+     "from": "S511, S513",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "henry-squire": {
    "id": "henry-squire",
@@ -42246,6 +42309,166 @@
    ],
    "summary": "Bengta is known from one line in the Färlöv birth book.",
    "linkNotes": []
+  },
+  "william-angier-dedham": {
+   "id": "william-angier-dedham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Angier",
+   "branch": "other",
+   "relation": "John Angier's father",
+   "note": "clothier of Dedham, England · d. 1620 to 1622",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S512)",
+     "Made 24 October 1620, proved 2 August 1622. He left his son John the woad house."
+    ],
+    [
+     "Children (S512)",
+     "John, Edmund, William, Elizabeth, Bridget and other daughters."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    133
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "anne-angier-dedham"
+   ],
+   "summary": "William Angier was a clothier of Dedham in Essex.",
+   "linkNotes": []
+  },
+  "anne-angier-dedham": {
+   "id": "anne-angier-dedham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anne Angier",
+   "branch": "other",
+   "relation": "John Angier's mother",
+   "note": "of Dedham, England · living 1576",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S511)",
+     "'John son of Willm. and Anne Anger', baptized 2 April 1576. Her maiden name is not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    133
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "william-angier-dedham"
+   ],
+   "summary": "Anne was John Angier's mother. William's widow in 1622 was a later wife, Josan.",
+   "linkNotes": []
+  },
+  "edmund-sherman-dedham": {
+   "id": "edmund-sherman-dedham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edmund Sherman",
+   "branch": "other",
+   "relation": "Ann Sherman Angier's father",
+   "note": "clothier of Dedham, England · d. between Dec 1600 and Apr 1601",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S513)",
+     "He names his eldest daughter Anne and a second wife, Anne."
+    ],
+    [
+     "Brothers (S513, S512)",
+     "Henry Sherman, and a doctor, called 'my uncle Sherman, doctor departed' by Ann."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    133
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "ann-pellatte-sherman"
+   ],
+   "summary": "Edmund Sherman was a clothier of Dedham who left a house for a schoolmaster to the town's grammar school.",
+   "linkNotes": []
+  },
+  "ann-pellatte-sherman": {
+   "id": "ann-pellatte-sherman",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann (Pellatte) Sherman",
+   "branch": "other",
+   "relation": "Ann Sherman Angier's mother",
+   "note": "m. 25 Apr 1570, Dedham, England · d. before Sep 1584",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S511)",
+     "Edmund Sharman and Ann Pellatte, 25 April 1570."
+    ],
+    [
+     "Why probably (S511, S513)",
+     "The baptism of 1581 gives the mother only as Anne. She was Edmund's first wife, and this is the first marriage found for him."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    133
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "edmund-sherman-dedham"
+   ],
+   "summary": "Ann Pellatte was probably Edmund Sherman's first wife.",
+   "linkNotes": []
+  },
+  "samuel-sparhawk-dedham": {
+   "id": "samuel-sparhawk-dedham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Sparhawk",
+   "branch": "other",
+   "relation": "Deacon Nathaniel Sparhawk's father",
+   "note": "of Dedham, England · living 1604",
+   "prob": true,
+   "facts": [
+    [
+     "Children baptized at Dedham (S511)",
+     "Daniel 1587, Nathaniel 1598, Mary 1601, Edward 1602 and Benjamin 1604."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    133
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Samuel Sparhawk lived at Dedham in Essex.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -51706,6 +51929,79 @@
    ],
    "url": null,
    "num": 510
+  },
+  "S511": {
+   "person": "The Dedham parish register: the Angiers, Shermans and Sparhawks",
+   "relatedPerson": "John Angier; Ann Sherman; Mary Angier; Nathaniel Sparhawk; Samuel Sparhawk; William and Anne Angier; Edmund and Anne Sherman; Ann Pellatte",
+   "clue": "Dedham, Essex, as extracted in print. Marriages: '1570 Apl 25 Edmund Sharman and Ann Pellatte'; '1584 Sep. 11 Edmund Sherman and Ann Cleare'; '1601 May 15 John Anger and Ann Sherman'. Baptisms: '1576 Apl 2 John son of Willm. and Anne Anger'; '1580-1 Mch 7 Anna dau. of Edmund and Anne Sherman'; '1597-8 Feb. 16 Nathl son of Saml Sparhawk'; '1602 May 22 Edward son of Samuel Sparhawk'; '1603 Aug. 21 Mary dau. of John Anger'.",
+   "type": "Parish register extracts in print (page images read)",
+   "citation": "Henry F. Waters, Genealogical Gleanings in England, vol. 2 (Boston, 1901), pages 1201 and 1202: https://archive.org/details/genealogicalglea02byuwate . Read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Waters took these notes from Colonel Chester's extracts and warns readers 'not to place too implicit trust' in them, because he worked hurriedly. The original register was not seen. The entries agree with the wills on the same pages of the book (S512, S513).",
+   "personRefs": [
+    "john-angier-dedham",
+    "ann-sherman-angier",
+    "mary-angier-sparhawk",
+    "nathaniel-sparhawk"
+   ],
+   "url": null,
+   "num": 511
+  },
+  "S512": {
+   "person": "The Angier wills of Dedham, 1620 to 1625",
+   "relatedPerson": "William Angier; John Angier; Ann (Sherman) Angier; Mary (Angier) Sparhawk; Nathaniel Sparhawk; Edmund Sherman",
+   "clue": "(1) William Anger, clothier, 24 October 1620, proved 2 August 1622: 'To son John my Oadehouse' (woad house); his house to wife Josan for life, then to 'my son John, he paying to my son Edmond forty pounds'. (2) John Anger, clothier, proved 18 February 1623/4: 'my daughter Mary Sparhauke', 'her husband Nathaniel Sparhacke', 'my son in law Nathaniel Sparhauk', wife Anna, sons John, Bezaleel, Samuel and Edmund, daughter Ann, brother Edmund Ainger, and the forty pounds his father bound him to pay. (3) Ann Anger, his widow, 2 September 1625, proved 16 December 1625: 'Mary Sparhake my daughter'; 'my loving son Nathaniel Sparhauck' an executor; Edmund, Richard, Samuel, John and Benjamin Sherman her brothers; Sarah Warner, Anna Backler and Mary Bacon her sisters; 'Ann Sherman daughter of my uncle Sherman, doctor departed'.",
+   "type": "Wills in print (page images read)",
+   "citation": "Henry F. Waters, Genealogical Gleanings in England, vol. 2 (Boston, 1901), pages 1187 to 1190: https://archive.org/details/genealogicalglea02byuwate . Read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Dates written as 1623 in January and February are 1624 by our calendar. John calls his father's widow 'my mother in law', which then could mean stepmother; his baptism names his mother Anne (S511), so Josan was a later wife.",
+   "personRefs": [
+    "william-angier-dedham",
+    "john-angier-dedham",
+    "ann-sherman-angier",
+    "mary-angier-sparhawk",
+    "nathaniel-sparhawk"
+   ],
+   "url": null,
+   "num": 512
+  },
+  "S513": {
+   "person": "Ann Sherman's father: the wills of Edmund Sherman and Mary Lewis",
+   "relatedPerson": "Edmund Sherman; Ann (Sherman) Angier; Mary Lewis; Anne (Cleere) Sherman",
+   "clue": "(1) Edmond Sherman of Dedham, clothier, signed 1 August 1599, codicil 20 December 1600, proved 30 April 1601: 'my eldest daughter Anne Sherman', fifty pounds at twenty-one; 'Hanna my daughter which I had by Anne my second wife'; sons Edmond, Richard, Bezaliel, Samuel, John and Benjamin. (2) Mary Lewis of Colchester, sister of the second wife, 12 October 1620: 'unto Anne Anger, one of the daughters of my brother Shearman deceased'.",
+   "type": "Wills in print (page images read)",
+   "citation": "Henry F. Waters, Genealogical Gleanings in England, vol. 2 (Boston, 1901), pages 1166, 1167 and 1172: https://archive.org/details/genealogicalglea02byuwate . Read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The second wife is Anne Cleere, married in 1584 (S511). Ann Sherman was baptized in 1581, so her mother was the first wife. The Sherman children in Ann Angier's own will (S512) are the ones in this will. Edmund's father is not named in what was read.",
+   "personRefs": [
+    "edmund-sherman-dedham",
+    "ann-sherman-angier"
+   ],
+   "url": null,
+   "num": 513
+  },
+  "S514": {
+   "person": "Nathaniel Sparhawk's brother in England, and his father",
+   "relatedPerson": "Nathaniel Sparhawk; Samuel Sparhawk; John Sparhawke; Edward Sparhawke",
+   "clue": "John Sparhawke the elder, clothier of Great Coggeshall, will of 29 March 1653, proved 30 September 1653: 'To the children of my brother Sparhawke in New England all the money which their father was indebted to me, with the debt which their father did assign to me to receive of their uncle Samuel Anger'. He also names 'my brother Edward Sparhawke'. The Dedham register has Nathaniel (16 February 1598) and Edward (22 May 1602) as sons of Samuel Sparhawk (S511).",
+   "type": "Will in print (page image read)",
+   "citation": "Henry F. Waters, Genealogical Gleanings in England, vol. 2 (Boston, 1901), page 1197: https://archive.org/details/genealogicalglea02byuwate . Read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "An uncle called Samuel Anger fits only the Sparhawk who married an Angier. The link to Samuel rests on the register: no will of Samuel naming Nathaniel was found. The same register has an older Nathaniel, son of Lewis Sparhawk, baptized 1564, a grown witness to Lewis's will of 1597, so Lewis was not the deacon's father. Samuel's own parents are not shown.",
+   "personRefs": [
+    "nathaniel-sparhawk",
+    "samuel-sparhawk-dedham"
+   ],
+   "url": null,
+   "num": 514
   }
  },
  "businesses": {
@@ -54753,6 +55049,29 @@
     "swen-bernard"
    ],
    "summary": "The Swedish parish books opened tonight and added a generation or two to Gustave Ohlsson's family. His mother Maria grew up in the household of the farm bailiff Olaus Nöjman and Kerstina Svensdotter (S506). Kerstina was baptized at Blentarp in 1805 from Brocka mill, daughter of Sven Brock and Malena Jönsdotter (S507). Gustave's other grandfather was a village fiddler at Hunneberga (S508). On the Bernard side, Anna Jönsdotter's probable parents lived at Roalöv, the same hamlet as she did (S509). Olaus's own baptism is probably lost, and the record of Swen leaving Sweden was not found (S510)."
+  },
+  "133": {
+   "number": 133,
+   "date": "2027-01-02",
+   "title": "Wills from Dedham, Essex",
+   "sourceRefs": [
+    "S511",
+    "S512",
+    "S513",
+    "S514"
+   ],
+   "personRefs": [
+    "william-angier-dedham",
+    "anne-angier-dedham",
+    "edmund-sherman-dedham",
+    "ann-pellatte-sherman",
+    "samuel-sparhawk-dedham",
+    "john-angier-dedham",
+    "ann-sherman-angier",
+    "mary-angier-sparhawk",
+    "nathaniel-sparhawk"
+   ],
+   "summary": "Three families behind Esther Sparhawk go back a generation in the printed wills and parish register of Dedham. Mary Angier's parents are now confirmed by their own wills (S512). Her father John was the son of William Angier, a clothier, and his wife Anne (S511, S512). Her mother Ann was the eldest daughter of Edmund Sherman (S513), probably by his first wife, Ann Pellatte. Deacon Nathaniel Sparhawk was probably the son of Samuel Sparhawk of Dedham, not of Lewis Sparhawk as one book said (S511, S514)."
   }
  }
 }
