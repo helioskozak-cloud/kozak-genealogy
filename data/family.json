@@ -22144,13 +22144,18 @@
     [
      "Parents, by her memorial (S351)",
      "Stephen Tracy and Tryphosa Lee."
+    ],
+    [
+     "Tracy records (S530)",
+     "A Sarah Tracie is listed after Stephen and Triphosa Tracie in the 1627 cattle division. Stephen Tracy's 1654/5 power of attorney speaks of five children in New England but does not name her."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    87
+    87,
+    147
    ],
    "parents": [],
    "sameAs": null,
@@ -53349,6 +53354,22 @@
    ],
    "url": null,
    "num": 529
+  },
+  "S530": {
+   "person": "Stephen Tracy's family in Plymouth: the 1627 cattle division and his 1654/5 power of attorney",
+   "relatedPerson": "Sarah (Tracy) Partridge; Stephen Tracy; Triphosa Tracy",
+   "clue": "(1) The 1627 Division of Cattle lists, in the tenth lot, '5 Stephen Tracie, 6 Triphosa Tracie, 7 Sarah Tracie, 8 Rebecka Tracie'. It does not state how they are related. (2) On 20 March 1654/5, dated at London, Stephen Tracye 'att present of great yarmouth in old England' gave John Winslow power over his Duxbury estate: land to 'my sonne John Tracye', a cow and a mare to 'my Daughter Ruth Tracye', and the other cattle 'to bee equally Devided among my five Children liveing in New England'. Sarah is not named.",
+   "type": "Printed transcripts of Plymouth Colony records",
+   "citation": "The Mayflower Descendant, vol. 1 (1899), p. 153: https://archive.org/details/mayflowerdescend00mass ; vol. 10 (1908), pp. 143-144 (Plymouth Colony Deeds, p. 179): https://archive.org/details/mayflowerdescendv10mass . Read 2027-01-02 from the page images.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Neither record calls Sarah a daughter of Stephen Tracy. They agree with her memorial (S351) but do not prove it, so no parent link is drawn.",
+   "personRefs": [
+    "sarah-tracy-partridge"
+   ],
+   "url": null,
+   "num": 530
   }
  },
  "businesses": {
@@ -56609,6 +56630,18 @@
     "edyth-spratt-chandler"
    ],
    "summary": "Wills and the Wilcot register give George Chandler, the emigrant, his parents John and Ann, and carry the line through Thomas to Nicholas Chandler (S529)."
+  },
+  "147": {
+   "number": 147,
+   "date": "2027-01-02",
+   "title": "Sarah Tracy: what the Plymouth records do and do not say",
+   "sourceRefs": [
+    "S530"
+   ],
+   "personRefs": [
+    "sarah-tracy-partridge"
+   ],
+   "summary": "The 1627 cattle division and Stephen Tracy's 1654/5 power of attorney fit Sarah Tracy's memorial, but neither calls her his daughter, so no parent link is drawn (S530)."
   }
  }
 }
