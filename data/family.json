@@ -27133,15 +27133,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    96
+    96,
+    135
    ],
-   "parents": [],
+   "parents": [
+    "thomas-goodnow-sudbury",
+    "jane-goodnow-sudbury"
+   ],
    "sameAs": null,
    "spouses": [
     "thomas-barnes-1636"
    ],
    "summary": "Abigail's father, Thomas Goodnow, was one of the founders of Marlborough.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-goodnow-sudbury + jane-goodnow-sudbury",
+     "rule": "Birth record names both parents",
+     "from": "S518",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "thomas-barnes-1662": {
    "id": "thomas-barnes-1662",
@@ -31567,14 +31578,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    135
+   ],
+   "parents": [
+    "john-pope-dorchester",
+    "jane-pope-dorchester"
+   ],
    "sameAs": null,
    "spouses": [
     "edward-blake"
    ],
    "summary": "Patience Pope of Dorchester married Edward Blake and had nine children.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-pope-dorchester + jane-pope-dorchester",
+     "rule": "Mother names her as daughter in her will; father's will names an unnamed daughter",
+     "from": "S517",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "robert-rand": {
    "id": "robert-rand",
@@ -42560,6 +42583,126 @@
    "spouses": [],
    "summary": "John Putnam farmed at Rowsham, a hamlet of Wingrave.",
    "linkNotes": []
+  },
+  "jane-pope-dorchester": {
+   "id": "jane-pope-dorchester",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane Pope",
+   "branch": "other",
+   "relation": "Patience (Pope) Blake's mother",
+   "note": "of Dorchester, Massachusetts · d. Jan 1662/3",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S517)",
+     "18 April 1662. She left £40 to her daughter Patience Blake and the rest to Patience's children; Mary Blake was to have her feather bed and Bible."
+    ],
+    [
+     "Died (S517)",
+     "12 (11) 1662, that is 12 January 1662/3."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    135
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Jane Pope was a widow of Dorchester who left what she had to her daughter Patience and grandchildren.",
+   "linkNotes": []
+  },
+  "john-pope-dorchester": {
+   "id": "john-pope-dorchester",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Pope",
+   "branch": "other",
+   "relation": "Patience (Pope) Blake's probable father",
+   "note": "weaver, Dorchester, Massachusetts · d. 1646",
+   "prob": true,
+   "facts": [
+    [
+     "Will (S517)",
+     "He left his house to his daughter on condition that her mother could stay in it, and his looms to his apprentice."
+    ],
+    [
+     "Trade (S517)",
+     "Weaver."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    135
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Pope was a weaver at Dorchester.",
+   "linkNotes": []
+  },
+  "thomas-goodnow-sudbury": {
+   "id": "thomas-goodnow-sudbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Goodnow",
+   "branch": "other",
+   "relation": "Abigail (Goodnow) Barnes's father",
+   "note": "of Sudbury, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Daughter's birth (S518)",
+     "Named in the Sudbury record of Abigail's birth, 11 March 1642."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    135
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Goodnow was living at Sudbury when his daughter Abigail was born in 1642.",
+   "linkNotes": []
+  },
+  "jane-goodnow-sudbury": {
+   "id": "jane-goodnow-sudbury",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Jane Goodnow",
+   "branch": "other",
+   "relation": "Abigail (Goodnow) Barnes's mother",
+   "note": "of Sudbury, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Daughter's birth (S518)",
+     "Named in the Sudbury record of Abigail's birth, 11 March 1642."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    135
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Jane Goodnow was Abigail's mother. Her maiden name is not in the record.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -52129,6 +52272,42 @@
    ],
    "url": null,
    "num": 516
+  },
+  "S517": {
+   "person": "The wills of John and Jane Pope of Dorchester",
+   "relatedPerson": "John Pope; Jane Pope; Patience (Pope) Blake",
+   "clue": "(1) John Pope's will, headed 1646 with his death on the 12th of the second month, leaves land and house to his wife and 'unto my Daughter my dwelling howse'. He does not give the daughter's name. (2) Jane Pope of Dorchester, widow, made her will on 18 April 1662: 'my Daughter Patience Blake shall have £40', the rest to Patience's children (Mary, Sarah and Jane Blake are named), with 'my son-in-law, Edward Blake' as executor. She died on 12 (11) 1662, that is January 1662/3.",
+   "type": "Wills printed in full from the Suffolk probate files; pages 52, 60 and 61 compared with the page images",
+   "citation": "A History of the Dorchester Pope Family, 1634-1888 (1888), pages 52-53 and 60-61: https://archive.org/details/historyofdorches1888pope2 . Read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "John is shown as her father by the two wills together (his unnamed daughter, his widow's daughter Patience), not by name in his own will, so he is marked probable.",
+   "personRefs": [
+    "john-pope-dorchester",
+    "jane-pope-dorchester",
+    "patience-pope-blake"
+   ],
+   "url": null,
+   "num": 517
+  },
+  "S518": {
+   "person": "Sudbury birth record of Abigail Goodnow",
+   "relatedPerson": "Abigail (Goodnow) Barnes; Thomas Goodnow; Jane Goodnow",
+   "clue": "'Abigail [dup. Abigall Goodenow], d. Thomas and Jane, Mar. 11 [dup. Nov. 11], 1642. [Mar. 11, m.r.]'. The town copy and the county copy differ on the month; the county copy agrees with March.",
+   "type": "Town birth record, as printed",
+   "citation": "Vital Records of Sudbury, Massachusetts, to the Year 1850, page 55: https://archive.org/details/vitalrecordsofsu00sudb . Page image read 2027-01-02.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "",
+   "personRefs": [
+    "abigail-goodnow-barnes",
+    "thomas-goodnow-sudbury",
+    "jane-goodnow-sudbury"
+   ],
+   "url": null,
+   "num": 518
   }
  },
  "businesses": {
@@ -55214,6 +55393,24 @@
     "nicholas-putnam"
    ],
    "summary": "Nicholas Putnam's father was John Putnam of Rowsham, a hamlet of Wingrave, whose 1573 will leaves Nicholas money, stock and barley (S516)."
+  },
+  "135": {
+   "number": 135,
+   "date": "2027-01-02",
+   "title": "Two Massachusetts daughters placed by record",
+   "sourceRefs": [
+    "S517",
+    "S518"
+   ],
+   "personRefs": [
+    "patience-pope-blake",
+    "jane-pope-dorchester",
+    "john-pope-dorchester",
+    "abigail-goodnow-barnes",
+    "thomas-goodnow-sudbury",
+    "jane-goodnow-sudbury"
+   ],
+   "summary": "Jane Pope's 1662 will names her daughter Patience Blake (S517), and the Sudbury birth record names Abigail Goodnow's parents, Thomas and Jane (S518)."
   }
  }
 }
