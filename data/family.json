@@ -30423,14 +30423,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    144
+   ],
+   "parents": [
+    "ralph-mayer",
+    "martha-mayer"
+   ],
    "sameAs": null,
    "spouses": [
     "james-swift-1719"
    ],
    "summary": "Mary Mayer married James Swift, a shipwright, in 1741.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "ralph-mayer + martha-mayer",
+     "rule": "Boston birth of the only Mary Mayer found",
+     "from": "S527",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "barnabas-davis-1599": {
    "id": "barnabas-davis-1599",
@@ -43261,6 +43273,62 @@
    "spouses": [],
    "summary": "Silence Rigby married Sherebiah Butt and gave her daughter her own name.",
    "linkNotes": []
+  },
+  "ralph-mayer": {
+   "id": "ralph-mayer",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ralph Mayer",
+   "branch": "other",
+   "relation": "Mary (Mayer) Swift's probable father",
+   "note": "of Boston, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Daughter's birth (S527)",
+     "Mary, born at Boston in 1720."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    144
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Ralph Mayer was in Boston in 1720.",
+   "linkNotes": []
+  },
+  "martha-mayer": {
+   "id": "martha-mayer",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Martha Mayer",
+   "branch": "other",
+   "relation": "Mary (Mayer) Swift's probable mother",
+   "note": "of Boston, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Daughter's birth (S527)",
+     "Mary, born at Boston in 1720."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    144
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Martha was Ralph Mayer's wife.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -53011,6 +53079,24 @@
    ],
    "url": null,
    "num": 526
+  },
+  "S527": {
+   "person": "Boston birth of Mary Mayer, 1720",
+   "relatedPerson": "Mary (Mayer) Swift; Ralph Mayer; Martha Mayer",
+   "clue": "Among the Boston births of 1720: 'Mary daughter of Ralph Mayer and Martha his Wife'.",
+   "type": "Town birth record, as printed",
+   "citation": "Boston Births from A.D. 1700 to A.D. 1800 (Record Commissioners, twenty-fourth report): https://archive.org/details/bostonbirthsfro00masgoog . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The marriage of 1741 does not name her parents. This is the only Mayer birth found in the volume, and the age fits, so the link is marked probable.",
+   "personRefs": [
+    "mary-mayer-swift",
+    "ralph-mayer",
+    "martha-mayer"
+   ],
+   "url": null,
+   "num": 527
   }
  },
  "businesses": {
@@ -56227,6 +56313,20 @@
     "james-eaton-1697"
    ],
    "summary": "The Haverhill book shows Rachel was already the widow Ayer when James Eaton married her, and points to Kimball as her own name (S526)."
+  },
+  "144": {
+   "number": 144,
+   "date": "2027-01-02",
+   "title": "A Boston birth for Mary Mayer",
+   "sourceRefs": [
+    "S527"
+   ],
+   "personRefs": [
+    "mary-mayer-swift",
+    "ralph-mayer",
+    "martha-mayer"
+   ],
+   "summary": "A 1720 Boston birth entry gives Mary Mayer, probably the bride of James Swift in 1741, the parents Ralph and Martha (S527)."
   }
  }
 }
