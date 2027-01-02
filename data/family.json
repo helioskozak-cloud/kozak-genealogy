@@ -21554,7 +21554,7 @@
     ],
     [
      "Father, probably (S511, S514)",
-     "Baptized at Dedham on 16 February 1598, son of Samuel Sparhawk. His brother John's will of 1653 remembers his children in New England."
+     "Baptized at Dedham on 16 February 1598, son of Samuel Sparhawk. His brother John's will of 1653 remembers his children in New England. This was read after the note that the books disagree (S502): the register and the will favor Samuel."
     ]
    ],
    "confirm": null,
@@ -30449,7 +30449,7 @@
    "linkNotes": [
     {
      "parent": "ralph-mayer + martha-mayer",
-     "rule": "Boston birth of the only Mary Mayer found",
+     "rule": "Boston birth of the only Mary Mayer found; probable",
      "from": "S527",
      "added": "2027-01-02"
     }
@@ -39526,8 +39526,8 @@
    "linkNotes": [
     {
      "parent": "thomas-bell-boston + ann-bell-boston",
-     "rule": "Birth record names both parents",
-     "from": "S521",
+     "rule": "Birth record names both parents; that the child is this Deborah is probable",
+     "from": "S464, S521",
      "added": "2027-01-02"
     }
    ]
@@ -42846,7 +42846,7 @@
     ],
     [
      "Widow (S519)",
-     "Prudence, who declined to administer. Whether she was the Elder's mother is not shown."
+     "Prudence, who declined to administer. Dexter calls her the Elder's mother; the record he prints calls her only the widow."
     ]
    ],
    "confirm": null,
@@ -42965,9 +42965,9 @@
    "kind": "prose",
    "name": "Thomas Bell",
    "branch": "other",
-   "relation": "Deborah (Bell) Elliot's father",
+   "relation": "Deborah (Bell) Elliot's probable father",
    "note": "of Boston, Massachusetts",
-   "prob": false,
+   "prob": true,
    "facts": [
     [
      "Daughter's birth (S521)",
@@ -42993,9 +42993,9 @@
    "kind": "prose",
    "name": "Ann Bell",
    "branch": "other",
-   "relation": "Deborah (Bell) Elliot's mother",
+   "relation": "Deborah (Bell) Elliot's probable mother",
    "note": "of Boston, Massachusetts",
-   "prob": false,
+   "prob": true,
    "facts": [
     [
      "Daughter's birth (S521)",
@@ -43245,7 +43245,7 @@
    "facts": [
     [
      "Married (S525)",
-     "Silence Rigby, on 19 November."
+     "Silence Rigby, on 19 November 1697."
     ],
     [
      "Died (S525)",
@@ -43277,7 +43277,7 @@
    "facts": [
     [
      "Married (S525)",
-     "Sherebiah Butt, on 19 November, by the Rev. John Danforth."
+     "Sherebiah Butt, on 19 November 1697, by the Rev. John Danforth."
     ]
    ],
    "confirm": null,
@@ -53013,7 +53013,7 @@
    "date": "2027-01-02",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "Waters took these notes from Colonel Chester's extracts and warns readers 'not to place too implicit trust' in them, because he worked hurriedly. The original register was not seen. The entries agree with the wills on the same pages of the book (S512, S513).",
+   "notes": "Waters took these notes from Colonel Chester's extracts and warns readers 'not to place too implicit trust' in them, because he worked hurriedly. The original register was not seen. The entries agree with the wills on the same pages of the book (S512, S513). The same extracts have an earlier Ann, daughter of Edmund Sherman, baptized on 9 October 1575. Edmund's will of 1599 leaves his eldest daughter Anne money at twenty-one (S513), so the daughter meant is the one baptized in 1581, and the first Ann had evidently died.",
    "personRefs": [
     "john-angier-dedham",
     "ann-sherman-angier",
@@ -53082,7 +53082,7 @@
    "relatedPerson": "Henry Sherman; Edmund Sherman; Ann (Sherman) Angier; Ann (Pellatte) Sherman",
    "clue": "(1) Henry Shearman the elder of Colchester, formerly of Dedham, will of 20 January 1589/90, proved 25 July 1590: 'to Edmunde Shearman my sonne tenne pounde', and forty shillings each to 'Richarde Shearman Bezaliell Shearman Anne and Sara Shearman the children of my sonne Edmonde Shearman'. He also names sons Henry and Robert and daughter Judith. (2) The same book, citing the Dedham register: Edmund married Anne Pellatte on 25 April 1570; she was buried on 8 June 1584; he married Anne Clere on 11 September 1584 and was buried on 22 December 1600.",
    "type": "Will printed in full in a published genealogy, with register entries",
-   "citation": "Thomas Townsend Sherman, Sherman Genealogy (New York, 1920), pages 53 to 57 (the will, P.C.C. Drury 51) and 82 to 83 (Edmund): https://archive.org/details/shermangenealogy00sher . Read 2027-01-02 in the scanned text.",
+   "citation": "Thomas Townsend Sherman, Sherman Genealogy (New York, 1920), pages 53 to 57 (the will, P.C.C. Drury 51) and 82 to 83 (Edmund): https://archive.org/details/shermangenealogy00sher . Read 2027-01-02; page images checked the same night.",
    "date": "2027-01-02",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
@@ -53101,7 +53101,7 @@
    "relatedPerson": "John Putnam of Rowsham; Nicholas Putnam; John Putnam the emigrant",
    "clue": "(1) John Putnam of Rowsham, in Wingrave, will of 19 September 1573, proved 14 November: 'To son Nicholas he gives £30, as well as cattle, sheep, barley'; son Richard gets the house and lands. He was buried at Wingrave on 2 October 1573. (2) His son Richard's will of 1576 leaves the Wingrave house to 'his brother Nicholas'. (3) Nicholas Putnam of Stewkley, will of 1 January 1598, proved 27 September 1598: 'unto John my Sonne all my howes and landes' at Aston Abbotts.",
    "type": "Wills in print: the first two summarised, the last in full",
-   "citation": "Eben Putnam, A History of the Putnam Family in England and America, pages xliii to xlv (Arch. Bucks.): https://archive.org/details/ahistoryputnamf01putngoog . Read 2027-01-02 in the scanned text.",
+   "citation": "Eben Putnam, A History of the Putnam Family in England and America, pages xliii to xlv (Arch. Bucks.): https://archive.org/details/ahistoryputnamf01putngoog . Read 2027-01-02; page images checked the same night.",
    "date": "2027-01-02",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
@@ -53154,11 +53154,11 @@
    "relatedPerson": "William Brewster of Scrooby; Elder William Brewster",
    "clue": "On 24 July 1590 administration of the goods 'which were of William Brewster, late of Scrooby, deceased, was granted to William Brewster, the son of the said deceased'. The widow, Prudence, gave up her right to act.",
    "type": "Act book of the Deanery of Retford, printed in Latin with a translation",
-   "citation": "Henry Martyn Dexter, The England and Holland of the Pilgrims (1905), page 323, footnote citing the Act Book for the Deanery of Retford: https://archive.org/details/cu31924028814873 . Read 2027-01-02 in the scanned text; the page image would not load.",
+   "citation": "Henry Martyn Dexter, The England and Holland of the Pilgrims (1905), page 323, footnote citing the Act Book for the Deanery of Retford: https://archive.org/details/cu31924028814873 . Read 2027-01-02; page image checked the same night.",
    "date": "2027-01-02",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "Nothing read says Prudence was the Elder's mother, so she is not added as his parent.",
+   "notes": "Dexter's first chapter (page 1) calls Prudence the Elder's mother; the record printed calls her only the widow, so she is not added as his parent.",
    "personRefs": [
     "william-brewster-scrooby",
     "william-brewster"
@@ -53191,11 +53191,11 @@
    "relatedPerson": "Deborah (Bell) Elliot; Thomas Bell; Ann Bell",
    "clue": "Under the year 1650, among the town's entries: 'Deborah of Thomas & Ann Bell born 29th Nov.'",
    "type": "Town birth record, as printed",
-   "citation": "Boston births, baptisms, marriages and deaths, 1630-1699 (Record Commissioners, ninth report), page 31: https://archive.org/details/bostonbirthsbapt00bost . Read 2027-01-02 in the scanned text.",
+   "citation": "Boston births, baptisms, marriages and deaths, 1630-1699 (Record Commissioners, ninth report), page 31: https://archive.org/details/bostonbirthsbapt00bost . Read 2027-01-02; page images checked the same night.",
    "date": "2027-01-02",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
-   "notes": "The date matches the birth already shown for Deborah.",
+   "notes": "The date matches the birth already shown for Deborah. The record proves that a Deborah Bell was born to Thomas and Ann Bell in Boston. That she is the Deborah Bell who married Henry Elliot of Stonington rests on the compiled genealogy (S464), which gives the same birth date, not on any record read, so Thomas and Ann are marked probable.",
    "personRefs": [
     "deborah-bell-elliot",
     "thomas-bell-boston",
@@ -53209,7 +53209,7 @@
    "relatedPerson": "Richard Sears; Silas Sears",
    "clue": "Will dated 10th day of the third month 1667, witnessed to in 1676: 'Silas Sares, my younger son, shall have all my land' on the neck where his house stands; he also names elder son Paul, a daughter, Deborah Padduck, and his wife Dorothy as executrix.",
    "type": "Will printed in full",
-   "citation": "The Descendants of Richard Sares (Sears) of Yarmouth, Mass., 1638-1888 (1890), pages 36 to 38: https://archive.org/details/SearsGenealogy . Read 2027-01-02 in the scanned text.",
+   "citation": "The Descendants of Richard Sares (Sears) of Yarmouth, Mass., 1638-1888 (1890), pages 36 to 38: https://archive.org/details/SearsGenealogy . Read 2027-01-02; page images checked the same night.",
    "date": "2027-01-02",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
@@ -53262,9 +53262,9 @@
   "S525": {
    "person": "Dorchester birth record of Silence Butt",
    "relatedPerson": "Silence (Butt) Swift; Sherebiah Butt; Silence (Rigby) Butt",
-   "clue": "'Silence Butt the Daughter of Sheribia Butt and Silence his wife was Born Febru the ( ) 1702' (the day is blank; page 46). The same book records that 'Sherebiah Butt was married to Silence Rigby y 19 of novembr, by y reverent mr John Danforth' (page 102, among the marriages that follow the year heading 1697).",
+   "clue": "'Silence Butt the Daughter of Sheribia Butt and Silence his wife was Born Febru the ( ) 1702' (the day is blank; page 46). The same book records that 'Sherebiah Butt was married to Silence Rigby y 19 of novembr, by y reverent mr John Danforth' (page 102, under the year heading 1697).",
    "type": "Town birth and marriage records, as printed",
-   "citation": "Dorchester births, marriages and deaths to the end of 1825 (Record Commissioners of Boston, twenty-first report), pages 46 and 102: https://archive.org/details/reportofrecordco21bost . Read 2027-01-02 in the scanned text.",
+   "citation": "Dorchester births, marriages and deaths to the end of 1825 (Record Commissioners of Boston, twenty-first report), pages 46 and 102: https://archive.org/details/reportofrecordco21bost . Read 2027-01-02; page images checked the same night.",
    "date": "2027-01-02",
    "confidenceClass": "cc",
    "confidence": "Confirmed",
@@ -53303,7 +53303,7 @@
    "date": "2027-01-02",
    "confidenceClass": "cp",
    "confidence": "Probable",
-   "notes": "The marriage of 1741 does not name her parents. This is the only Mayer birth found in the volume, and the age fits, so the link is marked probable.",
+   "notes": "The marriage of 1741 does not name her parents. This is the only Mary Mayer birth found in the volume, and the age fits, so the link is marked probable. The volume also has a Hannah, daughter of Ralph and Martha Meyer, and an Ammi, daughter of Robert and Rachel Meyer.",
    "personRefs": [
     "mary-mayer-swift",
     "ralph-mayer",
@@ -56494,7 +56494,7 @@
     "thomas-bell-boston",
     "ann-bell-boston"
    ],
-   "summary": "The Boston town record of 1650 names Thomas and Ann Bell as the parents of Deborah (S521)."
+   "summary": "The Boston town record of 1650 names Thomas and Ann Bell as the parents of a Deborah Bell (S521), probably the Deborah who married Henry Elliot."
   },
   "139": {
    "number": 139,
