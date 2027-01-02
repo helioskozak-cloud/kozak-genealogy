@@ -24902,7 +24902,8 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    143
    ],
    "parents": [
     "jonathan-eaton-1668"
@@ -24935,13 +24936,18 @@
     [
      "Named (S360)",
      "In the published history."
+    ],
+    [
+     "A widow when she married (S526)",
+     "The 1728 marriage calls her the widow Rachel Ayer, so she was probably born Rachel Kimball, married to Samuel Ayer junior in 1726. The name shown here has not been changed."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    91
+    91,
+    143
    ],
    "parents": [],
    "sameAs": null,
@@ -52988,6 +52994,23 @@
    ],
    "url": null,
    "num": 525
+  },
+  "S526": {
+   "person": "Haverhill marriages: James Eaton's bride was a widow",
+   "relatedPerson": "Rachel (Ayer) Eaton; James Eaton; Rachel Kimball; Samuel Ayer",
+   "clue": "'James [Eaton], and wid. Rachel Ayer, June 13, 1728.' Ayer was therefore the name of an earlier husband, not her maiden name. The marriages also record 'Samuel [Ayer], jr., and Rachel Kimbell, May 17, 1726', and the births a son Samuel in February 1726/7. No other marriage of an Ayer to a Rachel before 1728 was seen.",
+   "type": "Town marriage and birth records, as printed",
+   "citation": "Vital Records of Haverhill, Massachusetts, to the End of the Year 1849: marriages, https://archive.org/details/vitalrecordsofha02have ; births, https://archive.org/details/vitalrecordsofha00have . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "That the widow is the Rachel Kimball of 1726 is an inference: no death of Samuel Ayer junior was found and no record joins the two names. A grave memorial already noted here also calls her Kimball.",
+   "personRefs": [
+    "rachel-ayer-eaton",
+    "james-eaton-1697"
+   ],
+   "url": null,
+   "num": 526
   }
  },
  "businesses": {
@@ -56191,6 +56214,19 @@
     "silence-rigby-butt"
    ],
    "summary": "The Dorchester town book records Silence Butt's birth in February 1702 to Sherebiah Butt and his wife Silence (S525)."
+  },
+  "143": {
+   "number": 143,
+   "date": "2027-01-02",
+   "title": "Rachel Eaton's maiden name",
+   "sourceRefs": [
+    "S526"
+   ],
+   "personRefs": [
+    "rachel-ayer-eaton",
+    "james-eaton-1697"
+   ],
+   "summary": "The Haverhill book shows Rachel was already the widow Ayer when James Eaton married her, and points to Kimball as her own name (S526)."
   }
  }
 }
