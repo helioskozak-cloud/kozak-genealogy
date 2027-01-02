@@ -29156,15 +29156,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    105
+    105,
+    136
    ],
-   "parents": [],
+   "parents": [
+    "william-brewster-scrooby"
+   ],
    "sameAs": null,
    "spouses": [
     "mary-brewster-elder"
    ],
    "summary": "William Brewster was the religious leader of the Pilgrims. He had been postmaster at Scrooby in England, and the congregation first met in his house there. He came on the Mayflower in 1620 and died at Duxbury in 1644.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "william-brewster-scrooby",
+     "rule": "Administration of the father's goods names him as son",
+     "from": "S519",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "mary-brewster-elder": {
    "id": "mary-brewster-elder",
@@ -42703,6 +42713,38 @@
    "spouses": [],
    "summary": "Jane Goodnow was Abigail's mother. Her maiden name is not in the record.",
    "linkNotes": []
+  },
+  "william-brewster-scrooby": {
+   "id": "william-brewster-scrooby",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "William Brewster of Scrooby",
+   "branch": "other",
+   "relation": "Elder William Brewster's father",
+   "note": "of Scrooby, Nottinghamshire, England · d. 1590",
+   "prob": false,
+   "facts": [
+    [
+     "Administration (S519)",
+     "Granted to his son William on 24 July 1590."
+    ],
+    [
+     "Widow (S519)",
+     "Prudence, who declined to administer. Whether she was the Elder's mother is not shown."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    136
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "William Brewster of Scrooby died in 1590 and his son William administered his goods.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -52308,6 +52350,23 @@
    ],
    "url": null,
    "num": 518
+  },
+  "S519": {
+   "person": "Administration of William Brewster of Scrooby, 1590",
+   "relatedPerson": "William Brewster of Scrooby; Elder William Brewster",
+   "clue": "On 24 July 1590 administration of the goods 'which were of William Brewster, late of Scrooby, deceased, was granted to William Brewster, the son of the said deceased'. The widow, Prudence, gave up her right to act.",
+   "type": "Act book of the Deanery of Retford, printed in Latin with a translation",
+   "citation": "Henry Martyn Dexter, The England and Holland of the Pilgrims (1905), page 323, footnote citing the Act Book for the Deanery of Retford: https://archive.org/details/cu31924028814873 . Read 2027-01-02 in the scanned text; the page image would not load.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Nothing read says Prudence was the Elder's mother, so she is not added as his parent.",
+   "personRefs": [
+    "william-brewster-scrooby",
+    "william-brewster"
+   ],
+   "url": null,
+   "num": 519
   }
  },
  "businesses": {
@@ -55411,6 +55470,19 @@
     "jane-goodnow-sudbury"
    ],
    "summary": "Jane Pope's 1662 will names her daughter Patience Blake (S517), and the Sudbury birth record names Abigail Goodnow's parents, Thomas and Jane (S518)."
+  },
+  "136": {
+   "number": 136,
+   "date": "2027-01-02",
+   "title": "Elder Brewster's father at Scrooby",
+   "sourceRefs": [
+    "S519"
+   ],
+   "personRefs": [
+    "william-brewster-scrooby",
+    "william-brewster"
+   ],
+   "summary": "A 1590 act book entry grants the goods of William Brewster of Scrooby to his son William, the later Elder (S519)."
   }
  }
 }
