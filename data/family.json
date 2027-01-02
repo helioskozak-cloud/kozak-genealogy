@@ -41628,15 +41628,25 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    131
+    131,
+    134
    ],
-   "parents": [],
+   "parents": [
+    "john-putnam-rowsham"
+   ],
    "sameAs": null,
    "spouses": [
     "margaret-goodspeed-putnam"
    ],
    "summary": "Nicholas Putnam lived in the villages of Buckinghamshire.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-putnam-rowsham",
+     "rule": "Named as son in his father's will",
+     "from": "S516",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "margaret-goodspeed-putnam": {
    "id": "margaret-goodspeed-putnam",
@@ -42513,6 +42523,42 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Henry Sherman was a clothier who moved from Dedham to Colchester and left a gift to Dedham's poor.",
+   "linkNotes": []
+  },
+  "john-putnam-rowsham": {
+   "id": "john-putnam-rowsham",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Putnam of Rowsham",
+   "branch": "other",
+   "relation": "Nicholas Putnam's father",
+   "note": "of Rowsham in Wingrave, Buckinghamshire, England · buried 2 Oct 1573",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S516)",
+     "Made 19 September 1573. He divided his flock of sheep among his children and friends."
+    ],
+    [
+     "Buried (S516)",
+     "2 October 1573, at Wingrave."
+    ],
+    [
+     "His parents: not shown (S516)",
+     "The Putnam history names Richard Putnam of Woughton, but no record read joins them."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    134
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Putnam farmed at Rowsham, a hamlet of Wingrave.",
    "linkNotes": []
   }
  },
@@ -52066,6 +52112,23 @@
    ],
    "url": null,
    "num": 515
+  },
+  "S516": {
+   "person": "The Putnam wills of Wingrave, 1573 and 1598: Nicholas's father",
+   "relatedPerson": "John Putnam of Rowsham; Nicholas Putnam; John Putnam the emigrant",
+   "clue": "(1) John Putnam of Rowsham, in Wingrave, will of 19 September 1573, proved 14 November: 'To son Nicholas he gives £30, as well as cattle, sheep, barley'; son Richard gets the house and lands. He was buried at Wingrave on 2 October 1573. (2) His son Richard's will of 1576 leaves the Wingrave house to 'his brother Nicholas'. (3) Nicholas Putnam of Stewkley, will of 1 January 1598, proved 27 September 1598: 'unto John my Sonne all my howes and landes' at Aston Abbotts.",
+   "type": "Wills in print: the first two summarised, the last in full",
+   "citation": "Eben Putnam, A History of the Putnam Family in England and America, pages xliii to xlv (Arch. Bucks.): https://archive.org/details/ahistoryputnamf01putngoog . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The same pages call John of Rowsham the eldest son of Richard Putnam of Woughton, whose 1556 will names a son John. Nothing read shows the two Johns are one man beyond the name and district, so Richard is not added.",
+   "personRefs": [
+    "john-putnam-rowsham",
+    "nicholas-putnam"
+   ],
+   "url": null,
+   "num": 516
   }
  },
  "businesses": {
@@ -55138,6 +55201,19 @@
     "henry-sherman-dedham"
    ],
    "summary": "Three families behind Esther Sparhawk go back a generation in the printed wills and parish register of Dedham. Mary Angier's parents are now confirmed by their own wills (S512). Her father John was the son of William Angier, a clothier, and his wife Anne (S511, S512). Her mother Ann was the eldest daughter of Edmund Sherman (S513), by his first wife, Ann Pellatte, and Edmund was the son of Henry Sherman, whose 1590 will names Ann as a grandchild (S515). Deacon Nathaniel Sparhawk was probably the son of Samuel Sparhawk of Dedham, not of Lewis Sparhawk as one book said (S511, S514)."
+  },
+  "134": {
+   "number": 134,
+   "date": "2027-01-02",
+   "title": "A Putnam farmer at Rowsham",
+   "sourceRefs": [
+    "S516"
+   ],
+   "personRefs": [
+    "john-putnam-rowsham",
+    "nicholas-putnam"
+   ],
+   "summary": "Nicholas Putnam's father was John Putnam of Rowsham, a hamlet of Wingrave, whose 1573 will leaves Nicholas money, stock and barley (S516)."
   }
  }
 }
