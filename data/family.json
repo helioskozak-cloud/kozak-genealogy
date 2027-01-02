@@ -30849,14 +30849,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    150
+   ],
+   "parents": [
+    "edward-wilson-charlestown",
+    "mary-hale-wilson"
+   ],
    "sameAs": null,
    "spouses": [
     "michael-brigden-1664"
    ],
    "summary": "Joanna Wilson married Michael Brigden, a Charlestown blacksmith.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "edward-wilson-charlestown + mary-hale-wilson",
+     "rule": "Listed as their child with baptism date and husband; her age at death agrees",
+     "from": "S535",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "michael-brigden-1698": {
    "id": "michael-brigden-1698",
@@ -39789,14 +39801,25 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    150
+   ],
+   "parents": [
+    "john-williams-scituate-sen"
+   ],
    "sameAs": null,
    "spouses": [
     "anthony-dodson-scituate"
    ],
    "summary": "Mary Williams married Anthony Dodson.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-williams-scituate-sen",
+     "rule": "Town history calls her his daughter; probable",
+     "from": "S536",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "thomas-stetson-1644": {
    "id": "thomas-stetson-1644",
@@ -43724,6 +43747,168 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Richard Langer was the father of Margaret Lincoln.",
+   "linkNotes": []
+  },
+  "edward-wilson-charlestown": {
+   "id": "edward-wilson-charlestown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sergeant Edward Wilson",
+   "branch": "other",
+   "relation": "Joanna Brigden's father",
+   "note": "of Charlestown, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Church (S535)",
+     "Admitted 29 July 1660."
+    ],
+    [
+     "Will (S535)",
+     "Made 9 December 1697 and proved 23 January 1706; it left all to his second wife for life, then to two sons and four daughters."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    150
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "mary-hale-wilson"
+   ],
+   "summary": "Edward Wilson was a sergeant at Charlestown.",
+   "linkNotes": []
+  },
+  "mary-hale-wilson": {
+   "id": "mary-hale-wilson",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Mary (Hale) Wilson",
+   "branch": "other",
+   "relation": "Joanna Brigden's mother",
+   "note": "b. 17 May 1639, Charlestown · d. 13 Apr 1696",
+   "prob": false,
+   "facts": [
+    [
+     "Family (S535)",
+     "Mother of thirteen children, by Wyman's list."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    150
+   ],
+   "parents": [
+    "robert-hale-charlestown",
+    "joanna-hale-charlestown"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "edward-wilson-charlestown"
+   ],
+   "summary": "Mary Hale married Edward Wilson of Charlestown.",
+   "linkNotes": [
+    {
+     "parent": "robert-hale-charlestown + joanna-hale-charlestown",
+     "rule": "Listed as their child, married to Edward Wilson",
+     "from": "S535",
+     "added": "2027-01-02"
+    }
+   ]
+  },
+  "robert-hale-charlestown": {
+   "id": "robert-hale-charlestown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Deacon Robert Hale",
+   "branch": "other",
+   "relation": "Mary Wilson's father",
+   "note": "d. 16 Jul 1659, Charlestown",
+   "prob": false,
+   "facts": [
+    [
+     "Arrival (S535)",
+     "At Charlestown by 1630 and admitted to the church on 14 October 1632; later ensign, selectman and deacon."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    150
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "joanna-hale-charlestown"
+   ],
+   "summary": "Robert Hale was one of the first settlers of Charlestown.",
+   "linkNotes": []
+  },
+  "joanna-hale-charlestown": {
+   "id": "joanna-hale-charlestown",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Joanna Hale",
+   "branch": "other",
+   "relation": "Mary Wilson's mother",
+   "note": "at Charlestown, Massachusetts, 1632",
+   "prob": false,
+   "facts": [
+    [
+     "Later (S535)",
+     "Married Richard Jacob in 1662. Her maiden name is not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    150
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "robert-hale-charlestown"
+   ],
+   "summary": "Joanna Hale joined the Charlestown church with her husband Robert.",
+   "linkNotes": []
+  },
+  "john-williams-scituate-sen": {
+   "id": "john-williams-scituate-sen",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Williams the elder",
+   "branch": "other",
+   "relation": "Mary Dodson's father",
+   "note": "of Scituate, Massachusetts",
+   "prob": true,
+   "facts": [
+    [
+     "Partner (S536)",
+     "One of the Conihasset partners at Scituate; his son-in-law Anthony Dodson held land in his right."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    150
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Williams was an early landholder at Scituate.",
    "linkNotes": []
   }
  },
@@ -53616,6 +53801,43 @@
    ],
    "url": null,
    "num": 534
+  },
+  "S535": {
+   "person": "Charlestown: Joanna Wilson, wife of Michael Brigden, and her parents",
+   "relatedPerson": "Edward Wilson; Mary (Hale) Wilson; Robert Hale; Joanna Hale; Joanna (Wilson) Brigden",
+   "clue": "'Edward (Serg't) ... m. (1) Mary Hale' with issue 'iv. Joanna, April 20 (21) 1667; m. Michael Brigden' (pages 1037-1038). Under Robert Hale: 'ii. Mary, 17, bapt. 19 (3 mo.) 1639; m. Edward Wilson' (volume 1, page 452). A 1667 birth fits Joanna's death on 19 October 1735 aged 68.",
+   "type": "Printed genealogy compiled from town, church and estate records",
+   "citation": "Thomas Bellows Wyman, The Genealogies and Estates of Charlestown (1879): volume 2, pages 1037-1038, https://archive.org/details/genealogiesestat02wyma ; volume 1, page 452, https://archive.org/details/genealogiesestat01wyma . Read 2027-01-02, page images.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "Wyman says the surname Cutter for Robert Hale's wife has been supposed 'without giving apparent basis', so it is not used.",
+   "personRefs": [
+    "joanna-wilson-brigden",
+    "edward-wilson-charlestown",
+    "mary-hale-wilson",
+    "robert-hale-charlestown",
+    "joanna-hale-charlestown"
+   ],
+   "url": null,
+   "num": 535
+  },
+  "S536": {
+   "person": "Scituate: Mary Williams, daughter of John Williams the elder",
+   "relatedPerson": "John Williams; Mary (Williams) Dodson; Anthony Dodson",
+   "clue": "Anthony Dodson 'married Mary, the daughter of John Williams, sen. 1651', and held lands 'in the right of John Williams'.",
+   "type": "Town history of 1831",
+   "citation": "Samuel Deane, History of Scituate, Massachusetts (1831), page 263: https://archive.org/details/historyofscituat00deane . Read 2027-01-02, page image.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "Deane cites no record for the sentence. John Williams's wife is not named there.",
+   "personRefs": [
+    "john-williams-scituate-sen",
+    "mary-williams-dodson"
+   ],
+   "url": null,
+   "num": 536
   }
  },
  "businesses": {
@@ -56921,6 +57143,25 @@
     "matthew-barstow-shelf"
    ],
    "summary": "Mary Sprague's will treats the Rands as kin but does not call Alice her sister (S533). The Halifax register has a Mathew Barstow of Shelf in 1590, without tying him to William (S534)."
+  },
+  "150": {
+   "number": 150,
+   "date": "2027-01-02",
+   "title": "Charlestown and Scituate: four more parents",
+   "sourceRefs": [
+    "S535",
+    "S536"
+   ],
+   "personRefs": [
+    "joanna-wilson-brigden",
+    "edward-wilson-charlestown",
+    "mary-hale-wilson",
+    "robert-hale-charlestown",
+    "joanna-hale-charlestown",
+    "john-williams-scituate-sen",
+    "mary-williams-dodson"
+   ],
+   "summary": "Wyman gives Joanna Wilson Brigden her parents, Edward Wilson and Mary Hale, and Mary hers, Robert and Joanna Hale (S535). Deane calls Mary Williams Dodson the daughter of John Williams the elder (S536)."
   }
  }
 }
