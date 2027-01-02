@@ -23692,15 +23692,26 @@
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    89
+    89,
+    146
    ],
-   "parents": [],
+   "parents": [
+    "john-chandler-oare",
+    "ann-chandler-oare"
+   ],
    "sameAs": null,
    "spouses": [
     "jane-chandler-wiltshire"
    ],
    "summary": "George Chandler borrowed money for the voyage in March 1686, sailed for Pennsylvania with his family, and died on the way.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-chandler-oare + ann-chandler-oare",
+     "rule": "Named as son in his father's will; baptized the day his mother was buried",
+     "from": "S529",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "jane-chandler-wiltshire": {
    "id": "jane-chandler-wiltshire",
@@ -43336,6 +43347,202 @@
    "spouses": [],
    "summary": "Martha was Ralph Mayer's wife.",
    "linkNotes": []
+  },
+  "john-chandler-oare": {
+   "id": "john-chandler-oare",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "John Chandler of Oare",
+   "branch": "hort",
+   "relation": "George Chandler's father",
+   "note": "bp. 23 Feb 1602/3, Wilcot, Wiltshire, England · buried 26 Mar 1684",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S529)",
+     "He named sons John, George and Walter and daughter Anne."
+    ],
+    [
+     "Office (S529)",
+     "Churchwarden of Wilcot for much of his life; his name is on the church's communion cup of 1664."
+    ],
+    [
+     "Buried (S529)",
+     "26 March 1684, in wool, as the law then required."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    146
+   ],
+   "parents": [
+    "thomas-chandler-oare",
+    "anne-downham-chandler"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "John Chandler farmed his own land at Oare in Wilcot parish.",
+   "linkNotes": [
+    {
+     "parent": "thomas-chandler-oare + anne-downham-chandler",
+     "rule": "Father's will names him; baptized seven months after the marriage",
+     "from": "S529",
+     "added": "2027-01-02"
+    }
+   ]
+  },
+  "ann-chandler-oare": {
+   "id": "ann-chandler-oare",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Ann Chandler",
+   "branch": "hort",
+   "relation": "George Chandler's mother",
+   "note": "buried 8 Apr 1633, Wilcot, Wiltshire, England",
+   "prob": false,
+   "facts": [
+    [
+     "Buried (S529)",
+     "8 April 1633, the day George was baptized. Her maiden name is not known."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    146
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Ann Chandler died as her son George was born.",
+   "linkNotes": []
+  },
+  "thomas-chandler-oare": {
+   "id": "thomas-chandler-oare",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Chandler of Oare",
+   "branch": "hort",
+   "relation": "John Chandler's father",
+   "note": "b. about 1570 · buried 20 Jun 1629, Wilcot, Wiltshire, England",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S529)",
+     "9 June 1629, proved 1630. It names sons John and Gabriel and his second wife, Martha."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    146
+   ],
+   "parents": [
+    "nicholas-chandler-oare",
+    "edyth-spratt-chandler"
+   ],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Thomas Chandler held the family land at Oare and was churchwarden from 1619 to 1629.",
+   "linkNotes": [
+    {
+     "parent": "nicholas-chandler-oare + edyth-spratt-chandler",
+     "rule": "Called son and heir of Nicholas in a 1619 suit",
+     "from": "S529",
+     "added": "2027-01-02"
+    }
+   ]
+  },
+  "anne-downham-chandler": {
+   "id": "anne-downham-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Anne (Downham) Chandler",
+   "branch": "hort",
+   "relation": "John Chandler's mother",
+   "note": "m. 19 Jul 1602 · buried 25 Jun 1620, Wilcot, Wiltshire, England",
+   "prob": false,
+   "facts": [
+    [
+     "Married (S529)",
+     "Thomas Chandler at Wilcot, 19 July 1602."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    146
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Anne Downham was Thomas Chandler's first wife.",
+   "linkNotes": []
+  },
+  "nicholas-chandler-oare": {
+   "id": "nicholas-chandler-oare",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Nicholas Chandler",
+   "branch": "hort",
+   "relation": "Thomas Chandler's father",
+   "note": "b. about 1540 · buried 15 Nov 1604, Wilcot, Wiltshire, England",
+   "prob": false,
+   "facts": [
+    [
+     "Land (S529)",
+     "In 1601 he acquired the Oare lands from his elder brother Edmund."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    146
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Nicholas Chandler brought the Oare lands to this branch of the family.",
+   "linkNotes": []
+  },
+  "edyth-spratt-chandler": {
+   "id": "edyth-spratt-chandler",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edyth (Spratt) Chandler",
+   "branch": "hort",
+   "relation": "Thomas Chandler's probable mother",
+   "note": "m. 2 Feb 1568/9, Wilcot · buried 23 Feb 1623/4",
+   "prob": true,
+   "facts": [
+    [
+     "Married (S529)",
+     "Nicholas Chandler, 2 February 1568/9."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    146
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Edyth Spratt married Nicholas Chandler at Wilcot.",
+   "linkNotes": []
   }
  },
  "sources": {
@@ -53120,6 +53327,28 @@
    ],
    "url": null,
    "num": 528
+  },
+  "S529": {
+   "person": "The Chandlers of Oare: wills of 1629 and 1683 and the Wilcot register",
+   "relatedPerson": "George Chandler; John Chandler of Oare; Ann Chandler; Thomas Chandler; Anne (Downham) Chandler; Nicholas Chandler; Edyth (Spratt) Chandler",
+   "clue": "(1) John Chandler of Oare's will of 1683, proved 17 October 1684, leaves property with reversion to 'testator's three sons, John Chandler, George Chandler, and Walter Chandler'. The Wilcot register has George baptized on 8 April 1633, the day Ann, 'wife of John Chandler the younger', was buried. (2) Thomas Chandler's will of 9 June 1629 names his son and heir John; Thomas married Anne Downham on 19 July 1602 and John was baptized on 23 February 1602/3. (3) A 1619 suit names Thomas as 'son and heir of Nicholas'; Nicholas married Edyth Spratt on 2 February 1568/9.",
+   "type": "Wills, parish register and court records, as abstracted by a genealogist who says he examined the originals",
+   "citation": "Gilbert Cope, Descendants of George and Jane Chandler (1937), Chandler of Oare, pages 2 to 5: https://archive.org/details/DescOfGeorgeAndJaneChandlerWhoEmigratedToPennsylvaniaFromWiltshireEnglandIn1687 . Read 2027-01-02; pages 3 and 4 compared with the page images.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The wills are the author's abstracts, not full copies.",
+   "personRefs": [
+    "george-chandler-wiltshire",
+    "john-chandler-oare",
+    "ann-chandler-oare",
+    "thomas-chandler-oare",
+    "anne-downham-chandler",
+    "nicholas-chandler-oare",
+    "edyth-spratt-chandler"
+   ],
+   "url": null,
+   "num": 529
   }
  },
  "businesses": {
@@ -56362,6 +56591,24 @@
     "katherine-waters-kettell"
    ],
    "summary": "A Charlestown genealogy suggests that Katharine Waters was the widow of Jacob Waters and was born Katharine Hands (S528)."
+  },
+  "146": {
+   "number": 146,
+   "date": "2027-01-02",
+   "title": "The Chandlers of Oare, three generations back",
+   "sourceRefs": [
+    "S529"
+   ],
+   "personRefs": [
+    "george-chandler-wiltshire",
+    "john-chandler-oare",
+    "ann-chandler-oare",
+    "thomas-chandler-oare",
+    "anne-downham-chandler",
+    "nicholas-chandler-oare",
+    "edyth-spratt-chandler"
+   ],
+   "summary": "Wills and the Wilcot register give George Chandler, the emigrant, his parents John and Ann, and carry the line through Thomas to Nicholas Chandler (S529)."
   }
  }
 }
