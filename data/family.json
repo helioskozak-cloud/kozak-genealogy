@@ -38249,14 +38249,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    148
+   ],
+   "parents": [
+    "thomas-lincoln-husbandman",
+    "margaret-langer-lincoln"
+   ],
    "sameAs": null,
    "spouses": [
     "joseph-barstow-1639"
    ],
    "summary": "Susanna Lincoln married Joseph Barstow of Scituate.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "thomas-lincoln-husbandman + margaret-langer-lincoln",
+     "rule": "Town history lists her with the same birth date and husband; probable",
+     "from": "S532",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "job-randall-1655": {
    "id": "job-randall-1655",
@@ -40352,12 +40364,18 @@
     [
      "Named (S464)",
      "In the compiled genealogy."
+    ],
+    [
+     "Married (S531)",
+     "Lydia, daughter of Humphrey Turner, in 1649."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    148
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -40385,14 +40403,25 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    148
+   ],
+   "parents": [
+    "humphrey-turner-scituate"
+   ],
    "sameAs": null,
    "spouses": [
     "james-doughty-scituate"
    ],
    "summary": "Lydia Turner married James Doughty.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "humphrey-turner-scituate",
+     "rule": "Father's will, quoted in a town history, names daughter Lydia Doughty; probable",
+     "from": "S531",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "james-dorset-bermuda": {
    "id": "james-dorset-bermuda",
@@ -43547,6 +43576,143 @@
    "sameAs": null,
    "spouses": [],
    "summary": "Edyth Spratt married Nicholas Chandler at Wilcot.",
+   "linkNotes": []
+  },
+  "humphrey-turner-scituate": {
+   "id": "humphrey-turner-scituate",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Humphrey Turner",
+   "branch": "other",
+   "relation": "Lydia Doughty's father",
+   "note": "d. 1673 · tanner of Scituate, Massachusetts",
+   "prob": false,
+   "facts": [
+    [
+     "Arrival (S531)",
+     "Reached Plymouth with his family in 1628 and had set up a tannery at Scituate by 1636."
+    ],
+    [
+     "Wife (S531)",
+     "Lydia Gamer, who died before him."
+    ],
+    [
+     "Will (S531)",
+     "It names 'daughter Lydia Doughty' and a grandchild Mary Doughty."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    148
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Humphrey Turner was a tanner and one of the early settlers of Scituate.",
+   "linkNotes": []
+  },
+  "thomas-lincoln-husbandman": {
+   "id": "thomas-lincoln-husbandman",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Thomas Lincoln",
+   "branch": "other",
+   "relation": "Susanna Barstow's father",
+   "note": "d. 16 Aug 1692, Hingham · from Wymondham, Norfolk, England",
+   "prob": false,
+   "facts": [
+    [
+     "Called (S532)",
+     "'The husbandman', to tell him from the other men named Thomas Lincoln at Hingham."
+    ],
+    [
+     "Office (S532)",
+     "Selectman in 1662, 1669 and 1672."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    148
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "margaret-langer-lincoln"
+   ],
+   "summary": "Thomas Lincoln came from Wymondham to Hingham in 1638 and farmed on Fort Hill Street.",
+   "linkNotes": []
+  },
+  "margaret-langer-lincoln": {
+   "id": "margaret-langer-lincoln",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Margaret (Langer) Lincoln",
+   "branch": "other",
+   "relation": "Susanna Barstow's mother",
+   "note": "d. 5 Mar 1693/4, Hingham",
+   "prob": false,
+   "facts": [
+    [
+     "Named (S532)",
+     "Daughter of Richard Langer and wife of Thomas Lincoln, whom she outlived."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    148
+   ],
+   "parents": [
+    "richard-langer"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "thomas-lincoln-husbandman"
+   ],
+   "summary": "Margaret Langer married Thomas Lincoln of Hingham.",
+   "linkNotes": [
+    {
+     "parent": "richard-langer",
+     "rule": "Town history calls her his daughter; probable",
+     "from": "S532",
+     "added": "2027-01-02"
+    }
+   ]
+  },
+  "richard-langer": {
+   "id": "richard-langer",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Richard Langer",
+   "branch": "other",
+   "relation": "Margaret Lincoln's father",
+   "note": "Margaret (Langer) Lincoln's father",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S532)",
+     "Only as Margaret's father."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    148
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Richard Langer was the father of Margaret Lincoln.",
    "linkNotes": []
   }
  },
@@ -53370,6 +53536,43 @@
    ],
    "url": null,
    "num": 530
+  },
+  "S531": {
+   "person": "Scituate: Humphrey Turner's will names daughter Lydia Doughty",
+   "relatedPerson": "Humphrey Turner; Lydia (Turner) Doughty; James Doughty",
+   "clue": "Deane quotes the will's list of children: 'John, Joseph, young son John, Daniel, Nathaniel, Thomas, daughter Mary Parker -- daughter Lydia Doughty', then grandchildren including Mary Doughty (page 360). Under James Doughty he says James 'married Lydia, daughter of Humphry Turner, 1649' (page 264). He names Humphrey's wife as Lydia Gamer, who died before her husband.",
+   "type": "Town history of 1831 quoting the will",
+   "citation": "Samuel Deane, History of Scituate, Massachusetts (1831), pages 264 and 360: https://archive.org/details/historyofscituat00deane . Read 2027-01-02, both page images.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The will itself was not read. Deane does not say outright that Lydia Gamer was this daughter's mother, so she is not linked as a parent.",
+   "personRefs": [
+    "humphrey-turner-scituate",
+    "lydia-turner-doughty",
+    "james-doughty-scituate"
+   ],
+   "url": null,
+   "num": 531
+  },
+  "S532": {
+   "person": "Hingham: Susanna Lincoln, daughter of Thomas the husbandman",
+   "relatedPerson": "Thomas Lincoln; Margaret (Langer) Lincoln; Richard Langer; Susanna (Lincoln) Barstow",
+   "clue": "Thomas Lincoln, 'the husbandman', 'came from Wymondham in the County of Norfolk', settled at Hingham in 1638; 'His w. was Margaret, dau. of Richard Langer'. The children include 'Susanna, Aug. 16, 1646. m. May 16, 1666, Joseph Barstow of Scit.' (volume III, pages 15 and 16). Her birth date matches the one already in the tree.",
+   "type": "Town history's family sketches, compiled from town records",
+   "citation": "History of the Town of Hingham, Massachusetts (1893), volume III, pages 15 and 16: https://archive.org/details/historyoftownofh03hing . Read 2027-01-02, page images.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The sketch says Thomas's will of 24 May 1681 names a wife and eight children; the will was not read and the sketch does not say which eight.",
+   "personRefs": [
+    "thomas-lincoln-husbandman",
+    "margaret-langer-lincoln",
+    "richard-langer",
+    "susanna-lincoln-barstow"
+   ],
+   "url": null,
+   "num": 532
   }
  },
  "businesses": {
@@ -56642,6 +56845,25 @@
     "sarah-tracy-partridge"
    ],
    "summary": "The 1627 cattle division and Stephen Tracy's 1654/5 power of attorney fit Sarah Tracy's memorial, but neither calls her his daughter, so no parent link is drawn (S530)."
+  },
+  "148": {
+   "number": 148,
+   "date": "2027-01-02",
+   "title": "Scituate and Hingham parents",
+   "sourceRefs": [
+    "S531",
+    "S532"
+   ],
+   "personRefs": [
+    "humphrey-turner-scituate",
+    "lydia-turner-doughty",
+    "james-doughty-scituate",
+    "thomas-lincoln-husbandman",
+    "margaret-langer-lincoln",
+    "richard-langer",
+    "susanna-lincoln-barstow"
+   ],
+   "summary": "Humphrey Turner's will, as quoted in 1831, names daughter Lydia Doughty (S531). The Hingham history gives Susanna Lincoln Barstow her parents, Thomas Lincoln and Margaret Langer (S532)."
   }
  }
 }
