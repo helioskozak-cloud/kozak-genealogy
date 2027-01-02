@@ -31726,13 +31726,18 @@
     [
      "Father (S404)",
      "Nicholas Sharp. Her sister Mary married Captain Richard Sprague, Ralph's brother."
+    ],
+    [
+     "Mary Sprague's will (S533)",
+     "Mary Sprague, widow of Richard, called Alice's family kin: Nathaniel Rand is her 'kinsman', and Alice Rand gets a share. The will abstract does not call Alice her sister or name Nicholas Sharp, and the Rand genealogy of 1898 says of that father only that Alice is 'said to be' his daughter."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
    "partRefs": [
-    109
+    109,
+    149
    ],
    "parents": [],
    "sameAs": null,
@@ -40170,12 +40175,18 @@
     [
      "Named (S464)",
      "In the compiled genealogy."
+    ],
+    [
+     "Register (S534)",
+     "A Mathew Barstow of Shelf had a son Mathew baptized at Halifax on 25 March 1590. Nothing read here ties either of them to William."
     ]
    ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    149
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [],
@@ -53573,6 +53584,38 @@
    ],
    "url": null,
    "num": 532
+  },
+  "S533": {
+   "person": "Charlestown: the Sprague wills of 1668 and 1671 and the Rands",
+   "relatedPerson": "Alice (Sharp) Rand; Nathaniel Rand; Richard Sprague; Mary Sprague",
+   "clue": "Richard Sprague's will of 15 September 1668 gives land, after his wife Mary's death, to Nathaniel Rand. Mary's will of 12 November 1671 calls Nathaniel Rand her kinsman and gives a sixteenth of the residue to Alice Rand, and the same to Thomas and Nathaniel Rand and others.",
+   "type": "Abstracts of two wills in a printed genealogy",
+   "citation": "Thomas Bellows Wyman, The Genealogies and Estates of Charlestown, volume 2, page 892: https://archive.org/details/genealogiesestat02wyma . Read 2027-01-02, page image.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "The abstracts show the Rands as kin or heirs of Mary Sprague. They do not call Alice her sister and do not name Nicholas Sharp.",
+   "personRefs": [
+    "alice-sharp-rand"
+   ],
+   "url": null,
+   "num": 533
+  },
+  "S534": {
+   "person": "Halifax register: a Mathew Barstow of Shelf has a son Mathew baptized in 1590",
+   "relatedPerson": "Matthew Barstow",
+   "clue": "'Mathew fil. Mathew Bayrstow de Shelff', baptized 25 March 1590.",
+   "type": "Parish register, as printed",
+   "citation": "The Parish Register of Halifax (Yorkshire Parish Register Society, volume 37, 1910), page 330: https://archive.org/details/parishregisterof37hali . Read 2027-01-02, page image. Volume 45 (https://archive.org/details/parishregisterof45hali) was searched by its scanned text only.",
+   "date": "2027-01-02",
+   "confidenceClass": "cc",
+   "confidence": "Confirmed",
+   "notes": "This shows a Mathew Barstow at Shelf old enough to have a child in 1590. It does not show that he is the father of William who sailed in 1635, and could be the father or the son named here. The text search found no baptism of a William or George son of Mathew, and no record of the 1565 birth year.",
+   "personRefs": [
+    "matthew-barstow-shelf"
+   ],
+   "url": null,
+   "num": 534
   }
  },
  "businesses": {
@@ -56864,6 +56907,20 @@
     "susanna-lincoln-barstow"
    ],
    "summary": "Humphrey Turner's will, as quoted in 1831, names daughter Lydia Doughty (S531). The Hingham history gives Susanna Lincoln Barstow her parents, Thomas Lincoln and Margaret Langer (S532)."
+  },
+  "149": {
+   "number": 149,
+   "date": "2027-01-02",
+   "title": "Two checks: the Rands and the Barstows",
+   "sourceRefs": [
+    "S533",
+    "S534"
+   ],
+   "personRefs": [
+    "alice-sharp-rand",
+    "matthew-barstow-shelf"
+   ],
+   "summary": "Mary Sprague's will treats the Rands as kin but does not call Alice her sister (S533). The Halifax register has a Mathew Barstow of Shelf in 1590, without tying him to William (S534)."
   }
  }
 }
