@@ -34444,14 +34444,26 @@
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
-   "parents": [],
+   "partRefs": [
+    151
+   ],
+   "parents": [
+    "john-shepard-hartford",
+    "rebecca-greenhill-shepard"
+   ],
    "sameAs": null,
    "spouses": [
     "jacob-white-1665"
    ],
    "summary": "Deborah Shepard married Jacob White in 1692 and had ten children.",
-   "linkNotes": []
+   "linkNotes": [
+    {
+     "parent": "john-shepard-hartford + rebecca-greenhill-shepard",
+     "rule": "Family genealogy lists her, with this marriage, as their child; probable",
+     "from": "S537",
+     "added": "2027-01-02"
+    }
+   ]
   },
   "william-miller-glastonbury": {
    "id": "william-miller-glastonbury",
@@ -43909,6 +43921,181 @@
    "sameAs": null,
    "spouses": [],
    "summary": "John Williams was an early landholder at Scituate.",
+   "linkNotes": []
+  },
+  "john-shepard-hartford": {
+   "id": "john-shepard-hartford",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Sergeant John Shepard",
+   "branch": "other",
+   "relation": "Deborah White's father",
+   "note": "b. about 1627, England · d. 12 Jun 1707, Hartford, Connecticut",
+   "prob": false,
+   "facts": [
+    [
+     "Cambridge (S537)",
+     "Made freeman there on 22 May 1650; moved to Hartford after 1666."
+    ],
+    [
+     "Marriages (S537)",
+     "Rebecca Greenhill in 1649, then two widows."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    151
+   ],
+   "parents": [
+    "edward-shepard-cambridge",
+    "violet-shepard"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "rebecca-greenhill-shepard"
+   ],
+   "summary": "John Shepard moved from Cambridge to Hartford.",
+   "linkNotes": [
+    {
+     "parent": "edward-shepard-cambridge + violet-shepard",
+     "rule": "Church record and Edward's will call him son; his mother being Violet is the book's reading; probable",
+     "from": "S537",
+     "added": "2027-01-02"
+    }
+   ]
+  },
+  "rebecca-greenhill-shepard": {
+   "id": "rebecca-greenhill-shepard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Rebecca (Greenhill) Shepard",
+   "branch": "other",
+   "relation": "Deborah White's probable mother",
+   "note": "m. 1 Oct 1649 · d. 22 Dec 1689, aged about 55",
+   "prob": true,
+   "facts": [
+    [
+     "Family (S537)",
+     "All of John Shepard's children are given as hers."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    151
+   ],
+   "parents": [
+    "samuel-greenhill"
+   ],
+   "sameAs": null,
+   "spouses": [
+    "john-shepard-hartford"
+   ],
+   "summary": "Rebecca Greenhill married John Shepard.",
+   "linkNotes": [
+    {
+     "parent": "samuel-greenhill",
+     "rule": "Called his daughter; probable",
+     "from": "S537",
+     "added": "2027-01-02"
+    }
+   ]
+  },
+  "edward-shepard-cambridge": {
+   "id": "edward-shepard-cambridge",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Edward Shepard",
+   "branch": "other",
+   "relation": "John Shepard's father",
+   "note": "of Cambridge, Massachusetts · mariner · will proved 1680",
+   "prob": false,
+   "facts": [
+    [
+     "Will (S537)",
+     "1 October 1674: to wife Mary, and shares to son John and daughters Elizabeth, Deborah and Sarah and the children of Abigail."
+    ],
+    [
+     "Freeman (S537)",
+     "Made freeman at Cambridge on 10 May 1643."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    151
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "violet-shepard"
+   ],
+   "summary": "Edward Shepard was a mariner at Cambridge.",
+   "linkNotes": []
+  },
+  "violet-shepard": {
+   "id": "violet-shepard",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Violet Shepard",
+   "branch": "other",
+   "relation": "John Shepard's probable mother",
+   "note": "d. 9 Jan 1648/9, Cambridge",
+   "prob": true,
+   "facts": [
+    [
+     "Church record (S537)",
+     "Edward's wife, already dead when the record was written up. Her maiden name is not given."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    151
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [
+    "edward-shepard-cambridge"
+   ],
+   "summary": "Violet was Edward Shepard's first wife.",
+   "linkNotes": []
+  },
+  "samuel-greenhill": {
+   "id": "samuel-greenhill",
+   "sourceTree": "prose",
+   "sourceKey": null,
+   "kind": "prose",
+   "name": "Samuel Greenhill",
+   "branch": "other",
+   "relation": "Rebecca Shepard's father",
+   "note": "of Connecticut",
+   "prob": true,
+   "facts": [
+    [
+     "Named (S537)",
+     "As Rebecca's father."
+    ]
+   ],
+   "confirm": null,
+   "crossRef": null,
+   "childGroupInfo": null,
+   "partRefs": [
+    151
+   ],
+   "parents": [],
+   "sameAs": null,
+   "spouses": [],
+   "summary": "Samuel Greenhill was Rebecca Shepard's father.",
    "linkNotes": []
   }
  },
@@ -53838,6 +54025,27 @@
    ],
    "url": null,
    "num": 536
+  },
+  "S537": {
+   "person": "The Shepards of Cambridge and Hartford: Deborah White's parents and grandparents",
+   "relatedPerson": "Deborah (Shepard) White; John Shepard; Rebecca (Greenhill) Shepard; Samuel Greenhill; Edward Shepard; Violet Shepard",
+   "clue": "'14. Deborah (John, Edward), m. Feb. 4, 1692, Jacob, son of Capt. Nathaniel and Elizabeth White' (page 8). She is listed among the children of Sergeant John Shepard, 'all by first wife', Rebecca, daughter of Samuel Greenhill, married 1 October 1649 (page 5). The Cambridge church record calls John 'son of Edward Shepard', whose deceased wife was Violet, and Edward's will of 1 October 1674 names 'my son John Shipard'.",
+   "type": "Family genealogy quoting a church record and a will",
+   "citation": "Descendants of Edward Shepard, Cambridge, Mass. (1878), pages 4 to 8: https://archive.org/details/descendantsofedw00shep . Read 2027-01-02; pages 5 to 8 as page images, Edward's will in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
+   "notes": "The book quotes no record that names Deborah as John's daughter, so that link is probable. The marriage date matches the one already in the tree.",
+   "personRefs": [
+    "deborah-shepard-white",
+    "john-shepard-hartford",
+    "rebecca-greenhill-shepard",
+    "samuel-greenhill",
+    "edward-shepard-cambridge",
+    "violet-shepard"
+   ],
+   "url": null,
+   "num": 537
   }
  },
  "businesses": {
@@ -57162,6 +57370,23 @@
     "mary-williams-dodson"
    ],
    "summary": "Wyman gives Joanna Wilson Brigden her parents, Edward Wilson and Mary Hale, and Mary hers, Robert and Joanna Hale (S535). Deane calls Mary Williams Dodson the daughter of John Williams the elder (S536)."
+  },
+  "151": {
+   "number": 151,
+   "date": "2027-01-02",
+   "title": "The Shepards behind Deborah White",
+   "sourceRefs": [
+    "S537"
+   ],
+   "personRefs": [
+    "deborah-shepard-white",
+    "john-shepard-hartford",
+    "rebecca-greenhill-shepard",
+    "samuel-greenhill",
+    "edward-shepard-cambridge",
+    "violet-shepard"
+   ],
+   "summary": "A Shepard genealogy gives Deborah White her parents, Sergeant John Shepard and Rebecca Greenhill, and John's parents at Cambridge (S537)."
   }
  }
 }
