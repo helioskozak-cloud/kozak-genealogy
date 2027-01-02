@@ -33327,11 +33327,18 @@
    "relation": "Caleb Rand's grandmother",
    "note": "m. 8 May 1707, Boston · d. 9 Mar 1748, Charlestown",
    "prob": true,
-   "facts": [],
+   "facts": [
+    [
+     "Perhaps born Katharine Hands (S528)",
+     "Wyman's Charlestown genealogy says Katharine Hands married Jacob Waters in 1705 and then Jonathan Kettell. The 1705 record has not been read."
+    ]
+   ],
    "confirm": null,
    "crossRef": null,
    "childGroupInfo": null,
-   "partRefs": [],
+   "partRefs": [
+    145
+   ],
    "parents": [],
    "sameAs": null,
    "spouses": [
@@ -53097,6 +53104,22 @@
    ],
    "url": null,
    "num": 527
+  },
+  "S528": {
+   "person": "Katharine Waters was a widow when she married Jonathan Kettell",
+   "relatedPerson": "Katherine (Waters) Kettell; Jacob Waters; Jonathan Kettell",
+   "clue": "Wyman, under Waters: 'Jacob 11, Son of Jacob 10; seaman ... m. Katharine Hands, May 30, 1705, who m. (2) Jonathan Kettell'. The Boston marriages of 1707 list 'Jonathan Kettel & Katherine Waters'. Waters would then be her first husband's name and Hands her own.",
+   "type": "Compiled genealogy built on town and probate records, set beside the printed Boston marriage",
+   "citation": "T. B. Wyman, The Genealogies and Estates of Charlestown (1879), volume 2, Waters family: https://archive.org/details/genealogiesestat02wyma ; Boston marriages from 1700 to 1751: https://archive.org/details/volumeofrecordsr28bost . Read 2027-01-02 in the scanned text.",
+   "date": "2027-01-02",
+   "confidenceClass": "cp",
+   "confidence": "Possible",
+   "notes": "The 1705 marriage record itself was not seen, so the maiden name is marked possible and no parents are added.",
+   "personRefs": [
+    "katherine-waters-kettell"
+   ],
+   "url": null,
+   "num": 528
   }
  },
  "businesses": {
@@ -56327,6 +56350,18 @@
     "martha-mayer"
    ],
    "summary": "A 1720 Boston birth entry gives Mary Mayer, probably the bride of James Swift in 1741, the parents Ralph and Martha (S527)."
+  },
+  "145": {
+   "number": 145,
+   "date": "2027-01-02",
+   "title": "A second surname for Katharine Waters",
+   "sourceRefs": [
+    "S528"
+   ],
+   "personRefs": [
+    "katherine-waters-kettell"
+   ],
+   "summary": "A Charlestown genealogy suggests that Katharine Waters was the widow of Jacob Waters and was born Katharine Hands (S528)."
   }
  }
 }
