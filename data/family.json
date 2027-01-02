@@ -37492,7 +37492,7 @@
     ],
     [
      "Guardian (S538)",
-     "On 4 September 1714, his age given as 7, Jonathan Northam of Colchester was made guardian to him and to his sister Mary."
+     "On 4 September 1714, his age given as 7, Jonathan Northam of Colchester was made guardian to him and to his sister Mary. Read in a printed digest of the court records."
     ]
    ],
    "confirm": null,
@@ -39241,7 +39241,7 @@
     ],
     [
      "Estate (S538)",
-     "Dead by 14 April 1714, when his widow Elizabeth was given charge of the estate. The division names his son John and daughters Mary and Elizabeth."
+     "Dead by 14 April 1714, when his widow Elizabeth was given charge of the estate. The division names his son John and daughters Mary and Elizabeth. Read in a printed digest of the court records."
     ]
    ],
    "confirm": null,
@@ -39275,7 +39275,7 @@
     ],
     [
      "After her (S538)",
-     "Her husband left a widow named Elizabeth in 1714. Jonathan Northam, son of Samuel Northam, was guardian to Mary and John Hopson; no record read says how he was related to them."
+     "Her husband left a widow named Elizabeth in 1714. Jonathan Northam, son of Samuel Northam, was guardian to Mary and John Hopson; no record read says how he was related to them. Read in a printed digest of the court records."
     ]
    ],
    "confirm": null,
@@ -43969,7 +43969,7 @@
     ],
     [
      "Wife's family (S539)",
-     "Thomas Greenhill of Hartford called Rebecca, John's wife, his sister in a will of 1653, which names two children she then had, John and Rebecca."
+     "Thomas Greenhill of Hartford called Rebecca, John's wife, his sister in a will of 1653, which names two children she then had, John and Rebecca. Read in a printed digest of the court records."
     ]
    ],
    "confirm": null,
@@ -53979,8 +53979,8 @@
    "type": "Probate court entries, printed digest",
    "citation": "Charles W. Manwaring, A Digest of the Early Connecticut Probate Records, volume 2, pages 233-234: https://archive.org/details/digestofearlycon02manw . Read 2027-01-02, page images; the original court books were not read.",
    "date": "2027-01-02",
-   "confidenceClass": "cc",
-   "confidence": "Confirmed",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
    "notes": "No entry calls Jonathan Northam the children's uncle, names the elder John's earlier wife, or names a daughter of Samuel Northam. So Sarah (Northam) Hopson's parents are not shown.",
    "personRefs": [
     "john-hopson-colchester",
@@ -53997,8 +53997,8 @@
    "type": "Will, deed papers and testimony, printed digest",
    "citation": "Charles W. Manwaring, A Digest of the Early Connecticut Probate Records, volume 1, pages 119-120: https://archive.org/details/digestofearlycon00manw . Read 2027-01-02, page images; the originals were not read.",
    "date": "2027-01-02",
-   "confidenceClass": "cc",
-   "confidence": "Confirmed",
+   "confidenceClass": "cp",
+   "confidence": "Probable",
    "notes": "None of these names Samuel Greenhill as Rebecca's father, or names Deborah. So neither link is made.",
    "personRefs": [
     "john-shepard-hartford"
